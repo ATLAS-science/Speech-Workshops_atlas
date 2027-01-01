@@ -15,11 +15,11 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [MLSLP](https://atlas-science.github.io/Speech-Workshops_atlas/mlslp/) | Workshop on Machine Learning in Speech and Language Processing | 2011-2012, 2016, 2018 | 26 |
 | [PQS](https://atlas-science.github.io/Speech-Workshops_atlas/pqs/) | International Workshop on Perceptual Quality of Systems | 2006, 2010, 2013, 2016 | 114 |
 | [SIGUL](https://atlas-science.github.io/Speech-Workshops_atlas/sigul/) | Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages | 2023 | 26 |
-| [SLAM](https://atlas-science.github.io/Speech-Workshops_atlas/slam/) | Workshop on Speech, Language and Audio in Multimedia | 2013-2014 | 32 |
+| [SLAM](https://atlas-science.github.io/Speech-Workshops_atlas/speechslam/) | Workshop on Speech, Language and Audio in Multimedia | 2013-2014 | 32 |
 | [SLaTE](https://atlas-science.github.io/Speech-Workshops_atlas/slate/) | ISCA Workshop on Speech and Language Technology in Education | 2007, 2009-2011, 2013, 2015, 2017, 2019, 2023, 2025 | 397 |
 | [SLTU](https://atlas-science.github.io/Speech-Workshops_atlas/sltu/) | Workshop on Spoken Language Technologies for Under-Resourced Languages | 2008, 2010, 2012, 2014, 2018 | 165 |
 | [SPSC](https://atlas-science.github.io/Speech-Workshops_atlas/spsc/) | Symposium on Security and Privacy in Speech Communication | 2021-2026 | 108 |
-| [SSW](https://atlas-science.github.io/Speech-Workshops_atlas/ssw/) | ISCA Speech Synthesis Workshop | 1990, 1994, 1998, 2001, 2004, 2007, 2010, 2013, 2016, 2019, 2021, 2023, 2025 | 678 |
+| [SSW](https://atlas-science.github.io/Speech-Workshops_atlas/speechssw/) | ISCA Speech Synthesis Workshop | 1990, 1994, 1998, 2001, 2004, 2007, 2010, 2013, 2016, 2019, 2021, 2023, 2025 | 678 |
 | [VIHAR](https://atlas-science.github.io/Speech-Workshops_atlas/vihar/) | Workshop on Vocal Interactivity in-and-between Humans, Animals and Robots | 2017 | 0 |
 | [WOCCI](https://atlas-science.github.io/Speech-Workshops_atlas/wocci/) | Workshop on Child Computer Interaction | 2008-2009, 2012, 2014, 2016-2017, 2025 | 104 |
 | [YRRSDS](https://atlas-science.github.io/Speech-Workshops_atlas/yrrsds/) | Young Researchers’ Roundtable on Spoken Dialogue Systems | 2017 | 0 |

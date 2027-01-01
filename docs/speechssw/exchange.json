@@ -2,12 +2,12 @@
  "format": "conference-atlas-exchange",
  "version": 1,
  "conference": {
-  "id": "ssw",
+  "id": "speechssw",
   "short": "SSW",
   "name": "ISCA Speech Synthesis Workshop",
   "edition_word": "workshop",
   "repo": "https://github.com/ATLAS-science/Speech-Workshops_atlas",
-  "site": "https://atlas-science.github.io/Speech-Workshops_atlas/ssw/"
+  "site": "https://atlas-science.github.io/Speech-Workshops_atlas/speechssw/"
  },
  "editions": [
   {
@@ -15157,7 +15157,7 @@
  ],
  "items": [
   {
-   "id": "ssw1990:000",
+   "id": "speechssw1990:000",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15175,7 +15175,7 @@
    ]
   },
   {
-   "id": "ssw1990:001",
+   "id": "speechssw1990:001",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15193,7 +15193,7 @@
    ]
   },
   {
-   "id": "ssw1990:002",
+   "id": "speechssw1990:002",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15211,7 +15211,7 @@
    ]
   },
   {
-   "id": "ssw1990:003",
+   "id": "speechssw1990:003",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15225,7 +15225,7 @@
    ]
   },
   {
-   "id": "ssw1990:004",
+   "id": "speechssw1990:004",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15239,7 +15239,7 @@
    ]
   },
   {
-   "id": "ssw1990:005",
+   "id": "speechssw1990:005",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15253,7 +15253,7 @@
    ]
   },
   {
-   "id": "ssw1990:006",
+   "id": "speechssw1990:006",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15267,7 +15267,7 @@
    ]
   },
   {
-   "id": "ssw1990:007",
+   "id": "speechssw1990:007",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15281,7 +15281,7 @@
    ]
   },
   {
-   "id": "ssw1990:008",
+   "id": "speechssw1990:008",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15303,7 +15303,7 @@
    ]
   },
   {
-   "id": "ssw1990:009",
+   "id": "speechssw1990:009",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15325,7 +15325,7 @@
    ]
   },
   {
-   "id": "ssw1990:010",
+   "id": "speechssw1990:010",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15347,7 +15347,7 @@
    ]
   },
   {
-   "id": "ssw1990:011",
+   "id": "speechssw1990:011",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15369,7 +15369,7 @@
    ]
   },
   {
-   "id": "ssw1990:012",
+   "id": "speechssw1990:012",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15387,7 +15387,7 @@
    ]
   },
   {
-   "id": "ssw1990:013",
+   "id": "speechssw1990:013",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15405,7 +15405,7 @@
    ]
   },
   {
-   "id": "ssw1990:014",
+   "id": "speechssw1990:014",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15423,7 +15423,7 @@
    ]
   },
   {
-   "id": "ssw1990:015",
+   "id": "speechssw1990:015",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15441,7 +15441,7 @@
    ]
   },
   {
-   "id": "ssw1990:016",
+   "id": "speechssw1990:016",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15467,7 +15467,7 @@
    ]
   },
   {
-   "id": "ssw1990:017",
+   "id": "speechssw1990:017",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15489,7 +15489,7 @@
    ]
   },
   {
-   "id": "ssw1990:018",
+   "id": "speechssw1990:018",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15507,7 +15507,7 @@
    ]
   },
   {
-   "id": "ssw1990:019",
+   "id": "speechssw1990:019",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15529,7 +15529,7 @@
    ]
   },
   {
-   "id": "ssw1990:020",
+   "id": "speechssw1990:020",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15551,7 +15551,7 @@
    ]
   },
   {
-   "id": "ssw1990:021",
+   "id": "speechssw1990:021",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15569,7 +15569,7 @@
    ]
   },
   {
-   "id": "ssw1990:022",
+   "id": "speechssw1990:022",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15587,7 +15587,7 @@
    ]
   },
   {
-   "id": "ssw1990:023",
+   "id": "speechssw1990:023",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15605,7 +15605,7 @@
    ]
   },
   {
-   "id": "ssw1990:024",
+   "id": "speechssw1990:024",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15623,7 +15623,7 @@
    ]
   },
   {
-   "id": "ssw1990:025",
+   "id": "speechssw1990:025",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15641,7 +15641,7 @@
    ]
   },
   {
-   "id": "ssw1990:026",
+   "id": "speechssw1990:026",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15655,7 +15655,7 @@
    ]
   },
   {
-   "id": "ssw1990:027",
+   "id": "speechssw1990:027",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15669,7 +15669,7 @@
    ]
   },
   {
-   "id": "ssw1990:028",
+   "id": "speechssw1990:028",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15683,7 +15683,7 @@
    ]
   },
   {
-   "id": "ssw1990:029",
+   "id": "speechssw1990:029",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15701,7 +15701,7 @@
    ]
   },
   {
-   "id": "ssw1990:030",
+   "id": "speechssw1990:030",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15723,7 +15723,7 @@
    ]
   },
   {
-   "id": "ssw1990:031",
+   "id": "speechssw1990:031",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15737,7 +15737,7 @@
    ]
   },
   {
-   "id": "ssw1990:032",
+   "id": "speechssw1990:032",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15751,7 +15751,7 @@
    ]
   },
   {
-   "id": "ssw1990:033",
+   "id": "speechssw1990:033",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15769,7 +15769,7 @@
    ]
   },
   {
-   "id": "ssw1990:034",
+   "id": "speechssw1990:034",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15783,7 +15783,7 @@
    ]
   },
   {
-   "id": "ssw1990:035",
+   "id": "speechssw1990:035",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15797,7 +15797,7 @@
    ]
   },
   {
-   "id": "ssw1990:036",
+   "id": "speechssw1990:036",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15811,7 +15811,7 @@
    ]
   },
   {
-   "id": "ssw1990:037",
+   "id": "speechssw1990:037",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15833,7 +15833,7 @@
    ]
   },
   {
-   "id": "ssw1990:038",
+   "id": "speechssw1990:038",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15847,7 +15847,7 @@
    ]
   },
   {
-   "id": "ssw1990:039",
+   "id": "speechssw1990:039",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15869,7 +15869,7 @@
    ]
   },
   {
-   "id": "ssw1990:040",
+   "id": "speechssw1990:040",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15891,7 +15891,7 @@
    ]
   },
   {
-   "id": "ssw1990:041",
+   "id": "speechssw1990:041",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15905,7 +15905,7 @@
    ]
   },
   {
-   "id": "ssw1990:042",
+   "id": "speechssw1990:042",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15919,7 +15919,7 @@
    ]
   },
   {
-   "id": "ssw1990:043",
+   "id": "speechssw1990:043",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15937,7 +15937,7 @@
    ]
   },
   {
-   "id": "ssw1990:044",
+   "id": "speechssw1990:044",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15951,7 +15951,7 @@
    ]
   },
   {
-   "id": "ssw1990:045",
+   "id": "speechssw1990:045",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15969,7 +15969,7 @@
    ]
   },
   {
-   "id": "ssw1990:046",
+   "id": "speechssw1990:046",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15983,7 +15983,7 @@
    ]
   },
   {
-   "id": "ssw1990:047",
+   "id": "speechssw1990:047",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -15997,7 +15997,7 @@
    ]
   },
   {
-   "id": "ssw1990:048",
+   "id": "speechssw1990:048",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16019,7 +16019,7 @@
    ]
   },
   {
-   "id": "ssw1990:049",
+   "id": "speechssw1990:049",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16041,7 +16041,7 @@
    ]
   },
   {
-   "id": "ssw1990:050",
+   "id": "speechssw1990:050",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16059,7 +16059,7 @@
    ]
   },
   {
-   "id": "ssw1990:051",
+   "id": "speechssw1990:051",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16081,7 +16081,7 @@
    ]
   },
   {
-   "id": "ssw1990:052",
+   "id": "speechssw1990:052",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16095,7 +16095,7 @@
    ]
   },
   {
-   "id": "ssw1990:053",
+   "id": "speechssw1990:053",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16109,7 +16109,7 @@
    ]
   },
   {
-   "id": "ssw1990:054",
+   "id": "speechssw1990:054",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16123,7 +16123,7 @@
    ]
   },
   {
-   "id": "ssw1990:055",
+   "id": "speechssw1990:055",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16137,7 +16137,7 @@
    ]
   },
   {
-   "id": "ssw1990:056",
+   "id": "speechssw1990:056",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16159,7 +16159,7 @@
    ]
   },
   {
-   "id": "ssw1990:057",
+   "id": "speechssw1990:057",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16173,7 +16173,7 @@
    ]
   },
   {
-   "id": "ssw1990:058",
+   "id": "speechssw1990:058",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16195,7 +16195,7 @@
    ]
   },
   {
-   "id": "ssw1990:059",
+   "id": "speechssw1990:059",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16213,7 +16213,7 @@
    ]
   },
   {
-   "id": "ssw1990:060",
+   "id": "speechssw1990:060",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16239,7 +16239,7 @@
    ]
   },
   {
-   "id": "ssw1990:061",
+   "id": "speechssw1990:061",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16269,7 +16269,7 @@
    ]
   },
   {
-   "id": "ssw1990:062",
+   "id": "speechssw1990:062",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16291,7 +16291,7 @@
    ]
   },
   {
-   "id": "ssw1990:063",
+   "id": "speechssw1990:063",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16305,7 +16305,7 @@
    ]
   },
   {
-   "id": "ssw1990:064",
+   "id": "speechssw1990:064",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16323,7 +16323,7 @@
    ]
   },
   {
-   "id": "ssw1990:065",
+   "id": "speechssw1990:065",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16341,7 +16341,7 @@
    ]
   },
   {
-   "id": "ssw1990:066",
+   "id": "speechssw1990:066",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16355,7 +16355,7 @@
    ]
   },
   {
-   "id": "ssw1990:067",
+   "id": "speechssw1990:067",
    "edition": 1,
    "year": 1990,
    "kind": "paper",
@@ -16377,7 +16377,7 @@
    ]
   },
   {
-   "id": "ssw1994:000",
+   "id": "speechssw1994:000",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16395,7 +16395,7 @@
    ]
   },
   {
-   "id": "ssw1994:001",
+   "id": "speechssw1994:001",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16413,7 +16413,7 @@
    ]
   },
   {
-   "id": "ssw1994:002",
+   "id": "speechssw1994:002",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16435,7 +16435,7 @@
    ]
   },
   {
-   "id": "ssw1994:003",
+   "id": "speechssw1994:003",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16457,7 +16457,7 @@
    ]
   },
   {
-   "id": "ssw1994:004",
+   "id": "speechssw1994:004",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16475,7 +16475,7 @@
    ]
   },
   {
-   "id": "ssw1994:005",
+   "id": "speechssw1994:005",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16501,7 +16501,7 @@
    ]
   },
   {
-   "id": "ssw1994:006",
+   "id": "speechssw1994:006",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16515,7 +16515,7 @@
    ]
   },
   {
-   "id": "ssw1994:007",
+   "id": "speechssw1994:007",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16533,7 +16533,7 @@
    ]
   },
   {
-   "id": "ssw1994:008",
+   "id": "speechssw1994:008",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16555,7 +16555,7 @@
    ]
   },
   {
-   "id": "ssw1994:009",
+   "id": "speechssw1994:009",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16573,7 +16573,7 @@
    ]
   },
   {
-   "id": "ssw1994:010",
+   "id": "speechssw1994:010",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16591,7 +16591,7 @@
    ]
   },
   {
-   "id": "ssw1994:011",
+   "id": "speechssw1994:011",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16621,7 +16621,7 @@
    ]
   },
   {
-   "id": "ssw1994:012",
+   "id": "speechssw1994:012",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16643,7 +16643,7 @@
    ]
   },
   {
-   "id": "ssw1994:013",
+   "id": "speechssw1994:013",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16669,7 +16669,7 @@
    ]
   },
   {
-   "id": "ssw1994:014",
+   "id": "speechssw1994:014",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16695,7 +16695,7 @@
    ]
   },
   {
-   "id": "ssw1994:015",
+   "id": "speechssw1994:015",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16709,7 +16709,7 @@
    ]
   },
   {
-   "id": "ssw1994:016",
+   "id": "speechssw1994:016",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16723,7 +16723,7 @@
    ]
   },
   {
-   "id": "ssw1994:017",
+   "id": "speechssw1994:017",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16749,7 +16749,7 @@
    ]
   },
   {
-   "id": "ssw1994:018",
+   "id": "speechssw1994:018",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16767,7 +16767,7 @@
    ]
   },
   {
-   "id": "ssw1994:019",
+   "id": "speechssw1994:019",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16789,7 +16789,7 @@
    ]
   },
   {
-   "id": "ssw1994:020",
+   "id": "speechssw1994:020",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16803,7 +16803,7 @@
    ]
   },
   {
-   "id": "ssw1994:021",
+   "id": "speechssw1994:021",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16821,7 +16821,7 @@
    ]
   },
   {
-   "id": "ssw1994:022",
+   "id": "speechssw1994:022",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16839,7 +16839,7 @@
    ]
   },
   {
-   "id": "ssw1994:023",
+   "id": "speechssw1994:023",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16861,7 +16861,7 @@
    ]
   },
   {
-   "id": "ssw1994:024",
+   "id": "speechssw1994:024",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16875,7 +16875,7 @@
    ]
   },
   {
-   "id": "ssw1994:025",
+   "id": "speechssw1994:025",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16893,7 +16893,7 @@
    ]
   },
   {
-   "id": "ssw1994:026",
+   "id": "speechssw1994:026",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16919,7 +16919,7 @@
    ]
   },
   {
-   "id": "ssw1994:027",
+   "id": "speechssw1994:027",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16933,7 +16933,7 @@
    ]
   },
   {
-   "id": "ssw1994:028",
+   "id": "speechssw1994:028",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16947,7 +16947,7 @@
    ]
   },
   {
-   "id": "ssw1994:029",
+   "id": "speechssw1994:029",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16965,7 +16965,7 @@
    ]
   },
   {
-   "id": "ssw1994:030",
+   "id": "speechssw1994:030",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -16987,7 +16987,7 @@
    ]
   },
   {
-   "id": "ssw1994:031",
+   "id": "speechssw1994:031",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17005,7 +17005,7 @@
    ]
   },
   {
-   "id": "ssw1994:032",
+   "id": "speechssw1994:032",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17023,7 +17023,7 @@
    ]
   },
   {
-   "id": "ssw1994:033",
+   "id": "speechssw1994:033",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17045,7 +17045,7 @@
    ]
   },
   {
-   "id": "ssw1994:034",
+   "id": "speechssw1994:034",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17063,7 +17063,7 @@
    ]
   },
   {
-   "id": "ssw1994:035",
+   "id": "speechssw1994:035",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17085,7 +17085,7 @@
    ]
   },
   {
-   "id": "ssw1994:036",
+   "id": "speechssw1994:036",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17099,7 +17099,7 @@
    ]
   },
   {
-   "id": "ssw1994:037",
+   "id": "speechssw1994:037",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17125,7 +17125,7 @@
    ]
   },
   {
-   "id": "ssw1994:038",
+   "id": "speechssw1994:038",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17139,7 +17139,7 @@
    ]
   },
   {
-   "id": "ssw1994:039",
+   "id": "speechssw1994:039",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17153,7 +17153,7 @@
    ]
   },
   {
-   "id": "ssw1994:040",
+   "id": "speechssw1994:040",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17175,7 +17175,7 @@
    ]
   },
   {
-   "id": "ssw1994:041",
+   "id": "speechssw1994:041",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17193,7 +17193,7 @@
    ]
   },
   {
-   "id": "ssw1994:042",
+   "id": "speechssw1994:042",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17207,7 +17207,7 @@
    ]
   },
   {
-   "id": "ssw1994:043",
+   "id": "speechssw1994:043",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17233,7 +17233,7 @@
    ]
   },
   {
-   "id": "ssw1994:044",
+   "id": "speechssw1994:044",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17247,7 +17247,7 @@
    ]
   },
   {
-   "id": "ssw1994:045",
+   "id": "speechssw1994:045",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17265,7 +17265,7 @@
    ]
   },
   {
-   "id": "ssw1994:046",
+   "id": "speechssw1994:046",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17279,7 +17279,7 @@
    ]
   },
   {
-   "id": "ssw1994:047",
+   "id": "speechssw1994:047",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17301,7 +17301,7 @@
    ]
   },
   {
-   "id": "ssw1994:048",
+   "id": "speechssw1994:048",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17319,7 +17319,7 @@
    ]
   },
   {
-   "id": "ssw1994:049",
+   "id": "speechssw1994:049",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17341,7 +17341,7 @@
    ]
   },
   {
-   "id": "ssw1994:050",
+   "id": "speechssw1994:050",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17355,7 +17355,7 @@
    ]
   },
   {
-   "id": "ssw1994:051",
+   "id": "speechssw1994:051",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17373,7 +17373,7 @@
    ]
   },
   {
-   "id": "ssw1994:052",
+   "id": "speechssw1994:052",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17391,7 +17391,7 @@
    ]
   },
   {
-   "id": "ssw1994:053",
+   "id": "speechssw1994:053",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17429,7 +17429,7 @@
    ]
   },
   {
-   "id": "ssw1994:054",
+   "id": "speechssw1994:054",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17455,7 +17455,7 @@
    ]
   },
   {
-   "id": "ssw1994:055",
+   "id": "speechssw1994:055",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17469,7 +17469,7 @@
    ]
   },
   {
-   "id": "ssw1994:056",
+   "id": "speechssw1994:056",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17487,7 +17487,7 @@
    ]
   },
   {
-   "id": "ssw1994:057",
+   "id": "speechssw1994:057",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17505,7 +17505,7 @@
    ]
   },
   {
-   "id": "ssw1994:058",
+   "id": "speechssw1994:058",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17531,7 +17531,7 @@
    ]
   },
   {
-   "id": "ssw1994:059",
+   "id": "speechssw1994:059",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17545,7 +17545,7 @@
    ]
   },
   {
-   "id": "ssw1994:060",
+   "id": "speechssw1994:060",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17563,7 +17563,7 @@
    ]
   },
   {
-   "id": "ssw1994:061",
+   "id": "speechssw1994:061",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17581,7 +17581,7 @@
    ]
   },
   {
-   "id": "ssw1994:062",
+   "id": "speechssw1994:062",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17595,7 +17595,7 @@
    ]
   },
   {
-   "id": "ssw1994:063",
+   "id": "speechssw1994:063",
    "edition": 2,
    "year": 1994,
    "kind": "paper",
@@ -17609,7 +17609,7 @@
    ]
   },
   {
-   "id": "ssw1998:000",
+   "id": "speechssw1998:000",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17631,7 +17631,7 @@
    ]
   },
   {
-   "id": "ssw1998:001",
+   "id": "speechssw1998:001",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17653,7 +17653,7 @@
    ]
   },
   {
-   "id": "ssw1998:002",
+   "id": "speechssw1998:002",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17671,7 +17671,7 @@
    ]
   },
   {
-   "id": "ssw1998:003",
+   "id": "speechssw1998:003",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17685,7 +17685,7 @@
    ]
   },
   {
-   "id": "ssw1998:004",
+   "id": "speechssw1998:004",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17703,7 +17703,7 @@
    ]
   },
   {
-   "id": "ssw1998:005",
+   "id": "speechssw1998:005",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17741,7 +17741,7 @@
    ]
   },
   {
-   "id": "ssw1998:006",
+   "id": "speechssw1998:006",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17759,7 +17759,7 @@
    ]
   },
   {
-   "id": "ssw1998:007",
+   "id": "speechssw1998:007",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17773,7 +17773,7 @@
    ]
   },
   {
-   "id": "ssw1998:008",
+   "id": "speechssw1998:008",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17795,7 +17795,7 @@
    ]
   },
   {
-   "id": "ssw1998:009",
+   "id": "speechssw1998:009",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17821,7 +17821,7 @@
    ]
   },
   {
-   "id": "ssw1998:010",
+   "id": "speechssw1998:010",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17847,7 +17847,7 @@
    ]
   },
   {
-   "id": "ssw1998:011",
+   "id": "speechssw1998:011",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17861,7 +17861,7 @@
    ]
   },
   {
-   "id": "ssw1998:012",
+   "id": "speechssw1998:012",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17879,7 +17879,7 @@
    ]
   },
   {
-   "id": "ssw1998:013",
+   "id": "speechssw1998:013",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17897,7 +17897,7 @@
    ]
   },
   {
-   "id": "ssw1998:014",
+   "id": "speechssw1998:014",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17919,7 +17919,7 @@
    ]
   },
   {
-   "id": "ssw1998:015",
+   "id": "speechssw1998:015",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17937,7 +17937,7 @@
    ]
   },
   {
-   "id": "ssw1998:016",
+   "id": "speechssw1998:016",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17955,7 +17955,7 @@
    ]
   },
   {
-   "id": "ssw1998:017",
+   "id": "speechssw1998:017",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -17985,7 +17985,7 @@
    ]
   },
   {
-   "id": "ssw1998:018",
+   "id": "speechssw1998:018",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18007,7 +18007,7 @@
    ]
   },
   {
-   "id": "ssw1998:019",
+   "id": "speechssw1998:019",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18029,7 +18029,7 @@
    ]
   },
   {
-   "id": "ssw1998:020",
+   "id": "speechssw1998:020",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18047,7 +18047,7 @@
    ]
   },
   {
-   "id": "ssw1998:021",
+   "id": "speechssw1998:021",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18073,7 +18073,7 @@
    ]
   },
   {
-   "id": "ssw1998:022",
+   "id": "speechssw1998:022",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18087,7 +18087,7 @@
    ]
   },
   {
-   "id": "ssw1998:023",
+   "id": "speechssw1998:023",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18105,7 +18105,7 @@
    ]
   },
   {
-   "id": "ssw1998:024",
+   "id": "speechssw1998:024",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18119,7 +18119,7 @@
    ]
   },
   {
-   "id": "ssw1998:025",
+   "id": "speechssw1998:025",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18137,7 +18137,7 @@
    ]
   },
   {
-   "id": "ssw1998:026",
+   "id": "speechssw1998:026",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18151,7 +18151,7 @@
    ]
   },
   {
-   "id": "ssw1998:027",
+   "id": "speechssw1998:027",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18173,7 +18173,7 @@
    ]
   },
   {
-   "id": "ssw1998:028",
+   "id": "speechssw1998:028",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18187,7 +18187,7 @@
    ]
   },
   {
-   "id": "ssw1998:029",
+   "id": "speechssw1998:029",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18213,7 +18213,7 @@
    ]
   },
   {
-   "id": "ssw1998:030",
+   "id": "speechssw1998:030",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18239,7 +18239,7 @@
    ]
   },
   {
-   "id": "ssw1998:031",
+   "id": "speechssw1998:031",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18261,7 +18261,7 @@
    ]
   },
   {
-   "id": "ssw1998:032",
+   "id": "speechssw1998:032",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18275,7 +18275,7 @@
    ]
   },
   {
-   "id": "ssw1998:033",
+   "id": "speechssw1998:033",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18293,7 +18293,7 @@
    ]
   },
   {
-   "id": "ssw1998:034",
+   "id": "speechssw1998:034",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18315,7 +18315,7 @@
    ]
   },
   {
-   "id": "ssw1998:035",
+   "id": "speechssw1998:035",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18337,7 +18337,7 @@
    ]
   },
   {
-   "id": "ssw1998:036",
+   "id": "speechssw1998:036",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18359,7 +18359,7 @@
    ]
   },
   {
-   "id": "ssw1998:037",
+   "id": "speechssw1998:037",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18377,7 +18377,7 @@
    ]
   },
   {
-   "id": "ssw1998:038",
+   "id": "speechssw1998:038",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18399,7 +18399,7 @@
    ]
   },
   {
-   "id": "ssw1998:039",
+   "id": "speechssw1998:039",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18441,7 +18441,7 @@
    ]
   },
   {
-   "id": "ssw1998:040",
+   "id": "speechssw1998:040",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18459,7 +18459,7 @@
    ]
   },
   {
-   "id": "ssw1998:041",
+   "id": "speechssw1998:041",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18477,7 +18477,7 @@
    ]
   },
   {
-   "id": "ssw1998:042",
+   "id": "speechssw1998:042",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18495,7 +18495,7 @@
    ]
   },
   {
-   "id": "ssw1998:043",
+   "id": "speechssw1998:043",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18513,7 +18513,7 @@
    ]
   },
   {
-   "id": "ssw1998:044",
+   "id": "speechssw1998:044",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18535,7 +18535,7 @@
    ]
   },
   {
-   "id": "ssw1998:045",
+   "id": "speechssw1998:045",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18561,7 +18561,7 @@
    ]
   },
   {
-   "id": "ssw1998:046",
+   "id": "speechssw1998:046",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18583,7 +18583,7 @@
    ]
   },
   {
-   "id": "ssw1998:047",
+   "id": "speechssw1998:047",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18597,7 +18597,7 @@
    ]
   },
   {
-   "id": "ssw1998:048",
+   "id": "speechssw1998:048",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18611,7 +18611,7 @@
    ]
   },
   {
-   "id": "ssw1998:049",
+   "id": "speechssw1998:049",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18637,7 +18637,7 @@
    ]
   },
   {
-   "id": "ssw1998:050",
+   "id": "speechssw1998:050",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18655,7 +18655,7 @@
    ]
   },
   {
-   "id": "ssw1998:051",
+   "id": "speechssw1998:051",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18677,7 +18677,7 @@
    ]
   },
   {
-   "id": "ssw1998:052",
+   "id": "speechssw1998:052",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18695,7 +18695,7 @@
    ]
   },
   {
-   "id": "ssw1998:053",
+   "id": "speechssw1998:053",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18721,7 +18721,7 @@
    ]
   },
   {
-   "id": "ssw1998:054",
+   "id": "speechssw1998:054",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18743,7 +18743,7 @@
    ]
   },
   {
-   "id": "ssw1998:055",
+   "id": "speechssw1998:055",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18773,7 +18773,7 @@
    ]
   },
   {
-   "id": "ssw1998:056",
+   "id": "speechssw1998:056",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18791,7 +18791,7 @@
    ]
   },
   {
-   "id": "ssw1998:057",
+   "id": "speechssw1998:057",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18813,7 +18813,7 @@
    ]
   },
   {
-   "id": "ssw1998:058",
+   "id": "speechssw1998:058",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18835,7 +18835,7 @@
    ]
   },
   {
-   "id": "ssw1998:059",
+   "id": "speechssw1998:059",
    "edition": 3,
    "year": 1998,
    "kind": "paper",
@@ -18869,7 +18869,7 @@
    ]
   },
   {
-   "id": "ssw2001:000",
+   "id": "speechssw2001:000",
    "edition": 4,
    "year": 2001,
    "kind": "session",
@@ -18878,7 +18878,7 @@
    "people": []
   },
   {
-   "id": "ssw2001:001",
+   "id": "speechssw2001:001",
    "edition": 4,
    "year": 2001,
    "kind": "keynote",
@@ -18892,7 +18892,7 @@
    ]
   },
   {
-   "id": "ssw2001:002",
+   "id": "speechssw2001:002",
    "edition": 4,
    "year": 2001,
    "kind": "keynote",
@@ -18906,7 +18906,7 @@
    ]
   },
   {
-   "id": "ssw2001:003",
+   "id": "speechssw2001:003",
    "edition": 4,
    "year": 2001,
    "kind": "session",
@@ -18915,7 +18915,7 @@
    "people": []
   },
   {
-   "id": "ssw2001:004",
+   "id": "speechssw2001:004",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -18933,7 +18933,7 @@
    ]
   },
   {
-   "id": "ssw2001:005",
+   "id": "speechssw2001:005",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -18963,7 +18963,7 @@
    ]
   },
   {
-   "id": "ssw2001:006",
+   "id": "speechssw2001:006",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -18981,7 +18981,7 @@
    ]
   },
   {
-   "id": "ssw2001:007",
+   "id": "speechssw2001:007",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19003,7 +19003,7 @@
    ]
   },
   {
-   "id": "ssw2001:008",
+   "id": "speechssw2001:008",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19021,7 +19021,7 @@
    ]
   },
   {
-   "id": "ssw2001:009",
+   "id": "speechssw2001:009",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19035,7 +19035,7 @@
    ]
   },
   {
-   "id": "ssw2001:010",
+   "id": "speechssw2001:010",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19049,7 +19049,7 @@
    ]
   },
   {
-   "id": "ssw2001:011",
+   "id": "speechssw2001:011",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19063,7 +19063,7 @@
    ]
   },
   {
-   "id": "ssw2001:012",
+   "id": "speechssw2001:012",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19077,7 +19077,7 @@
    ]
   },
   {
-   "id": "ssw2001:013",
+   "id": "speechssw2001:013",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19095,7 +19095,7 @@
    ]
   },
   {
-   "id": "ssw2001:014",
+   "id": "speechssw2001:014",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19121,7 +19121,7 @@
    ]
   },
   {
-   "id": "ssw2001:015",
+   "id": "speechssw2001:015",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19143,7 +19143,7 @@
    ]
   },
   {
-   "id": "ssw2001:016",
+   "id": "speechssw2001:016",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19157,7 +19157,7 @@
    ]
   },
   {
-   "id": "ssw2001:017",
+   "id": "speechssw2001:017",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19171,7 +19171,7 @@
    ]
   },
   {
-   "id": "ssw2001:018",
+   "id": "speechssw2001:018",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19185,7 +19185,7 @@
    ]
   },
   {
-   "id": "ssw2001:019",
+   "id": "speechssw2001:019",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19207,7 +19207,7 @@
    ]
   },
   {
-   "id": "ssw2001:020",
+   "id": "speechssw2001:020",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19225,7 +19225,7 @@
    ]
   },
   {
-   "id": "ssw2001:021",
+   "id": "speechssw2001:021",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19243,7 +19243,7 @@
    ]
   },
   {
-   "id": "ssw2001:022",
+   "id": "speechssw2001:022",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19261,7 +19261,7 @@
    ]
   },
   {
-   "id": "ssw2001:023",
+   "id": "speechssw2001:023",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19279,7 +19279,7 @@
    ]
   },
   {
-   "id": "ssw2001:024",
+   "id": "speechssw2001:024",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19301,7 +19301,7 @@
    ]
   },
   {
-   "id": "ssw2001:025",
+   "id": "speechssw2001:025",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19319,7 +19319,7 @@
    ]
   },
   {
-   "id": "ssw2001:026",
+   "id": "speechssw2001:026",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19337,7 +19337,7 @@
    ]
   },
   {
-   "id": "ssw2001:027",
+   "id": "speechssw2001:027",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19351,7 +19351,7 @@
    ]
   },
   {
-   "id": "ssw2001:028",
+   "id": "speechssw2001:028",
    "edition": 4,
    "year": 2001,
    "kind": "session",
@@ -19360,7 +19360,7 @@
    "people": []
   },
   {
-   "id": "ssw2001:029",
+   "id": "speechssw2001:029",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19378,7 +19378,7 @@
    ]
   },
   {
-   "id": "ssw2001:030",
+   "id": "speechssw2001:030",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19396,7 +19396,7 @@
    ]
   },
   {
-   "id": "ssw2001:031",
+   "id": "speechssw2001:031",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19418,7 +19418,7 @@
    ]
   },
   {
-   "id": "ssw2001:032",
+   "id": "speechssw2001:032",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19436,7 +19436,7 @@
    ]
   },
   {
-   "id": "ssw2001:033",
+   "id": "speechssw2001:033",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19454,7 +19454,7 @@
    ]
   },
   {
-   "id": "ssw2001:034",
+   "id": "speechssw2001:034",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19476,7 +19476,7 @@
    ]
   },
   {
-   "id": "ssw2001:035",
+   "id": "speechssw2001:035",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19498,7 +19498,7 @@
    ]
   },
   {
-   "id": "ssw2001:036",
+   "id": "speechssw2001:036",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19516,7 +19516,7 @@
    ]
   },
   {
-   "id": "ssw2001:037",
+   "id": "speechssw2001:037",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19542,7 +19542,7 @@
    ]
   },
   {
-   "id": "ssw2001:038",
+   "id": "speechssw2001:038",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19560,7 +19560,7 @@
    ]
   },
   {
-   "id": "ssw2001:039",
+   "id": "speechssw2001:039",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19578,7 +19578,7 @@
    ]
   },
   {
-   "id": "ssw2001:040",
+   "id": "speechssw2001:040",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19596,7 +19596,7 @@
    ]
   },
   {
-   "id": "ssw2001:041",
+   "id": "speechssw2001:041",
    "edition": 4,
    "year": 2001,
    "kind": "session",
@@ -19605,7 +19605,7 @@
    "people": []
   },
   {
-   "id": "ssw2001:042",
+   "id": "speechssw2001:042",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19619,7 +19619,7 @@
    ]
   },
   {
-   "id": "ssw2001:043",
+   "id": "speechssw2001:043",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19645,7 +19645,7 @@
    ]
   },
   {
-   "id": "ssw2001:044",
+   "id": "speechssw2001:044",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19667,7 +19667,7 @@
    ]
   },
   {
-   "id": "ssw2001:045",
+   "id": "speechssw2001:045",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19685,7 +19685,7 @@
    ]
   },
   {
-   "id": "ssw2001:046",
+   "id": "speechssw2001:046",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19711,7 +19711,7 @@
    ]
   },
   {
-   "id": "ssw2001:047",
+   "id": "speechssw2001:047",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19729,7 +19729,7 @@
    ]
   },
   {
-   "id": "ssw2001:048",
+   "id": "speechssw2001:048",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19815,7 +19815,7 @@
    ]
   },
   {
-   "id": "ssw2001:049",
+   "id": "speechssw2001:049",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19829,7 +19829,7 @@
    ]
   },
   {
-   "id": "ssw2001:050",
+   "id": "speechssw2001:050",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19855,7 +19855,7 @@
    ]
   },
   {
-   "id": "ssw2001:051",
+   "id": "speechssw2001:051",
    "edition": 4,
    "year": 2001,
    "kind": "session",
@@ -19864,7 +19864,7 @@
    "people": []
   },
   {
-   "id": "ssw2001:052",
+   "id": "speechssw2001:052",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19878,7 +19878,7 @@
    ]
   },
   {
-   "id": "ssw2001:053",
+   "id": "speechssw2001:053",
    "edition": 4,
    "year": 2001,
    "kind": "paper",
@@ -19896,7 +19896,7 @@
    ]
   },
   {
-   "id": "ssw2004:000",
+   "id": "speechssw2004:000",
    "edition": 5,
    "year": 2004,
    "kind": "session",
@@ -19905,7 +19905,7 @@
    "people": []
   },
   {
-   "id": "ssw2004:001",
+   "id": "speechssw2004:001",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -19931,7 +19931,7 @@
    ]
   },
   {
-   "id": "ssw2004:002",
+   "id": "speechssw2004:002",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -19949,7 +19949,7 @@
    ]
   },
   {
-   "id": "ssw2004:003",
+   "id": "speechssw2004:003",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -19963,7 +19963,7 @@
    ]
   },
   {
-   "id": "ssw2004:004",
+   "id": "speechssw2004:004",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -19981,7 +19981,7 @@
    ]
   },
   {
-   "id": "ssw2004:005",
+   "id": "speechssw2004:005",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20011,7 +20011,7 @@
    ]
   },
   {
-   "id": "ssw2004:006",
+   "id": "speechssw2004:006",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20033,7 +20033,7 @@
    ]
   },
   {
-   "id": "ssw2004:007",
+   "id": "speechssw2004:007",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20051,7 +20051,7 @@
    ]
   },
   {
-   "id": "ssw2004:008",
+   "id": "speechssw2004:008",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20073,7 +20073,7 @@
    ]
   },
   {
-   "id": "ssw2004:009",
+   "id": "speechssw2004:009",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20091,7 +20091,7 @@
    ]
   },
   {
-   "id": "ssw2004:010",
+   "id": "speechssw2004:010",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20105,7 +20105,7 @@
    ]
   },
   {
-   "id": "ssw2004:011",
+   "id": "speechssw2004:011",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20127,7 +20127,7 @@
    ]
   },
   {
-   "id": "ssw2004:012",
+   "id": "speechssw2004:012",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20145,7 +20145,7 @@
    ]
   },
   {
-   "id": "ssw2004:013",
+   "id": "speechssw2004:013",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20163,7 +20163,7 @@
    ]
   },
   {
-   "id": "ssw2004:014",
+   "id": "speechssw2004:014",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20197,7 +20197,7 @@
    ]
   },
   {
-   "id": "ssw2004:015",
+   "id": "speechssw2004:015",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20219,7 +20219,7 @@
    ]
   },
   {
-   "id": "ssw2004:016",
+   "id": "speechssw2004:016",
    "edition": 5,
    "year": 2004,
    "kind": "session",
@@ -20228,7 +20228,7 @@
    "people": []
   },
   {
-   "id": "ssw2004:017",
+   "id": "speechssw2004:017",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20250,7 +20250,7 @@
    ]
   },
   {
-   "id": "ssw2004:018",
+   "id": "speechssw2004:018",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20272,7 +20272,7 @@
    ]
   },
   {
-   "id": "ssw2004:019",
+   "id": "speechssw2004:019",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20302,7 +20302,7 @@
    ]
   },
   {
-   "id": "ssw2004:020",
+   "id": "speechssw2004:020",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20328,7 +20328,7 @@
    ]
   },
   {
-   "id": "ssw2004:021",
+   "id": "speechssw2004:021",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20350,7 +20350,7 @@
    ]
   },
   {
-   "id": "ssw2004:022",
+   "id": "speechssw2004:022",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20368,7 +20368,7 @@
    ]
   },
   {
-   "id": "ssw2004:023",
+   "id": "speechssw2004:023",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20390,7 +20390,7 @@
    ]
   },
   {
-   "id": "ssw2004:024",
+   "id": "speechssw2004:024",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20404,7 +20404,7 @@
    ]
   },
   {
-   "id": "ssw2004:025",
+   "id": "speechssw2004:025",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20422,7 +20422,7 @@
    ]
   },
   {
-   "id": "ssw2004:026",
+   "id": "speechssw2004:026",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20440,7 +20440,7 @@
    ]
   },
   {
-   "id": "ssw2004:027",
+   "id": "speechssw2004:027",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20454,7 +20454,7 @@
    ]
   },
   {
-   "id": "ssw2004:028",
+   "id": "speechssw2004:028",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20472,7 +20472,7 @@
    ]
   },
   {
-   "id": "ssw2004:029",
+   "id": "speechssw2004:029",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20494,7 +20494,7 @@
    ]
   },
   {
-   "id": "ssw2004:030",
+   "id": "speechssw2004:030",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20512,7 +20512,7 @@
    ]
   },
   {
-   "id": "ssw2004:031",
+   "id": "speechssw2004:031",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20534,7 +20534,7 @@
    ]
   },
   {
-   "id": "ssw2004:032",
+   "id": "speechssw2004:032",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20568,7 +20568,7 @@
    ]
   },
   {
-   "id": "ssw2004:033",
+   "id": "speechssw2004:033",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20594,7 +20594,7 @@
    ]
   },
   {
-   "id": "ssw2004:034",
+   "id": "speechssw2004:034",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20616,7 +20616,7 @@
    ]
   },
   {
-   "id": "ssw2004:035",
+   "id": "speechssw2004:035",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20634,7 +20634,7 @@
    ]
   },
   {
-   "id": "ssw2004:036",
+   "id": "speechssw2004:036",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20660,7 +20660,7 @@
    ]
   },
   {
-   "id": "ssw2004:037",
+   "id": "speechssw2004:037",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20686,7 +20686,7 @@
    ]
   },
   {
-   "id": "ssw2004:038",
+   "id": "speechssw2004:038",
    "edition": 5,
    "year": 2004,
    "kind": "session",
@@ -20695,7 +20695,7 @@
    "people": []
   },
   {
-   "id": "ssw2004:039",
+   "id": "speechssw2004:039",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20713,7 +20713,7 @@
    ]
   },
   {
-   "id": "ssw2004:040",
+   "id": "speechssw2004:040",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20735,7 +20735,7 @@
    ]
   },
   {
-   "id": "ssw2004:041",
+   "id": "speechssw2004:041",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20761,7 +20761,7 @@
    ]
   },
   {
-   "id": "ssw2004:042",
+   "id": "speechssw2004:042",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20779,7 +20779,7 @@
    ]
   },
   {
-   "id": "ssw2004:043",
+   "id": "speechssw2004:043",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20797,7 +20797,7 @@
    ]
   },
   {
-   "id": "ssw2004:044",
+   "id": "speechssw2004:044",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20811,7 +20811,7 @@
    ]
   },
   {
-   "id": "ssw2004:045",
+   "id": "speechssw2004:045",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20833,7 +20833,7 @@
    ]
   },
   {
-   "id": "ssw2004:046",
+   "id": "speechssw2004:046",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20851,7 +20851,7 @@
    ]
   },
   {
-   "id": "ssw2004:047",
+   "id": "speechssw2004:047",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20865,7 +20865,7 @@
    ]
   },
   {
-   "id": "ssw2004:048",
+   "id": "speechssw2004:048",
    "edition": 5,
    "year": 2004,
    "kind": "paper",
@@ -20879,7 +20879,7 @@
    ]
   },
   {
-   "id": "ssw2007:000",
+   "id": "speechssw2007:000",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -20888,7 +20888,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:001",
+   "id": "speechssw2007:001",
    "edition": 6,
    "year": 2007,
    "kind": "keynote",
@@ -20902,7 +20902,7 @@
    ]
   },
   {
-   "id": "ssw2007:002",
+   "id": "speechssw2007:002",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -20911,7 +20911,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:003",
+   "id": "speechssw2007:003",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -20933,7 +20933,7 @@
    ]
   },
   {
-   "id": "ssw2007:004",
+   "id": "speechssw2007:004",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -20955,7 +20955,7 @@
    ]
   },
   {
-   "id": "ssw2007:005",
+   "id": "speechssw2007:005",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -20977,7 +20977,7 @@
    ]
   },
   {
-   "id": "ssw2007:006",
+   "id": "speechssw2007:006",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -20999,7 +20999,7 @@
    ]
   },
   {
-   "id": "ssw2007:007",
+   "id": "speechssw2007:007",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21008,7 +21008,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:008",
+   "id": "speechssw2007:008",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21022,7 +21022,7 @@
    ]
   },
   {
-   "id": "ssw2007:009",
+   "id": "speechssw2007:009",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21064,7 +21064,7 @@
    ]
   },
   {
-   "id": "ssw2007:010",
+   "id": "speechssw2007:010",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21082,7 +21082,7 @@
    ]
   },
   {
-   "id": "ssw2007:011",
+   "id": "speechssw2007:011",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21100,7 +21100,7 @@
    ]
   },
   {
-   "id": "ssw2007:012",
+   "id": "speechssw2007:012",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21130,7 +21130,7 @@
    ]
   },
   {
-   "id": "ssw2007:013",
+   "id": "speechssw2007:013",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21139,7 +21139,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:014",
+   "id": "speechssw2007:014",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21157,7 +21157,7 @@
    ]
   },
   {
-   "id": "ssw2007:015",
+   "id": "speechssw2007:015",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21175,7 +21175,7 @@
    ]
   },
   {
-   "id": "ssw2007:016",
+   "id": "speechssw2007:016",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21193,7 +21193,7 @@
    ]
   },
   {
-   "id": "ssw2007:017",
+   "id": "speechssw2007:017",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21219,7 +21219,7 @@
    ]
   },
   {
-   "id": "ssw2007:018",
+   "id": "speechssw2007:018",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21245,7 +21245,7 @@
    ]
   },
   {
-   "id": "ssw2007:019",
+   "id": "speechssw2007:019",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21267,7 +21267,7 @@
    ]
   },
   {
-   "id": "ssw2007:020",
+   "id": "speechssw2007:020",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21289,7 +21289,7 @@
    ]
   },
   {
-   "id": "ssw2007:021",
+   "id": "speechssw2007:021",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21323,7 +21323,7 @@
    ]
   },
   {
-   "id": "ssw2007:022",
+   "id": "speechssw2007:022",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21341,7 +21341,7 @@
    ]
   },
   {
-   "id": "ssw2007:023",
+   "id": "speechssw2007:023",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21350,7 +21350,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:024",
+   "id": "speechssw2007:024",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21380,7 +21380,7 @@
    ]
   },
   {
-   "id": "ssw2007:025",
+   "id": "speechssw2007:025",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21410,7 +21410,7 @@
    ]
   },
   {
-   "id": "ssw2007:026",
+   "id": "speechssw2007:026",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21436,7 +21436,7 @@
    ]
   },
   {
-   "id": "ssw2007:027",
+   "id": "speechssw2007:027",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21458,7 +21458,7 @@
    ]
   },
   {
-   "id": "ssw2007:028",
+   "id": "speechssw2007:028",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21467,7 +21467,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:029",
+   "id": "speechssw2007:029",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21505,7 +21505,7 @@
    ]
   },
   {
-   "id": "ssw2007:030",
+   "id": "speechssw2007:030",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21535,7 +21535,7 @@
    ]
   },
   {
-   "id": "ssw2007:031",
+   "id": "speechssw2007:031",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21557,7 +21557,7 @@
    ]
   },
   {
-   "id": "ssw2007:032",
+   "id": "speechssw2007:032",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21575,7 +21575,7 @@
    ]
   },
   {
-   "id": "ssw2007:033",
+   "id": "speechssw2007:033",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21584,7 +21584,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:034",
+   "id": "speechssw2007:034",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21610,7 +21610,7 @@
    ]
   },
   {
-   "id": "ssw2007:035",
+   "id": "speechssw2007:035",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21632,7 +21632,7 @@
    ]
   },
   {
-   "id": "ssw2007:036",
+   "id": "speechssw2007:036",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21650,7 +21650,7 @@
    ]
   },
   {
-   "id": "ssw2007:037",
+   "id": "speechssw2007:037",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21668,7 +21668,7 @@
    ]
   },
   {
-   "id": "ssw2007:038",
+   "id": "speechssw2007:038",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21677,7 +21677,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:039",
+   "id": "speechssw2007:039",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21695,7 +21695,7 @@
    ]
   },
   {
-   "id": "ssw2007:040",
+   "id": "speechssw2007:040",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21713,7 +21713,7 @@
    ]
   },
   {
-   "id": "ssw2007:041",
+   "id": "speechssw2007:041",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21731,7 +21731,7 @@
    ]
   },
   {
-   "id": "ssw2007:042",
+   "id": "speechssw2007:042",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21769,7 +21769,7 @@
    ]
   },
   {
-   "id": "ssw2007:043",
+   "id": "speechssw2007:043",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21791,7 +21791,7 @@
    ]
   },
   {
-   "id": "ssw2007:044",
+   "id": "speechssw2007:044",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21809,7 +21809,7 @@
    ]
   },
   {
-   "id": "ssw2007:045",
+   "id": "speechssw2007:045",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21839,7 +21839,7 @@
    ]
   },
   {
-   "id": "ssw2007:046",
+   "id": "speechssw2007:046",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21865,7 +21865,7 @@
    ]
   },
   {
-   "id": "ssw2007:047",
+   "id": "speechssw2007:047",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21895,7 +21895,7 @@
    ]
   },
   {
-   "id": "ssw2007:048",
+   "id": "speechssw2007:048",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21917,7 +21917,7 @@
    ]
   },
   {
-   "id": "ssw2007:049",
+   "id": "speechssw2007:049",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21935,7 +21935,7 @@
    ]
   },
   {
-   "id": "ssw2007:050",
+   "id": "speechssw2007:050",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -21944,7 +21944,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:051",
+   "id": "speechssw2007:051",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21958,7 +21958,7 @@
    ]
   },
   {
-   "id": "ssw2007:052",
+   "id": "speechssw2007:052",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21972,7 +21972,7 @@
    ]
   },
   {
-   "id": "ssw2007:053",
+   "id": "speechssw2007:053",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -21994,7 +21994,7 @@
    ]
   },
   {
-   "id": "ssw2007:054",
+   "id": "speechssw2007:054",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22012,7 +22012,7 @@
    ]
   },
   {
-   "id": "ssw2007:055",
+   "id": "speechssw2007:055",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22021,7 +22021,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:056",
+   "id": "speechssw2007:056",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22039,7 +22039,7 @@
    ]
   },
   {
-   "id": "ssw2007:057",
+   "id": "speechssw2007:057",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22061,7 +22061,7 @@
    ]
   },
   {
-   "id": "ssw2007:058",
+   "id": "speechssw2007:058",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22083,7 +22083,7 @@
    ]
   },
   {
-   "id": "ssw2007:059",
+   "id": "speechssw2007:059",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22105,7 +22105,7 @@
    ]
   },
   {
-   "id": "ssw2007:060",
+   "id": "speechssw2007:060",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22114,7 +22114,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:061",
+   "id": "speechssw2007:061",
    "edition": 6,
    "year": 2007,
    "kind": "keynote",
@@ -22128,7 +22128,7 @@
    ]
   },
   {
-   "id": "ssw2007:062",
+   "id": "speechssw2007:062",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22137,7 +22137,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:063",
+   "id": "speechssw2007:063",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22159,7 +22159,7 @@
    ]
   },
   {
-   "id": "ssw2007:064",
+   "id": "speechssw2007:064",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22189,7 +22189,7 @@
    ]
   },
   {
-   "id": "ssw2007:065",
+   "id": "speechssw2007:065",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22198,7 +22198,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:066",
+   "id": "speechssw2007:066",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22236,7 +22236,7 @@
    ]
   },
   {
-   "id": "ssw2007:067",
+   "id": "speechssw2007:067",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22286,7 +22286,7 @@
    ]
   },
   {
-   "id": "ssw2007:068",
+   "id": "speechssw2007:068",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22316,7 +22316,7 @@
    ]
   },
   {
-   "id": "ssw2007:069",
+   "id": "speechssw2007:069",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22342,7 +22342,7 @@
    ]
   },
   {
-   "id": "ssw2007:070",
+   "id": "speechssw2007:070",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22351,7 +22351,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:071",
+   "id": "speechssw2007:071",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22373,7 +22373,7 @@
    ]
   },
   {
-   "id": "ssw2007:072",
+   "id": "speechssw2007:072",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22395,7 +22395,7 @@
    ]
   },
   {
-   "id": "ssw2007:073",
+   "id": "speechssw2007:073",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22417,7 +22417,7 @@
    ]
   },
   {
-   "id": "ssw2007:074",
+   "id": "speechssw2007:074",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22443,7 +22443,7 @@
    ]
   },
   {
-   "id": "ssw2007:075",
+   "id": "speechssw2007:075",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22465,7 +22465,7 @@
    ]
   },
   {
-   "id": "ssw2007:076",
+   "id": "speechssw2007:076",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22487,7 +22487,7 @@
    ]
   },
   {
-   "id": "ssw2007:077",
+   "id": "speechssw2007:077",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22505,7 +22505,7 @@
    ]
   },
   {
-   "id": "ssw2007:078",
+   "id": "speechssw2007:078",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22527,7 +22527,7 @@
    ]
   },
   {
-   "id": "ssw2007:079",
+   "id": "speechssw2007:079",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22557,7 +22557,7 @@
    ]
   },
   {
-   "id": "ssw2007:080",
+   "id": "speechssw2007:080",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22575,7 +22575,7 @@
    ]
   },
   {
-   "id": "ssw2007:081",
+   "id": "speechssw2007:081",
    "edition": 6,
    "year": 2007,
    "kind": "session",
@@ -22584,7 +22584,7 @@
    "people": []
   },
   {
-   "id": "ssw2007:082",
+   "id": "speechssw2007:082",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22602,7 +22602,7 @@
    ]
   },
   {
-   "id": "ssw2007:083",
+   "id": "speechssw2007:083",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22620,7 +22620,7 @@
    ]
   },
   {
-   "id": "ssw2007:084",
+   "id": "speechssw2007:084",
    "edition": 6,
    "year": 2007,
    "kind": "paper",
@@ -22650,7 +22650,7 @@
    ]
   },
   {
-   "id": "ssw2010:000",
+   "id": "speechssw2010:000",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -22659,7 +22659,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:001",
+   "id": "speechssw2010:001",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22673,7 +22673,7 @@
    ]
   },
   {
-   "id": "ssw2010:002",
+   "id": "speechssw2010:002",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22687,7 +22687,7 @@
    ]
   },
   {
-   "id": "ssw2010:003",
+   "id": "speechssw2010:003",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -22696,7 +22696,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:004",
+   "id": "speechssw2010:004",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22710,7 +22710,7 @@
    ]
   },
   {
-   "id": "ssw2010:005",
+   "id": "speechssw2010:005",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22728,7 +22728,7 @@
    ]
   },
   {
-   "id": "ssw2010:006",
+   "id": "speechssw2010:006",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22746,7 +22746,7 @@
    ]
   },
   {
-   "id": "ssw2010:007",
+   "id": "speechssw2010:007",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -22755,7 +22755,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:008",
+   "id": "speechssw2010:008",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22773,7 +22773,7 @@
    ]
   },
   {
-   "id": "ssw2010:009",
+   "id": "speechssw2010:009",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22799,7 +22799,7 @@
    ]
   },
   {
-   "id": "ssw2010:010",
+   "id": "speechssw2010:010",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22821,7 +22821,7 @@
    ]
   },
   {
-   "id": "ssw2010:011",
+   "id": "speechssw2010:011",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22851,7 +22851,7 @@
    ]
   },
   {
-   "id": "ssw2010:012",
+   "id": "speechssw2010:012",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22869,7 +22869,7 @@
    ]
   },
   {
-   "id": "ssw2010:013",
+   "id": "speechssw2010:013",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -22878,7 +22878,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:014",
+   "id": "speechssw2010:014",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22900,7 +22900,7 @@
    ]
   },
   {
-   "id": "ssw2010:015",
+   "id": "speechssw2010:015",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22922,7 +22922,7 @@
    ]
   },
   {
-   "id": "ssw2010:016",
+   "id": "speechssw2010:016",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22944,7 +22944,7 @@
    ]
   },
   {
-   "id": "ssw2010:017",
+   "id": "speechssw2010:017",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -22966,7 +22966,7 @@
    ]
   },
   {
-   "id": "ssw2010:018",
+   "id": "speechssw2010:018",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -22975,7 +22975,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:019",
+   "id": "speechssw2010:019",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23001,7 +23001,7 @@
    ]
   },
   {
-   "id": "ssw2010:020",
+   "id": "speechssw2010:020",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23035,7 +23035,7 @@
    ]
   },
   {
-   "id": "ssw2010:021",
+   "id": "speechssw2010:021",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23053,7 +23053,7 @@
    ]
   },
   {
-   "id": "ssw2010:022",
+   "id": "speechssw2010:022",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23079,7 +23079,7 @@
    ]
   },
   {
-   "id": "ssw2010:023",
+   "id": "speechssw2010:023",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -23088,7 +23088,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:024",
+   "id": "speechssw2010:024",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23110,7 +23110,7 @@
    ]
   },
   {
-   "id": "ssw2010:025",
+   "id": "speechssw2010:025",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23128,7 +23128,7 @@
    ]
   },
   {
-   "id": "ssw2010:026",
+   "id": "speechssw2010:026",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23146,7 +23146,7 @@
    ]
   },
   {
-   "id": "ssw2010:027",
+   "id": "speechssw2010:027",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23180,7 +23180,7 @@
    ]
   },
   {
-   "id": "ssw2010:028",
+   "id": "speechssw2010:028",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -23189,7 +23189,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:029",
+   "id": "speechssw2010:029",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23211,7 +23211,7 @@
    ]
   },
   {
-   "id": "ssw2010:030",
+   "id": "speechssw2010:030",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23229,7 +23229,7 @@
    ]
   },
   {
-   "id": "ssw2010:031",
+   "id": "speechssw2010:031",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23251,7 +23251,7 @@
    ]
   },
   {
-   "id": "ssw2010:032",
+   "id": "speechssw2010:032",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23277,7 +23277,7 @@
    ]
   },
   {
-   "id": "ssw2010:033",
+   "id": "speechssw2010:033",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -23286,7 +23286,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:034",
+   "id": "speechssw2010:034",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23320,7 +23320,7 @@
    ]
   },
   {
-   "id": "ssw2010:035",
+   "id": "speechssw2010:035",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23406,7 +23406,7 @@
    ]
   },
   {
-   "id": "ssw2010:036",
+   "id": "speechssw2010:036",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -23415,7 +23415,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:037",
+   "id": "speechssw2010:037",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23429,7 +23429,7 @@
    ]
   },
   {
-   "id": "ssw2010:038",
+   "id": "speechssw2010:038",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23463,7 +23463,7 @@
    ]
   },
   {
-   "id": "ssw2010:039",
+   "id": "speechssw2010:039",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23497,7 +23497,7 @@
    ]
   },
   {
-   "id": "ssw2010:040",
+   "id": "speechssw2010:040",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23523,7 +23523,7 @@
    ]
   },
   {
-   "id": "ssw2010:041",
+   "id": "speechssw2010:041",
    "edition": 7,
    "year": 2010,
    "kind": "session",
@@ -23532,7 +23532,7 @@
    "people": []
   },
   {
-   "id": "ssw2010:042",
+   "id": "speechssw2010:042",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23558,7 +23558,7 @@
    ]
   },
   {
-   "id": "ssw2010:043",
+   "id": "speechssw2010:043",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23576,7 +23576,7 @@
    ]
   },
   {
-   "id": "ssw2010:044",
+   "id": "speechssw2010:044",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23606,7 +23606,7 @@
    ]
   },
   {
-   "id": "ssw2010:045",
+   "id": "speechssw2010:045",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23636,7 +23636,7 @@
    ]
   },
   {
-   "id": "ssw2010:046",
+   "id": "speechssw2010:046",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23654,7 +23654,7 @@
    ]
   },
   {
-   "id": "ssw2010:047",
+   "id": "speechssw2010:047",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23676,7 +23676,7 @@
    ]
   },
   {
-   "id": "ssw2010:048",
+   "id": "speechssw2010:048",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23698,7 +23698,7 @@
    ]
   },
   {
-   "id": "ssw2010:049",
+   "id": "speechssw2010:049",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23720,7 +23720,7 @@
    ]
   },
   {
-   "id": "ssw2010:050",
+   "id": "speechssw2010:050",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23742,7 +23742,7 @@
    ]
   },
   {
-   "id": "ssw2010:051",
+   "id": "speechssw2010:051",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23768,7 +23768,7 @@
    ]
   },
   {
-   "id": "ssw2010:052",
+   "id": "speechssw2010:052",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23790,7 +23790,7 @@
    ]
   },
   {
-   "id": "ssw2010:053",
+   "id": "speechssw2010:053",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23808,7 +23808,7 @@
    ]
   },
   {
-   "id": "ssw2010:054",
+   "id": "speechssw2010:054",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23826,7 +23826,7 @@
    ]
   },
   {
-   "id": "ssw2010:055",
+   "id": "speechssw2010:055",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23852,7 +23852,7 @@
    ]
   },
   {
-   "id": "ssw2010:056",
+   "id": "speechssw2010:056",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23874,7 +23874,7 @@
    ]
   },
   {
-   "id": "ssw2010:057",
+   "id": "speechssw2010:057",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23900,7 +23900,7 @@
    ]
   },
   {
-   "id": "ssw2010:058",
+   "id": "speechssw2010:058",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23922,7 +23922,7 @@
    ]
   },
   {
-   "id": "ssw2010:059",
+   "id": "speechssw2010:059",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23944,7 +23944,7 @@
    ]
   },
   {
-   "id": "ssw2010:060",
+   "id": "speechssw2010:060",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23966,7 +23966,7 @@
    ]
   },
   {
-   "id": "ssw2010:061",
+   "id": "speechssw2010:061",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -23996,7 +23996,7 @@
    ]
   },
   {
-   "id": "ssw2010:062",
+   "id": "speechssw2010:062",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24018,7 +24018,7 @@
    ]
   },
   {
-   "id": "ssw2010:063",
+   "id": "speechssw2010:063",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24040,7 +24040,7 @@
    ]
   },
   {
-   "id": "ssw2010:064",
+   "id": "speechssw2010:064",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24062,7 +24062,7 @@
    ]
   },
   {
-   "id": "ssw2010:065",
+   "id": "speechssw2010:065",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24088,7 +24088,7 @@
    ]
   },
   {
-   "id": "ssw2010:066",
+   "id": "speechssw2010:066",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24118,7 +24118,7 @@
    ]
   },
   {
-   "id": "ssw2010:067",
+   "id": "speechssw2010:067",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24144,7 +24144,7 @@
    ]
   },
   {
-   "id": "ssw2010:068",
+   "id": "speechssw2010:068",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24162,7 +24162,7 @@
    ]
   },
   {
-   "id": "ssw2010:069",
+   "id": "speechssw2010:069",
    "edition": 7,
    "year": 2010,
    "kind": "paper",
@@ -24192,7 +24192,7 @@
    ]
   },
   {
-   "id": "ssw2013:000",
+   "id": "speechssw2013:000",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24201,7 +24201,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:001",
+   "id": "speechssw2013:001",
    "edition": 8,
    "year": 2013,
    "kind": "keynote",
@@ -24215,7 +24215,7 @@
    ]
   },
   {
-   "id": "ssw2013:002",
+   "id": "speechssw2013:002",
    "edition": 8,
    "year": 2013,
    "kind": "keynote",
@@ -24229,7 +24229,7 @@
    ]
   },
   {
-   "id": "ssw2013:003",
+   "id": "speechssw2013:003",
    "edition": 8,
    "year": 2013,
    "kind": "keynote",
@@ -24243,7 +24243,7 @@
    ]
   },
   {
-   "id": "ssw2013:004",
+   "id": "speechssw2013:004",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24252,7 +24252,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:005",
+   "id": "speechssw2013:005",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24270,7 +24270,7 @@
    ]
   },
   {
-   "id": "ssw2013:006",
+   "id": "speechssw2013:006",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24296,7 +24296,7 @@
    ]
   },
   {
-   "id": "ssw2013:007",
+   "id": "speechssw2013:007",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24314,7 +24314,7 @@
    ]
   },
   {
-   "id": "ssw2013:008",
+   "id": "speechssw2013:008",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24336,7 +24336,7 @@
    ]
   },
   {
-   "id": "ssw2013:009",
+   "id": "speechssw2013:009",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24345,7 +24345,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:010",
+   "id": "speechssw2013:010",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24375,7 +24375,7 @@
    ]
   },
   {
-   "id": "ssw2013:011",
+   "id": "speechssw2013:011",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24405,7 +24405,7 @@
    ]
   },
   {
-   "id": "ssw2013:012",
+   "id": "speechssw2013:012",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24443,7 +24443,7 @@
    ]
   },
   {
-   "id": "ssw2013:013",
+   "id": "speechssw2013:013",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24452,7 +24452,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:014",
+   "id": "speechssw2013:014",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24474,7 +24474,7 @@
    ]
   },
   {
-   "id": "ssw2013:015",
+   "id": "speechssw2013:015",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24500,7 +24500,7 @@
    ]
   },
   {
-   "id": "ssw2013:016",
+   "id": "speechssw2013:016",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24530,7 +24530,7 @@
    ]
   },
   {
-   "id": "ssw2013:017",
+   "id": "speechssw2013:017",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24539,7 +24539,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:018",
+   "id": "speechssw2013:018",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24569,7 +24569,7 @@
    ]
   },
   {
-   "id": "ssw2013:019",
+   "id": "speechssw2013:019",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24599,7 +24599,7 @@
    ]
   },
   {
-   "id": "ssw2013:020",
+   "id": "speechssw2013:020",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24625,7 +24625,7 @@
    ]
   },
   {
-   "id": "ssw2013:021",
+   "id": "speechssw2013:021",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24647,7 +24647,7 @@
    ]
   },
   {
-   "id": "ssw2013:022",
+   "id": "speechssw2013:022",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24656,7 +24656,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:023",
+   "id": "speechssw2013:023",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24694,7 +24694,7 @@
    ]
   },
   {
-   "id": "ssw2013:024",
+   "id": "speechssw2013:024",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24716,7 +24716,7 @@
    ]
   },
   {
-   "id": "ssw2013:025",
+   "id": "speechssw2013:025",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24725,7 +24725,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:026",
+   "id": "speechssw2013:026",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24747,7 +24747,7 @@
    ]
   },
   {
-   "id": "ssw2013:027",
+   "id": "speechssw2013:027",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24765,7 +24765,7 @@
    ]
   },
   {
-   "id": "ssw2013:028",
+   "id": "speechssw2013:028",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24783,7 +24783,7 @@
    ]
   },
   {
-   "id": "ssw2013:029",
+   "id": "speechssw2013:029",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24801,7 +24801,7 @@
    ]
   },
   {
-   "id": "ssw2013:030",
+   "id": "speechssw2013:030",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24810,7 +24810,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:031",
+   "id": "speechssw2013:031",
    "edition": 8,
    "year": 2013,
    "kind": "demo",
@@ -24836,7 +24836,7 @@
    ]
   },
   {
-   "id": "ssw2013:032",
+   "id": "speechssw2013:032",
    "edition": 8,
    "year": 2013,
    "kind": "demo",
@@ -24874,7 +24874,7 @@
    ]
   },
   {
-   "id": "ssw2013:033",
+   "id": "speechssw2013:033",
    "edition": 8,
    "year": 2013,
    "kind": "demo",
@@ -24904,7 +24904,7 @@
    ]
   },
   {
-   "id": "ssw2013:034",
+   "id": "speechssw2013:034",
    "edition": 8,
    "year": 2013,
    "kind": "demo",
@@ -24934,7 +24934,7 @@
    ]
   },
   {
-   "id": "ssw2013:035",
+   "id": "speechssw2013:035",
    "edition": 8,
    "year": 2013,
    "kind": "session",
@@ -24943,7 +24943,7 @@
    "people": []
   },
   {
-   "id": "ssw2013:036",
+   "id": "speechssw2013:036",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24965,7 +24965,7 @@
    ]
   },
   {
-   "id": "ssw2013:037",
+   "id": "speechssw2013:037",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -24991,7 +24991,7 @@
    ]
   },
   {
-   "id": "ssw2013:038",
+   "id": "speechssw2013:038",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25013,7 +25013,7 @@
    ]
   },
   {
-   "id": "ssw2013:039",
+   "id": "speechssw2013:039",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25051,7 +25051,7 @@
    ]
   },
   {
-   "id": "ssw2013:040",
+   "id": "speechssw2013:040",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25069,7 +25069,7 @@
    ]
   },
   {
-   "id": "ssw2013:041",
+   "id": "speechssw2013:041",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25087,7 +25087,7 @@
    ]
   },
   {
-   "id": "ssw2013:042",
+   "id": "speechssw2013:042",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25105,7 +25105,7 @@
    ]
   },
   {
-   "id": "ssw2013:043",
+   "id": "speechssw2013:043",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25135,7 +25135,7 @@
    ]
   },
   {
-   "id": "ssw2013:044",
+   "id": "speechssw2013:044",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25161,7 +25161,7 @@
    ]
   },
   {
-   "id": "ssw2013:045",
+   "id": "speechssw2013:045",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25183,7 +25183,7 @@
    ]
   },
   {
-   "id": "ssw2013:046",
+   "id": "speechssw2013:046",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25205,7 +25205,7 @@
    ]
   },
   {
-   "id": "ssw2013:047",
+   "id": "speechssw2013:047",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25227,7 +25227,7 @@
    ]
   },
   {
-   "id": "ssw2013:048",
+   "id": "speechssw2013:048",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25249,7 +25249,7 @@
    ]
   },
   {
-   "id": "ssw2013:049",
+   "id": "speechssw2013:049",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25279,7 +25279,7 @@
    ]
   },
   {
-   "id": "ssw2013:050",
+   "id": "speechssw2013:050",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25297,7 +25297,7 @@
    ]
   },
   {
-   "id": "ssw2013:051",
+   "id": "speechssw2013:051",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25319,7 +25319,7 @@
    ]
   },
   {
-   "id": "ssw2013:052",
+   "id": "speechssw2013:052",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25341,7 +25341,7 @@
    ]
   },
   {
-   "id": "ssw2013:053",
+   "id": "speechssw2013:053",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25367,7 +25367,7 @@
    ]
   },
   {
-   "id": "ssw2013:054",
+   "id": "speechssw2013:054",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25389,7 +25389,7 @@
    ]
   },
   {
-   "id": "ssw2013:055",
+   "id": "speechssw2013:055",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25411,7 +25411,7 @@
    ]
   },
   {
-   "id": "ssw2013:056",
+   "id": "speechssw2013:056",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25441,7 +25441,7 @@
    ]
   },
   {
-   "id": "ssw2013:057",
+   "id": "speechssw2013:057",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25471,7 +25471,7 @@
    ]
   },
   {
-   "id": "ssw2013:058",
+   "id": "speechssw2013:058",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25493,7 +25493,7 @@
    ]
   },
   {
-   "id": "ssw2013:059",
+   "id": "speechssw2013:059",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25515,7 +25515,7 @@
    ]
   },
   {
-   "id": "ssw2013:060",
+   "id": "speechssw2013:060",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25537,7 +25537,7 @@
    ]
   },
   {
-   "id": "ssw2013:061",
+   "id": "speechssw2013:061",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25563,7 +25563,7 @@
    ]
   },
   {
-   "id": "ssw2013:062",
+   "id": "speechssw2013:062",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25585,7 +25585,7 @@
    ]
   },
   {
-   "id": "ssw2013:063",
+   "id": "speechssw2013:063",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25615,7 +25615,7 @@
    ]
   },
   {
-   "id": "ssw2013:064",
+   "id": "speechssw2013:064",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25677,7 +25677,7 @@
    ]
   },
   {
-   "id": "ssw2013:065",
+   "id": "speechssw2013:065",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25707,7 +25707,7 @@
    ]
   },
   {
-   "id": "ssw2013:066",
+   "id": "speechssw2013:066",
    "edition": 8,
    "year": 2013,
    "kind": "paper",
@@ -25729,7 +25729,7 @@
    ]
   },
   {
-   "id": "ssw2016:000",
+   "id": "speechssw2016:000",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -25738,7 +25738,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:001",
+   "id": "speechssw2016:001",
    "edition": 9,
    "year": 2016,
    "kind": "keynote",
@@ -25752,7 +25752,7 @@
    ]
   },
   {
-   "id": "ssw2016:002",
+   "id": "speechssw2016:002",
    "edition": 9,
    "year": 2016,
    "kind": "keynote",
@@ -25766,7 +25766,7 @@
    ]
   },
   {
-   "id": "ssw2016:003",
+   "id": "speechssw2016:003",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -25775,7 +25775,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:004",
+   "id": "speechssw2016:004",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25793,7 +25793,7 @@
    ]
   },
   {
-   "id": "ssw2016:005",
+   "id": "speechssw2016:005",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25815,7 +25815,7 @@
    ]
   },
   {
-   "id": "ssw2016:006",
+   "id": "speechssw2016:006",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25833,7 +25833,7 @@
    ]
   },
   {
-   "id": "ssw2016:007",
+   "id": "speechssw2016:007",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25855,7 +25855,7 @@
    ]
   },
   {
-   "id": "ssw2016:008",
+   "id": "speechssw2016:008",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -25864,7 +25864,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:009",
+   "id": "speechssw2016:009",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25886,7 +25886,7 @@
    ]
   },
   {
-   "id": "ssw2016:010",
+   "id": "speechssw2016:010",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25912,7 +25912,7 @@
    ]
   },
   {
-   "id": "ssw2016:011",
+   "id": "speechssw2016:011",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25934,7 +25934,7 @@
    ]
   },
   {
-   "id": "ssw2016:012",
+   "id": "speechssw2016:012",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -25992,7 +25992,7 @@
    ]
   },
   {
-   "id": "ssw2016:013",
+   "id": "speechssw2016:013",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26010,7 +26010,7 @@
    ]
   },
   {
-   "id": "ssw2016:014",
+   "id": "speechssw2016:014",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26028,7 +26028,7 @@
    ]
   },
   {
-   "id": "ssw2016:015",
+   "id": "speechssw2016:015",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26050,7 +26050,7 @@
    ]
   },
   {
-   "id": "ssw2016:016",
+   "id": "speechssw2016:016",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26076,7 +26076,7 @@
    ]
   },
   {
-   "id": "ssw2016:017",
+   "id": "speechssw2016:017",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26102,7 +26102,7 @@
    ]
   },
   {
-   "id": "ssw2016:018",
+   "id": "speechssw2016:018",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26120,7 +26120,7 @@
    ]
   },
   {
-   "id": "ssw2016:019",
+   "id": "speechssw2016:019",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26134,7 +26134,7 @@
    ]
   },
   {
-   "id": "ssw2016:020",
+   "id": "speechssw2016:020",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26180,7 +26180,7 @@
    ]
   },
   {
-   "id": "ssw2016:021",
+   "id": "speechssw2016:021",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26189,7 +26189,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:022",
+   "id": "speechssw2016:022",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26211,7 +26211,7 @@
    ]
   },
   {
-   "id": "ssw2016:023",
+   "id": "speechssw2016:023",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26237,7 +26237,7 @@
    ]
   },
   {
-   "id": "ssw2016:024",
+   "id": "speechssw2016:024",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26255,7 +26255,7 @@
    ]
   },
   {
-   "id": "ssw2016:025",
+   "id": "speechssw2016:025",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26277,7 +26277,7 @@
    ]
   },
   {
-   "id": "ssw2016:026",
+   "id": "speechssw2016:026",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26286,7 +26286,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:027",
+   "id": "speechssw2016:027",
    "edition": 9,
    "year": 2016,
    "kind": "demo",
@@ -26308,7 +26308,7 @@
    ]
   },
   {
-   "id": "ssw2016:028",
+   "id": "speechssw2016:028",
    "edition": 9,
    "year": 2016,
    "kind": "demo",
@@ -26322,7 +26322,7 @@
    ]
   },
   {
-   "id": "ssw2016:029",
+   "id": "speechssw2016:029",
    "edition": 9,
    "year": 2016,
    "kind": "demo",
@@ -26348,7 +26348,7 @@
    ]
   },
   {
-   "id": "ssw2016:030",
+   "id": "speechssw2016:030",
    "edition": 9,
    "year": 2016,
    "kind": "demo",
@@ -26394,7 +26394,7 @@
    ]
   },
   {
-   "id": "ssw2016:031",
+   "id": "speechssw2016:031",
    "edition": 9,
    "year": 2016,
    "kind": "demo",
@@ -26416,7 +26416,7 @@
    ]
   },
   {
-   "id": "ssw2016:032",
+   "id": "speechssw2016:032",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26425,7 +26425,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:033",
+   "id": "speechssw2016:033",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26443,7 +26443,7 @@
    ]
   },
   {
-   "id": "ssw2016:034",
+   "id": "speechssw2016:034",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26465,7 +26465,7 @@
    ]
   },
   {
-   "id": "ssw2016:035",
+   "id": "speechssw2016:035",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26487,7 +26487,7 @@
    ]
   },
   {
-   "id": "ssw2016:036",
+   "id": "speechssw2016:036",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26513,7 +26513,7 @@
    ]
   },
   {
-   "id": "ssw2016:037",
+   "id": "speechssw2016:037",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26535,7 +26535,7 @@
    ]
   },
   {
-   "id": "ssw2016:038",
+   "id": "speechssw2016:038",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26565,7 +26565,7 @@
    ]
   },
   {
-   "id": "ssw2016:039",
+   "id": "speechssw2016:039",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26587,7 +26587,7 @@
    ]
   },
   {
-   "id": "ssw2016:040",
+   "id": "speechssw2016:040",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26617,7 +26617,7 @@
    ]
   },
   {
-   "id": "ssw2016:041",
+   "id": "speechssw2016:041",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26635,7 +26635,7 @@
    ]
   },
   {
-   "id": "ssw2016:042",
+   "id": "speechssw2016:042",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26653,7 +26653,7 @@
    ]
   },
   {
-   "id": "ssw2016:043",
+   "id": "speechssw2016:043",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26687,7 +26687,7 @@
    ]
   },
   {
-   "id": "ssw2016:044",
+   "id": "speechssw2016:044",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26709,7 +26709,7 @@
    ]
   },
   {
-   "id": "ssw2016:045",
+   "id": "speechssw2016:045",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26731,7 +26731,7 @@
    ]
   },
   {
-   "id": "ssw2016:046",
+   "id": "speechssw2016:046",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26740,7 +26740,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:047",
+   "id": "speechssw2016:047",
    "edition": 9,
    "year": 2016,
    "kind": "keynote",
@@ -26754,7 +26754,7 @@
    ]
   },
   {
-   "id": "ssw2016:048",
+   "id": "speechssw2016:048",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26763,7 +26763,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:049",
+   "id": "speechssw2016:049",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26781,7 +26781,7 @@
    ]
   },
   {
-   "id": "ssw2016:050",
+   "id": "speechssw2016:050",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26803,7 +26803,7 @@
    ]
   },
   {
-   "id": "ssw2016:051",
+   "id": "speechssw2016:051",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26825,7 +26825,7 @@
    ]
   },
   {
-   "id": "ssw2016:052",
+   "id": "speechssw2016:052",
    "edition": 9,
    "year": 2016,
    "kind": "paper",
@@ -26843,7 +26843,7 @@
    ]
   },
   {
-   "id": "ssw2016:053",
+   "id": "speechssw2016:053",
    "edition": 9,
    "year": 2016,
    "kind": "session",
@@ -26852,7 +26852,7 @@
    "people": []
   },
   {
-   "id": "ssw2016:054",
+   "id": "speechssw2016:054",
    "edition": 9,
    "year": 2016,
    "kind": "talk",
@@ -26867,7 +26867,7 @@
    ]
   },
   {
-   "id": "ssw2019:000",
+   "id": "speechssw2019:000",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -26876,7 +26876,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:001",
+   "id": "speechssw2019:001",
    "edition": 10,
    "year": 2019,
    "kind": "keynote",
@@ -26890,7 +26890,7 @@
    ]
   },
   {
-   "id": "ssw2019:002",
+   "id": "speechssw2019:002",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -26899,7 +26899,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:003",
+   "id": "speechssw2019:003",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -26917,7 +26917,7 @@
    ]
   },
   {
-   "id": "ssw2019:004",
+   "id": "speechssw2019:004",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -26943,7 +26943,7 @@
    ]
   },
   {
-   "id": "ssw2019:005",
+   "id": "speechssw2019:005",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -26973,7 +26973,7 @@
    ]
   },
   {
-   "id": "ssw2019:006",
+   "id": "speechssw2019:006",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -26995,7 +26995,7 @@
    ]
   },
   {
-   "id": "ssw2019:007",
+   "id": "speechssw2019:007",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27004,7 +27004,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:008",
+   "id": "speechssw2019:008",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27038,7 +27038,7 @@
    ]
   },
   {
-   "id": "ssw2019:009",
+   "id": "speechssw2019:009",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27056,7 +27056,7 @@
    ]
   },
   {
-   "id": "ssw2019:010",
+   "id": "speechssw2019:010",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27078,7 +27078,7 @@
    ]
   },
   {
-   "id": "ssw2019:011",
+   "id": "speechssw2019:011",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27087,7 +27087,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:012",
+   "id": "speechssw2019:012",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27105,7 +27105,7 @@
    ]
   },
   {
-   "id": "ssw2019:013",
+   "id": "speechssw2019:013",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27135,7 +27135,7 @@
    ]
   },
   {
-   "id": "ssw2019:014",
+   "id": "speechssw2019:014",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27157,7 +27157,7 @@
    ]
   },
   {
-   "id": "ssw2019:015",
+   "id": "speechssw2019:015",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27203,7 +27203,7 @@
    ]
   },
   {
-   "id": "ssw2019:016",
+   "id": "speechssw2019:016",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27233,7 +27233,7 @@
    ]
   },
   {
-   "id": "ssw2019:017",
+   "id": "speechssw2019:017",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27255,7 +27255,7 @@
    ]
   },
   {
-   "id": "ssw2019:018",
+   "id": "speechssw2019:018",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27273,7 +27273,7 @@
    ]
   },
   {
-   "id": "ssw2019:019",
+   "id": "speechssw2019:019",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27303,7 +27303,7 @@
    ]
   },
   {
-   "id": "ssw2019:020",
+   "id": "speechssw2019:020",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27333,7 +27333,7 @@
    ]
   },
   {
-   "id": "ssw2019:021",
+   "id": "speechssw2019:021",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27355,7 +27355,7 @@
    ]
   },
   {
-   "id": "ssw2019:022",
+   "id": "speechssw2019:022",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27364,7 +27364,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:023",
+   "id": "speechssw2019:023",
    "edition": 10,
    "year": 2019,
    "kind": "keynote",
@@ -27382,7 +27382,7 @@
    ]
   },
   {
-   "id": "ssw2019:024",
+   "id": "speechssw2019:024",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27391,7 +27391,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:025",
+   "id": "speechssw2019:025",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27417,7 +27417,7 @@
    ]
   },
   {
-   "id": "ssw2019:026",
+   "id": "speechssw2019:026",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27471,7 +27471,7 @@
    ]
   },
   {
-   "id": "ssw2019:027",
+   "id": "speechssw2019:027",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27505,7 +27505,7 @@
    ]
   },
   {
-   "id": "ssw2019:028",
+   "id": "speechssw2019:028",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27531,7 +27531,7 @@
    ]
   },
   {
-   "id": "ssw2019:029",
+   "id": "speechssw2019:029",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27540,7 +27540,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:030",
+   "id": "speechssw2019:030",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27562,7 +27562,7 @@
    ]
   },
   {
-   "id": "ssw2019:031",
+   "id": "speechssw2019:031",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27592,7 +27592,7 @@
    ]
   },
   {
-   "id": "ssw2019:032",
+   "id": "speechssw2019:032",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27618,7 +27618,7 @@
    ]
   },
   {
-   "id": "ssw2019:033",
+   "id": "speechssw2019:033",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27627,7 +27627,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:034",
+   "id": "speechssw2019:034",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27645,7 +27645,7 @@
    ]
   },
   {
-   "id": "ssw2019:035",
+   "id": "speechssw2019:035",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27667,7 +27667,7 @@
    ]
   },
   {
-   "id": "ssw2019:036",
+   "id": "speechssw2019:036",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27689,7 +27689,7 @@
    ]
   },
   {
-   "id": "ssw2019:037",
+   "id": "speechssw2019:037",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27727,7 +27727,7 @@
    ]
   },
   {
-   "id": "ssw2019:038",
+   "id": "speechssw2019:038",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27757,7 +27757,7 @@
    ]
   },
   {
-   "id": "ssw2019:039",
+   "id": "speechssw2019:039",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27787,7 +27787,7 @@
    ]
   },
   {
-   "id": "ssw2019:040",
+   "id": "speechssw2019:040",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27809,7 +27809,7 @@
    ]
   },
   {
-   "id": "ssw2019:041",
+   "id": "speechssw2019:041",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27839,7 +27839,7 @@
    ]
   },
   {
-   "id": "ssw2019:042",
+   "id": "speechssw2019:042",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27861,7 +27861,7 @@
    ]
   },
   {
-   "id": "ssw2019:043",
+   "id": "speechssw2019:043",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27870,7 +27870,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:044",
+   "id": "speechssw2019:044",
    "edition": 10,
    "year": 2019,
    "kind": "keynote",
@@ -27884,7 +27884,7 @@
    ]
   },
   {
-   "id": "ssw2019:045",
+   "id": "speechssw2019:045",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -27893,7 +27893,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:046",
+   "id": "speechssw2019:046",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27915,7 +27915,7 @@
    ]
   },
   {
-   "id": "ssw2019:047",
+   "id": "speechssw2019:047",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27941,7 +27941,7 @@
    ]
   },
   {
-   "id": "ssw2019:048",
+   "id": "speechssw2019:048",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27967,7 +27967,7 @@
    ]
   },
   {
-   "id": "ssw2019:049",
+   "id": "speechssw2019:049",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -27997,7 +27997,7 @@
    ]
   },
   {
-   "id": "ssw2019:050",
+   "id": "speechssw2019:050",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -28006,7 +28006,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:051",
+   "id": "speechssw2019:051",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28028,7 +28028,7 @@
    ]
   },
   {
-   "id": "ssw2019:052",
+   "id": "speechssw2019:052",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28054,7 +28054,7 @@
    ]
   },
   {
-   "id": "ssw2019:053",
+   "id": "speechssw2019:053",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28080,7 +28080,7 @@
    ]
   },
   {
-   "id": "ssw2019:054",
+   "id": "speechssw2019:054",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -28089,7 +28089,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:055",
+   "id": "speechssw2019:055",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28111,7 +28111,7 @@
    ]
   },
   {
-   "id": "ssw2019:056",
+   "id": "speechssw2019:056",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28137,7 +28137,7 @@
    ]
   },
   {
-   "id": "ssw2019:057",
+   "id": "speechssw2019:057",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28159,7 +28159,7 @@
    ]
   },
   {
-   "id": "ssw2019:058",
+   "id": "speechssw2019:058",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28185,7 +28185,7 @@
    ]
   },
   {
-   "id": "ssw2019:059",
+   "id": "speechssw2019:059",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28215,7 +28215,7 @@
    ]
   },
   {
-   "id": "ssw2019:060",
+   "id": "speechssw2019:060",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28241,7 +28241,7 @@
    ]
   },
   {
-   "id": "ssw2019:061",
+   "id": "speechssw2019:061",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28255,7 +28255,7 @@
    ]
   },
   {
-   "id": "ssw2019:062",
+   "id": "speechssw2019:062",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28289,7 +28289,7 @@
    ]
   },
   {
-   "id": "ssw2019:063",
+   "id": "speechssw2019:063",
    "edition": 10,
    "year": 2019,
    "kind": "paper",
@@ -28307,7 +28307,7 @@
    ]
   },
   {
-   "id": "ssw2019:064",
+   "id": "speechssw2019:064",
    "edition": 10,
    "year": 2019,
    "kind": "session",
@@ -28316,7 +28316,7 @@
    "people": []
   },
   {
-   "id": "ssw2019:065",
+   "id": "speechssw2019:065",
    "edition": 10,
    "year": 2019,
    "kind": "talk",
@@ -28351,7 +28351,7 @@
    ]
   },
   {
-   "id": "ssw2021:000",
+   "id": "speechssw2021:000",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -28360,7 +28360,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:001",
+   "id": "speechssw2021:001",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28382,7 +28382,7 @@
    ]
   },
   {
-   "id": "ssw2021:002",
+   "id": "speechssw2021:002",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28396,7 +28396,7 @@
    ]
   },
   {
-   "id": "ssw2021:003",
+   "id": "speechssw2021:003",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28418,7 +28418,7 @@
    ]
   },
   {
-   "id": "ssw2021:004",
+   "id": "speechssw2021:004",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28448,7 +28448,7 @@
    ]
   },
   {
-   "id": "ssw2021:005",
+   "id": "speechssw2021:005",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28470,7 +28470,7 @@
    ]
   },
   {
-   "id": "ssw2021:006",
+   "id": "speechssw2021:006",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -28479,7 +28479,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:007",
+   "id": "speechssw2021:007",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28505,7 +28505,7 @@
    ]
   },
   {
-   "id": "ssw2021:008",
+   "id": "speechssw2021:008",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28535,7 +28535,7 @@
    ]
   },
   {
-   "id": "ssw2021:009",
+   "id": "speechssw2021:009",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28553,7 +28553,7 @@
    ]
   },
   {
-   "id": "ssw2021:010",
+   "id": "speechssw2021:010",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28575,7 +28575,7 @@
    ]
   },
   {
-   "id": "ssw2021:011",
+   "id": "speechssw2021:011",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28613,7 +28613,7 @@
    ]
   },
   {
-   "id": "ssw2021:012",
+   "id": "speechssw2021:012",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -28622,7 +28622,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:013",
+   "id": "speechssw2021:013",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28640,7 +28640,7 @@
    ]
   },
   {
-   "id": "ssw2021:014",
+   "id": "speechssw2021:014",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28658,7 +28658,7 @@
    ]
   },
   {
-   "id": "ssw2021:015",
+   "id": "speechssw2021:015",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28688,7 +28688,7 @@
    ]
   },
   {
-   "id": "ssw2021:016",
+   "id": "speechssw2021:016",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28738,7 +28738,7 @@
    ]
   },
   {
-   "id": "ssw2021:017",
+   "id": "speechssw2021:017",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28764,7 +28764,7 @@
    ]
   },
   {
-   "id": "ssw2021:018",
+   "id": "speechssw2021:018",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -28773,7 +28773,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:019",
+   "id": "speechssw2021:019",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28803,7 +28803,7 @@
    ]
   },
   {
-   "id": "ssw2021:020",
+   "id": "speechssw2021:020",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28845,7 +28845,7 @@
    ]
   },
   {
-   "id": "ssw2021:021",
+   "id": "speechssw2021:021",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28867,7 +28867,7 @@
    ]
   },
   {
-   "id": "ssw2021:022",
+   "id": "speechssw2021:022",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28893,7 +28893,7 @@
    ]
   },
   {
-   "id": "ssw2021:023",
+   "id": "speechssw2021:023",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28919,7 +28919,7 @@
    ]
   },
   {
-   "id": "ssw2021:024",
+   "id": "speechssw2021:024",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -28928,7 +28928,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:025",
+   "id": "speechssw2021:025",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -28982,7 +28982,7 @@
    ]
   },
   {
-   "id": "ssw2021:026",
+   "id": "speechssw2021:026",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29008,7 +29008,7 @@
    ]
   },
   {
-   "id": "ssw2021:027",
+   "id": "speechssw2021:027",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29030,7 +29030,7 @@
    ]
   },
   {
-   "id": "ssw2021:028",
+   "id": "speechssw2021:028",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29048,7 +29048,7 @@
    ]
   },
   {
-   "id": "ssw2021:029",
+   "id": "speechssw2021:029",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29066,7 +29066,7 @@
    ]
   },
   {
-   "id": "ssw2021:030",
+   "id": "speechssw2021:030",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -29075,7 +29075,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:031",
+   "id": "speechssw2021:031",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29101,7 +29101,7 @@
    ]
   },
   {
-   "id": "ssw2021:032",
+   "id": "speechssw2021:032",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29135,7 +29135,7 @@
    ]
   },
   {
-   "id": "ssw2021:033",
+   "id": "speechssw2021:033",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29153,7 +29153,7 @@
    ]
   },
   {
-   "id": "ssw2021:034",
+   "id": "speechssw2021:034",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29179,7 +29179,7 @@
    ]
   },
   {
-   "id": "ssw2021:035",
+   "id": "speechssw2021:035",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29213,7 +29213,7 @@
    ]
   },
   {
-   "id": "ssw2021:036",
+   "id": "speechssw2021:036",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -29222,7 +29222,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:037",
+   "id": "speechssw2021:037",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29268,7 +29268,7 @@
    ]
   },
   {
-   "id": "ssw2021:038",
+   "id": "speechssw2021:038",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29286,7 +29286,7 @@
    ]
   },
   {
-   "id": "ssw2021:039",
+   "id": "speechssw2021:039",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29312,7 +29312,7 @@
    ]
   },
   {
-   "id": "ssw2021:040",
+   "id": "speechssw2021:040",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29334,7 +29334,7 @@
    ]
   },
   {
-   "id": "ssw2021:041",
+   "id": "speechssw2021:041",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29376,7 +29376,7 @@
    ]
   },
   {
-   "id": "ssw2021:042",
+   "id": "speechssw2021:042",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -29385,7 +29385,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:043",
+   "id": "speechssw2021:043",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29407,7 +29407,7 @@
    ]
   },
   {
-   "id": "ssw2021:044",
+   "id": "speechssw2021:044",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29445,7 +29445,7 @@
    ]
   },
   {
-   "id": "ssw2021:045",
+   "id": "speechssw2021:045",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29471,7 +29471,7 @@
    ]
   },
   {
-   "id": "ssw2021:046",
+   "id": "speechssw2021:046",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29489,7 +29489,7 @@
    ]
   },
   {
-   "id": "ssw2021:047",
+   "id": "speechssw2021:047",
    "edition": 11,
    "year": 2021,
    "kind": "paper",
@@ -29511,7 +29511,7 @@
    ]
   },
   {
-   "id": "ssw2021:048",
+   "id": "speechssw2021:048",
    "edition": 11,
    "year": 2021,
    "kind": "session",
@@ -29520,7 +29520,7 @@
    "people": []
   },
   {
-   "id": "ssw2021:049",
+   "id": "speechssw2021:049",
    "edition": 11,
    "year": 2021,
    "kind": "talk",
@@ -29535,7 +29535,7 @@
    ]
   },
   {
-   "id": "ssw2023:000",
+   "id": "speechssw2023:000",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -29544,7 +29544,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:001",
+   "id": "speechssw2023:001",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29570,7 +29570,7 @@
    ]
   },
   {
-   "id": "ssw2023:002",
+   "id": "speechssw2023:002",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29592,7 +29592,7 @@
    ]
   },
   {
-   "id": "ssw2023:003",
+   "id": "speechssw2023:003",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29630,7 +29630,7 @@
    ]
   },
   {
-   "id": "ssw2023:004",
+   "id": "speechssw2023:004",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29656,7 +29656,7 @@
    ]
   },
   {
-   "id": "ssw2023:005",
+   "id": "speechssw2023:005",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -29665,7 +29665,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:006",
+   "id": "speechssw2023:006",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29687,7 +29687,7 @@
    ]
   },
   {
-   "id": "ssw2023:007",
+   "id": "speechssw2023:007",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29713,7 +29713,7 @@
    ]
   },
   {
-   "id": "ssw2023:008",
+   "id": "speechssw2023:008",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29747,7 +29747,7 @@
    ]
   },
   {
-   "id": "ssw2023:009",
+   "id": "speechssw2023:009",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29765,7 +29765,7 @@
    ]
   },
   {
-   "id": "ssw2023:010",
+   "id": "speechssw2023:010",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -29774,7 +29774,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:011",
+   "id": "speechssw2023:011",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29788,7 +29788,7 @@
    ]
   },
   {
-   "id": "ssw2023:012",
+   "id": "speechssw2023:012",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29814,7 +29814,7 @@
    ]
   },
   {
-   "id": "ssw2023:013",
+   "id": "speechssw2023:013",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29840,7 +29840,7 @@
    ]
   },
   {
-   "id": "ssw2023:014",
+   "id": "speechssw2023:014",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29862,7 +29862,7 @@
    ]
   },
   {
-   "id": "ssw2023:015",
+   "id": "speechssw2023:015",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -29871,7 +29871,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:016",
+   "id": "speechssw2023:016",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29901,7 +29901,7 @@
    ]
   },
   {
-   "id": "ssw2023:017",
+   "id": "speechssw2023:017",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29923,7 +29923,7 @@
    ]
   },
   {
-   "id": "ssw2023:018",
+   "id": "speechssw2023:018",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29945,7 +29945,7 @@
    ]
   },
   {
-   "id": "ssw2023:019",
+   "id": "speechssw2023:019",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29967,7 +29967,7 @@
    ]
   },
   {
-   "id": "ssw2023:020",
+   "id": "speechssw2023:020",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -29976,7 +29976,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:021",
+   "id": "speechssw2023:021",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -29994,7 +29994,7 @@
    ]
   },
   {
-   "id": "ssw2023:022",
+   "id": "speechssw2023:022",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30060,7 +30060,7 @@
    ]
   },
   {
-   "id": "ssw2023:023",
+   "id": "speechssw2023:023",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30082,7 +30082,7 @@
    ]
   },
   {
-   "id": "ssw2023:024",
+   "id": "speechssw2023:024",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30108,7 +30108,7 @@
    ]
   },
   {
-   "id": "ssw2023:025",
+   "id": "speechssw2023:025",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -30117,7 +30117,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:026",
+   "id": "speechssw2023:026",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30135,7 +30135,7 @@
    ]
   },
   {
-   "id": "ssw2023:027",
+   "id": "speechssw2023:027",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30173,7 +30173,7 @@
    ]
   },
   {
-   "id": "ssw2023:028",
+   "id": "speechssw2023:028",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30203,7 +30203,7 @@
    ]
   },
   {
-   "id": "ssw2023:029",
+   "id": "speechssw2023:029",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30237,7 +30237,7 @@
    ]
   },
   {
-   "id": "ssw2023:030",
+   "id": "speechssw2023:030",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -30246,7 +30246,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:031",
+   "id": "speechssw2023:031",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30264,7 +30264,7 @@
    ]
   },
   {
-   "id": "ssw2023:032",
+   "id": "speechssw2023:032",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30290,7 +30290,7 @@
    ]
   },
   {
-   "id": "ssw2023:033",
+   "id": "speechssw2023:033",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30320,7 +30320,7 @@
    ]
   },
   {
-   "id": "ssw2023:034",
+   "id": "speechssw2023:034",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30338,7 +30338,7 @@
    ]
   },
   {
-   "id": "ssw2023:035",
+   "id": "speechssw2023:035",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30360,7 +30360,7 @@
    ]
   },
   {
-   "id": "ssw2023:036",
+   "id": "speechssw2023:036",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30386,7 +30386,7 @@
    ]
   },
   {
-   "id": "ssw2023:037",
+   "id": "speechssw2023:037",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30404,7 +30404,7 @@
    ]
   },
   {
-   "id": "ssw2023:038",
+   "id": "speechssw2023:038",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30422,7 +30422,7 @@
    ]
   },
   {
-   "id": "ssw2023:039",
+   "id": "speechssw2023:039",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30448,7 +30448,7 @@
    ]
   },
   {
-   "id": "ssw2023:040",
+   "id": "speechssw2023:040",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30478,7 +30478,7 @@
    ]
   },
   {
-   "id": "ssw2023:041",
+   "id": "speechssw2023:041",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30516,7 +30516,7 @@
    ]
   },
   {
-   "id": "ssw2023:042",
+   "id": "speechssw2023:042",
    "edition": 12,
    "year": 2023,
    "kind": "paper",
@@ -30538,7 +30538,7 @@
    ]
   },
   {
-   "id": "ssw2023:043",
+   "id": "speechssw2023:043",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -30547,7 +30547,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:044",
+   "id": "speechssw2023:044",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30569,7 +30569,7 @@
    ]
   },
   {
-   "id": "ssw2023:045",
+   "id": "speechssw2023:045",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30595,7 +30595,7 @@
    ]
   },
   {
-   "id": "ssw2023:046",
+   "id": "speechssw2023:046",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30625,7 +30625,7 @@
    ]
   },
   {
-   "id": "ssw2023:047",
+   "id": "speechssw2023:047",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30651,7 +30651,7 @@
    ]
   },
   {
-   "id": "ssw2023:048",
+   "id": "speechssw2023:048",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30669,7 +30669,7 @@
    ]
   },
   {
-   "id": "ssw2023:049",
+   "id": "speechssw2023:049",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30687,7 +30687,7 @@
    ]
   },
   {
-   "id": "ssw2023:050",
+   "id": "speechssw2023:050",
    "edition": 12,
    "year": 2023,
    "kind": "poster",
@@ -30717,7 +30717,7 @@
    ]
   },
   {
-   "id": "ssw2023:051",
+   "id": "speechssw2023:051",
    "edition": 12,
    "year": 2023,
    "kind": "session",
@@ -30726,7 +30726,7 @@
    "people": []
   },
   {
-   "id": "ssw2023:052",
+   "id": "speechssw2023:052",
    "edition": 12,
    "year": 2023,
    "kind": "talk",
@@ -30761,7 +30761,7 @@
    ]
   },
   {
-   "id": "ssw2025:000",
+   "id": "speechssw2025:000",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -30770,7 +30770,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:001",
+   "id": "speechssw2025:001",
    "edition": 13,
    "year": 2025,
    "kind": "keynote",
@@ -30784,7 +30784,7 @@
    ]
   },
   {
-   "id": "ssw2025:002",
+   "id": "speechssw2025:002",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -30793,7 +30793,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:003",
+   "id": "speechssw2025:003",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -30887,7 +30887,7 @@
    ]
   },
   {
-   "id": "ssw2025:004",
+   "id": "speechssw2025:004",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -30921,7 +30921,7 @@
    ]
   },
   {
-   "id": "ssw2025:005",
+   "id": "speechssw2025:005",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -30943,7 +30943,7 @@
    ]
   },
   {
-   "id": "ssw2025:006",
+   "id": "speechssw2025:006",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -30952,7 +30952,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:007",
+   "id": "speechssw2025:007",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -30978,7 +30978,7 @@
    ]
   },
   {
-   "id": "ssw2025:008",
+   "id": "speechssw2025:008",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31008,7 +31008,7 @@
    ]
   },
   {
-   "id": "ssw2025:009",
+   "id": "speechssw2025:009",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31030,7 +31030,7 @@
    ]
   },
   {
-   "id": "ssw2025:010",
+   "id": "speechssw2025:010",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31044,7 +31044,7 @@
    ]
   },
   {
-   "id": "ssw2025:011",
+   "id": "speechssw2025:011",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31053,7 +31053,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:012",
+   "id": "speechssw2025:012",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31083,7 +31083,7 @@
    ]
   },
   {
-   "id": "ssw2025:013",
+   "id": "speechssw2025:013",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31109,7 +31109,7 @@
    ]
   },
   {
-   "id": "ssw2025:014",
+   "id": "speechssw2025:014",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31131,7 +31131,7 @@
    ]
   },
   {
-   "id": "ssw2025:015",
+   "id": "speechssw2025:015",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31140,7 +31140,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:016",
+   "id": "speechssw2025:016",
    "edition": 13,
    "year": 2025,
    "kind": "keynote",
@@ -31154,7 +31154,7 @@
    ]
   },
   {
-   "id": "ssw2025:017",
+   "id": "speechssw2025:017",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31163,7 +31163,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:018",
+   "id": "speechssw2025:018",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31185,7 +31185,7 @@
    ]
   },
   {
-   "id": "ssw2025:019",
+   "id": "speechssw2025:019",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31243,7 +31243,7 @@
    ]
   },
   {
-   "id": "ssw2025:020",
+   "id": "speechssw2025:020",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31269,7 +31269,7 @@
    ]
   },
   {
-   "id": "ssw2025:021",
+   "id": "speechssw2025:021",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31278,7 +31278,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:022",
+   "id": "speechssw2025:022",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31296,7 +31296,7 @@
    ]
   },
   {
-   "id": "ssw2025:023",
+   "id": "speechssw2025:023",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31318,7 +31318,7 @@
    ]
   },
   {
-   "id": "ssw2025:024",
+   "id": "speechssw2025:024",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31340,7 +31340,7 @@
    ]
   },
   {
-   "id": "ssw2025:025",
+   "id": "speechssw2025:025",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31366,7 +31366,7 @@
    ]
   },
   {
-   "id": "ssw2025:026",
+   "id": "speechssw2025:026",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31375,7 +31375,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:027",
+   "id": "speechssw2025:027",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31417,7 +31417,7 @@
    ]
   },
   {
-   "id": "ssw2025:028",
+   "id": "speechssw2025:028",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31435,7 +31435,7 @@
    ]
   },
   {
-   "id": "ssw2025:029",
+   "id": "speechssw2025:029",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31453,7 +31453,7 @@
    ]
   },
   {
-   "id": "ssw2025:030",
+   "id": "speechssw2025:030",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31479,7 +31479,7 @@
    ]
   },
   {
-   "id": "ssw2025:031",
+   "id": "speechssw2025:031",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31497,7 +31497,7 @@
    ]
   },
   {
-   "id": "ssw2025:032",
+   "id": "speechssw2025:032",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31535,7 +31535,7 @@
    ]
   },
   {
-   "id": "ssw2025:033",
+   "id": "speechssw2025:033",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31557,7 +31557,7 @@
    ]
   },
   {
-   "id": "ssw2025:034",
+   "id": "speechssw2025:034",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31579,7 +31579,7 @@
    ]
   },
   {
-   "id": "ssw2025:035",
+   "id": "speechssw2025:035",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31601,7 +31601,7 @@
    ]
   },
   {
-   "id": "ssw2025:036",
+   "id": "speechssw2025:036",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31647,7 +31647,7 @@
    ]
   },
   {
-   "id": "ssw2025:037",
+   "id": "speechssw2025:037",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31669,7 +31669,7 @@
    ]
   },
   {
-   "id": "ssw2025:038",
+   "id": "speechssw2025:038",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31678,7 +31678,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:039",
+   "id": "speechssw2025:039",
    "edition": 13,
    "year": 2025,
    "kind": "keynote",
@@ -31692,7 +31692,7 @@
    ]
   },
   {
-   "id": "ssw2025:040",
+   "id": "speechssw2025:040",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31701,7 +31701,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:041",
+   "id": "speechssw2025:041",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31723,7 +31723,7 @@
    ]
   },
   {
-   "id": "ssw2025:042",
+   "id": "speechssw2025:042",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31741,7 +31741,7 @@
    ]
   },
   {
-   "id": "ssw2025:043",
+   "id": "speechssw2025:043",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31759,7 +31759,7 @@
    ]
   },
   {
-   "id": "ssw2025:044",
+   "id": "speechssw2025:044",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31777,7 +31777,7 @@
    ]
   },
   {
-   "id": "ssw2025:045",
+   "id": "speechssw2025:045",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31786,7 +31786,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:046",
+   "id": "speechssw2025:046",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31808,7 +31808,7 @@
    ]
   },
   {
-   "id": "ssw2025:047",
+   "id": "speechssw2025:047",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31830,7 +31830,7 @@
    ]
   },
   {
-   "id": "ssw2025:048",
+   "id": "speechssw2025:048",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31860,7 +31860,7 @@
    ]
   },
   {
-   "id": "ssw2025:049",
+   "id": "speechssw2025:049",
    "edition": 13,
    "year": 2025,
    "kind": "paper",
@@ -31882,7 +31882,7 @@
    ]
   },
   {
-   "id": "ssw2025:050",
+   "id": "speechssw2025:050",
    "edition": 13,
    "year": 2025,
    "kind": "session",
@@ -31891,7 +31891,7 @@
    "people": []
   },
   {
-   "id": "ssw2025:051",
+   "id": "speechssw2025:051",
    "edition": 13,
    "year": 2025,
    "kind": "talk",
