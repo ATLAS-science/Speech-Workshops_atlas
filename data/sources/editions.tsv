@@ -1,18 +1,18 @@
 # Days and place of the workshops, and their page (the ISCA Archive, or the site of the workshop named in the programme of INTERSPEECH).
 # workshop	year	dates	place	page
-ssw	1990	September 25-28, 1990	Autrans, France	https://www.isca-archive.org/ssw_1990/
-ssw	1994	September 12-15, 1994	Mohonk Mountain House, New Paltz, NY, USA	https://www.isca-archive.org/ssw_1994/
-ssw	1998	November 26-29, 1998	Jenolan Caves House, Blue Mountains, Australia	https://www.isca-archive.org/ssw_1998/
-ssw	2001	August 29 - September 1, 2001	Atholl Palace Hotel, Perthshire, Scotland	https://www.isca-archive.org/ssw_2001/
-ssw	2004	June 14-16, 2004	Pittsburgh, PA, USA	https://www.isca-archive.org/ssw_2004/
-ssw	2007	August 22-24, 2007	Bonn, Germany	https://www.isca-archive.org/ssw_2007/
-ssw	2010	September 22-24, 2010	Kyoto, Japan	https://www.isca-archive.org/ssw_2010/
-ssw	2013	August 31 - September 2, 2013	Barcelona, Catalonia, Spain	https://www.isca-archive.org/ssw_2013/
-ssw	2016	September 13-15, 2016	Sunnyvale, USA	https://www.isca-archive.org/ssw_2016/
-ssw	2019	September 20-22, 2019	Vienna, Austria	https://www.isca-archive.org/ssw_2019/
-ssw	2021	August 26-28, 2021	Budapest, Hungary	https://www.isca-archive.org/ssw_2021/
-ssw	2023	August 26-28, 2023	Grenoble, France	https://www.isca-archive.org/ssw_2023/
-ssw	2025	August 24-27, 2025	Leeuwarden, The Netherlands	https://www.isca-archive.org/ssw_2025/
+speechssw	1990	September 25-28, 1990	Autrans, France	https://www.isca-archive.org/ssw_1990/
+speechssw	1994	September 12-15, 1994	Mohonk Mountain House, New Paltz, NY, USA	https://www.isca-archive.org/ssw_1994/
+speechssw	1998	November 26-29, 1998	Jenolan Caves House, Blue Mountains, Australia	https://www.isca-archive.org/ssw_1998/
+speechssw	2001	August 29 - September 1, 2001	Atholl Palace Hotel, Perthshire, Scotland	https://www.isca-archive.org/ssw_2001/
+speechssw	2004	June 14-16, 2004	Pittsburgh, PA, USA	https://www.isca-archive.org/ssw_2004/
+speechssw	2007	August 22-24, 2007	Bonn, Germany	https://www.isca-archive.org/ssw_2007/
+speechssw	2010	September 22-24, 2010	Kyoto, Japan	https://www.isca-archive.org/ssw_2010/
+speechssw	2013	August 31 - September 2, 2013	Barcelona, Catalonia, Spain	https://www.isca-archive.org/ssw_2013/
+speechssw	2016	September 13-15, 2016	Sunnyvale, USA	https://www.isca-archive.org/ssw_2016/
+speechssw	2019	September 20-22, 2019	Vienna, Austria	https://www.isca-archive.org/ssw_2019/
+speechssw	2021	August 26-28, 2021	Budapest, Hungary	https://www.isca-archive.org/ssw_2021/
+speechssw	2023	August 26-28, 2023	Grenoble, France	https://www.isca-archive.org/ssw_2023/
+speechssw	2025	August 24-27, 2025	Leeuwarden, The Netherlands	https://www.isca-archive.org/ssw_2025/
 avsp	1997	September 26-27, 1997	Rhodes, Greece	https://www.isca-archive.org/avsp_1997/
 avsp	1998	December 4-6, 1998	Terrigal, Sydney, NSW, Australia	https://www.isca-archive.org/avsp_1998/
 avsp	1999	August 7-10, 1999	Santa Cruz, CA, USA	https://www.isca-archive.org/avsp_1999/
@@ -95,8 +95,8 @@ spsc	2023	August 19, 2023	Dublin, Ireland	https://www.isca-archive.org/spsc_2023
 spsc	2024	September 6, 2024	Kos, Greece	https://www.isca-archive.org/spsc_2024/
 spsc	2025	August 16, 2025	Delft, The Netherlands	https://www.isca-archive.org/spsc_2025/
 spsc	2026	September 26, 2026	Sydney, Australia	https://www.isca-archive.org/spsc_2026/
-slam	2013	August 22-23, 2013	Marseille, France	https://www.isca-archive.org/slam_2013/
-slam	2014	September 11-12, 2014	Penang, Malaysia	https://www.isca-archive.org/slam_2014/
+speechslam	2013	August 22-23, 2013	Marseille, France	https://www.isca-archive.org/slam_2013/
+speechslam	2014	September 11-12, 2014	Penang, Malaysia	https://www.isca-archive.org/slam_2014/
 sltu	2008	May 5-7, 2008	Hanoi, Vietnam	https://www.isca-archive.org/sltu_2008/
 sltu	2010	May 3-5, 2010	Universiti Sains, Penang, Malaysia	https://www.isca-archive.org/sltu_2010/
 sltu	2012	May 7-9, 2012	Cape Town, South Africa	https://www.isca-archive.org/sltu_2012/
