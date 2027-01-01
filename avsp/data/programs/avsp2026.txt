@@ -1,0 +1,24 @@
+# AVSP 2026, held with INTERSPEECH 2026
+# source: https://www.isca-archive.org/avsp_2026/ (read 2027-01-01)
+# source: https://www.isca-archive.org/avsp_2026/ (read 2027-01-01)
+@session Health Data |
+Investigating Conversational Speech Latency as a Marker of Cognitive and Temporal Processing During Picture Description Tasks in Schizophrenia, Depression and Mild Cognitive Impairment | Cathy Zhang {Cathy Zhang Dblpbhjxdbfd}; Hardik Kothare {Hardik Kothare Dblpchhxdeid}; Michael Neumann {Michael Neumann Dblpicxhidgyb}; Beverly Insel {Beverly Insel Dblpecaxgfjg}; Anzalee Khan {Anzalee Khan Dblpddcxcgef}; Jean-Pierre Lindenmayer {Jean-Pierre Lindenmayer Dblpddcxcgbj}; Vikram Ramanarayanan {Vikram Ramanarayanan Dblpddxjcdb}
+Speech2Lesion: Multi-Head Inference of Brain Lesion Characteristics from Overt Speech | Giulia Sanguedolce {Giulia Sanguedolce Dblpdfbxfjai}; Niahm V. Parkinson; Patrick A. Naylor {Patrick A. Naylor Dblpcexfehc}; Fatemeh Geranmayeh {Fatemeh Geranmayeh Dblpdfbxfgja}
+@session Development |
+Tracking acoustic and visible articulatory vowel modification in infant-directed speech across the first year | Eylem Altuntas; Denis Burnham {Denis Burnham Dblpbexbgce}; Marina Kalashnikova {Marina Kalashnikova Dblpbfixebfd}; Antonia Götz; Catherine T. Best {Catherine T. Best Dblphaxjcde}
+Do children show the ‘pip and pop’ effect? A pilot study of Audiovisual Attentional Facilitation in children | Smriti Khadka; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+Is Auditory-visual speech perception in pre-reading children at-risk for dyslexia enhanced or impaired? | Denis Burnham {Denis Burnham Dblpbexbgce}; Marina Kalashnikova {Marina Kalashnikova Dblpbfixebfd}; Usha Goswami {Usha Goswami Dblpffxihfd}
+@session Data and Processing |
+Speech Synthesis with Color-based Emotion Representation | Ryotaro Nagase {Ryotaro Nagase Dblpdaexchdh}; Ryoichi Takashima {Ryoichi Takashima Dblpccxihfi}; Yoichi Yamashita {Yoichi Yamashita Dblpefxccfj}
+A Shared Data Processing Workflow for Benchmarking Audio-Visual Speech Recognition Beyond LRS Datasets | Rishabh Jain {Rishabh Jain Dblpbfbxgeee}; Naomi Harte {Naomi Harte Dblpfgxfagi}
+From AV Recordings to Acoustic Measurements: An Open-Source Pipeline for Automatic Analysis in Spontaneous Conversation | Sara R. Martin {Sara R. Martin Dblpbgcxdibj}; Han Zhang; Yue Wang {Yue Wang Dblpddxeicc}; Dawn Behne {Dawn M. Behne Dblpbdxjcec}
+Conversation in Noise: Measuring auditory and visual signals | Chris Davis {Chris Davis Dblpeexfgdeyb}; Kelly Miles {Kelly Miles Dblpcadxfdhc}; Jorg Buchholz; Ronny Ibrahim {Ronny Ibrahim Dblpecaxgcjc}; Brooke Luthy; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+@session McGurk and MacDonald: 50 Years of McGurk |
+50 Years of McGurk | Chris Davis {Chris Davis Dblpeexfgdeyb}; Julia Strand {Julia Strand Dblpcdbxajif}; Kaisa Tiippana {Kaisa Tiippana Dblpifxdai}; Denis Burnham {Denis Burnham Dblpbexbgce}; Salvador Soto-Faraco {Salvador Soto-Faraco Dblpibxhfge}; Virginie van Wassenhove {Virginie van Wassenhove Dblpebxciei}; Jonathan Peelle; Mikko Sams {Mikko Sams Dblpdhxdfbi}; Iiro P. Jääskeläinen {Iiro P. Jääskeläinen Dblphcxjhdg}; Pierre Mégevand {Pierre Mégevand Dblpbbhxbace}; Hans Rutger Bosker {Hans Rutger Bosker Dblpbhixabdi}; Doğu Erdener; Uta Noppeney {Uta Noppeney Dblpgbxbbcca}; William Matchin {William Matchin Dblpbebxdiec}; Chenjie Dong {Chenjie Dong Dblpcbcxheib}; Hans Colonius {Hans Colonius Dblpcgxcbge}; Arpan Banerjee {Arpan Banerjee Dblpajxcaji}; David Jenson {David Jenson Dblpcbbxdehc}; Jacqueline Leybaert {Jacqueline Leybaert Dblpbecxigaf}; Mark VanDam {Mark VanDam Dblpbjhxjdae}; Elena Kkese; Argiro Vatakis {Argiro Vatakis Dblpcjxjbhb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+@session Gesture |
+Natural Asynchrony in Audio-Visual Speech Recognition: A Feature, Not a Flaw | Zhaofeng Lin {Zhaofeng Lin Dblpdgaxhfff}; Naomi Harte {Naomi Harte Dblpfgxfagi}
+Do Cantonese non-manual gestures track prosodic focus location? Evidence from a picture-correction task | Tong Shu {Tong Shu Dblpfdxfdih}; Peggy Mok {Peggy Mok Dblpbcfxcigf}
+Distinctive Face and Head Movements in the Production of Lexical Tones in Cantonese, Mandarin, and Thai | João V. P. de Menezes {João V. P. de Menezes Dblpddaxjhgb}; Denis Burnham {Denis Burnham Dblpbexbgce}; Hani Camille Yehia {Hani C. Yehia Dblpfgxgdgc}; Adriano Vilela Barbosa {Adriano Vilela Barbosa Dblpihxjchj}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+The rhythm of your hands can change how listeners segment the speech stream | Hans Rutger Bosker {Hans Rutger Bosker Dblpbhixabdi}
+@session Organizers |
+@talk Organizing committee | Chris Davis {Chris Davis Dblpeexfgdeyb} [organizer]; Denis Burnham {Denis Burnham Dblpbexbgce} [organizer]

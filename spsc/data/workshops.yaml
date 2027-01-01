@@ -1,0 +1,18 @@
+# All SPSC workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2021, dates: "November 10-12, 2021", place: "Online", web: "https://www.isca-archive.org/spsc_2021/", program: "spsc2021.txt", checked: true}
+- {n: 2, year: 2022, dates: "September 23-24, 2022", place: "Incheon, Korea", web: "https://www.isca-archive.org/spsc_2022/", program: "spsc2022.txt", checked: true, host: interspeech}
+- {n: 3, year: 2023, dates: "August 19, 2023", place: "Dublin, Ireland", web: "https://www.isca-archive.org/spsc_2023/", program: "spsc2023.txt", checked: true, host: interspeech}
+- {n: 4, year: 2024, dates: "September 6, 2024", place: "Kos, Greece", web: "https://www.isca-archive.org/spsc_2024/", program: "spsc2024.txt", checked: true, host: interspeech}
+- {n: 5, year: 2025, dates: "August 16, 2025", place: "Delft, The Netherlands", web: "https://www.isca-archive.org/spsc_2025/", program: "spsc2025.txt", checked: true, host: interspeech}
+- {n: 6, year: 2026, dates: "September 26, 2026", place: "Sydney, Australia", web: "https://www.isca-archive.org/spsc_2026/", program: "spsc2026.txt", checked: true, host: interspeech}

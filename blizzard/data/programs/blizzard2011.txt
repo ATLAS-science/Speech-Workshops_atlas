@@ -1,0 +1,20 @@
+# Blizzard Challenge 2011, held with INTERSPEECH 2011
+# source: https://www.isca-archive.org/blizzard_2011/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2011 | Simon King {Simon King Dblpgixcaaf}; Vasilis Karaiskos {Vasilis Karaiskos Dblpcbxfbce}
+@session System Presentations 1 |
+The Lessac Technologies System for Blizzard Challenge 2011 | Rattima Nitisaroj {Rattima Nitisaroj Dblpjfxjcgb}; Reiner Wilhelms-Tricarico {Reiner Wilhelms-Tricarico Dblpafxhbff}; Brian Mottershead {Brian Mottershead Dblpdifxgdaj}; Michael Baumgartner {Michael Baumgartner Dblpggxehcb}; John Reichenbach {John Reichenbach Dblpdbdxgjec}; Gary Marple {Gary Marple Dblpaaxbahbh}
+The ILSP Text-to-Speech System for the Blizzard Challenge 2011 | Spyros Raptis {Spyros Raptis Dblpdgxdcbe}; Aimilios Chalamandaris {Aimilios Chalamandaris Dblpgexegcg}; Pirros Tsiakoulis {Pirros Tsiakoulis Dblpffxghc}; Sotiris Karabetsos {Sotiris Karabetsos Dblpdexffdd}
+Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2011 | Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+@session System Presentations 2 |
+BUCEADOR hybrid TTS for Blizzard Challenge 2011 | Iñaki Sainz {Iñaki Sainz Dblpegxdeeh}; Daniel Erro {Daniel Erro Dblpbixhicf}; Eva Navas {Eva Navas Dblpaaxjge}; Jordi Adell {Jordi Adell Dblpadxffbg}; Antonio Bonafonte {Antonio Bonafonte Dblpddxdicb}
+PUB Entry in the Blizzard Challenge 2011 | Marius Cotescu {Marius Cotescu Dblpfdxhcbh}
+The GlottHMM Speech Synthesis Entry for Blizzard Challenge 2011: Utilizing Source Unit Selection in HMM-Based Speech Synthesis for Improved Excitation Generation | Antti Suni {Antti Suni Dblpbdxegfb}; Tuomo Raitio {Tuomo Raitio Dblpbjxiiaj}; Martti Vainio {Martti Vainio Dblpjexcfbe}; Paavo Alku {Paavo Alku Dblpjjxchcg}
+@session System Presentations 3 |
+I2R Text-to-Speech System for Blizzard Challenge 2011 | Minghui Dong {Minghui Dong Dblpdcxgeac}; S W Lee {S W Lee Dblpeixgfje}; Paul Chan {Paul Chan Dblpfbxbaiaj}; Ling Cen {Ling Cen Dblpehxbeeg}
+UCD Blizzard Challenge 2011 Entry | Peter Cahill {Peter Cahill Dblpifxjcdb}; Udochukwu Ogbureke {Udochukwu Ogbureke Dblpghxihfj}; João Cabral {Joao P. Cabral Dblpfjxjcdf}; Eva Szekely {Eva Szekely Dblpbgxbagfa}; Mohamed Abou-Zleikha {Mohamed Abou-Zleikha Dblpfcxdgaf}; Zeeshan Ahmed {Zeeshan Ahmed Dblpjhxgiab}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+The USTC System for Blizzard Challenge 2011 | Ling-Hui Chen {Ling-Hui Chen Dblpifxjihe}; Chen-Yu Yang {Chen-Yu Yang Dblpffxbacge}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}; Yu Hu {Yu Hu Dblpaixgaabyd}; Ren-Hua Wang {Ren-Hua Wang Dblpccxbife}
+@session Evaluation |
+An Evaluation Protocol for the Subjective Assessment of Text-to-Speech in Audiobook Reading Tasks | Florian Hinterleitner {Florian Hinterleitner Dblpihxjccj}; Georgina Neitzel {Georgina Neitzel Dblpbcaxiccf}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Christoph Norrenbrock {Christoph Norrenbrock Dblpahxbagej}

@@ -1,0 +1,126 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,session,Invited Paper,,,,wocci2008.txt
+1,2008,invited,How to model and augment player satisfaction: a review,Georgios N. Yannakakis,Invited Paper,,wocci2008.txt
+1,2008,session,Regular Papers,,,,wocci2008.txt
+1,2008,paper,An empirical analysis of user uncertainty in problem-solving child-machine interactions,Matthew P. Black; Jeannette N. Chang; Shrikanth S. Narayanan,Regular Papers,,wocci2008.txt
+1,2008,paper,Recent advances in sonic Italian children²s speech recognition for interactive literacy tutors,Piero Cosi,Regular Papers,,wocci2008.txt
+1,2008,paper,Automatic prosodic disorders analysis for impaired communication children,Fabien Ringeval; Mohamed Chetouani; Dávid Sztahó; Klára Vicsi,Regular Papers,,wocci2008.txt
+1,2008,paper,Linguistic analysis of spontaneous children speech,Vassiliki Farantouri; Alexandros Potamianos; Shrikanth S. Narayanan,Regular Papers,,wocci2008.txt
+1,2008,paper,A comparison of read and spontaneous children²s speech recognition,Matteo Gerosa; Diego Giuliani,Regular Papers,,wocci2008.txt
+1,2008,paper,Towards an embedded language tutoring system for children,Oliver Jokisch; Rüdiger Hoffmann,Regular Papers,,wocci2008.txt
+1,2008,paper,Affective computer-aided learning for autistic children,Andrej Luneski; Evdokimos I. Konstantinidis; Madga Hitoglou-Antoniadou; Panagiotis D. Bamidis,Regular Papers,,wocci2008.txt
+1,2008,paper,Towards monitoring of children²s speech - a case study,Andreas K. Maier; Maria Schuster; Elmar Nöth,Regular Papers,,wocci2008.txt
+1,2008,paper,Just in time learning: implementing principles of multimodal processing and learning for education of children with special needs,Dominic W. Massaro,Regular Papers,,wocci2008.txt
+1,2008,paper,Language model for the web search task in a spoken dialogue system for children,Jumpei Miyake; Shota Takeuchi; Hiromichi Kawanami; Hiroshi Saruwatari; Kiyohiro Shikano,Regular Papers,,wocci2008.txt
+1,2008,paper,Comprehension improvement using local confidence measure: towards automatic transcription for classroom,Joseph Razik; Odile Mella; Dominique Fohr; Jean-Paul Haton,Regular Papers,,wocci2008.txt
+1,2008,paper,COMUNICA - tools for speech and language therapy,William Ricardo Rodríguez; Oscar Saz; Eduardo Lleida; Carlos Vaquero; Antonio Escartín,Regular Papers,,wocci2008.txt
+1,2008,paper,A novel corpus of children²s disordered speech,Oscar Saz; William Ricardo Rodríguez; Eduardo Lleida; Carlos Vaquero,Regular Papers,,wocci2008.txt
+1,2008,paper,Does affect affect automatic recognition of children²s speech?,Björn W. Schuller; Anton Batliner; Stefan Steidl; Dino Seppi,Regular Papers,,wocci2008.txt
+1,2008,paper,Detecting problems in spoken child-computer interaction,Dino Seppi; Matteo Gerosa; Björn W. Schuller; Anton Batliner; Stefan Steidl,Regular Papers,,wocci2008.txt
+1,2008,paper,A generative model for scoring children²s reading comprehension,Joseph Tepperman; Matteo Gerosa; Shrikanth S. Narayanan,Regular Papers,,wocci2008.txt
+1,2008,paper,Integrating computer games in speech therapy for children who stutter,Daniil Umanski; Walter A. Kosters; Fons J. Verbeek; Niels O. Schiller,Regular Papers,,wocci2008.txt
+1,2008,paper,Cognitive and emotional linguistic interaction,Amel Achour; Jeanne Villaneau; Dominique Duhaut; Farida Saïd,Regular Papers,,wocci2008.txt
+1,2008,paper,HMM-based synthesis of child speech,Oliver Watts; Junichi Yamagishi; Kay Berkling; Simon King,Regular Papers,,wocci2008.txt
+1,2008,paper,Signal processing for young child speech language development,Dongxin Xu; Umit H. Yapanel; Sharmistha S. Gray; Jill Gilkerson; Jeffrey A. Richards; John H. L. Hansen,Regular Papers,,wocci2008.txt
+2,2009,session,Invited Paper,,,,wocci2009.txt
+2,2009,invited,Conversations with a virtual science tutor in multimedia learning environments,Wayne H. Ward; Ronald A. Cole,Invited Paper,,wocci2009.txt
+2,2009,session,Contributed Papers,,,,wocci2009.txt
+2,2009,paper,An automatic screening test for preschool children: theory and data collection,Tobias Bocklet; Cordula Winterholler; Andreas K. Maier; Maria Schuster; Elmar Nöth,Contributed Papers,,wocci2009.txt
+2,2009,paper,Pilot experiments on children’s voice recording,Sawit Kasuriya; Alistair D. N. Edwards,Contributed Papers,,wocci2009.txt
+2,2009,paper,From competitive to social two-player videogames,Jesús Ibáñez-Martínez; Carlos Delgado-Mata,Contributed Papers,,wocci2009.txt
+2,2009,paper,Learning meaningful units from multimodal input – the effect of interaction strategies,Louis ten Bosch; Lou Boves; Okko Räsänen,Contributed Papers,,wocci2009.txt
+2,2009,paper,Towards a language-independent intelligibility assessment of children with cleft lip and palate,Tobias Bocklet; Andreas K. Maier; Korbinian Riedhammer; Elmar Nöth,Contributed Papers,,wocci2009.txt
+2,2009,paper,Automatic classification of reading disorders in a single word reading test,Andreas K. Maier; Stefanie Horndasch; Elmar Nöth,Contributed Papers,,wocci2009.txt
+2,2009,paper,Avoiding speaker variability in pronunciation verification of children’ disordered speech,Oscar Saz; Eduardo Lleida; William Ricardo Rodríguez,Contributed Papers,,wocci2009.txt
+2,2009,paper,"Fantasy, curiosity and challenge as adaptation indicators in multimodal dialogue systems for preschoolers",Theofanis Kannetis; Alexandros Potamianos; Georgios N. Yannakakis,Contributed Papers,,wocci2009.txt
+2,2009,paper,Upper limb rehabilitation and evaluation of children using a humanoid robot,Douglas Brooks; Ayanna M. Howard,Contributed Papers,,wocci2009.txt
+2,2009,paper,Comparison of child-human and child-computer interactions based on manual annotations,Matthew P. Black; Jeannette N. Chang; Jonathan Chang; Shrikanth S. Narayanan,Contributed Papers,,wocci2009.txt
+2,2009,paper,Comparing child and adult language: exploring semantic constraints,Ismaïl El Maarouf; Jeanne Villaneau; Farida Saïd; Dominique Duhaut,Contributed Papers,,wocci2009.txt
+2,2009,paper,Recognizing child’s emotional state in problem-solving child-machine interactions,Serdar Yildirim; Shrikanth S. Narayanan,Contributed Papers,,wocci2009.txt
+2,2009,paper,Child selection of learning methods: a corpus based on real-world data,Heikki Ruuska; Shinya Kiriyama; Yoichi Takebayashi,Contributed Papers,,wocci2009.txt
+2,2009,paper,Incorporating music into the study of algorithms and computer programming,Tatsumi Takeo; Yoshiaki Nakano; Kiyoshi Tajitsu; Haruhiko Okumura; Harada Yasunari,Contributed Papers,,wocci2009.txt
+2,2009,paper,Whole body interaction for child-centered multimodal language learning,Berto Gonzalez; John Borland; Kathleen Geraghty,Contributed Papers,,wocci2009.txt
+2,2009,paper,Interacting with stories,Ashley Robinson; Chao Peng; Francis K. H. Quek; Yong Cao,Contributed Papers,,wocci2009.txt
+2,2009,paper,A review of ASR technologies for children’s speech,Matteo Gerosa; Diego Giuliani; Shrikanth S. Narayanan; Alexandros Potamianos,Contributed Papers,,wocci2009.txt
+2,2009,paper,Automatic childhood autism detection by vocalization decomposition with phone-like units,Dongxin Xu; Jeffrey A. Richards; Jill Gilkerson; Umit H. Yapanel; Sharmistha S. Gray; John H. L. Hansen,Contributed Papers,,wocci2009.txt
+2,2009,paper,A reference verification framework and its application to a children’s speech reading tracker,Daniel Bolaños; Wayne H. Ward; Ronald A. Cole,Contributed Papers,,wocci2009.txt
+2,2009,paper,Preliminary study of stress/neutral detection on recordings of children in the natural home environment,Umit H. Yapanel; Dongxin Xu; John H. L. Hansen; Sharmistha S. Gray; Jill Gilkerson; Jeffrey A. Richards,Contributed Papers,,wocci2009.txt
+2,2009,paper,Robustness optimization of a speech interface for child-directed embedded language tutoring,Oliver Jokisch; Horst-Udo Hain; Rico Petrick; Rüdiger Hoffmann,Contributed Papers,,wocci2009.txt
+2,2009,paper,Assessing the stress/neutral speech environment in adult/child interactions for applications in child language development,Sanjay A. Patil; John H. L. Hansen; Jill Gilkerson; Sharmistha S. Gray; Dongxin Xu,Contributed Papers,,wocci2009.txt
+3,2012,session,Invited Paper,,,,wocci2012.txt
+3,2012,invited,Monitoring the neural mechanisms of learning,Don M. Tucker,Invited Paper,,wocci2012.txt
+3,2012,session,Regular Papers,,,,wocci2012.txt
+3,2012,paper,Automatic detection of pragmatic deficits in children with autism,Emily Prud'hommeaux; Masoud Rouhizadeh,Regular Papers,,wocci2012.txt
+3,2012,paper,Coherence in child language narratives: a case study of annotation and automatic prediction of coherence,Khairun-nisa Hassanali; Yang Liu; Thamar Solorio,Regular Papers,,wocci2012.txt
+3,2012,paper,Automatic detection of sigmatism in children,Cassia Valentini-Botinhao; Sabine Degenkolb-Weyers; Andreas K. Maier; Elmar Nöth; Ulrich Eysholdt; Tobias Bocklet,Regular Papers,,wocci2012.txt
+3,2012,paper,Emotion in the speech of children with autism spectrum conditions: prosody and everything else,Erik Marchi; Björn W. Schuller; Anton Batliner; Shimrit Fridenzon; Shahar Tal; Ofer Golan,Regular Papers,,wocci2012.txt
+3,2012,paper,Acoustical analysis of engagement behavior in children,Rahul Gupta; Chi-Chun Lee; Daniel Bone; Agata Rozga; Sungbok Lee; Shrikanth S. Narayanan,Regular Papers,,wocci2012.txt
+3,2012,paper,Spoken language processing in a conversational system for child-robot interaction,Ivana Kruijff-Korbayová; Heriberto Cuayáhuitl; Bernd Kiefer; Marc Schröder; Piero Cosi; Giulio Paci; Giacomo Sommavilla; Fabio Tesser; Hichem Sahli; Georgios Athanasopoulos; Weiyi Wang; Valentin Enescu; Werner Verhelst,Regular Papers,,wocci2012.txt
+3,2012,paper,Automatic assessment of oral reading fluency for Spanish speaking ELs,Daniel Bolaños; Patricia Elhazaz Walsh; Wayne H. Ward; Ronald A. Cole,Regular Papers,,wocci2012.txt
+3,2012,paper,Using automatic speech recognition to assess the reading proficiency of a diverse sample of middle school students,Klaus Zechner; Keelan Evanini; Cara Laitusis,Regular Papers,,wocci2012.txt
+3,2012,paper,Reading companion: the technical and social design of an automated reading tutor,Arthur Kantor; Milos Cernak; Jirí Havelka; Sean Huber; Jan Kleindienst; Doris B. Gonzalez,Regular Papers,,wocci2012.txt
+3,2012,paper,Investigating the influence of virtual peers as dialect models on students' prosodic inventory,Samantha L. Finkelstein; Stefan Scherer; Amy Ogan; Louis-Philippe Morency; Justine Cassell,Regular Papers,,wocci2012.txt
+3,2012,paper,Using constituency and dependency parse features to identify errorful words in disordered language,Eric Morley; Emily Prud'hommeaux,Regular Papers,,wocci2012.txt
+3,2012,paper,Identifying impact factors of language development in young children's natural home environment,Dongxin Xu; Jill Gilkerson; Jeffrey A. Richards; John H. L. Hansen; Christine Yoshinaga-Itano,Regular Papers,,wocci2012.txt
+3,2012,paper,Emotion recognition from children's speech using anchor models,Yazid Attabi; Pierre Dumouchel,Regular Papers,,wocci2012.txt
+3,2012,paper,Children and adults in dialogue with the robot head Furhat - corpus collection and initial analysis,Mats Blomberg; Gabriel Skantze; Samer Al Moubayed; Joakim Gustafson; Jonas Beskow; Björn Granström,Regular Papers,,wocci2012.txt
+3,2012,paper,Improving oral reading fluency assessment using automatic speech processing technologies,Jennifer Balogh; Jared Bernstein,Regular Papers,,wocci2012.txt
+3,2012,paper,A case study using data exploration of spelling errors towards designing automated interactive diagnostics,Kay Berkling,Regular Papers,,wocci2012.txt
+3,2012,paper,Hands-on speech science exhibition for children at a science museum,Takayuki Arai; Kanae Amino; Mee Sonu; Keiichi Yasu; Takako Igeta; Kanako Tomaru; Marino Kasuya,Regular Papers,,wocci2012.txt
+4,2014,session,ASR and Verification,,,,wocci2014.txt
+4,2014,paper,Comparing open source ASR toolkits on Italian children speech,Piero Cosi; Mauro Nicolao; Giulio Paci; Giacomo Sommavilla; Fabio Tesser,ASR and Verification,,wocci2014.txt
+4,2014,paper,Correlating ASR errors with developmental changes in speech production: a study of 3-10-year-old European Portuguese children’s speech,Annika Hämäläinen; Sara Candeias; Hyongsil Cho; Hugo Meinedo; Alberto Abad; Thomas Pellegrini; Michael Tjalve; Isabel Trancoso; Miguel Sales Dias,ASR and Verification,,wocci2014.txt
+4,2014,paper,Improving speech recognition for children using acoustic adaptation and pronunciation modeling,Prashanth Gurunath Shivakumar; Alexandros Potamianos; Sungbok Lee; Shrikanth S. Narayanan,ASR and Verification,,wocci2014.txt
+4,2014,paper,Child automatic speech recognition for US English: child interaction with living-room-electronic-devices,Sharmistha S. Gray; Daniel Willett; Jianhua Lu; Joel Pinto; Paul Maergner; Nathan Bodenstab,ASR and Verification,,wocci2014.txt
+4,2014,paper,Comparison of speaker verification performance for adult and child speech,Saeid Safavi; Maryam Najafian; Abualsoud Hanani; Martin J. Russell; Peter Jancovic,ASR and Verification,,wocci2014.txt
+4,2014,session,Poster and Demo Session,,,,wocci2014.txt
+4,2014,paper,Phontasia - a phonics trainer for German spelling in primary education,Kay Berkling; Nadine Pflaumer,Poster and Demo Session,,wocci2014.txt
+4,2014,paper,Automatic assessment of language background in toddlers through phonotactic and pitch pattern modeling of short vocalizations,Hynek Boril; Qian Zhang; Ali Ziaei; John H. L. Hansen; Dongxin Xu; Jill Gilkerson; Jeffrey A. Richards; Yiwen Zhang; Xiaojuan Xu; Hongmei Mao; Lei Xiao; Fan Jiang,Poster and Demo Session,,wocci2014.txt
+4,2014,paper,A computer-assisted prosody pronunciation teaching system,Dávid Sztahó; Gábor Kiss; László Czap; Klára Vicsi,Poster and Demo Session,,wocci2014.txt
+4,2014,paper,Natural emotion elicitation for emotion modeling in child-robot interactions,Weiyi Wang; Georgios Athanasopoulos; Selma Yilmazyildiz; Georgios Patsis; Valentin Enescu; Hichem Sahli; Werner Verhelst; Antoine Hiolle; Matthew Lewis; Lola Cañamero,Poster and Demo Session,,wocci2014.txt
+4,2014,session,Interaction,,,,wocci2014.txt
+4,2014,paper,Age-based factors in the interface design of CAPT systems for children,Saratu Yusuf Ilu; Mumtaz B. Mustafa; Siti Salwah Salim; Mehdi Malekzadeh,Interaction,,wocci2014.txt
+4,2014,paper,CALL-SLT lite: a minimal framework for building interactive speech-enabled CALL applications,Manny Rayner; Claudia Baur; Nikos Tsourakis,Interaction,,wocci2014.txt
+4,2014,paper,Formative feedback in an interactive spoken CALL system,Nikos Tsourakis; Manny Rayner; Claudia Baur,Interaction,,wocci2014.txt
+4,2014,paper,Performance of a trialogue-based prototype system for English language assessment for young learners,Keelan Evanini; Youngsoon So; Jidong Tao; Diego Zapata-Rivera; Christine Luce; Laura Battistini; Xinhao Wang,Interaction,,wocci2014.txt
+5,2016,paper,Progression in Materials for Learning to Read and Write - a Cross-Language and Cross-Century Comparison of Readers,Kay Berkling; Uwe D. Reichel,,,wocci2016.txt
+5,2016,paper,The role of phonological processes and acoustic confusability in phone errors in children’s ASR,Eva Fringi; Jill Fain Lehman; Martin J. Russell,,,wocci2016.txt
+5,2016,paper,The Future Belongs to the Curious: Towards Automatic Understanding and Recognition of Curiosity in Children,Behnaz Nojavanasghari; Tadas Baltrusaitis; Charles E. Hughes; Louis-Philippe Morency,,,wocci2016.txt
+5,2016,paper,Automatic analysis of children’s engagement using interactional network features,Jaebok Kim; Khiet P. Truong,,,wocci2016.txt
+5,2016,paper,Automatic detection of children's engagement using non-verbal features and ordinal learning,Jaebok Kim; Khiet P. Truong; Vanessa Evers,,,wocci2016.txt
+5,2016,paper,Automatic Identification of Articulation Disorders for Arabic Children Speakers,Abualsoud Hanani; Mays Attari; Atta' Farakhna; Aseel Joma'A; Mohammed Hussein; Stephen Taylor,,,wocci2016.txt
+5,2016,paper,Improving DNN-Based Automatic Recognition of Non-native Children Speech with Adult Speech,Yao Qian; Xinhao Wang; Keelan Evanini; David Suendermann-Oeft,,,wocci2016.txt
+5,2016,paper,MeEmo - Using an Avatar to Improve Social Skills in Children with ASD,Sapna Patel; Darin E. Hughes; Charles E. Hughes,,,wocci2016.txt
+5,2016,paper,G-g-go! Juuump! Online Performance of a Multi-keyword Spotter in a Real-time Game,Jill Fain Lehman; Nikolas Wolfe; André Pereira,,,wocci2016.txt
+5,2016,paper,Automatic measurement and analysis of the child verbal communication using classroom acoustics within a child care center,Maryam Najafian; Dwight Irvin; Ying Luo; Beth S. Rous; John H. L. Hansen,,,wocci2016.txt
+5,2016,session,Organizers,,,,wocci2016.txt
+5,2016,talk,Organizing committee,Kay Berkling (organizer); Keelan Evanini (organizer); David Suendermann-Oeft (organizer),Organizers,,wocci2016.txt
+6,2017,paper,Automatic recognition of children's read speech for stuttering application,Sadeen Alharbi; Anthony J. H. Simons; Shelagh Brumfitt; Phil D. Green,,,wocci2017.txt
+6,2017,paper,Phontasia: A phonics game for German and its effect on orthographic skills–first corpus explorations,Kay Berkling,,,wocci2017.txt
+6,2017,paper,A natural user interface game for the evaluation of children with learning difficulties,Eleni Chatzidaki; Michalis Xenos; Charikleia Machaira,,,wocci2017.txt
+6,2017,paper,Evaluation of reading performance of primary school children: Objective measurements vs. subjective ratings,Erika Godde; Gérard Bailly; David Escudero; Marie-Line Bosse; Estelle Gillet-Perret,,,wocci2017.txt
+6,2017,paper,Can you teach me?: Children teaching new words to a robot in a book reading scenario,Angela Grimminger; Katharina J. Rohlfing,,,wocci2017.txt
+6,2017,paper,Visual-feedback in an interactive environment for speech-language therapy,André Grossinho; João Magalhães; Sofia Cavaco,,,wocci2017.txt
+6,2017,paper,Lexical and affective models in early acquisition of semantics,Athanasia Kolovou; Elias Iosif; Alexandros Potamianos,,,wocci2017.txt
+6,2017,paper,Developing speech processing technologies for shared book reading with a computer,Anastassia Loukina; Beata Beigman Klebanov; Patrick L. Lange; Binod Gyawali; Yao Qian,,,wocci2017.txt
+6,2017,paper,"Figurines, a multimodal framework for tangible storytelling",Maxime Portaz; Maxime Garcia; Adela Barbulescu; Antoine Bégault; Laurence Boissieux; Marie-Paule Cani; Rémi Ronfard; Dominique Vaufreydaz,,,wocci2017.txt
+6,2017,paper,Comparison of two scoring method within i-vector framework for speaker recognition from children's speech,Saeid Safavi; Lily Meng,,,wocci2017.txt
+6,2017,paper,Can you guess who I am?: An interactive task for young learners to practice yes/no question formation in English,Veronika Timpe-Laughlin; Jeremy Lee; Keelan Evanini; James V. Bruno; Ian Blood,,,wocci2017.txt
+6,2017,session,Organizers,,,,wocci2017.txt
+6,2017,talk,Organizing committee,Keelan Evanini (organizer); Maryam Najafian (organizer); Saeid Safavi (organizer); Kay Berkling (organizer),Organizers,,wocci2017.txt
+7,2025,session,Models,,,,wocci2025.txt
+7,2025,paper,G-IFT: A Gated Linear Unit adapter with Iterative Fine-Tuning for Low-Resource Children's Speaker Verification,Vishwas Shetty; Jiusi Zheng; Abeer Alwan,Models,,wocci2025.txt
+7,2025,paper,"Benchmarking Training Paradigms, Dataset Composition, and Model Scaling for Child ASR in ESPnet",Anyu Ying; Natarajan Balaji Shankar; Chyi-Jiunn Lin; Mohan Shi; Pu Wang; Hye-jin Shim; Siddhant Arora; Hugo Van hamme; Abeer Alwan; Shinji Watanabe,Models,,wocci2025.txt
+7,2025,paper,Speech transformer models for extracting information from baby cries,Guillem Bonafos; Jérémy Rouch; Lény Lego; David Reby; Hugues Patural; Nicolas Mathevon; Rémi Emonet,Models,,wocci2025.txt
+7,2025,session,Application,,,,wocci2025.txt
+7,2025,paper,Enhancing Child-Adult Directed Speech: ASR for Progress Monitoring in Preschool Settings,Rasa Lileikyte; Dwight Irvin; John H. L. Hansen,Application,,wocci2025.txt
+7,2025,paper,"Little Voices, Big Discoveries - Using Speaker Diarization to Assess Parent-Child Engagement within a Science Museum Scenario",Satwik Dutta; Abhejay Murali; Jay Buzhardt; Dwight Irvin; Vishwa Kumaravel; John H. L. Hansen,Application,,wocci2025.txt
+7,2025,paper,Assessing Finnish L2 Speech in School Children via Retrieval-Augmented In-Context Learning on Unseen Tasks,Ekaterina Voskoboinik; Mikko Kurimo,Application,,wocci2025.txt
+7,2025,paper,Evaluation of Speech Foundation Models for ASR on Child-Adult Conversations in Autism Diagnostic Sessions,Aditya Asvin; Rimita Lahiri; Aditya Kommineni; Somer Bishop; Catherine Lord; Sudarsana Reddy Kadiri; Shrikanth S. Narayanan,Application,,wocci2025.txt
+7,2025,session,Robust Speech,,,,wocci2025.txt
+7,2025,paper,Adapting Whisper for Lightweight and Efficient Automatic Speech Recognition of Children for On-device Edge Applications,Satwik Dutta; Shruthigna Chandupatla; John H. L. Hansen,Robust Speech,,wocci2025.txt
+7,2025,paper,An Age-Agnostic System for Robust Speaker Verification,Jiusi Zheng; Vishwas Shetty; Natarajan Balaji Shankar; Abeer Alwan,Robust Speech,,wocci2025.txt
+7,2025,paper,Layer-Wise Analysis of Self-Supervised Representations for Age and Gender Classification in Children's Speech,Abhijit Sinha; Harishankar Kumar; Mohit Joshi; Hemant Kumar Kathania; Shrikanth S. Narayanan; Sudarsana Reddy Kadiri,Robust Speech,,wocci2025.txt
+7,2025,paper,Personalised Children's Automatic Speech Recognition using Text-To-Speech,Thomas Rolland; Alberto Abad,Robust Speech,,wocci2025.txt
+7,2025,session,Organizers,,,,wocci2025.txt
+7,2025,talk,Organizing committee,Heysem Kaya (organizer); Kay Berkling (organizer); Thomas Rolland (organizer); Zhengjun Yue (organizer),Organizers,,wocci2025.txt

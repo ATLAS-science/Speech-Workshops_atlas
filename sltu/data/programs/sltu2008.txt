@@ -1,0 +1,31 @@
+# SLTU 2008
+# source: https://www.isca-archive.org/sltu_2008/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Talks |
+@invited Rapid language adaptation tools and technologies for multilingual speech processing systems | Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}
+@invited Corpus-based speech synthesis from reading speech to communicative speech | Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}
+@session Automatic Speech Recognition |
+Are audio or textual training data more important for ASR in less-represented languages? | Thomas Pellegrini {Thomas Pellegrini Dblpdcxhfde}; Lori Lamel {Lori Lamel Dblpbexcdad}
+Preservation of african cultural heritage by automatic transcription of African languages | Abdillahi Nimaan {Abdillahi Nimaan Dblpgixjcej}; Pascal Nocera {Pascal Nocera Dblpbcxbhhi}
+An empirical study of multipass decoding for vietnamese LVCSR | Khoa Trinh {Khoa Trinh Dblpehxjgia}; Ha Nguyen {Ha Nguyen Dblpebxciaa}; Duc Duong {Duc Duong Dblpgixcjic}; Quan Vu {Quan Vu Dblpfixeicb}
+Development of a speech recognition system for Icelandic using machine translated text | Arnar Thor Jensson {Arnar Thor Jensson Dblpcixjcag}; Koji Iwano {Koji Iwano Dblpfgxhbi}; Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+Large vocabulary continuous speech recognition for Vietnamese, an under-resourced language | Hong Quang Nguyen {Hong Quang Nguyen Dblpdjxcgfbyb}; Pascal Nocera {Pascal Nocera Dblpbcxbhhi}; Eric Castelli {Eric Castelli Dblpigxeiaf}; Van Loan Trinh {Van Loan Trinh Dblpaixbjec}
+Integrating Thai grapheme based acoustic models into the ML-MIX framework - for language independent and cross-language ASR | Sebastian Stüker {Sebastian Stüker Dblpbfxbiah}
+Which units for acoustic and language modeling for Khmer automatic speech recognition? | Sopheap Seng {Sopheap Seng Dblphixgcbg}; Sethserey Sam {Sethserey Sam Dblpeaxibgc}; Viet Bac Le {Viet Bac Le Dblpgdxefaj}; Brigitte Bigi {Brigitte Bigi Dblpjgxgjab}; Laurent Besacier {Laurent Besacier Dblpghxdiib}
+Multiple pronunciation model for Amharic speech recognition system | Solomon Gizaw {Solomon Gizaw Dblpbedxhieb}
+Recent advances in automatic speech recognition for Vietnamese | Viet Bac Le {Viet Bac Le Dblpgdxefaj}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Sopheap Seng {Sopheap Seng Dblphixgcbg}; Brigitte Bigi {Brigitte Bigi Dblpjgxgjab}; Thi-Ngoc-Diep Do {Thi-Ngoc-Diep Do Dblpbchxadcf}
+@session Speech Synthesis And Language Ressources |
+Register of vietnamese tones in continuous speech | Do Dat Tran {Do Dat Tran Dblpbfxjcgi}; Eric Castelli {Eric Castelli Dblpigxeiaf}
+The systematic collection of speech corpora for all eleven official South African languages | Marissa van Rooyen {Marissa van Rooyen Dblpbedxhjag}; Cecile van Zyl {Cecile van Zyl Dblpbedxhiih}; Nico Oosthuizen {Nico Oosthuizen Dblpbedxhici}
+Synthesizer voice quality of new languages calibrated with mean mel cepstral distortion | John Kominek {John Kominek Dblpbexdgbj}; Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+@session Machine Translation Related Topics |
+Translation of unknown words in phrase-based statistical machine translation for languages of rich morphology | Karunesh Arora {Karunesh Arora Dblpjjxihja}; Michael Paul {Michael Paul Dblpjexcfag}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Towards human translations guided language discovery for ASR systems | Sebastian Stüker {Sebastian Stüker Dblpbfxbiah}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Extending an on-line parallel corpus management system to handle specific types of structured documents | Cong-Phap Huynh {Cong-Phap Huynh Dblphbxbbeic}; Christian Boitet {Christian Boitet Dblpjjxcefj}; Georges Fafiotte {Georges Fafiotte Dblphexbig}
+@session Asr And Miscellaneous Topics |
+Prosody and expressiveness marking in Bàsàa oral discourse: the case of melisms (first results) | Emmanuel-Moselly Makasso {Emmanuel-Moselly Makasso Dblpbedxhjac}
+Automatic acquisition of lexical semantic information using medium to small corpora | Mathias Rossignol {Mathias Rossignol Dblpfdxceed}; Pascale Sébillot {Pascale Sébillot Dblpjaxdgji}
+Unsupervised adaptive speech technology for limited resource languages: a case study for Tamil | Özgür Çetin {Özgür Çetin Dblpedxebf}; Madelaine Plauché {Madelaine Plauché Dblpifxgfja}; Udhyakumar Nallasamy {Udhyakumar Nallasamy Dblphgxhffb}
+Transcribing southern Min speech corpora with a web-based language learning system | Jun Cai {Jun Cai Dblphcxdiih}; Jacques Feldmar {Jacques Feldmar Dblpjfxfchh}; Yves Laprie {Yves Laprie Dblpgcxchjc}; Jean-Paul Haton {Jean-Paul Haton Dblphcxgehi}
+Acoustic analysis of Bangla consonants | Firoj Alam {Firoj Alam Dblpbcgxcaid}; S. M. Murtoza Habib {S. M. Murtoza Habib Dblpbedxhaca}; Mumit Khan {Mumit Khan Dblpbaxgahj}

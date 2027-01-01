@@ -1,0 +1,35 @@
+# DiSS 2001
+# source: https://www.isca-archive.org/diss_2001/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Annotation and Disfluency Types |
+Annotation and analysis of disfluencies in a spontaneous speech corpus in Spanish | Luis Javier Rodríguez {Luis Javier Rodríguez Dblpedxbbhc}; Inés Torres {Inés Torres Dblptxminestorres}; Amparo Varona {Amparo Varona Dblpgixdcec}
+Prolongations: A dark horse in the disfluency stable | Robert Eklund {Robert Eklund Dblpdfxcega}
+@session Production |
+Application of EXPLAN theory to spontaneous speech control | Peter Howell {Peter Howell Dblpdfxhbge}; James Au-Yeung {James Au-Yeung Dblpbedxjjai}
+Stuttering and speech monitoring | Nada Vasic {Nada Vasic Dblpbedxjjdi}; Frank Wijnen {Frank Wijnen Dblphixjcej}
+Repeated phoneme effect in Japanese speech errors | Michiko Yoshida {Michiko Yoshida Dblpcexjagf}
+Different sources of lexical bias and overt self-corrections | Sieb G. Nooteboom {Sieb G. Nooteboom Dblpeexdda}
+Are word repetitions really intended by the speaker? | Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+Gesture as an indicator of early error detection inself-monitoring of speech | Mandana Seyfeddinipur {Mandana Seyfeddinipur Dblpbedxjijj}; Sotaro Kita {Sotaro Kita Dblpdixdbdi}
+Pauses in speech by French speakers with Down Syndrome | Laura Abou-Haidar {Laura Abou-Haidar Dblpbedxjjec}
+@session Prosody and Phonetics |
+Prosodic marking of self-repairs | Tapio Hokkanen {Tapio Hokkanen Dblpbedxjjad}
+Acoustico-phonetic characteristics of filled pauses in spontaneous Frenchspeech: preliminary results | Danielle Duez {Danielle Duez Dblpjfxhbgc}
+Interruption glottalization in German spontaneous speech | Klaus J. Kohler {Klaus J. Kohler Dblpigxbbbj}; Benno Peters {Benno Peters Dblpiaxjcdd}; Thomas Wesener {Thomas Wesener Dblpbedxjija}
+Sound and function regularities in interjections | Nikolinka Nenova {Nikolinka Nenova Dblpbedxjijh}; Gina Joue {Gina Joue Dblpbexbajf}; Ronan Reilly {Ronan Reilly Dblprxronangreilly}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+Filled pauses and their status in the mental lexicon | Richard Shillcock {Richard Shillcock Dblpihxfbc}; Simon Kirby {Simon Kirby Dblpjdxbbjj}; Scott McDonald {Scott McDonald Dblpabxcaehye}; Chris Brew {Chris Brew Dblpidxgghd}
+@session Human Perception and Comprehension |
+The double function of disfluency phenomenain spontaneous speech | Mária Gósy {Mária Gósy Dblpefxjdbj}
+Do non-word disfluencies affect syntactic parsing? | Karl G. D. Bailey {Karl G. D. Bailey Dblpcfxffeb}; Fernanda Ferreira {Fernanda Ferreira Dblpcbxcjgg}
+Listeners' ERP responses to false starts and repetitions inspontaneous speech | Jan McAllister {Jan McAllister Dblpbedxjcfd}; Susan Cato-Symonds {Susan Cato-Symonds Dblpbedxjjdb}; Blake Johnson {Blake Johnson Dblpgixcgha}
+Grammatically unacceptable utterances are communicatively accepted bynative speakers, why are they? | Jeanne-Marie Debaisieux {Jeanne-Marie Debaisieux Dblpbedxjjdg}; José Deulofeu {José Deulofeu Dblpbedxjijc}
+@session Computational Linguistics and ASR |
+How to repair speech repairs in an end-to-end system | Jörg Spilker {Jörg Spilker Dblpjcxceh}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Um, one large pizza. A preliminary study of disfluency modelling for improving ASR | Ben Hutchinson {Ben Hutchinson Dblpfgxbcfg}; Cécile Pereira {Cécile Pereira Dblpcefxcidb}
+@session Disfluency as a General Cognitive Phenomenon |
+Idiosyncratic fillers in the speech of bilinguals | Caroline L. Rieger {Caroline L. Rieger Dblpbedxjjdc}
+Disfluencies in writing - are they like in speaking? | Asa Wengelin {Asa Wengelin Dblpbedxjiii}
+The usage of fillers at discourse segment boundaries injapanese lecture-style monologues | Michiko Watanabe {Michiko Watanabe Dblpfcxfgag}
+Dialogue moves and disfluency rates | Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}
+Is disfluency just difficulty? | Ellen Gurman Bard {Ellen Gurman Bard Dblpibxeeha}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Matthew P. Aylett {Matthew P. Aylett Dblpcixeadd}

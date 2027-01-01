@@ -1,0 +1,16 @@
+# WOCCI 2016, held with INTERSPEECH 2016
+# source: https://www.isca-archive.org/wocci_2016/ (read 2027-01-01)
+# source: https://www.isca-archive.org/wocci_2016/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Progression in Materials for Learning to Read and Write - a Cross-Language and Cross-Century Comparison of Readers | Kay Berkling {Kay Berkling Dblpgexbhjd}; Uwe D. Reichel {Uwe D. Reichel Dblpbdxjcdh}
+The role of phonological processes and acoustic confusability in phone errors in children’s ASR | Eva Fringi {Eva Fringi Dblpbfjxjbcc}; Jill Fain Lehman {Jill Fain Lehman Dblpadxcdib}; Martin J. Russell {Martin J. Russell Dblpcixgdj}
+The Future Belongs to the Curious: Towards Automatic Understanding and Recognition of Curiosity in Children | Behnaz Nojavanasghari {Behnaz Nojavanasghari Dblpbdgxajdb}; Tadas Baltrusaitis {Tadas Baltrusaitis Dblpcdxjgag}; Charles E. Hughes {Charles E. Hughes Dblpcixfgbj}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+Automatic analysis of children’s engagement using interactional network features | Jaebok Kim {Jaebok Kim Dblpbhbxfhjf}; Khiet P. Truong {Khiet P. Truong Dblpcgxfgge}
+Automatic detection of children's engagement using non-verbal features and ordinal learning | Jaebok Kim {Jaebok Kim Dblpbhbxfhjf}; Khiet P. Truong {Khiet P. Truong Dblpcgxfgge}; Vanessa Evers {Vanessa Evers Dblpadxghig}
+Automatic Identification of Articulation Disorders for Arabic Children Speakers | Abualsoud Hanani {Abualsoud Hanani Dblpiexjcdc}; Mays Attari {Mays Attari Dblpcbixfafj}; Atta' Farakhna {Atta' Farakhna Dblpcbixfaha}; Aseel Joma'A {Aseel Joma'A Dblpcbixfage}; Mohammed Hussein {Mohammed Hussein Dblpjfxcfbi}; Stephen Taylor {Stephen Taylor Dblpccdxehcb}
+Improving DNN-Based Automatic Recognition of Non-native Children Speech with Adult Speech | Yao Qian {Yao Qian Dblpghxccceyc}; Xinhao Wang {Xinhao Wang Dblpdgxdfga}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; David Suendermann-Oeft {David Suendermann-Oeft Dblpjcxfaid}
+MeEmo - Using an Avatar to Improve Social Skills in Children with ASD | Sapna Patel {Sapna Patel Dblpcbixfaee}; Darin E. Hughes {Darin E. Hughes Dblpgixbhca}; Charles E. Hughes {Charles E. Hughes Dblpcixfgbj}
+G-g-go! Juuump! Online Performance of a Multi-keyword Spotter in a Real-time Game | Jill Fain Lehman {Jill Fain Lehman Dblpadxcdib}; Nikolas Wolfe {Nikolas Wolfe Dblpbfjxbjcg}; André Pereira {André Pereira Dblphgxggdd}
+Automatic measurement and analysis of the child verbal communication using classroom acoustics within a child care center | Maryam Najafian {Maryam Najafian Dblpbcexjbci}; Dwight Irvin {Dwight Irvin Dblpbifxaehc}; Ying Luo {Ying Luo Dblpcgxgjyi}; Beth S. Rous {Beth S. Rous Dblpbifxaehe}; John H. L. Hansen {John H. L. Hansen Dblpifxcgjj}
+@session Organizers |
+@talk Organizing committee | Kay Berkling {Kay Berkling Dblpgexbhjd} [organizer]; Keelan Evanini {Keelan Evanini Dblphcxiaff} [organizer]; David Suendermann-Oeft {David Suendermann-Oeft Dblpjcxfaid} [organizer]

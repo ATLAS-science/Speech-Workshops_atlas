@@ -1,0 +1,27 @@
+# WOCCI 2008
+# source: https://www.isca-archive.org/wocci_2008/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Paper |
+@invited How to model and augment player satisfaction: a review | Georgios N. Yannakakis {Georgios N. Yannakakis Dblpafxcfhg}
+@session Regular Papers |
+An empirical analysis of user uncertainty in problem-solving child-machine interactions | Matthew P. Black {Matthew Black Dblpbexhhca}; Jeannette N. Chang {Jeannette N. Chang Dblpddxiagd}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+Recent advances in sonic Italian children²s speech recognition for interactive literacy tutors | Piero Cosi {Piero Cosi Dblpbgxbacj}
+Automatic prosodic disorders analysis for impaired communication children | Fabien Ringeval {Fabien Ringeval Dblpdjxejdd}; Mohamed Chetouani {Mohamed Chetouani Dblphaxcfai}; Dávid Sztahó {Dávid Sztahó Dblpbdxecdb}; Klára Vicsi {Klára Vicsi Dblpfexdbga}
+Linguistic analysis of spontaneous children speech | Vassiliki Farantouri {Vassiliki Farantouri Dblpbecxihcc}; Alexandros Potamianos {Alexandros Potamianos Dblpbhxccac}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+A comparison of read and spontaneous children²s speech recognition | Matteo Gerosa {Matteo Gerosa Dblpbfxhee}; Diego Giuliani {Diego Giuliani Dblpebxdhgj}
+Towards an embedded language tutoring system for children | Oliver Jokisch {Oliver Jokisch Dblpbfxccaj}; Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+Affective computer-aided learning for autistic children | Andrej Luneski {Andrej Luneski Dblpijxcjdd}; Evdokimos I. Konstantinidis {Evdokimos I. Konstantinidis Dblpffxhbhj}; Madga Hitoglou-Antoniadou {Madga Hitoglou-Antoniadou Dblpdbxhdfh}; Panagiotis D. Bamidis {Panagiotis D. Bamidis Dblpecxcdfg}
+Towards monitoring of children²s speech - a case study | Andreas K. Maier {Andreas K. Maier Dblpbdbxhbdd}; Maria Schuster {Maria Schuster Dblpacxddg}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Just in time learning: implementing principles of multimodal processing and learning for education of children with special needs | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+Language model for the web search task in a spoken dialogue system for children | Jumpei Miyake {Jumpei Miyake Dblpehxhbhj}; Shota Takeuchi {Shota Takeuchi Dblpfgxiafb}; Hiromichi Kawanami {Hiromichi Kawanami Dblpacxgeda}; Hiroshi Saruwatari {Hiroshi Saruwatari Dblpihxgcj}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}
+Comprehension improvement using local confidence measure: towards automatic transcription for classroom | Joseph Razik {Joseph Razik Dblpbjxhfha}; Odile Mella {Odile Mella Dblphexeebf}; Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Jean-Paul Haton {Jean-Paul Haton Dblphcxgehi}
+COMUNICA - tools for speech and language therapy | William Ricardo Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Oscar Saz {Oscar Saz Dblpdjxbbii}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}; Carlos Vaquero {Carlos Vaquero Dblpbchxegih}; Antonio Escartín {Antonio Escartín Dblpbecxigje}
+A novel corpus of children²s disordered speech | Oscar Saz {Oscar Saz Dblpdjxbbii}; William Ricardo Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}; Carlos Vaquero {Carlos Vaquero Dblpbchxegih}
+Does affect affect automatic recognition of children²s speech? | Björn W. Schuller {Björn W. Schuller Dblpfexejde}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Stefan Steidl {Stefan Steidl Dblpehxfjg}; Dino Seppi {Dino Seppi Dblpaixiafd}
+Detecting problems in spoken child-computer interaction | Dino Seppi {Dino Seppi Dblpaixiafd}; Matteo Gerosa {Matteo Gerosa Dblpbfxhee}; Björn W. Schuller {Björn W. Schuller Dblpfexejde}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Stefan Steidl {Stefan Steidl Dblpehxfjg}
+A generative model for scoring children²s reading comprehension | Joseph Tepperman {Joseph Tepperman Dblpebxehhd}; Matteo Gerosa {Matteo Gerosa Dblpbfxhee}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+Integrating computer games in speech therapy for children who stutter | Daniil Umanski {Daniil Umanski Dblpacxjabc}; Walter A. Kosters {Walter A. Kosters Dblpiixcbje}; Fons J. Verbeek {Fons J. Verbeek Dblpedxffbc}; Niels O. Schiller {Niels O. Schiller Dblpgexbecd}
+Cognitive and emotional linguistic interaction | Amel Achour {Amel Achour Dblpifxeaic}; Jeanne Villaneau {Jeanne Villaneau Dblpfjxgjcf}; Dominique Duhaut {Dominique Duhaut Dblpgjxfacb}; Farida Saïd {Farida Saïd Dblpbecxihcf}
+HMM-based synthesis of child speech | Oliver Watts {Oliver Watts Dblphcxiiai}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Kay Berkling {Kay Berkling Dblpgexbhjd}; Simon King {Simon King Dblpgixcaaf}
+Signal processing for young child speech language development | Dongxin Xu {Dongxin Xu Dblpdgxcbfg}; Umit H. Yapanel {Umit H. Yapanel Dblpiixffeb}; Sharmistha S. Gray {Sharmistha S. Gray Dblpiaxigje}; Jill Gilkerson {Jill Gilkerson Dblpbcexjcag}; Jeffrey A. Richards {Jeffrey A. Richards Dblpbeaxcich}; John H. L. Hansen {John H. L. Hansen Dblpifxcgjj}

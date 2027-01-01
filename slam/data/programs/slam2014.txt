@@ -1,0 +1,25 @@
+# SLAM 2014, held with INTERSPEECH 2014
+# source: https://www.isca-archive.org/slam_2014/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Papers |
+@keynote Behavioral informatics from multimodal human interaction cues | Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+@keynote Opportunities for multimedia analysis in scholarly digital libraries | Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}
+@session Multimodality, Event Detection |
+Audio-concept features and hidden Markov models for multimedia event detection | Benjamin Elizalde {Benjamin Elizalde Dblpbdexjagi}; Mirco Ravanelli {Mirco Ravanelli Dblpbdixacie}; Karl Ni {Karl Ni Dblpecxebij}; Damian Borth {Damian Borth Dblpeixbejc}; Gerald Friedland {Gerald Friedland Dblpfxgeraldfriedland}
+Talking head detection by likelihood-ratio test | Carl Quillen {Carl Quillen Dblpeexihfh}; Kara Greenfield {Kara Greenfield Dblpbbxhjjd}; William M. Campbell {William M. Campbell Dblpjgxeeba}
+Combining audio-visual features for viewers’ perception classification of Youtube car commercials | Fernando Fernández Martínez {Fernando Fernández Martínez Dblpbdxbbbfg}; Alejandro Hernández-García {Alejandro Hernández-García Dblpbhixcabg}; Ascensión Gallardo-Antolín {Ascensión Gallardo-Antolín Dblphexgahh}; Fernando Díaz-de-María {Fernando Díaz-de-María Dblpgjxcdf}
+@session NLP in Speech and Video Processing |
+Investigating domain-independent nlp techniques for precise target selection in video hyperlinking | Anca-Roxana Simon {Anca-Roxana Simon Dblpbdgxjbdc}; Camille Guinaudeau {Camille Guinaudeau Dblpeexhbdf}; Pascale Sébillot {Pascale Sébillot Dblpjaxdgji}; Guillaume Gravier {Guillaume Gravier Dblpjcxeajg}
+Person name recognition and linking from overlay text in TV broadcast shows | Géraldine Damnati {Géraldine Damnati Dblpeixdedi}; Benoît Favre {Benoît Favre Dblpjbxbeec}; Frédéric Béchet {Frédéric Béchet Dblpfexejee}; Delphine Charlet {Delphine Charlet Dblpdgxdbcj}
+Proper name retrieval from diachronic documents for automatic speech transcription using lexical and temporal context | Irina Illina {Irina Illina Dblpfhxcbfc}; Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Georges Linarès {Georges Linarès Dblpgaxdgei}
+@session Speaker-Related Processing in Multimedia |
+The second official REPERE evaluation | Guillaume Bernard {Guillaume Bernard Dblphdxhbdgyc}; Olivier Galibert {Olivier Galibert Dblpehxbegi}; Juliette Kahn {Juliette Kahn Dblpghxihgb}
+Development of a genre-dependent TTS system with cross-speaker speaking-style transplantation | Jaime Lorenzo-Trueba {Jaime Lorenzo-Trueba Dblpbcexjadi}; Julián D. Echeverry-Correa {Julián D. Echeverry-Correa Dblpbcexjbib}; Roberto Barra-Chicote {Roberto Barra-Chicote Dblpjdxcbch}; Rubén San-Segundo-Hernández {Rubén San-Segundo-Hernández Dblpaexbad}; Javier Ferreiros {Javier Ferreiros Dblpfbxggd}; Ascensión Gallardo-Antolín {Ascensión Gallardo-Antolín Dblphexgahh}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Simon King {Simon King Dblpgixcaaf}; Juan Manuel Montero-Martínez {Juan Manuel Montero-Martínez Dblpdexhag}
+Active selection with label propagation for minimizing human effort in speaker annotation of TV shows | Mateusz Budnik {Mateusz Budnik Dblpbchxihga}; Johann Poignant {Johann Poignant Dblpfjxjfia}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Georges Quénot {Georges Quénot Dblpqxgeorgesquenot}
+Speaker recognition performance under ideal-knowledge noise suppression: an investigation | Nilesh Madhu {Nilesh Madhu Dblpcbxhibj}; Sung-Kyo Jung {Sung-Kyo Jung Dblpebxgidb}
+@session Multimedia-Related Issues |
+Preparation of MaDiTS corpus for Malay dialect translation and speech synthesis system | Yen-Min Jasmina Khaw {Yen-Min Jasmina Khaw Dblpbchxadga}; Tien-Ping Tan {Tien-Ping Tan Dblpgexhbdf}
+A cross-corpus experiment in speech emotion recognition | Cevahir Parlak {Cevahir Parlak Dblpbfixbcbi}; Banu Diri {Banu Diri Dblpiixcif}; Fikret Gürgen {Fikret Gürgen Dblpgxfikretsgurgen}
+Unsupervised recognition and clustering of speech overlaps in spoken conversations | Shammur Absar Chowdhury {Shammur Absar Chowdhury Dblpbeaxchbi}; Giuseppe Riccardi {Giuseppe Riccardi Dblpchxbdbd}; Firoj Alam {Firoj Alam Dblpbcgxcaid}
+Noise robust feature for automatic speech recognition based on mel-spectrogram gradient histogram | Taejin Park {Taejin Park Dblpaixfgdb}; Seungkwon Beack {Seungkwon Beack Dblpdgxdhbi}; Taejin Lee {Taejin Lee Dblpaexggdhyd}

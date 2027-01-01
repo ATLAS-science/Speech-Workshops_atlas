@@ -1,0 +1,16 @@
+# All MLSLP workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2011, dates: "June 27, 2011", place: "Bellevue, WA, USA", web: "https://www.isca-archive.org/mlslp_2011/", program: "mlslp2011.txt", checked: true}
+- {n: 2, year: 2012, dates: "September 14, 2012", place: "Portland, Oregon, USA", web: "https://www.isca-archive.org/mlslp_2012/", program: "mlslp2012.txt", checked: true, host: interspeech}
+- {n: 3, year: 2016, dates: "September 13, 2016", place: "San Francisco, CA, USA", web: "http://ttic.uchicago.edu/~klivescu/MLSLP2016/", program: "mlslp2016.txt", checked: true, host: interspeech}
+- {n: 4, year: 2018, dates: "September 7, 2018", place: "Hyderabad, India", web: "https://sites.google.com/view/mlslp/home", program: "mlslp2018.txt", checked: true, host: interspeech}

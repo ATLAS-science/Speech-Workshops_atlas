@@ -1,0 +1,5 @@
+# MLSLP 2016, held with INTERSPEECH 2016
+# source: http://ttic.uchicago.edu/~klivescu/MLSLP2016/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Karen Livescu {Karen Livescu Dblpfbxcege} [organizer]; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig} [organizer]; Navdeep Jaitly {Navdeep Jaitly Dblpaexgbdh} [organizer]; Joseph Keshet {Joseph Keshet Dblpefxeefb} [organizer]; Tara N. Sainath {Tara N. Sainath Dblpcixhicf} [organizer]

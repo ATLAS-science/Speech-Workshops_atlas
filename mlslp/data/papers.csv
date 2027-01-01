@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,session,"Invited Speakers (Abstracts and presentations only, no full papers)",,,,mlslp2011.txt
+1,2011,invited,Recent advances in active learning,Sanjoy Dasgupta,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Online learning of large margin hidden Markov models for automatic speech recognition,Lawrence K. Saul; Chih-Chieh Cheng; Fei Sha,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,On the role of machine learning in NLP,Eduard H. Hovy,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Bayesian sensing hidden Markov models for speech recognition,George Saon; Jen-Tzung Chien,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,A non-parametric Bayesian approach to inflectional morphology,Jason Eisner; Markus Dreyer,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Unlabeled data and other marginals,Mark Hasegawa-Johnson; Jui-Ting Huang; Xiaodan Zhuang,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Structured prediction with indirect supervision,Ming-Wei Chang; James Clarke; Dan Goldwasser; Lev-Arie Ratinov; Vivek Srikumar; Dan Roth,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Applications of submodular functions in speech and NLP,Jeff A. Bilmes; Hui Lin; Andrew Guillory,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Generalization bounds and consistency for latent-structural probit and ramp loss,David A. McAllester,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Some open problems in machine learning for NLP,Mark Steedman,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,Performance prediction and shrinking language models,Stanley F. Chen; Stephen M. Chu; Ahmad Emami; Lidia Mangu; Bhuvana Ramabhadran; Ruhi Sarikaya; Abhinav Sethy,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,invited,On learning distributed representations of semantics,Yoshua Bengio,"Invited Speakers (Abstracts and presentations only, no full papers)",,mlslp2011.txt
+1,2011,session,Poster Session (Full papers),,,,mlslp2011.txt
+1,2011,paper,L1 and L2 regularization for multiclass hinge loss models,Robert Moore; John DeNero,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,A comparison of performance monitoring approaches to fusing spectrogram channels in speech recognition,Shirin Badiezadegan; Richard C. Rose,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,A two-layer non-negative matrix factorization model for vocabulary discovery,Meng Sun; Hugo Van hamme,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,Automating the scoring of elicited imitation tests,Deryle Lonsdale; Carl Christensen,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,Improving cross-document co-reference with semi-supervised information extraction modelsi,Rushin Shah; Bo Lin; Kevin Dela Rosa; Anatole Gershman; Robert E. Frederking,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,Panning for gold: finding relevant semantic content for grounded language learning,David L. Chen; Raymond J. Mooney,Poster Session (Full papers),,mlslp2011.txt
+1,2011,paper,Performance monitoring for robustness in automatic recognition of speechi,Hynek Hermansky; Nima Mesgarani; Samuel Thomas,Poster Session (Full papers),,mlslp2011.txt
+2,2012,session,Oral and Invited Talks (abstracts and presentations; no full papers),,,,mlslp2012.txt
+2,2012,paper,Structured discriminative models for speech recognition,Mark J. F. Gales; Anton Ragni; Austin Zhang; Rogier C. van Dalen,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Theoretical analysis of domain adaptation - current state of the art,Shai Ben-David,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Hallucinating system outputs for discriminative language modeling,Brian Roark; Arda Çelebi; Erinç Dikici; Sanjeev Khudanpur; Maider Lehr; Emily Prud'hommeaux; Kenji Sagae; Murat Saraclar; Izhak Shafran; Puyang Xu,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Large vocabulary template based speech recognition,Dirk Van Compernolle,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,"An integrated framework for ""margin"" based sequential discriminative training over lattices based on differenced maximum mutual information (dMMI)",Erik McDermott,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Sparse inverse covariance matrix estimation using quadratic approximation,Inderjit S. Dhillon; Cho-Jui Hsieh; Mátyás A. Sustik; Pradeep Ravikumar,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Unsupervised semantic parsing,Hoifung Poon,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Exemplar-based speech recognition in a rescoring approach,Georg Heigold,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Transfer learning in language,Hal Daumé III,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,paper,Learning deep architectures using kernel modules,Li Deng,Oral and Invited Talks (abstracts and presentations; no full papers),,mlslp2012.txt
+2,2012,session,Poster Session (full papers),,,,mlslp2012.txt
+2,2012,paper,Iterative classification of regional British accents in i-vector space,Andrea DeMarco; Stephen J. Cox,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Domain adaptation with augmented space method for multi-domain contact center dialogue summarization,Hitoshi Nishikawa; Toshiro Makino; Yoshihiro Matsuo,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Dynamic variance adaptation using differenced maximum mutual information,Marc Delcroix; Atsunori Ogawa; Tomohiro Nakatani; Atsushi Nakamura,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Semi-supervised learning for speech recognition in the context of accent adaptation,Udhyakumar Nallasamy; Florian Metze; Tanja Schultz,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Boosting localized binary features for speech recognition,Anindya Roy; Mathew Magimai-Doss; Sébastien Marcel,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Discriminative spoken term detection with limited data,Rohit Prabhavalkar; Joseph Keshet; Karen Livescu; Eric Fosler-Lussier,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Semi-supervised learning for text classification using feature affinity regularization,Bin Zhang; Mari Ostendorf,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Combining exemplar-based matching and exemplar-based sparse representations of speech,Emre Yilmaz; Dirk Van Compernolle; Hugo Van hamme,Poster Session (full papers),,mlslp2012.txt
+2,2012,paper,Kernel CCA for multi-view learning of acoustic features using articulatory measurements,Raman Arora; Karen Livescu,Poster Session (full papers),,mlslp2012.txt
+3,2016,session,Organizers,,,,mlslp2016.txt
+3,2016,talk,Organizing committee,Karen Livescu (organizer); Mark Hasegawa-Johnson (organizer); Navdeep Jaitly (organizer); Joseph Keshet (organizer); Tara N. Sainath (organizer),Organizers,,mlslp2016.txt
+4,2018,session,Organizers,,,,mlslp2018.txt
+4,2018,talk,Organizing committee,Preethi Jyothi (organizer); Rohit Prabhavalkar (organizer); Liang Lu (organizer); Tara N. Sainath (organizer); Negar Saei (organizer),Organizers,,mlslp2018.txt

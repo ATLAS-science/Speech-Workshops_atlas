@@ -1,0 +1,53 @@
+# AVSP 1998, held with INTERSPEECH 1998
+# source: https://www.isca-archive.org/avsp_1998/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session McGurk's McGurk |
+Harry McGurk and the McGurk Effect | Denis Burnham {Denis Burnham Dblpbexbgce}
+Developmental Psychology and the Vision of Speech (McGurk's Inaugural Lecture in 1988) | Harry McGurk {Harry McGurk Dblpbeexbdcf}
+@session McGurk Effect |
+Illusions and Issues In Bimodal Speech Perception | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+The Influence of Quality of Information on the McGurk Effect | Eric Fixmer {Eric Fixmer Dblpbeexbcjf}; Sarah Hawkins {Sarah Hawkins Dblpeexhbfh}
+Face Or Voice? Determinant of Compellingness To The McGurk Effect | Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}
+The Effect of Tonal Information on Auditory Reliance in the McGurk Effect | Denis Burnham {Denis Burnham Dblpbexbgce}; Susanna Lau {Susanna Lau Dblpbeexagac}
+The McGurk Effect Is Influenced By The Stimulus Set Size | Jun Amano {Jun Amano Dblpcjxbjah}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}
+Integration of Audiovisually Compatible and Incompatible Consonants In Identification Experiments | Louis D. Braida {Louis D. Braida Dblpgixedba}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}; Ann K. Dix {Ann K. Dix Dblpbeexbcii}
+Intermodal Interactions In Speech: A French Study | Cécile Colin {Cécile Colin Dblpggxjdba}; Monique Radeau {Monique Radeau Dblphixhbha}; Paul Deltenre {Paul Deltenre Dblpdaxjeai}
+Native-Foreign Langage Effect In The McGurk Effect : A Test With Chinese and Japanese | Yasuko Hayashi {Yasuko Hayashi Dblpfjxhfff}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}
+@session Automatic Analysis and Recognition |
+Audiovisual Speech Coder : Using Vector Quantization To Exploit The Audio/Video Correlation | Elodie Foucher {Elodie Foucher Dblpbeexbdbb}; Laurent Girin {Laurent Girin Dblpgexfbg}; Gang Feng {Gang Feng Dblpjexdgjeyc}
+Lipreading Using Shape, Shading and Scale | Iain A. Matthews {Iain A. Matthews Dblpfixibd}; Timothy F. Cootes {Timothy F. Cootes Dblpccxejfj}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}; J. Andrew Bangham {J. Andrew Bangham Dblpidxbeja}
+Real-Time Face and Facial Feature Tracking and Applications | Jie Yang {Jie Yang Dblpbcxbbjiyb}; Rainer Stiefelhagen {Rainer Stiefelhagen Dblpdbxegjj}; Uwe Meier {Uwe Meier Dblpedxeadi}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Lip Movements In Non-Focal and Focal Position for Visual Speech Synthesis | Asa Hallgren {Asa Hallgren Dblpbeexbdcd}; Bertil Lyberg {Bertil Lyberg Dblpcbxjdbb}
+@session Perception |
+Integration of Dichotically and Visually Presented Speech Stimuli | Mikko Sams {Mikko Sams Dblpdhxdfbi}; Sari Rusanen {Sari Rusanen Dblpbeexbchi}
+Cross-modal Bias of Voice Tone on Facial Expression: Upper versus Lower Halves of a Face | Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}; Jean Vroomen {Jean Vroomen Dblpjhxfbd}; Paul Bertelson {Paul Bertelson Dblpbfxbhja}
+Auditory-Visual Interactions In Spatial Scene Analysis: Development and Neural Bases | Monique Radeau {Monique Radeau Dblphixhbha}
+Is Primitive AV Coherence An Aid To Segment The Scene? | Jon P. Barker {Jon Barker Dblpfaxccbc}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+Does Training Enhance Visual Speech Perception | Lynne E. Bernstein {Lynne E. Bernstein Dblpaixedcd}; Edward T. Auer Jr. {Edward T. Auer Jr. Dblpfbxgcgf}; Paul Tucker {Paul Tucker Dblphjxbghj}
+Visual Perception of Glides Versus Vowels: The Effect of Dynamic Expectancy | Marie-Agnès Cathiard {Marie-Agnès Cathiard Dblpfbxcdgf}; Christian Abry {Christian Abry Dblpfgxhj}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+Repeating and Remembering Foreign Language Words: Does Seeing Help? | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+Working Memory and Visual Speech Communication | Björn Lyxell {Björn Lyxell Dblpbeexafbb}; Jerker Rönnberg {Jerker Rönnberg Dblpgjxbabfc}; Ulf Andersson {Ulf Andersson Dblpbhxgahc}; Jan Andersson {Jan Andersson Dblphjxebbc}; Stefan Samuelsson {Stefan Samuelsson Dblpbeexbchb}
+A Visual Influence in the Discrimination of Auditory Location | Jean Vroomen {Jean Vroomen Dblpjhxfbd}; Paul Bertelson {Paul Bertelson Dblpbfxbhja}; Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}
+@session Visual Linguistics |
+Statistical Definition of Visual Information for Italian Vowels and Consonants | Emanuela Magno Caldognetto {Emanuela Magno Caldognetto Dblpjjxfhei}; Claudio Zmarich {Claudio Zmarich Dblpfhxbdji}; Piero Cosi {Piero Cosi Dblpbgxbacj}
+Is it Possible to Evaluate the Contribution of Visual Information to the Process of Speech Comprehension? | Loredana Cerrato {Loredana Cerrato Dblpbjxdbbe}; Federico Albano Leoni {Federico Albano Leoni Dblpbeexbcie}; Mauro Falcone {Mauro Falcone Dblpbixhbfc}
+A Symbolic Descriptive System for Facial Expression Conveying Linguistic Information In Signing | Kazuya Imaizumi {Kazuya Imaizumi Dblpggxjdci}; Shizuo Hiki {Shizuo Hiki Dblpajxhdfc}; Yumiko Fukuda {Yumiko Fukuda Dblpfbxeabj}
+@session Speechreading, Cued Speech, and Hearing Impairment |
+Why Captions Have To Be on Time | Denis Burnham {Denis Burnham Dblpbexbgce}; Jordi Robert-Ribes {Jordi Robert-Ribes Dblpaixcihi}; Ruth Ellison {Ruth Ellison Dblpggxfiig}
+Impaired Speechreading Related To Arrested Development of Face Processing | Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}; Jean Vroomen {Jean Vroomen Dblpjhxfbd}; Bruno Laeng {Bruno Laeng Dblpahxdhhe}
+Automatic Generation of Cued Speech for The Deaf: Status and Outlook | Paul Duchnowski {Paul Duchnowski Dblpafxbcbj}; Louis D. Braida {Louis D. Braida Dblpgixedba}; David Lum {David Lum Dblpaexjdci}; Matthew Sexton {Matthew Sexton Dblpeaxjdda}; Jean C. Krause {Jean C. Krause Dblpbixjeai}; Smriti Banthia {Smriti Banthia Dblpbeexbdah}
+Evaluation of A Visual-FM System To Enhance Speechreading | Jean-Pierre Gagné {Jean-Pierre Gagné Dblpgixhbfg}; Kim Le Monday {Kim Le Monday Dblpbeexbdci}; Christine Desbiens {Christine Desbiens Dblpbeexbcgf}; Marie Lapalme {Marie Lapalme Dblpbeexbdcb}; Luc Ducas {Luc Ducas Dblpbeexbdai}
+Phonological Capabilities and Speech Understanding | Björn Lyxell {Björn Lyxell Dblpbeexafbb}; Ulf Andersson {Ulf Andersson Dblpbhxgahc}
+@session Synthesis |
+3-D Face Point Trajectory Synthesis Using An Automatically Derived Visual Phoneme Similarity Matrix | Levent M. Arslan {Levent M. Arslan Dblpcaxcbce}; David Talkin {David Talkin Dblpjbxhbfg}
+Visual Speech Synthesis With Concatenative Speech | Asa Hallgren {Asa Hallgren Dblpbeexbdcd}; Bertil Lyberg {Bertil Lyberg Dblpcbxjdbb}
+Kinematics-Based Synthesis of Realistic Talking Faces | Takaaki Kuratate {Takaaki Kuratate Dblphcxbee}; Hani Yehia {Hani C. Yehia Dblpfgxgdgc}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+Generation of Lip-Synched Synthetic Faces From Phonetically Clustered Face Movement Data | Francisco M. Gimenez de los Galanes {Francisco M. Gimenez de los Galanes Dblpihxjdde}; Jack Unverferth {Jack Unverferth Dblpbeexbcja}; Levent M. Arslan {Levent M. Arslan Dblpcaxcbce}; David Talkin {David Talkin Dblpjbxhbfg}
+Real-time Talking Head Driven by Voice and its Application to Communication and Entertainment | Shigeo Morishima {Shigeo Morishima Dblpgaxecfe}
+Recent Developments In Facial Animation: An Inside View | Michael M. Cohen {Michael M. Cohen Dblpabxjcb}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+A New 3D Lip Model for Analysis and Synthesis of Lip Motion In Speech Production | Lionel Revéret {Lionel Revéret Dblpfixeeid}; Christian Benoît {Christian Benoît Dblphaxdeac}
+Two- and Three-Dimensional Audio-Visual Speech Synthesis | N. Michael Brooke {N. Michael Brooke Dblpihxgiie}; Simon D. Scott {Simon D. Scott Dblpahxdcea}
+Visual Speech Synthesis Based on Parameter Generation From HMM: Speech-Driven and Text-And-Speech-Driven Approaches | Masatsune Tamura {Masatsune Tamura Dblpccxbbdg}; Takashi Masuko {Takashi Masuko Dblpibxfjbg}; Takao Kobayashi {Takao Kobayashi Dblpiixbgei}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+Subjective Evaluation for HMM-Based Speech-To-Lip Movement Synthesis | Eli Yamamoto {Eli Yamamoto Dblphexfgfc}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}
+Talking Heads | Philip Rubin {Philip Rubin Dblpbfxchcf}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}

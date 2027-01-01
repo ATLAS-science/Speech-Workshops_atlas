@@ -1,0 +1,5 @@
+# CHiME 2016, held with INTERSPEECH 2016
+# source: http://spandh.dcs.shef.ac.uk/chime_workshop/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Emmanuel Vincent {Emmanuel Vincent Dblpffxdchj} [organizer]; Shinji Watanabe {Shinji Watanabe Dblpdjxdcefyb} [organizer]; Jon Barker {Jon Barker Dblpfaxccbc} [organizer]; Ricard Marxer {Ricard Marxer Dblpfcxhded} [organizer]; Kean K. Chin {Kean K. Chin Dblpbfixecii} [organizer]

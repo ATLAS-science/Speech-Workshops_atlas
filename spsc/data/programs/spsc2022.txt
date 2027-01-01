@@ -1,0 +1,26 @@
+# SPSC 2022, held with INTERSPEECH 2022
+# source: https://www.isca-archive.org/spsc_2022/ (read 2027-01-01)
+# source: https://www.isca-archive.org/spsc_2022/ (read 2027-01-01)
+@session Keynotes |
+@keynote Deepfakes: regulatory challenges for the synthetic society | Bart van der Sloot {Bart van der Sloot Dblpbbjxdcgc}
+@keynote The five issues between voice and its value | Jon Stine
+@session Invited Talks |
+@invited Detecting manipulated and synthetic audio | Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}
+@invited Choose a pseudonym. Legal perspective on pseudonymisation of speech data | Pawel Kamocki {Pawel Kamocki Dblpbegxdica}
+@session Security and Privacy in Speech Communication Part 1 |
+New challenges for content privacy in speech and audio | Jennifer Williams {Jennifer Williams Dblpjjxibhyb}; Karla Pizzi {Karla Pizzi Dblpddaxcijj}; Shuvayanti Das {Shuvayanti Das Dblpddixhgfb}; Paul-Gauthier Noé {Paul-Gauthier Noé Dblpcfixdbje}
+Towards real-time privacy-preserving audio-visual speech enhancement | Mandar Gogate {Mandar Gogate Dblpbihxffad}; Kia Dashtipour {Kia Dashtipour Dblpbiexeaga}; Amir Hussain {Amir Hussain Dblpadxghhc}
+Introducing model inversion attacks on automatic speaker recognition | Karla Pizzi {Karla Pizzi Dblpddaxcijj}; Franziska Boenisch {Franziska Boenisch Dblpcbfxddhf}; Ugur Sahin {Ugur Sahin Dblpbexjjdi}; Konstantin Böttinger {Konstantin Böttinger Dblpbccxdfei}
+@session Security and Privacy in Speech Communication Part 2 |
+Why Eli Roth should not use TTS-Systems for anonymization | Yamini Sinha {Yamini Sinha Dblpchfxjbcj}; Jan Hintz {Jan Hintz Dblpchjxhjfb}; Matthias Busch {Matthias Busch Dblphexcceb}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Matthias Haase {Matthias Haase Dblpidxjhig}; Andreas Wendemuth {Andreas Wendemuth Dblpijxdidg}; Ingo Siegert {Ingo Siegert Dblpghxibfe}
+Zero-shot cross-lingual speech emotion recognition: a study of loss functions and feature importance | Sneha Das {Sneha Das Dblpbjjxjffi}; Nicole Nadine Lønfeldt {Nicole Nadine Lønfeldt Dblpcjcxdjgb}; Anne Katrine Pagsberg {Anne Katrine Pagsberg Dblpccgxdfae}; Line. H. Clemmensen {Line. H. Clemmensen Dblpafxbbaj}; Nicklas Leander Lund {Nicklas Leander Lund Dblpdbhxgceb}
+Adversarial speaker distillation for countermeasure model on automatic speaker verification | Yen-Lun Liao {Yen-Lun Liao Dblpdeaxdbdc}; Xuanjun Chen {Xuanjun Chen Dblpchhxfbja}; Chung-Che Wang {Chung-Che Wang Dblpdixjjff}; Jyh-Shing Roger Jang {Jyh-Shing Roger Jang Dblpibxicj}
+@session VoicePrivacy Challenge |
+Speaker anonymization by pitch shifting based on time-scale modification | Candy Olivia Mawalim {Candy Olivia Mawalim Dblpccfxhfba}; Shogo Okada {Shogo Okada Dblpafxjfg}; Masashi Unoki {Masashi Unoki Dblphdxbfia}
+Voice Privacy - leveraging multi-scale blocks with ECAPA-TDNN SE-Res2NeXt extension for speaker anonymization | Razieh Khamsehashari {Razieh Khamsehashari Dblpcfdxhgad}; Yamini Sinha {Yamini Sinha Dblpchfxjbcj}; Jan Hintz {Jan Hintz Dblpchjxhjfb}; Suhita Ghosh {Suhita Ghosh Dblpcggxjhec}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Carlos Franzreb {Carlos Franzreb Dblpdcgxhbdg}; Sebastian Stober {Sebastian Stober Dblphdxgfa}; Ingo Siegert {Ingo Siegert Dblpghxibfe}
+Cascade of phonetic speech recognition, speaker embeddings gan and multispeaker speech synthesis for the VoicePrivacy 2022 Challenge | Sarina Meyer {Sarina Meyer Dblpdbgxbdbg}; Pascal Tilli {Pascal Tilli Dblpdaexcida}; Florian Lux {Florian Lux Dblpcgexegji}; Pavel Denisov {Pavel Denisov Dblpccexacei}; Julia Koch {Julia Koch Dblpbhbxideh}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+NWPU-ASLP System for the VoicePrivacy 2022 Challenge | Jixun Yao {Jixun Yao Dblpcjbxaaef}; Qing Wang {Qing Wang Dblpjhxgfafydj}; Li Zhang; Pengcheng Guo {Pengcheng Guo Dblpcccxchcj}; Yuhao Liang {Yuhao Liang Dblpcigxahhj}; Lei Xie {Lei Xie Dblphaxbhebyb}
+System description for Voice Privacy Challenge 2022 | Xiaojiao Chen; Guangxing Li {Guangxing Li Dblpccxeeaf}; Hao Huang {Hao Huang Dblpaexfgbgyj}; Wangjin Zhou {Wangjin Zhou Dblpdbixbedb}; Sheng Li {Sheng Li Dblpcdxdedjyba}; Yang Cao {Yang Cao Dblpcfxhaef}; Yi Zhao {Yi Zhao Dblpfbxebdiyg}
+VoicePrivacy 2022 system description: speaker anonymization with feature-matched f0 trajectories | Unal Ege Gaznepoglu {Unal Ege Gaznepoglu Dblpddcxbdfj}; Anna Leschanowsky {Anna Leschanowsky Dblpchhxdidd}; Nils Peters {Nils Peters Dblpefxjaaf}
+@session Organizers |
+@talk Organizing committee | Ingo Siegert {Ingo Siegert Dblpghxibfe} [organizer]; Natalia Tomashenko {Natalia Tomashenko Dblpbddxfgia} [organizer]; Jennifer Williams {Jennifer Williams Dblpjjxibhyb} [organizer]

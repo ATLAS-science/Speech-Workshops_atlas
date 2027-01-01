@@ -1,0 +1,27 @@
+# Settings of the HSCR atlas. It has no repository of its own: it lives in
+# the folder hscr/ of the atlas of speech workshops, and its page is docs/hscr/
+# (build: ATLAS_SUB=hscr). Made by tools/import_workshops.py.
+id: hscr
+short: "HSCR"
+name: "International Workshop on the History of Speech Communication Research"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/Speech-Workshops_atlas
+site: https://atlas-science.github.io/Speech-Workshops_atlas/hscr/
+intro: >-
+  Every circle is a person who took part in HSCR (International Workshop on the History of Speech Communication Research).
+  It is about the history of speech science: old talking machines, old recordings and the people behind them.
+  It was held together with INTERSPEECH, the Annual Conference of the International Speech Communication Association (2015, 2017, 2019, 2021), and on its own or with other conferences in 2022, 2024-2025, and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from the ISCA Archive, the open library of the International Speech Communication Association,
+  the organizers from the archive and the programmes of INTERSPEECH; dblp, the computer science bibliography,
+  gives the authors an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+# Papers of a poster session are papers here: the book prints them like the others.
+kinds:
+  paper: ["Poster"]
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

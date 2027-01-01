@@ -1,0 +1,196 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,session,Invited Talks,,,,sltu2008.txt
+1,2008,invited,Rapid language adaptation tools and technologies for multilingual speech processing systems,Tanja Schultz,Invited Talks,,sltu2008.txt
+1,2008,invited,Corpus-based speech synthesis from reading speech to communicative speech,Yoshinori Sagisaka,Invited Talks,,sltu2008.txt
+1,2008,session,Automatic Speech Recognition,,,,sltu2008.txt
+1,2008,paper,Are audio or textual training data more important for ASR in less-represented languages?,Thomas Pellegrini; Lori Lamel,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Preservation of african cultural heritage by automatic transcription of African languages,Abdillahi Nimaan; Pascal Nocera,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,An empirical study of multipass decoding for vietnamese LVCSR,Khoa Trinh; Ha Nguyen; Duc Duong; Quan Vu,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Development of a speech recognition system for Icelandic using machine translated text,Arnar Thor Jensson; Koji Iwano; Sadaoki Furui,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,"Large vocabulary continuous speech recognition for Vietnamese, an under-resourced language",Hong Quang Nguyen; Pascal Nocera; Eric Castelli; Van Loan Trinh,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Integrating Thai grapheme based acoustic models into the ML-MIX framework - for language independent and cross-language ASR,Sebastian Stüker,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Which units for acoustic and language modeling for Khmer automatic speech recognition?,Sopheap Seng; Sethserey Sam; Viet Bac Le; Brigitte Bigi; Laurent Besacier,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Multiple pronunciation model for Amharic speech recognition system,Solomon Gizaw,Automatic Speech Recognition,,sltu2008.txt
+1,2008,paper,Recent advances in automatic speech recognition for Vietnamese,Viet Bac Le; Laurent Besacier; Sopheap Seng; Brigitte Bigi; Thi-Ngoc-Diep Do,Automatic Speech Recognition,,sltu2008.txt
+1,2008,session,Speech Synthesis And Language Ressources,,,,sltu2008.txt
+1,2008,paper,Register of vietnamese tones in continuous speech,Do Dat Tran; Eric Castelli,Speech Synthesis And Language Ressources,,sltu2008.txt
+1,2008,paper,The systematic collection of speech corpora for all eleven official South African languages,Marissa van Rooyen; Cecile van Zyl; Nico Oosthuizen,Speech Synthesis And Language Ressources,,sltu2008.txt
+1,2008,paper,Synthesizer voice quality of new languages calibrated with mean mel cepstral distortion,John Kominek; Tanja Schultz; Alan W. Black,Speech Synthesis And Language Ressources,,sltu2008.txt
+1,2008,session,Machine Translation Related Topics,,,,sltu2008.txt
+1,2008,paper,Translation of unknown words in phrase-based statistical machine translation for languages of rich morphology,Karunesh Arora; Michael Paul; Eiichiro Sumita,Machine Translation Related Topics,,sltu2008.txt
+1,2008,paper,Towards human translations guided language discovery for ASR systems,Sebastian Stüker; Alexander Waibel,Machine Translation Related Topics,,sltu2008.txt
+1,2008,paper,Extending an on-line parallel corpus management system to handle specific types of structured documents,Cong-Phap Huynh; Christian Boitet; Georges Fafiotte,Machine Translation Related Topics,,sltu2008.txt
+1,2008,session,Asr And Miscellaneous Topics,,,,sltu2008.txt
+1,2008,paper,Prosody and expressiveness marking in Bàsàa oral discourse: the case of melisms (first results),Emmanuel-Moselly Makasso,Asr And Miscellaneous Topics,,sltu2008.txt
+1,2008,paper,Automatic acquisition of lexical semantic information using medium to small corpora,Mathias Rossignol; Pascale Sébillot,Asr And Miscellaneous Topics,,sltu2008.txt
+1,2008,paper,Unsupervised adaptive speech technology for limited resource languages: a case study for Tamil,Özgür Çetin; Madelaine Plauché; Udhyakumar Nallasamy,Asr And Miscellaneous Topics,,sltu2008.txt
+1,2008,paper,Transcribing southern Min speech corpora with a web-based language learning system,Jun Cai; Jacques Feldmar; Yves Laprie; Jean-Paul Haton,Asr And Miscellaneous Topics,,sltu2008.txt
+1,2008,paper,Acoustic analysis of Bangla consonants,Firoj Alam; S. M. Murtoza Habib; Mumit Khan,Asr And Miscellaneous Topics,,sltu2008.txt
+2,2010,session,Invited Papers,,,,sltu2010.txt
+2,2010,invited,BISTRA: Malay-English bidirectional speech translation,Haizhou Li,Invited Papers,,sltu2010.txt
+2,2010,invited,Towards building effective language translation systems,Ruhi Sarikaya,Invited Papers,,sltu2010.txt
+2,2010,invited,Speech translators for humanitarian projects,Alexander Waibel,Invited Papers,,sltu2010.txt
+2,2010,session,Contributed Papers,,,,sltu2010.txt
+2,2010,paper,Exploiting morphology in speech translation with phrase-based finite-state transducers,Alicia Pérez; M. Inés Torres; Francisco Casacuberta,Contributed Papers,,sltu2010.txt
+2,2010,paper,On morph-based LVCSR improvements,Balázs Tarján; Péter Mihajlik,Contributed Papers,,sltu2010.txt
+2,2010,paper,Pooling ASR data for closely related languages,Charl Johannes van Heerden; Neil Kleynhans; Etienne Barnard; Marelie H. Davel,Contributed Papers,,sltu2010.txt
+2,2010,paper,Vietnamese multimodal social affects: how prosodic attitudes can be recognized and confused,Dang-Khoa Mac; Véronique Aubergé; Albert Rilliard; Eric Castelli,Contributed Papers,,sltu2010.txt
+2,2010,paper,From tone to pitch in Sepedi,Etienne Barnard; Sabine Zerbian,Contributed Papers,,sltu2010.txt
+2,2010,paper,Development of annotated Bangla speech corpora,Firoj Alam; S. M. Murtoza Habib; Dil Afroza Sultana; Mumit Khan,Contributed Papers,,sltu2010.txt
+2,2010,paper,"Mo Piu minority language: data base, first steps and first experiments",Geneviève Caelen-Haumont; Brigitte Cortial; Christian Culas; Tran Tri Doi; Thom Dinh Hong; Xuyen Lê Thi; Hung Phan Luong; Thanh Nguyen Ngoc; Emmanuel Pannier; Vanessa Roux; Jean-Pierre Salmon; Alice Vittrant; Hoang Thi Vuong; Ly A. Song,Contributed Papers,,sltu2010.txt
+2,2010,paper,Adaptation techniques for speech synthesis in under-resourced languages,Gopala Krishna Anumanchipalli; Alan W. Black,Contributed Papers,,sltu2010.txt
+2,2010,paper,Malay language modeling in large vocabulary continuous speech recognition with linguistic information,Hong Kai Sze; Tien-Ping Tan; Tang Enya Kong; Yu-N Cheah,Contributed Papers,,sltu2010.txt
+2,2010,paper,Development of a speech-to-text transcription system for Finnish,Lori Lamel; Bianca Vieru,Contributed Papers,,sltu2010.txt
+2,2010,paper,Morpheme-based automatic speech recognition for a morphologically rich language - Amharic,Martha Yifiru Tachbelie; Solomon Teferra Abate; Wolfgang Menzel,Contributed Papers,,sltu2010.txt
+2,2010,paper,Initializing acoustic phone models of under-resourced languages: a case-study of Luxembourgish,Martine Adda-Decker; Lori Lamel; Natalie D. Snoeren,Contributed Papers,,sltu2010.txt
+2,2010,paper,MotÀmot project: building a multilingual lexical system via bilingual dictionaries,Mathieu Mangeot; Sereysethy Touch,Contributed Papers,,sltu2010.txt
+2,2010,paper,English-latvian SMT: the challenge of translating into a free word order language,Maxim Khalilov; José A. R. Fonollosa; Inguna Skadina; Edgars Bralitis; Lauma Pretkalnina,Contributed Papers,,sltu2010.txt
+2,2010,paper,Analysis of Noori Nasta'leeq for major Pakistani languages,Muhammad Ghulam Abbas Malik; Christian Boitet; Pushpak Bhattacharyya,Contributed Papers,,sltu2010.txt
+2,2010,paper,Optimization on Vietnamese large vocabulary speech recognition,Ngoc Thang Vu; Tanja Schultz,Contributed Papers,,sltu2010.txt
+2,2010,paper,Voice aided input for phrase selection using a low level ASR approach – application to French and Khmer phrasebooks,Sereysethy Touch; Laurent Besacier; Eric Castelli; Christian Boitet,Contributed Papers,,sltu2010.txt
+2,2010,paper,Autonomous acoustic model adaptation for multilingual meeting transcription involving high- and low-resourced languages,Sethserey Sam; Laurent Besacier; Eric Castelli; Bin Ma; Cheung-Chi Leung; Haizhou Li,Contributed Papers,,sltu2010.txt
+2,2010,paper,Modeling of geminate duration in an amharic text-to-speech synthesis system,Tadesse Anberbir; Tomio Takara; Dong Yoon Kim,Contributed Papers,,sltu2010.txt
+2,2010,paper,Unsupervised SMT for a low-resourced language pair,Thi-Ngoc-Diep Do; Laurent Besacier; Eric Castelli,Contributed Papers,,sltu2010.txt
+2,2010,paper,"Production and perception of Vietnamese final stop consonants /p, t, k/",Viet Son Nguyen; Eric Castelli; René Carré,Contributed Papers,,sltu2010.txt
+2,2010,paper,Language identification of code switching Malay-English words using syllable structure information,Yin-Lai Yeong; Tien-Ping Tan,Contributed Papers,,sltu2010.txt
+3,2012,paper,Subspace-GMM acoustic models for under-resourced languages: feasibility study,Xueru Zhang; Kris Demuynck; Dirk Van Compernolle; Hugo Van hamme,,,sltu2012.txt
+3,2012,paper,Syllable-based and hybrid acoustic models for Amharic speech recognition,Martha Yifiru Tachbelie; Solomon Teferra Abate; Laurent Besacier; Solange Rossato,,,sltu2012.txt
+3,2012,paper,Hausa large vocabulary continuous speech recognition,Tim Schlippe; Edy Guevara Komgang Djomgang; Ngoc Thang Vu; Sebastian Ochs; Tanja Schultz,,,sltu2012.txt
+3,2012,paper,Open and extendable speech recognition application architecture for mobile environments,Tanel Alumäe; Kaarel Kaljurand,,,sltu2012.txt
+3,2012,paper,Development of large vocabulary continuous speech recognition system for Mongolian language,Seiichi Nakagawa; Erdenebat Turmunkh; Hiroshi Kibishi; Kengo Ohta; Yasuhisa Fujii; Masatoshi Tsuchiya; Kazumasa Yamamoto,,,sltu2012.txt
+3,2012,paper,Incorporating MLP features in the unsupervised training process,Thiago Fraga-Silva; Viet Bac Le; Lori Lamel; Jean-Luc Gauvain,,,sltu2012.txt
+3,2012,paper,Business drivers and design choices for multilingual IVRs: a government service delivery case study,Karen Calteaux; Aditi Sharma Grover; Gerhard B. Van Huyssteen,,,sltu2012.txt
+3,2012,paper,Preliminary experiments on English-Amharic statistical machine translation,Mulu Gebreegziabher Teshome; Laurent Besacier,,,sltu2012.txt
+3,2012,paper,Web-based corpus acquisition for Swahili language modelling,Alexander Kivaisi; Audrey Mbogho,,,sltu2012.txt
+3,2012,paper,Quantifying the effect of corpus size on the quality of automatic diacritization of Yorùbá texts,Tunde Adegbola; Lydia Uchechukwu Odilinye,,,sltu2012.txt
+3,2012,paper,Tone realisation in a yorùbá speech recognition corpus,Daniel R. van Niekerk; Etienne Barnard,,,sltu2012.txt
+3,2012,paper,Boosting under-resourced speech recognizers by exploiting out-of-language data - case study on Afrikaans,David Imseng; Hervé Bourlard; Philip N. Garner,,,sltu2012.txt
+3,2012,paper,Validating smartphone-collected speech corpora,Marelie H. Davel; Charl Johannes van Heerden; Etienne Barnard,,,sltu2012.txt
+3,2012,paper,Integration of language identification into a recognition system for spoken conversations containing code-Switches,Jochen Weiner; Ngoc Thang Vu; Dominic Telaar; Florian Metze; Tanja Schultz; Dau-Cheng Lyu; Engsiong Chng; Haizhou Li,,,sltu2012.txt
+3,2012,paper,Almannarómur: an open icelandic speech corpus,Jón Guðnason; Oddur Kjartansson; Jökull Jóhannsson; Elín Carstensdóttir; Hannes Högni Vilhjálmsson; Hrafn Loftsson; Sigrún Helgadóttir; Kristín Jóhannsdóttir; Eiríkur Rögnvaldsson,,,sltu2012.txt
+3,2012,paper,Speech recognition for east Slavic languages: the case of Russian,Alexey Karpov; Irina S. Kipyatkova; Andrey Ronzhin,,,sltu2012.txt
+3,2012,paper,Multilingual bottle-neck features and its application for under-resourced languages,Ngoc Thang Vu; Florian Metze; Tanja Schultz,,,sltu2012.txt
+3,2012,paper,Developments of Swahili resources for an automatic speech recognition system,Hadrien Gelas; Laurent Besacier; François Pellegrino,,,sltu2012.txt
+3,2012,paper,Resource development and experiments in automatic south african broadcast news transcription,Herman Kamper; Febe de Wet; Thomas Hain; Thomas Niesler,,,sltu2012.txt
+3,2012,paper,Pronunciation learning system for the 32 vowel system of Nasa Yuwe language,Roberto Naranjo; Laurent Besacier; Tulio Rojas; Egidio Marsico,,,sltu2012.txt
+3,2012,paper,Modeling the prosody of Vietnamese attitudes for expressive speech synthesis,Dang-Khoa Mac; Eric Castelli; Véronique Aubergé,,,sltu2012.txt
+3,2012,paper,MISTRAL+: dedicated tool for under-resourced languages analysis,Benoît Weber; Geneviève Caelen-Haumont; Do Dat Tran; Binh Hai Pham,,,sltu2012.txt
+3,2012,paper,A study of a non-resourced language: an Algerian dialect,Karima Meftouh; Nadjette Bouchemal; Kamel Smaïli,,,sltu2012.txt
+3,2012,paper,Empirical measurements on a Sesotho tone labeling algorithm,Mpho Raborife; Sabine Zerbian; Sigrid Ewert,,,sltu2012.txt
+3,2012,paper,Quality measurements for mobile data collection in the developing world,Jaco Badenhorst; Alta de Waal; Febe de Wet,,,sltu2012.txt
+3,2012,paper,Medium-vocabulary speech recognition for under-resourced languages,Charl Johannes van Heerden; Marelie H. Davel; Etienne Barnard,,,sltu2012.txt
+3,2012,paper,Automatic speech recognition system for under-resourced languages based on Speeral: application to berber language,Zahira Benkhellat; Emmanuel Ferreira; Pascal Nocera; M. Guerti,,,sltu2012.txt
+3,2012,paper,Transcription of Russian conversational speech,Lori Lamel; Sandrine Courcinous; Jean-Luc Gauvain; Yvan Josse; Viet Bac Le,,,sltu2012.txt
+4,2014,session,Keynotes,,,,sltu2014.txt
+4,2014,keynote,Towards real-time multilingual multimodal speech-to-speech translation,Satoshi Nakamura,Keynotes,,sltu2014.txt
+4,2014,keynote,Speech recognition and keyword spotting for low-resource languages: Babel project research at CUED,Mark J. F. Gales; Kate M. Knill; Anton Ragni; Shakti P. Rath,Keynotes,,sltu2014.txt
+4,2014,session,Contributed Papers,,,,sltu2014.txt
+4,2014,paper,Query-by-example spoken term detection evaluation on low-resource languages,Xavier Anguera; Luis Javier Rodríguez-Fuentes; Igor Szöke; Andi Buzo; Florian Metze; Mikel Peñagarikano,Contributed Papers,,sltu2014.txt
+4,2014,paper,Features for factored language models for code-Switching speech,Heike Adel; Katrin Kirchhoff; Dominic Telaar; Ngoc Thang Vu; Tim Schlippe; Tanja Schultz,Contributed Papers,,sltu2014.txt
+4,2014,paper,Adapting multilingual neural network hierarchy to a new language,Frantisek Grézl; Martin Karafiát,Contributed Papers,,sltu2014.txt
+4,2014,paper,"Recent progress in developing grapheme-based speech recognition for Indonesian ethnic languages: Javanese, Sundanese, Balinese and Bataks",Sakriani Sakti; Satoshi Nakamura,Contributed Papers,,sltu2014.txt
+4,2014,paper,Speech alignment and recognition experiments for Luxembourgish,Martine Adda-Decker; Lori Lamel; Gilles Adda,Contributed Papers,,sltu2014.txt
+4,2014,paper,On using intrinsic spectral analysis for low-resource languages,Reza Sahraeian; Dirk Van Compernolle; Febe de Wet,Contributed Papers,,sltu2014.txt
+4,2014,paper,Semi-supervised G2p bootstrapping and its application to ASR for a very under-resourced language: Iban,Sarah Flora Samson Juan; Laurent Besacier; Solange Rossato,Contributed Papers,,sltu2014.txt
+4,2014,paper,"Towards automatic speech recognition without pronunciation dictionary, transcribed speech and text resources in the target language using cross-lingual word-to-phoneme alignment",Felix Stahlberg; Tim Schlippe; Stephan Vogel; Tanja Schultz,Contributed Papers,,sltu2014.txt
+4,2014,paper,Rescoring n-best lists for Russian speech recognition using factored language models,Irina S. Kipyatkova; Vasilisa Verkhodanova; Alexey Karpov,Contributed Papers,,sltu2014.txt
+4,2014,paper,On Mirandese language resources for text-to-speech,José Pedro Ferreira; Cristiano Chesi; Hyongsil Cho; Daan Baldewijns; Daniela Braga; José Miguel Salles Dias,Contributed Papers,,sltu2014.txt
+4,2014,paper,HMM-based speech synthesiser for the Urdu language,Zeeshan Ahmed; João P. Cabral,Contributed Papers,,sltu2014.txt
+4,2014,paper,Intonation issues in HMM-based speech synthesis for Vietnamese,Thi Thu Trang Nguyen; Do Dat Tran; Albert Rilliard; Christophe d'Alessandro; Thi Ngoc Yen Pham,Contributed Papers,,sltu2014.txt
+4,2014,paper,High quality speech synthesis using a small speech dataset,Pavel Chistikov; Andrey Talanov,Contributed Papers,,sltu2014.txt
+4,2014,paper,Cross-word sub-word units for low-resource keyword spotting,William Hartmann; Lori Lamel; Jean-Luc Gauvain,Contributed Papers,,sltu2014.txt
+4,2014,paper,Recent improvements in Estonian LVCSR,Tanel Alumäe,Contributed Papers,,sltu2014.txt
+4,2014,paper,Unsupervised acoustic model training using multiple seed ASR systems,Horia Cucu; Andi Buzo; Corneliu Burileanu,Contributed Papers,,sltu2014.txt
+4,2014,paper,A bilingual study on the prediction of morph-based improvement,Balázs Tarján; Tibor Fegyó; Péter Mihajlik,Contributed Papers,,sltu2014.txt
+4,2014,paper,Combining grapheme-to-phoneme converter outputs for enhanced pronunciation generation in low-resource scenarios,Tim Schlippe; Wolf Quaschningk; Tanja Schultz,Contributed Papers,,sltu2014.txt
+4,2014,paper,Development of a Korean speech recognition system with little annotated data,Antoine Laurent; Lori Lamel,Contributed Papers,,sltu2014.txt
+4,2014,paper,Towards the automatic processing of Yongning Na (sino-tibetan): developing a ‘light’ acoustic model of the target language and testing ‘heavyweight’ models from five national languages,Thi-Ngoc-Diep Do; Alexis Michaud; Eric Castelli,Contributed Papers,,sltu2014.txt
+4,2014,paper,Exploring pronunciation variants for Romanian speech-to-text transcription,Ioana Vasilescu; Bianca Vieru; Lori Lamel,Contributed Papers,,sltu2014.txt
+4,2014,paper,Cross-language mapping for small-vocabulary ASR in under-resourced languages: investigating the impact of source language choice,Anjana Sofia Vakil; Alexis Palmer,Contributed Papers,,sltu2014.txt
+4,2014,paper,"Speech-to-text development for Slovak, a low-resourced language",Cong-Thanh Do; Lori Lamel; Jean-Luc Gauvain,Contributed Papers,,sltu2014.txt
+4,2014,paper,Sequence memoizer based language model for Russian speech recognition,Daria Vazhenina; Konstantin Markov,Contributed Papers,,sltu2014.txt
+4,2014,paper,Code-Switching speech recognition for closely related languages,Tetyana Lyudovyk; Valeriy Pylypenko,Contributed Papers,,sltu2014.txt
+4,2014,paper,The NCHLT speech corpus of the South African languages,Etienne Barnard; Marelie H. Davel; Charl Johannes van Heerden; Febe de Wet; Jaco Badenhorst,Contributed Papers,,sltu2014.txt
+4,2014,paper,Community-based resource building and data collection,Kristiina Jokinen; Graham Wilcock,Contributed Papers,,sltu2014.txt
+4,2014,paper,Automatic detection of anglicisms for the pronunciation dictionary generation: a case study on our German IT corpus,Sebastian Leidig; Tim Schlippe; Tanja Schultz,Contributed Papers,,sltu2014.txt
+4,2014,paper,A robust diacritics restoration system using unreliable raw text data,Lucian Petrica; Horia Cucu; Andi Buzo; Corneliu Burileanu,Contributed Papers,,sltu2014.txt
+4,2014,paper,“STC spoofing” database for text-dependent speaker recognition evaluation,Konstantin Simonchik; Vadim Shchemelinin,Contributed Papers,,sltu2014.txt
+4,2014,paper,Modeling code-Switching speech on under-resourced languages for language identification,Koena Ronny Mabokela; Madimetja Jonas D. Manamela; Mabu Manaileng,Contributed Papers,,sltu2014.txt
+4,2014,paper,Towards low-resource prosodic boundary detection,Bogdan Ludusan; Emmanuel Dupoux,Contributed Papers,,sltu2014.txt
+4,2014,paper,Speech data collection in an under-resourced language within a multilingual context,Raymond Molapo; Etienne Barnard; Febe de Wet,Contributed Papers,,sltu2014.txt
+4,2014,paper,The development of new corpora for under-resourced languages using data available for well-resourced ones,Pavel A. Skrelin; Nina B. Volskaya; Karina Evgrafova; Riikka Ullakonoja,Contributed Papers,,sltu2014.txt
+4,2014,paper,Web lexicography for and by non-tech people,Dmitri Dmitriev,Contributed Papers,,sltu2014.txt
+4,2014,paper,Phonetic tool for the Tunisian Arabic,Abir Masmoudi; Yannick Estève; Mariem Ellouze Khmekhem; Fethi Bougares; Lamia Hadrich Belguith,Contributed Papers,,sltu2014.txt
+4,2014,paper,Grapheme to phoneme conversion: an Arabic dialect case,Salima Harrat; Karima Meftouh; Mourad Abbas; Kamel Smaïli,Contributed Papers,,sltu2014.txt
+4,2014,paper,Sounds and symbols: an overview of different types of methods dealing with letters-to-sounds relationships in a wide range of languages in automatic speech recognition,Maria Goudi; Pascal Nocera,Contributed Papers,,sltu2014.txt
+5,2018,session,Keynote:Pushpak Bhattacharya,,,,sltu2018.txt
+5,2018,keynote,Machine Translation of Low Resource Related Languages,Pushpak Bhattacharyya,Keynote:Pushpak Bhattacharya,,sltu2018.txt
+5,2018,session,Keynote:Emmanuel Dupoux,,,,sltu2018.txt
+5,2018,keynote,"Zero Resource Speech Technology:Past, Present, and Future",Emmanuel Dupoux,Keynote:Emmanuel Dupoux,,sltu2018.txt
+5,2018,session,Zero and Low Resources Scenario,,,,sltu2018.txt
+5,2018,paper,Optimizing DPGMM Clustering in Zero Resource Setting Based on Functional Load,Bin Wu; Sakriani Sakti; Jinsong Zhang; Satoshi Nakamura,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,paper,Low-resource Tibetan Dialect Acoustic Modeling Based on Transfer Learning,Jinghao Yan; Zhiqiang Lv; Shen Huang; Hongzhi Yu,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,paper,Interspeech 2018 Low Resource Automatic Speech Recognition Challenge for Indian Languages,Brij Mohan Lal Srivastava; Sunayana Sitaram; Rupesh Kumar Mehta; Krishna Doss Mohan; Pallavi Matani; Sandeepkumar Satpal; Kalika Bali; Radhakrishnan Srikanth; Niranjan Nayak,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,paper,Advances in Low Resource ASR: A Deep Learning Perspective,Hardik B. Sailor; Ankur T. Patil; Hemant A. Patil,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,paper,Automatic Speech Recognition for Humanitarian Applications in Somali,Raghav Menon; Astik Biswas; Armin Saeb; John A. Quinn; Thomas Niesler,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,paper,Signal Processing Cues to Improve Automatic Speech Recognition for Low Resource Indian Languages,Arun Baby; Karthik Pandia D. S; Hema A. Murthy,Zero and Low Resources Scenario,,sltu2018.txt
+5,2018,session,Data Collection and Crowd Sourcing,,,,sltu2018.txt
+5,2018,paper,Diarization in Maximally Ecological Recordings: Data from Tsimane Children,Julien Karadayi; Camila Scaff; Alejandrina Cristià,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,paper,A Small Griko-Italian Speech Translation Corpus,Marcely Zanon Boito; Antonios Anastasopoulos; Aline Villavicencio; Laurent Besacier; Marika Lekakou,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,paper,Corpus Construction and Semantic Analysis of Indonesian Image Description,Khumaisa Nur'aini; Johanes Effendi; Sakriani Sakti; Mirna Adriani; Satoshi Nakamura,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,paper,Designing an IVR Based Framework for Telephony Speech Data Collection and Transcription in Under-Resourced Languages,Joyanta Basu; Soma Khan; Milton Samirakshma Bepari; Rajib Roy; Madhab Pal; Sushmita Nandi,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,paper,"Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali",Oddur Kjartansson; Supheakmungkol Sarin; Knot Pipatsrisawat; Martin Jansche; Linne Ha,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,paper,IIITH-ILSC Speech Database for Indain Language Identification,Ravi Kumar Vuddagiri; Krishna Gurugubelli; Priyam Jain; Hari Krishna Vydana; Anil Kumar Vuppala,Data Collection and Crowd Sourcing,,sltu2018.txt
+5,2018,session,Poster Session I,,,,sltu2018.txt
+5,2018,paper,Mining Training Data for Language Modeling Across the World's Languages,Manasa Prasad; Theresa Breiner; Daan van Esch,Poster Session I,,sltu2018.txt
+5,2018,paper,"A Step-by-Step Process for Building TTS Voices Using Open Source Data and Frameworks for Bangla, Javanese, Khmer, Nepali, Sinhala, and Sundanese",Keshan Sodimana; Pasindu De Silva; Supheakmungkol Sarin; Oddur Kjartansson; Martin Jansche; Knot Pipatsrisawat; Linne Ha,Poster Session I,,sltu2018.txt
+5,2018,paper,Prosodic Analysis of Non-Native South Indian English Speech,Radha Krishna Guntur; R. Krishnan; V. K. Mittal,Poster Session I,,sltu2018.txt
+5,2018,paper,Implementation of Concatenation Technique for Low Resource Text-To-Speech System Based on Marathi Talking Calculator,Monica Mundada; Sangramsing Kayte; Pradip Das,Poster Session I,,sltu2018.txt
+5,2018,paper,A Unified Phonological Representation of South Asian Languages for Multilingual Text-to-Speech,Isin Demirsahin; Martin Jansche; Alexander Gutkin,Poster Session I,,sltu2018.txt
+5,2018,paper,Acoustic Characretistics of Schwa Vowel in Punjabi,Swaran Lata; Prashant Verma; Simerjeet Kaur,Poster Session I,,sltu2018.txt
+5,2018,paper,A Comparative Study of SMT and NMT: Case Study of English-Nepali Language Pair,Praveen Acharya; Bal Krishna Bal,Poster Session I,,sltu2018.txt
+5,2018,paper,Post-Processing Using Speech Enhancement Techniques for Unit Selection and Hidden Markov Model Based Low Resource Language Marathi Text-to-Speech System,Sangramsing Kayte; Monica Mundada,Poster Session I,,sltu2018.txt
+5,2018,paper,Relative Phase Shift Features for Replay Spoof Detection System,Srinivas Kantheti; Hemant A. Patil,Poster Session I,,sltu2018.txt
+5,2018,paper,Empirical Study of Speech Synthesis Markup Language and Its Implementation for Punjabi Language,Atul Kumar; Shyam Agrawal,Poster Session I,,sltu2018.txt
+5,2018,paper,Development of IIITH Hindi-English Code Mixed Speech Database,Banothu Rambabu; Suryakanth V. Gangashetty,Poster Session I,,sltu2018.txt
+5,2018,paper,Sinhala G2P Conversion for Speech Processing,Thilini Nadungodage; Chamila Liyanage; Amathri Prerera; Randil Pushpananda; Ruvan Weerasinghe,Poster Session I,,sltu2018.txt
+5,2018,session,Code Switching and Speech Detection,,,,sltu2018.txt
+5,2018,paper,Automatic Detection of Palatalized Consonants in Kashmiri,Ramakrishna Thirumuru; Krishna Gurugubelli; Anil Kumar Vuppala,Code Switching and Speech Detection,,sltu2018.txt
+5,2018,paper,Improving ASR for Code-Switched Speech in Under-Resourced Languages Using Out-of-Domain Data,Astik Biswas; Ewald van der Westhuizen; Thomas Niesler; Febe de Wet,Code Switching and Speech Detection,,sltu2018.txt
+5,2018,paper,Code-Switching Detection with Data-Augmented Acoustic and Language Models,Emre Yilmaz; Henk Van Den Heuvel; David Van Leeuwen,Code Switching and Speech Detection,,sltu2018.txt
+5,2018,paper,SVM Based Language Diarization for Code-Switched Bilingual Indian Speech Using Bottleneck Features,Spoorthy Venkatesh; Veena Thenkanidiyoor; Dileep Aroor Dinesh,Code Switching and Speech Detection,,sltu2018.txt
+5,2018,paper,Dialect Identification Using Tonal and Spectral Features in Two Dialects of Ao,Moakala Tzudir; Priyankoo Sarmah; S. R. Mahadeva Prasanna,Code Switching and Speech Detection,,sltu2018.txt
+5,2018,session,Speech Synthesis,,,,sltu2018.txt
+5,2018,paper,DNN Based Myanmar Speech Synthesis,Aye Mya Hlaing; Win Pa Pa; Ye Kyaw Thu,Speech Synthesis,,sltu2018.txt
+5,2018,paper,"Text Normalization for Bangla, Khmer, Nepali, Javanese, Sinhala and Sundanese Text-to-Speech Systems",Keshan Sodimana; Pasindu De Silva; Richard Sproat; Theeraphol Wattanavekin; Alexander Gutkin; Knot Pipatsrisawat,Speech Synthesis,,sltu2018.txt
+5,2018,paper,Building a Natural Sounding Text-to-Speech System for the Nepali Language - Research and Development Challenges and Solutions,Roop Bajracharya; Santosh Regmi; Bal Krishna Bal; Balaram Prasain,Speech Synthesis,,sltu2018.txt
+5,2018,paper,A Human Quality Text to Speech System for Sinhala,Lakshika Nanayakkara; Chamila Liyanage; Pubudu Tharaka Viswakula; Thilini Nagungodage; Randil Pushpananda; Ruvan Weerasinghe,Speech Synthesis,,sltu2018.txt
+5,2018,session,Automatic Speech Recognition and Language Identification,,,,sltu2018.txt
+5,2018,paper,Neural Networks-based Automatic Speech Recognition for Agricultural Commodity in Gujarati Language,Hardik B. Sailor; Hemant A. Patil,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,paper,Building an ASR System for Mboshi Using A Cross-Language Definition of Acoustic Units Approach,Odette Scharenborg; Patrick Ebel; Mark Hasegawa-Johnson; Najim Dehak,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,paper,Incorporating Speaker Normalizing Capabilities to an End-to-End Speech Recognition System,Hari Krishna Vydana; Sivanand Achanta; Anil Kumar Vuppala,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,paper,"Language Identification of Assamese, Bengali and English Speech",Joyshree Chakraborty; Shikhamoni Nath; Nirmala S. R; Samudravijaya K,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,paper,ASR-Free CNN-DTW Keyword Spotting Using Multilingual Bottleneck Features for Almost Zero-Resource Languages,Raghav Menon; Herman Kamper; Emre Yilmaz; John A. Quinn; Thomas Niesler,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,paper,Improving ASR Output for Endangered Language Documentation,Robbie Jimerson; Kruthika Simha; Raymond W. Ptucha; Emily Prud'hommeaux,Automatic Speech Recognition and Language Identification,,sltu2018.txt
+5,2018,session,Poster Session II,,,,sltu2018.txt
+5,2018,paper,Assessing Performance of Bengali Speech Recognizers Under Real World Conditions using GMM-HMM and DNN based Methods,Soma Khan; Madhab Pal; Joyanta Basu; Milton Samirakshma Bepari; Rajib Roy,Poster Session II,,sltu2018.txt
+5,2018,paper,Evaluating Code-Switched Malay-English Speech Using Time Delay Neural Networks,Anand Singh; Tien-Ping Tan,Poster Session II,,sltu2018.txt
+5,2018,paper,Hindi Speech Vowel Recognition Using Hidden Markov Model,Shobha Bhatt; Amita Dev; Anurag Jain,Poster Session II,,sltu2018.txt
+5,2018,paper,Building Speech Recognition Systems for Language Documentation: The CoEDL Endangered Language Pipeline and Inference System (ELPIS),Ben Foley; Joshua T. Arnold; Rolando Coto-Solano; Gautier Durantin; T. Mark Ellison; Daan van Esch; Scott Heath; Frantisek Kratochvil; Zara Maxwell-Smith; David Nash; Ola Olsson; Mark Richards; Nay San; Hywel Stoakes; Nick Thieberger; Janet Wiles,Poster Session II,,sltu2018.txt
+5,2018,paper,Improved Language Identification Using Stacked SDC Features and Residual Neural Network,Ravi Kumar Vuddagiri; Hari Krishna Vydana; Anil Kumar Vuppala,Poster Session II,,sltu2018.txt
+5,2018,paper,Investigating the Use of Mixed-Units Based Modeling for Improving Uyghur Speech Recognition,Pengfei Hu; Shen Huang; Zhiqiang Lv,Poster Session II,,sltu2018.txt
+5,2018,paper,Development of Assamese Continuous Speech Recognition System,Barsha Deka; S. R. Nirmala; Samudravijaya K,Poster Session II,,sltu2018.txt
+5,2018,paper,Segmental and Supra Segmental Feature Based Speech Recognition System for Under Resourced Languages,Tanmay Bhowmik; Shyamal Kumar Das Mandal,Poster Session II,,sltu2018.txt
+5,2018,paper,Application of Egyptian Vulture Optimization in Speech Emotion Recognition,Shreya Sahu; Arpan Jain; Ritu Tiwari; Anupam Shukla,Poster Session II,,sltu2018.txt
+5,2018,paper,Marathi Speech Recognition,Supriya Paulose; Shikhamoni Nath; Samudravijaya K,Poster Session II,,sltu2018.txt
+5,2018,paper,Building an Automatic Speech Recognition System in Sora Language Using Data Collected for Acoustic Phonetic Studies,Kishalay Chakraborty; Luke Horo; Priyankoo Sarmah,Poster Session II,,sltu2018.txt
+5,2018,paper,JAMLIT: A Corpus of Jamaican Standard English for Automatic Speech Recognition of Children’s Speech,Stefan Watson; André Coy,Poster Session II,,sltu2018.txt
+5,2018,session,Feature Analysis of Speech Signal,,,,sltu2018.txt
+5,2018,paper,Predicting the Features of World Atlas of Language Structures from Speech,Alexander Gutkin; Tatiana Merkulova; Martin Jansche,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,paper,Visually Grounded Cross-Lingual Keyword Spotting in Speech,Herman Kamper; Michael Roth,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,paper,The Intonation System of Tajik: Is it Identical to Persian?,Marina Agafonova,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,paper,Brahmic Schwa-Deletion with Neural Classifiers: Experiments with Bengali,Cibu Johny; Martin Jansche,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,paper,Preliminary Acoustic Analysis of Manipuri Vowels,Tulika Basu; Arup Saha; Potsangbam Madhubala,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,paper,Analysis and Comparison of Features for Text-Independent Bengali Speaker Recognition,Shubhadeep Das; Pradip K. Das,Feature Analysis of Speech Signal,,sltu2018.txt
+5,2018,session,Organizers,,,,sltu2018.txt
+5,2018,talk,Organizing committee,Shyam S. Agrawal (organizer); Laurent Besacier (organizer); Sakriani Sakti (organizer); Neelima Kamrah (organizer); Hemant A. Patil (organizer); Sunayana Sitaram (organizer),Organizers,,sltu2018.txt

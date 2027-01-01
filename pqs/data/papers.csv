@@ -1,0 +1,161 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Keynote Papers,,,,pqs2006.txt
+1,2006,keynote,Quality in context - an ecological approach to assessing QoS for mobile TV,M. Angela Sasse; Hendrik Knoche,Keynote Papers,,pqs2006.txt
+1,2006,keynote,"Real worlds, virtual worlds - and the roots of psychoacoustics",Jens Blauert,Keynote Papers,,pqs2006.txt
+1,2006,session,Sound Design,,,,pqs2006.txt
+1,2006,paper,Sound perception and sound design,Ute Jekosch,Sound Design,,pqs2006.txt
+1,2006,paper,A neuropsychological theory of sound design: implications for auditory icons in vehicles,Daniel Västfjäll; Pontus Larsson; Anders Genell; Anders Sköld; Mendel Kleiner,Sound Design,,pqs2006.txt
+1,2006,session,Quality of Virtual Environments,,,,pqs2006.txt
+1,2006,paper,Towards a new method for developing objective quality taxonomies,Andreas Silzle,Quality of Virtual Environments,,pqs2006.txt
+1,2006,paper,Interior car sound simulation using binaural processing for wave field synthesis reproduction,Clemens Kuhn; Renato S. Pellegrini,Quality of Virtual Environments,,pqs2006.txt
+1,2006,paper,Measurement and prediction of speech intelligibility in a virtual chat room,Alexander Raake; Brian F. G. Katz,Quality of Virtual Environments,,pqs2006.txt
+1,2006,session,Quality of Music,,,,pqs2006.txt
+1,2006,paper,Subjective evaluation of musical instruments on the basis of solo pieces of music,Sebastian Merchel; Rüdiger Hoffmann,Quality of Music,,pqs2006.txt
+1,2006,paper,Quality of music classification systems: how to build the reference?,Janto Skowronek; Martin F. McKinney,Quality of Music,,pqs2006.txt
+1,2006,session,Quality of Speech Technology,,,,pqs2006.txt
+1,2006,paper,Estimation of TTS quality in telephone environments using a reference-free quality prediction model,Sebastian Möller; Johannes Heimansberg,Quality of Speech Technology,,pqs2006.txt
+1,2006,paper,The relationship between user errors and perceived usability of a spoken dialogue system,Antti Oulasvirta; Klaus-Peter Engelbrecht; Anthony Jameson; Sebastian Möller,Quality of Speech Technology,,pqs2006.txt
+1,2006,paper,User expectations and selected notions in the context of the spoken dialogue system INSPIRE,Rosa Pegam Krebber,Quality of Speech Technology,,pqs2006.txt
+1,2006,paper,Usability of telephone-based speech dialog systems as experienced by user groups of different age and background,Thomas Hempel,Quality of Speech Technology,,pqs2006.txt
+1,2006,session,Methodologies and Methods,,,,pqs2006.txt
+1,2006,paper,Comparison and analysis of listening test methods for development of perceptual speech quality assessment,Shi-Han Chen; Shun-Ju Chen; Chih-Chung Kuo,Methodologies and Methods,,pqs2006.txt
+1,2006,paper,On the relevance of auditory feedback for subjective and objective quality of control in a balancing task,Matthias Rath,Methodologies and Methods,,pqs2006.txt
+1,2006,paper,Redrawing the link between customer satisfaction and speech quality,Noël Chateau; Laetitia Gros; Virginie Durin; Amélie Macé,Methodologies and Methods,,pqs2006.txt
+1,2006,session,Quality in Telecommunications,,,,pqs2006.txt
+1,2006,paper,Advances in perceptual speech quality assessment,Abdulhussain E. Mahdi,Quality in Telecommunications,,pqs2006.txt
+1,2006,paper,Perceptual dimensions of wideband-transmitted speech,Marcel Wältermann; Alexander Raake; Sebastian Möller,Quality in Telecommunications,,pqs2006.txt
+1,2006,paper,"Idealized system for studying the speech-quality dimension ""directness/frequency content""",Lu Huo; Kirstin Scholz; Ulrich Heute,Quality in Telecommunications,,pqs2006.txt
+1,2006,paper,"Analysis of a quality prediction model for wideband speech quality, the WB-PESQ",Nicolas Côté; Valérie Gautier-Turbin; Alexander Raake; Sebastian Möller,Quality in Telecommunications,,pqs2006.txt
+1,2006,paper,Non-intrusive SOM-based speech quality assessment for telephony applications,Abdulhussain E. Mahdi,Quality in Telecommunications,,pqs2006.txt
+1,2006,paper,Speech quality for mobile phones: what is achievable with today²s technology?,Frank Kettler; H. W. Gierlich; S. Poschen; S. Dyrbusch,Quality in Telecommunications,,pqs2006.txt
+1,2006,session,Audio and Video Quality,,,,pqs2006.txt
+1,2006,paper,Effects of network architecture on perceived audio quality,Jan Erik Voldhaug; Erik Hellerud; Astrid Undheim; Erling Austreim; U. Peter Svensson; Peder J. Emstad,Audio and Video Quality,,pqs2006.txt
+1,2006,paper,Verification of video quality opinion model for videophone services,Kazuhisa Yamagishi; Takanori Hayashi,Audio and Video Quality,,pqs2006.txt
+1,2006,session,Quality in Cars and Rooms,,,,pqs2006.txt
+1,2006,paper,Perceptual quality of speech transmission and speech enhancement systems in vehicles,Gudrun Klasmeyer,Quality in Cars and Rooms,,pqs2006.txt
+1,2006,paper,Objective assessment of speech distribution quality by means of unconventional PESQ application - a case study,Jan Holub; Jana Motlová; Radislav Smíd; Ondøej Tomíska,Quality in Cars and Rooms,,pqs2006.txt
+1,2006,session,Other topics,,,,pqs2006.txt
+1,2006,paper,Closing the loop of sound evaluation and design,Patrick Susini; Nicolas Misdariis; Guillaume Lemaitre; Olivier Houix; Davide Rocchesso; Pietro Polotti; Karmen Franinovic; Yon Visell; Klaus Obermayer; Hendrik Purwins; Kamil Adiloglu,Other topics,,pqs2006.txt
+1,2006,paper,The rhetoric of HCI: a communication model for the design and evaluation process,Gesche Joost,Other topics,,pqs2006.txt
+1,2006,paper,Charging for quality-of-experience: a new paradigm for pricing IP-based service,Peter Reichl; Florian Hammer,Other topics,,pqs2006.txt
+2,2010,session,Keynote 1,,,,pqs2010.txt
+2,2010,keynote,Identification of perceptual attributes constituting the user’s experience of mechanical switches,Søren Bech; Ditte Hvas Mortensen,Keynote 1,,pqs2010.txt
+2,2010,session,Quality of Multimodal Perception I – Audiotactile Interaction,,,,pqs2010.txt
+2,2010,paper,Touch the Sound: Audio-Driven Tactile Feedback for Audio Mixing Applications,Sebastian Merchel; M. Ercan Altinsoy; Maik Stamm,Quality of Multimodal Perception I – Audiotactile Interaction,,pqs2010.txt
+2,2010,paper,Identification Accuracy and Efficiency of Haptic Virtual Objects Using Force-feedback,Maik Stamm; M. Ercan Altinsoy; Sebastian Merchel,Quality of Multimodal Perception I – Audiotactile Interaction,,pqs2010.txt
+2,2010,session,Sound Quality,,,,pqs2010.txt
+2,2010,paper,A Layer Model of Sound Quality,Jens Blauert; Ute Jekosch,Sound Quality,,pqs2010.txt
+2,2010,paper,Emoacoustics: a study of the physical and psychological dimensions of emotional sound design,Erkin Asutay; Daniel Västfjäll; Ana Tajadura-Jimenez; Anders Genell; Penny Bergman; Mendel Kleiner,Sound Quality,,pqs2010.txt
+2,2010,paper,Quality of Auditory-Tactile Virtual Environments,M. Ercan Altinsoy,Sound Quality,,pqs2010.txt
+2,2010,paper,The Semantic Space of Vehicle Sounds - An Approach to Develop a Semantic Differential in View of Customer Perceptions,M. Ercan Altinsoy; Michael Ferling; Ute Jekosch,Sound Quality,,pqs2010.txt
+2,2010,session,User Quality Judgements,,,,pqs2010.txt
+2,2010,paper,Finding Patterns in User Quality Judgements,Maria K. Wolters; Florian Gödde; Sebastian Möller; Klaus-Peter Engelbrecht,User Quality Judgements,,pqs2010.txt
+2,2010,paper,Gain from Strain? Assessing the Impact of User Fatigue on the Quality of Subjective MOS Ratings,Raimund Schatz; Sebastian Egger; Kathrin Masuch,User Quality Judgements,,pqs2010.txt
+2,2010,paper,User Experiments with Search Services: Methodological Challenges for Measuring the Perceived Quality,Katrin Lamm; Thomas Mandl; Christa Womser-Hacker; Werner Greve,User Quality Judgements,,pqs2010.txt
+2,2010,session,Speech Quality I,,,,pqs2010.txt
+2,2010,paper,Extending the E-Model to Better Capture Terminal Effects,Sebastian Möller; Frank Kettler; Hans-Wilhelm Gierlich; Nicolas Côté; Alexander Raake; Marcel Wältermann,Speech Quality I,,pqs2010.txt
+2,2010,paper,Diagnostic Instrumental Speech Quality Assessment in a Super-Wideband Context,Nicolas Côté; Vincent Koehl; Sebastian Möller; Alexander Raake; Marcel Wältermann; Valérie Gautier-Turbin,Speech Quality I,,pqs2010.txt
+2,2010,session,Speech Quality II,,,,pqs2010.txt
+2,2010,paper,How to talk about speech and audio quality with speech and audio people?,Alexander Raake; Marcel Wältermann; Falk Schiffner; Ulf Wüstenhagen; Bernhard Feiten,Speech Quality II,,pqs2010.txt
+2,2010,paper,Performance-Based Measurement of Speech Quality with an Audio Proof-Reading Task,Mark Huckvale; Gaston Hilkhuysen; Deizom Frasi,Speech Quality II,,pqs2010.txt
+2,2010,paper,Can latent speech quality dimensions be quantified directly?,Marcel Wältermann; Alexander Raake; Sebastian Möller,Speech Quality II,,pqs2010.txt
+2,2010,session,Speech Quality III,,,,pqs2010.txt
+2,2010,paper,Transmitted Speech Quality versus Perceptual Annoyance and Service Acceptability Thresholds,Jan Holub; Peter Pocta,Speech Quality III,,pqs2010.txt
+2,2010,paper,Individual preference for the amount of noise reduction,Rolph Houben; Tjeerd M.H. Dijkstra; Wouter A. Dreschler,Speech Quality III,,pqs2010.txt
+2,2010,paper,Identification of interactivity sequences in interactions with spoken dialog systems,Stefan Schmidt; Klaus-Peter Engelbrecht; Matthias Schulz; Martin Meister; Julian Stubbe; Mandy Töppel; Sebastian Möller,Speech Quality III,,pqs2010.txt
+2,2010,paper,Neural correlates of speech degradation – Subjective ratings and brain activation in case of signal-correlated noise,Jan-Niklas Antons; Robert Schleicher; Ingo Wolf; Anne K. Porbadnigk; Benjamin Blankertz; Sebastian Möller; Gabriel Curio,Speech Quality III,,pqs2010.txt
+2,2010,session,Quality of Multimodal Perception II – Audiovisual Interaction,,,,pqs2010.txt
+2,2010,paper,Quality impact of video format and scaling in the context of IPTV,Marie-Neige Garcia; Alexander Raake,Quality of Multimodal Perception II – Audiovisual Interaction,,pqs2010.txt
+2,2010,paper,Image Quality Impact and Comparison of Selected State-of-the-Art CFA Interpolation Technique,Petr Dostal; Milos Klima,Quality of Multimodal Perception II – Audiovisual Interaction,,pqs2010.txt
+2,2010,session,Perceptual Studies on Spatial Audio Reproduction,,,,pqs2010.txt
+2,2010,paper,Perceived Sound Quality of Small Original and Optimized Loudspeaker Systems,Adrian Bahne,Perceptual Studies on Spatial Audio Reproduction,,pqs2010.txt
+2,2010,paper,Perceptual evaluation of individual headphone compensation in binaural synthesis based on non-individual recordings,Alexander Lindau; Fabian Brinkmann,Perceptual Studies on Spatial Audio Reproduction,,pqs2010.txt
+2,2010,session,Hearing Aids and Performance Evaluation,,,,pqs2010.txt
+2,2010,paper,A performance comparison of Home Usage Testing and Central Location Testing in small impairment listening tests,Søren Vase Legarth; Jesper Ramsgaard; Guillaume Le Ray; Nick Zacharov,Hearing Aids and Performance Evaluation,,pqs2010.txt
+2,2010,paper,Sensory evaluation of hearing aid performance based on normal-hearing listeners,Søren Vase Legarth; Christian Stender Simonsen; Lars Bramsløw; Guillaume Le Ray; Nick Zacharov,Hearing Aids and Performance Evaluation,,pqs2010.txt
+2,2010,session,Organizers,,,,pqs2010.txt
+2,2010,talk,Organizing committee,Ute Jekosch (organizer); Ercan Altinsoy (organizer); Sebastian Möller (organizer); Alexander Raake (organizer),Organizers,,pqs2010.txt
+3,2013,session,Context Factors,,,,pqs2013.txt
+3,2013,paper,Evaluating QoE by means of traditional and alternative subjective measures: an exploratory 'living room lab' study on IPTV,Katrien De Moor; Miguel A. Ríos Quintero; Dominik Strohmeier; Alexander Raake,Context Factors,,pqs2013.txt
+3,2013,paper,Defining the Viewing Conditions in the Home Environment and its Influences,Sara Kepplinger; Christian Jauch; Denise Tobian,Context Factors,,pqs2013.txt
+3,2013,paper,Effect of Questionnaire Order on Ratings of Perceived Quality and Experienced Affect,Jan-Niklas Antons; Sebastian Arndt; Robert Schleicher,Context Factors,,pqs2013.txt
+3,2013,paper,Increasing Payments in Crowdsourcing: Don't look a gift horse in the mouth!,Martin Varela; Toni Mäki; Lea Skorin-Kapov; Tobias Hoßfeld,Context Factors,,pqs2013.txt
+3,2013,session,Speech Quality,,,,pqs2013.txt
+3,2013,paper,Analyzing Technical Causes and Perceptual Dimensions for Diagnosing the Quality of Transmitted Speech,Sebastian Möller; Friedemann Köster; Falk Schiffner; Janto Skowronek,Speech Quality,,pqs2013.txt
+3,2013,paper,A Phonetic Reference Paradigm for Instrumental Speech Quality Assessment of Artificial Speech Bandwidth Extension,Tim Fingscheidt; Patrick Bauer,Speech Quality,,pqs2013.txt
+3,2013,paper,Quality Estimation Based on Regular Perception,Christoph Norrenbrock; Florian Hinterleitner; Ulrich Heute; Sebastian Möller,Speech Quality,,pqs2013.txt
+3,2013,paper,Perceived quality of speech degraded by wind noise: An assessment of sources of variability in a Web experiment,Iain Jackson,Speech Quality,,pqs2013.txt
+3,2013,session,Video Quality,,,,pqs2013.txt
+3,2013,paper,Asking costs little? The impact of tasks in video QoE studies on user behavior and user ratings,Andreas Sackl; Michael Seufert; Tobias Hoßfeld,Video Quality,,pqs2013.txt
+3,2013,paper,Impact of non-QoS related parameters on video QoE,Hajer Gahbiche Msakni,Video Quality,,pqs2013.txt
+3,2013,paper,"You look blocky, is everything alright? Influence of video distortions on facial expression recognition & quality",Yohann Pitrey; Helmut Hlavacs,Video Quality,,pqs2013.txt
+3,2013,paper,Toward Certification of 3D Video Quality of Experience through Inter - Laboratory Comparison,Dragana S Djordjevic; David Okolisan; Maja Pokric; Dragan Kukolj,Video Quality,,pqs2013.txt
+3,2013,session,New Assessment Methods,,,,pqs2013.txt
+3,2013,paper,"Using fNIRS to Characterize Human Perception of TTS System Quality, Comprehension, and Fluency: Preliminary Findings",Rishabh Gupta; Khalil Rehman Laghari; Sebastian Arndt; Robert Schleicher; Sebastian Möller; Douglas O'Shaughnessy; Tiago Falk,New Assessment Methods,,pqs2013.txt
+3,2013,paper,Does Low Quality Audiovisual Content Increase Fatigue of Viewers?,Sebastian Arndt; Robert Schleicher; Jan-Niklas Antons,New Assessment Methods,,pqs2013.txt
+3,2013,paper,The NappingPlayer - Projective Mapping Experiments on Android Tablets,Werner Robitza; Yohann Pitrey; Benjamin Kitzinger; Helmut Hlavacs,New Assessment Methods,,pqs2013.txt
+3,2013,session,Quality of Audio and Acoustics,,,,pqs2013.txt
+3,2013,paper,Objective Quality Assessment of Target Speaker Separation Performance in Multisource Reverberant Environment,Paco Langjahr; Pejman Mowlaee,Quality of Audio and Acoustics,,pqs2013.txt
+3,2013,paper,Towards an European Sound Label for Household Appliances: Psychoacoustical Aspects and Challenges,M. Ercan Altinsoy,Quality of Audio and Acoustics,,pqs2013.txt
+3,2013,paper,Maintaining a Sense of Control in Autonomous Vehicles via Auditory Feedback,David Beattie; Lynne Baillie; Martin Halvey; Rod McCall,Quality of Audio and Acoustics,,pqs2013.txt
+3,2013,paper,A Neurogram Matching Similarity Index (NMSI) for the Assessment of Audio Quality,Michael Drews; Steffen Schlapak; Stefano Rini; Michele Nicoletti; Werner Hemmert,Quality of Audio and Acoustics,,pqs2013.txt
+3,2013,paper,Analytical Analysis of Disturbed Radio Broadcast,Jan Reimes; Marc Lepage; Frank Kettler; Jörg Zerlik; Frank Homann; Christoph Montag,Quality of Audio and Acoustics,,pqs2013.txt
+3,2013,session,Sensory Experience and Expectations,,,,pqs2013.txt
+3,2013,paper,Measuring Sound Experience with In-Vehicle Speaker Systems,David Wilfinger; Nicole Perterer; Arno Laminger; Alexander Meschtscherjakov; Manfred Tscheligi,Sensory Experience and Expectations,,pqs2013.txt
+3,2013,paper,Evaluating the impact of expectations on end-user quality perception,Andreas Sackl; Raimund Schatz,Sensory Experience and Expectations,,pqs2013.txt
+3,2013,paper,Recommendations for the Subjective Evaluation of Sensory Experience,Benjamin Rainer; Christian Timmerer; Markus Waltl,Sensory Experience and Expectations,,pqs2013.txt
+3,2013,paper,User Experience in Human-Robot Interactions,Kristiina Jokinen; Graham Wilcock,Sensory Experience and Expectations,,pqs2013.txt
+3,2013,session,Conversation Quality,,,,pqs2013.txt
+3,2013,paper,On the influence of involvement on the quality of multiparty conferencing,Janto Skowronek; Falk Schiffner; Alexander Raake,Conversation Quality,,pqs2013.txt
+3,2013,paper,Management Conversational Quality Predictor,Jan Holub; Peter Pocta; Jean-Yves Monfort; Joachim Pomy,Conversation Quality,,pqs2013.txt
+3,2013,paper,Joint evaluation of communication quality and user experience in an audio-visual virtual reality meeting,Anders Møller; Pablo Hoffmann; Marcello Carrozzino; Claudia Faita; Giovanni Avveduto; Franco Tecchia; Flemming Christensen; Dorte Hammershøi,Conversation Quality,,pqs2013.txt
+3,2013,paper,Wizard of Oz Approach for a 3DVO Video Communication System,Sara Kepplinger; Denise Tobian,Conversation Quality,,pqs2013.txt
+3,2013,session,Web and Cloud Services,,,,pqs2013.txt
+3,2013,paper,Improved Internet speed tests can enhance QoS and QoE,Alfred Morton,Web and Cloud Services,,pqs2013.txt
+3,2013,paper,Quality of Experience in Telepresence and Remote Collaboration Cloud Services,Pedro Casas; Dimitra Paraskevopoulou; Giuseppe Settanni; Stefan Suette; Patrick Zwickl; Raimund Schatz,Web and Cloud Services,,pqs2013.txt
+3,2013,paper,Factors Influencing Gaming QoE: Lessons Learned from the Evaluation of Cloud Gaming Services,Sebastian Möller; Dennis Pommer; Justus Beyer; Jannis Rake-Revelant,Web and Cloud Services,,pqs2013.txt
+3,2013,paper,Representation Switch Smoothing for Adaptive HTTP Streaming,Michael Grafl; Christian Timmerer,Web and Cloud Services,,pqs2013.txt
+3,2013,paper,Need for Speed? On QoE for File Storage Services,Philipp Amrehn; Karel Vandenbroucke; Tobias Hoßfeld; Katrien De Moor; Matthias Hirth; Raimund Schatz; Pedro Casas,Web and Cloud Services,,pqs2013.txt
+3,2013,session,Organizers,,,,pqs2013.txt
+3,2013,talk,Organizing committee,Raimund Schatz (organizer); Tobias Hoßfeld (organizer),Organizers,,pqs2013.txt
+4,2016,session,Eye,,,,pqs2016.txt
+4,2016,paper,Eye-gaze Based Service Provision and QoE Optimization,Pietro Lungaro; Konrad Tollmar,Eye,,pqs2016.txt
+4,2016,paper,Enhancing Video Streaming Using Real-Time Gaze Tracking,Sebastian Arndt; Jan-Niklas Antons,Eye,,pqs2016.txt
+4,2016,session,Special Session: Gaming,,,,pqs2016.txt
+4,2016,paper,Impact of Simplemux Traffic Optimisation on MMORPG QoE,Mirko Suznjevic; Jose Saldana; Maja Matijasevic; Matko Vuga,Special Session: Gaming,,pqs2016.txt
+4,2016,paper,A Comprehensive End-to-End Lag Model for Online and Cloud Video Gaming,Florian Metzger; Albert Rafetseder; Christian Schwartz,Special Session: Gaming,,pqs2016.txt
+4,2016,paper,Assessing the Accuracy of Network Estimations in the DOTA 2 Game Client,Matthias Hirth; Fabian Allendorf; Florian Metzger; Christian Schwartz,Special Session: Gaming,,pqs2016.txt
+4,2016,session,HCI,,,,pqs2016.txt
+4,2016,paper,Analyzing the Usability and User Experience of an Adaptive Geographic Information System,Dénes Máté Bencze; Axel Lüdtke; Sebastian Möller,HCI,,pqs2016.txt
+4,2016,paper,Contextual Sidebar: Effect of Context Information Quality on the Usability of a Context-aware Application,Sebastian Möller; Hantang Liu; Axel Spriestersbach,HCI,,pqs2016.txt
+4,2016,paper,User Experience in Authentication Research: A Survey,Lydia Kraus; Jan-Niklas Antons; Felix Kaiser; Sebastian Möller,HCI,,pqs2016.txt
+4,2016,session,Fundamentals,,,,pqs2016.txt
+4,2016,paper,A Theoretical Approach to the Formation of Quality of Experience and User Behavior in Multimedia Services,Werner Robitza; Sabine Schönfellner; Alexander Raake,Fundamentals,,pqs2016.txt
+4,2016,paper,On Additive and Multiplicative QoS-QoE Models for Multiple QoS Parameters,Tobias Hoßfeld; Lea Skorin-Kapov; Poul E. Heegaard; Martin Varela; Kuan-Ta Chen,Fundamentals,,pqs2016.txt
+4,2016,paper,"Experiential Qualities and Quality of Experience in Storytelling, and Their Measurability",Chenyan Zhang; Aud Sissel Hoel; Andrew Perkis,Fundamentals,,pqs2016.txt
+4,2016,paper,Towards context-aware interactive Quality of Experience evaluation for audiovisual multiparty conferencing,Marwin Schmitt; Judith Redi; Pablo Cesar,Fundamentals,,pqs2016.txt
+4,2016,session,Audio & Conferencing,,,,pqs2016.txt
+4,2016,paper,The impact of bandwidth limitations and video resolution size on QoE for WebRTC-based mobile multi-party video conferencing,Dunja Vucic; Lea Skorin-Kapov; Mirko Suznjevic,Audio & Conferencing,,pqs2016.txt
+4,2016,paper,Instrumental Assessment of Near-end Perceived Listening Effort,Jan Reimes,Audio & Conferencing,,pqs2016.txt
+4,2016,paper,Objective Speech Quality Estimation of In-Ear Microphone Speech,João Felipe Santos; Rachel Bouserhal; Jeremie Voix; Tiago Falk,Audio & Conferencing,,pqs2016.txt
+4,2016,paper,Non-intrusive Estimation of Noisiness as a Perceptual Quality Dimension of Transmitted Speech,Friedemann Köster; Gabriel Mittag; Tim Polzehl; Sebastian Möller,Audio & Conferencing,,pqs2016.txt
+4,2016,session,Networking,,,,pqs2016.txt
+4,2016,paper,Effects of Network Performance on Smartphone User Behavior,Luis Guillermo Martinez Ballesteros; Markus Örblom; Jan Markendahl; Per Skillermark; Konrad Tollmar,Networking,,pqs2016.txt
+4,2016,paper,User Experience Measurement of a Static Website Compared to a Responsive Website Using AttrakDiff Mini,Alexander Fiebig; Marc Halbrügge; Lydia Kraus,Networking,,pqs2016.txt
+4,2016,paper,"Investigating the Extent and Impact of Time-Scaling in WebRTC Voice Over IP Traffic Under Light, Moderate and Heavily Congested Wi-Fi APs",Mohannad Alahmadi; Yusuf Cinar; Hugh Melvin; Peter Pocta,Networking,,pqs2016.txt
+4,2016,session,Video,,,,pqs2016.txt
+4,2016,paper,Comparison of EWPSNR and MOS on an Eye-tracking Labelled Video Dataset,Saman Zadtootaghaj; Hamed Ahmadi; Sebastian Möller,Video,,pqs2016.txt
+4,2016,paper,Impact of user emotion and video content on video Quality of Experience,Hajer Gahbiche Msaknil; Habib Youssef,Video,,pqs2016.txt
+4,2016,paper,Perceived Intra-Frame Dynamic Range In Cinema Environments,Tine Vyvey; Elena Nunez Castellar; Dirk Maes; Bruno Vandevelde; Jan Van Looy,Video,,pqs2016.txt
+4,2016,paper,Viva la Resolution: The Perceivable Differences between Image Resolutions for Light Field Displays,Peter Kara; Peter Tamas Kovacs; Maria G. Martini; Attila Barsi; Kristof Lackner; Tibor Balogh,Video,,pqs2016.txt
+4,2016,session,Special Session:Crowd,,,,pqs2016.txt
+4,2016,paper,Worker's Cognitive Abilities and Personality Traits as Predictors of Effective Task Performance on Crowdsourcing Tasks,Vaggelis Mourelatos; Manolis Tzagarakis,Special Session:Crowd,,pqs2016.txt
+4,2016,paper,Reported Attention as a Promising Alternative to Gaze in IQA Tasks,Vlad Hosu; Franz Hahn; Igor Zingman; Dietmar Saupe,Special Session:Crowd,,pqs2016.txt
+4,2016,paper,One Shot Crowdtesting: Approaching the Extremes of Crowdsourced Subjective Quality Testing,Michael Seufert; Tobias Hoßfeld,Special Session:Crowd,,pqs2016.txt
+4,2016,paper,Size does matter. Comparing the results of a lab and a crowdsourcing file download QoE study,Andreas Sackl; Bruno Gardlo; Raimund Schatz,Special Session:Crowd,,pqs2016.txt
+4,2016,session,Methodology,,,,pqs2016.txt
+4,2016,paper,Longitudinal User Experience of a Mobile Service,Stefan Schaffer; Rene Kelpin; Norbert Reithinger,Methodology,,pqs2016.txt
+4,2016,paper,Exemplary Test Design and Evaluation of an Autostereoscopic 3DTV considering Display Operating Parameters,Ruth Schultheis; Sara Kepplinger; Frank Hofmeyer; Nikolaus Hottong,Methodology,,pqs2016.txt
+4,2016,paper,Containerisation in Multimedia Research Test Beds,Yusuf Cinar; Hugh Melvin; Peter Pocta; Mohannad Alahmadi,Methodology,,pqs2016.txt
+4,2016,session,Organizers,,,,pqs2016.txt
+4,2016,talk,Organizing committee,Sebastian Möller (organizer); Sebastian Egger (organizer),Organizers,,pqs2016.txt

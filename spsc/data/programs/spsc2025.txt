@@ -1,0 +1,20 @@
+# SPSC 2025, held with INTERSPEECH 2025
+# source: https://www.isca-archive.org/spsc_2025/ (read 2027-01-01)
+# source: https://www.isca-archive.org/spsc_2025/ (read 2027-01-01)
+@session Oral Sessions |
+Revealing Cross-Lingual Bias in Synthetic Speech Detection under Controlled Conditions | Victor Moreno; João Lima {João Lima Dblpcicxibgh}; Flávio Simões {Flávio Simões Dblpcexjdbg}; Ricardo Violato; Mário Uliani Neto {Mário Uliani Neto Dblpccgxdijf}; Fernando Runstein; Paula Costa {Paula Costa Dblpeaxbaccd}
+The Risks and Detection of Overestimated Privacy Protection in Voice Anonymisation | Michele Panariello {Michele Panariello Dblpcijxhdid}; Sarina Meyer {Sarina Meyer Dblpdbgxbdbg}; Pierre Champion {Pierre Champion Dblpciexbbac}; Xiaoxiao Miao {Xiaoxiao Miao Dblpcdfxhagh}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}; Nicholas Evans {Nicholas Evans Dblpgbxed}
+Beyond User-centric: Modelling Privacy and Fairness Effects of Speech Interfaces on Community- and Society-Levels | Tom Bäckström {Tom Bäckström Dblpedxdich}; Fedor Vitiugin {Fedor Vitiugin Dblpcfjxbehc}
+Optimizing the Dataset for the Privacy Evaluation of Speaker Anonymizers | Carlos Franzreb {Carlos Franzreb Dblpdcgxhbdg}; Arnab Das {Arnab Das Dblphjxgcij}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Multilingual Source Tracing of Speech Deepfakes: A First Benchmark | Xi Xuan {Xi Xuan Dblpdjhxhhba}; Yang Xiao {Yang Xiao Dblpbibxbieiybj}; Rohan Kumar Das {Rohan Kumar Das Dblpbfixebab}; Tomi Kinnunen {Tomi Kinnunen Dblpjexehfe}
+The influence of non-timbral cues in voice anonymisation and evaluation | Rayane Bakari; Olivier Le Blouch {Olivier Le Blouch Dblpjdxefaf}; Nicholas Evans {Nicholas Evans Dblpgbxed}; Nicolas Gengembre {Nicolas Gengembre Dblpdexfjj}; Michele Panariello {Michele Panariello Dblpcijxhdid}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}
+Video games and speech privacy: A case study of Fortnite | Jarno Van Arkel; Martha Larson {Martha Larson Dblphfxbah}; Emmanuel Vincent {Emmanuel Vincent Dblpffxdchj}
+Are audio DeepFake detection models polyglots? | Bartomiej Marek; Piotr Kawa {Piotr Kawa Dblpcghxbifi}; Piotr Syga {Piotr Syga Dblpbbixbbeg}
+@session Poster Session |
+An Imperceptible Adversarial Watermarking to Prevent Voice Cloning | Seoyoung Park {Seoyoung Park Dblphexehd}; Thien-Phuc Doan {Thien-Phuc Doan Dblpciaxdjbe}; Souhwan Jung {Souhwan Jung Dblpifxecef}
+PPX-Anon: Prosody, Pitch and X-Vectors for De-Anonymization; our submission to the Voice Attacker Challenge 2024 | Thomas Thebaud {Thomas Thebaud Dblpcehxdijd}; Nicholas Mehlman {Nicholas Mehlman Dblpcjhxffjg}; Yaohan Guan {Yaohan Guan Dblpdjfxedbi}; Laureano Moro-Velazquez {Laureano Moro Velazquez Dblpbhdxgeid}; Jesus Villalba Lopez {Jesus Villalba Lopez Dblpcbbxjieb}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}; Najim Dehak {Najim Dehak Dblpbixciba}
+Defence Against the Deepfake Arts : Improving Audio Deepfake Detection With Context Awareness | Ivanina Ivanova; Abhay Dayal Mathur {Abhay Dayal Mathur Dblpdedxfhgi}; Nicoline Nymand-Andersen; Nils Holzenberger {Nils Holzenberger Dblpccgxbjic}
+Use Cases for Voice Anonymization | Sarina Meyer {Sarina Meyer Dblpdbgxbdbg}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+Revisiting the Privacy of Low-Frequency Speech Signals: Exploring Resampling Methods, Evaluation Scenarios, and Speaker Characteristics | Jule Pohlhausen {Jule Pohlhausen Dblpdfaxffee}; Joerg Bitzer
+@session Organizers |
+@talk Organizing committee | Ingo Siegert {Ingo Siegert Dblpghxibfe} [organizer]; Jennifer Williams {Jennifer Williams Dblpjjxibhyb} [organizer]; Sneha Das {Sneha Das Dblpbjjxjffi} [organizer]; M.A.  Larson {Martha Larson Dblphfxbah} [organizer]; Mehtab Ur Rahman {Mehtab Ur Rahman Dblpdiixcicd} [organizer]

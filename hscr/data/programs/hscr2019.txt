@@ -1,0 +1,25 @@
+# HSCR 2019, held with INTERSPEECH 2019
+# source: https://www.isca-archive.org/hscr_2019/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2019/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Regular papers 1 |
+Corpus of Austrian dialect recordings from the 20th century - A cooperation project | Christian Huber {Christian Huber Dblphjxjhed}; Benjamin Fischer {Benjamin Fischer Dblpbdcxcbdi}; Bernhard Graf {Bernhard Graf Dblpcehxcbhf}
+On principles of phonetic archiving: From paleo-phonetics to modern speech data managment | Christoph Draxler {Christoph Draxler Dblphbxdji}; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+@session Keynote 1 |
+@keynote ''Nothing but a lung, a glottis, and a mouth'' - The long way of speech synthesis | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+@session Regular papers 2 |
+The thought collective behind thirty years of progress in speech systems | Carina Lozo {Carina Lozo Dblpcgdxeidd}; Jan Luttenberger {Jan Luttenberger Dblpcgdxegij}; Michael Pucher {Michael Pucher Dblpgbxecda}
+Speaking apparatus now speaking: A project at the Deutsches Museum in Munich | Silke Berdux {Silke Berdux Dblpbhixcadi}; Alexander Steinbeißer {Alexander Steinbeißer Dblpdibxjacf}
+A 'polyglottal' speech synthesis - Modifications for a replica of Kempelen's speaking machine | Fabian Brackhane {Fabian Brackhane Dblpbeaxchai}
+@session Regular papers 3 |
+Sound sources used in speech production research with physical models of the human vocal tract | Takayuki Arai {Takayuki Arai Dblpaexbiae}
+Early indirect techniques for estimating the vocal tract area function | K. S. Nataraj {K. S. Nataraj Dblpbcexjahd}; H. Dasgupta {H. Dasgupta Dblpcbcxgcbh}; P. C. Pandey {P. C. Pandey Dblpabxjcei}
+Armando de Lacerda and experimental phonetics in the inter-war period: Scientific innovation and circulation between Portugal, Germany and Havard | Quintino Lopes {Quintino Lopes Dblpdibxjabd}; Elisabete Pereira {Elisabete Pereira Dblpdibxjaab}
+Methodological aspects of early experimental phonetics | Rainer Jäckel {Rainer Jäckel Dblpccgxbged}
+@session Regular papers 4 |
+The acoustic analysis of early speech recordings | Micheal Ashby {Michael Ashby Dblpeixbbih}
+From visible speech to voiceprints - The missing link | Angelika Braun {Angelika Braun Dblpfdxiahc}
+@session Keynote 2 |
+@keynote From speech- and sound research to applications and products | Peter Donhauser {Peter Donhauser Dblpdibxjadd}
+@session Organizers |
+@talk Organizing committee | Michael Pucher {Michael Pucher Dblpgbxecda} [organizer]; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai} [organizer]; Carina Lozo {Carina Lozo Dblpcgdxeidd} [organizer]

@@ -1,0 +1,496 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,session,Keynotes,,,,slate2007.txt
+1,2007,keynote,Speech and language technology in education: the perspective from SLA research and practice,Nick C. Ellis; Pamela S. H. Bogart,Keynotes,,slate2007.txt
+1,2007,keynote,Web-based dialogue and translation games for spoken language learning,Stephanie Seneff,Keynotes,,slate2007.txt
+1,2007,session,Technology Supporting Learning Experiments,,,,slate2007.txt
+1,2007,paper,Developing pedagogically effective tutorial dialogue tactics: experiments and a testbed,Kurt VanLehn; Pamela Jordan; Diane Litman,Technology Supporting Learning Experiments,,slate2007.txt
+1,2007,paper,Doing more than teaching students: opportunities for CALL in the learning sciences,Ruth Wylie; Teruko Mitamura; Ken Koedinger; Jim Rankin,Technology Supporting Learning Experiments,,slate2007.txt
+1,2007,paper,The effect of oral repetition on L2 speech fluency: an experimental tool and language tutor,Yuki Yoshimura; Brian MacWhinney,Technology Supporting Learning Experiments,,slate2007.txt
+1,2007,paper,Using visual speech for training Chinese pronunciation: an in-vivo experiment,Ying Liu; Dominic W. Massaro; Trevor H. Chen; Derek Chan; Charles Perfetti,Technology Supporting Learning Experiments,,slate2007.txt
+1,2007,session,Language Learning Systems,,,,slate2007.txt
+1,2007,paper,Improving the authoring of foreign language interactive lessons in the tactical language training system,Joram Meron; Andre Valente; W. Lewis Johnson,Language Learning Systems,,slate2007.txt
+1,2007,paper,"Speech interaction with Saybot, a CALL software to help Chinese learners of English",Sylvain Chevalier,Language Learning Systems,,slate2007.txt
+1,2007,paper,An interactive interpretation game for learning Chinese,Chih-yu Chao; Stephanie Seneff; Chao Wang,Language Learning Systems,,slate2007.txt
+1,2007,paper,DeSIGN: an intelligent tutor to teach american sign language,Ling Xu; Vinithra Varadharajan; Joyce Maravich; Rahul Tongia; Jack Mostow,Language Learning Systems,,slate2007.txt
+1,2007,session,Dialogue I (Methods),,,,slate2007.txt
+1,2007,paper,"The effects of speech recognition errors on learner²s contributions, knowledge, emotions, and interaction experience",Sidney K. D'Mello; Brandon King; Michal Stolarski; Patrick Chipman; Arthur Graesser,Dialogue I (Methods),,slate2007.txt
+1,2007,paper,Using transactivity in conversation for summarization of educational dialogue,Mahesh Joshi; Carolyn Penstein Rosé,Dialogue I (Methods),,slate2007.txt
+1,2007,paper,Automatically measuring lexical and acoustic/prosodic convergence in tutorial dialog corpora,Arthur Ward; Diane Litman,Dialogue I (Methods),,slate2007.txt
+1,2007,paper,A combined method for discovering short-term affect-based response rules for spoken tutorial dialog,Tasha K. Hollingsed; Nigel G. Ward,Dialogue I (Methods),,slate2007.txt
+1,2007,session,Dialogue II (Systems),,,,slate2007.txt
+1,2007,paper,Immersive second language acquisition in narrow domains: a prototype ISLAND dialogue system,Ian McGraw; Stephanie Seneff,Dialogue II (Systems),,slate2007.txt
+1,2007,paper,DEAL - a serious game for CALL practicing conversational skills in the trade domain,Preben Wik; Anna Hjalmarson; Jenny Brusk,Dialogue II (Systems),,slate2007.txt
+1,2007,paper,The Beetle and BeeDiff tutoring systems,Charles Callaway; Myroslava Dzikovska; Elaine Farrow; Manuel Marques-Pita; Colin Matheson; Johanna Moore,Dialogue II (Systems),,slate2007.txt
+1,2007,paper,Supporting students working together on math with social dialogue,Rohit Kumar; Gahgene Gweon; Mahesh Joshi; Yue Cui; Carolyn Penstein Rosé,Dialogue II (Systems),,slate2007.txt
+1,2007,session,Natural Language Processing Applications for Education,,,,slate2007.txt
+1,2007,paper,Application of automatic thesaurus extraction for computer generation of vocabulary questions,Michael Heilman; Maxine Eskenazi,Natural Language Processing Applications for Education,,slate2007.txt
+1,2007,paper,Text simplification for language learners: a corpus analysis,Sarah E. Petersen; Mari Ostendorf,Natural Language Processing Applications for Education,,slate2007.txt
+1,2007,paper,Dictionary definitions: the likes and the unlikes,Anagha Kulkarni; Jamie Callan; Maxine Eskenazi,Natural Language Processing Applications for Education,,slate2007.txt
+1,2007,paper,Using natural language parsers in plagiarism detection,Maxim Mozgovoy; Tuomo Kakkonen; Erkki Sutinen,Natural Language Processing Applications for Education,,slate2007.txt
+1,2007,paper,Sourcefinder: a construct-driven approach for locating appropriately targeted reading comprehension source texts,Kathleen M. Sheehan; Irene Kostin; Yoko Futagi,Natural Language Processing Applications for Education,,slate2007.txt
+1,2007,session,Challenges for Speech Technologies,,,,slate2007.txt
+1,2007,paper,Are learners myna birds to the averaged distributions of native speakers? - a note ofwarning from a serious speech engineer -,Nobuaki Minematsu,Challenges for Speech Technologies,,slate2007.txt
+1,2007,paper,Speech synthesis for educational technology,Alan W. Black,Challenges for Speech Technologies,,slate2007.txt
+1,2007,paper,Challenges for computer recognition of children²s speech,Martin Russell; Shona D'Arcy,Challenges for Speech Technologies,,slate2007.txt
+1,2007,session,Pronunciation and Fluency,,,,slate2007.txt
+1,2007,paper,Automatic evaluation of reading accuracy: assessing machine scores,Jennifer Balogh; Jared Bernstein; Jian Cheng; Brent Townshend,Pronunciation and Fluency,,slate2007.txt
+1,2007,paper,Structural representation of pronunciation and its application for classifying Japanese learners of English,Nobuaki Minematsu; K. Kamata; S. Asakawa; Takehiko Makino; Keikichi Hirose,Pronunciation and Fluency,,slate2007.txt
+1,2007,paper,Automatic evaluation of children's performance on an English syllable blending task,Shizhen Wang; Patti Price; Margaret Heritage; Abeer Alwan,Pronunciation and Fluency,,slate2007.txt
+1,2007,paper,The Nativeaccent™ pronunciation tutor: measuring success in the real world,Maxine Eskenazi; Angela Kennedy; Carlton Ketchum; Robert Olszewski; Garrett Pelton,Pronunciation and Fluency,,slate2007.txt
+1,2007,paper,Speechrater™: a construct-driven approach to scoring spontaneous non-native speech,Klaus Zechner; Derrick Higgins; Xiaoming Xi,Pronunciation and Fluency,,slate2007.txt
+2,2009,session,Virtual Tutors and Games,,,,slate2009.txt
+2,2009,paper,Culture-driven response strategies for virtual human behavior in training systems,Alicia Sagae; Baylor Wetzel; Andre Valente; W. Lewis Johnson,Virtual Tutors and Games,,slate2009.txt
+2,2009,paper,Rainbow rummy: a web-based game for vocabulary acquisition using computer-directed speech,Brandon Yoshimoto; Ian McGraw; Stephanie Seneff,Virtual Tutors and Games,,slate2009.txt
+2,2009,paper,Responses to Ville: a virtual language teacher for Swedish,Preben Wik; Rebecca Hincks; Julia Hirschberg,Virtual Tutors and Games,,slate2009.txt
+2,2009,paper,Utterance verification in language learning applications,Joost van Doremalen; Helmer Strik; Catia Cucchiarini,Virtual Tutors and Games,,slate2009.txt
+2,2009,session,Language Proficiency Assessment,,,,slate2009.txt
+2,2009,paper,Evaluating diglossic aspects of an automated test of spoken modern standard Arabic,Jared Bernstein; Masanori Suzuki; Jian Cheng; Ulrike Pado,Language Proficiency Assessment,,slate2009.txt
+2,2009,paper,Automatic evaluation of quantity contrast in non-native Norwegian speech,Ingunn Amdal; Magne H. Johnsen; Eivind Versvik,Language Proficiency Assessment,,slate2009.txt
+2,2009,paper,What did they actually say? agreement and disagreement among transcribers of non-native spontaneous speech responses in an English proficiency test,Klaus Zechner,Language Proficiency Assessment,,slate2009.txt
+2,2009,paper,Automatically assessing the oral proficiency of proficient L2 speakers,Pieter Müller; Febe de Wet; Christa van der Walt; Thomas Niesler,Language Proficiency Assessment,,slate2009.txt
+2,2009,paper,A rule-based language model for reading recognition,Jian Cheng; Brent Townshend,Language Proficiency Assessment,,slate2009.txt
+2,2009,paper,Analysis and comparison of automatic language proficiency assessment between shadowed sentences and read sentences,Dean Luo; Nobuaki Minematsu; Yutaka Yamauchi; Keikichi Hirose,Language Proficiency Assessment,,slate2009.txt
+2,2009,session,Pronunciation Training and Assessment 1-3,,,,slate2009.txt
+2,2009,paper,Islands of failure: employing word accent information for pronunciation quality assessment of English L2 learners,Florian Hönig; Anton Batliner; Karl Weilhammer; Elmar Nöth,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Implementation of an extended recognition network for mispronunciation detection and diagnosis in computer-assisted pronunciation training,Alissa M. Harrison; Wai-Kit Lo; Xiao-Jun Qian; Helen Meng,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,The goodness of pronunciation algorithm: a detailed performance study,Sandra Kanters; Catia Cucchiarini; Helmer Strik,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Say ‘aaaaa² interactive vowel practice for second language learning,Preben Wik; David Lucas Escribano,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,"Developing a CALL system for practicing oral proficiency: how to design for speech technology, pedagogy and learners",Helmer Strik; Frederik Cornillieb; Jozef Colpaert; Joost van Doremalen; Catia Cucchiarini,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Towards a computer-aided pronunciation training system for German learners of Mandarin,Hansjörg Mixdorff; Daniel Külls; Hussein Hussein; Shu Gong; Guoping Hu; Si Wei,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Formant estimation in children²s speech and its application for a Spanish speech therapy tool,William Ricardo Rodríguez; Eduardo Lleida,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,The EURONOUNCE corpus of non-native Polish for ASR-based pronunciation tutoring system,Natalia Cylwik; Agnieszka Wagner; Grazyna Demenko,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Investigating the effectiveness of Prontest software to train English proficiency,Hiroyuki Obari; Hiroaki Kojima; Machi Okumura; Masahiro Yoshikawa; Shuichi Itahashi,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,An experience with a Spanish second language learning tool in a multilingual environment,Oscar Saz; Victoria Rodríguez; Eduardo Lleida; William Ricardo Rodríguez; Carlos Vaquero,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Audio quality issue for automatic speech assessment,Lei Chen,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Measuring children²s phonemic awareness through blending tasks,Shizhen Wang; Patti Price; Yi-Hui Lee; Abeer Alwan,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,Detecting prosody improvement in oral rereading,Minh Duong; Jack Mostow,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,paper,A self-transcribing speech corpus: collecting continuous speech with an online educational game,Alexander Gruenstein; Ian McGraw; Andrew Sutherland,Pronunciation Training and Assessment 1-3,,slate2009.txt
+2,2009,session,Creation and Assessment of Content For SLaTE,,,,slate2009.txt
+2,2009,paper,Automatic question generation and answer judging: a q&a game for language learning,Yushi Xu; Anna Goldie; Stephanie Seneff,Creation and Assessment of Content For SLaTE,,slate2009.txt
+2,2009,paper,Analysis of vocabulary difficulty using Wiktionary,Julie Medero; Mari Ostendorf,Creation and Assessment of Content For SLaTE,,slate2009.txt
+2,2009,paper,Semi-automatic generation of cloze question distractors effect of students² L1,Juan Pino; Maxine Eskenazi,Creation and Assessment of Content For SLaTE,,slate2009.txt
+2,2009,paper,Porting REAP to European Portuguese,Luis Marujo; José Lopes; Nuno Mamede; Isabel Trancoso; Juan Pino; Maxine Eskenazi; Jorge Baptista; Ceu Viana,Creation and Assessment of Content For SLaTE,,slate2009.txt
+2,2009,session,"Topics in SLaTE 1, 2",,,,slate2009.txt
+2,2009,paper,An audiovisual feedback system for acquiring L2 pronunciation and L2 prosody,Grazyna Demenko; Agnieszka Wagner; Natalia Cylwik; Oliver Jokisch,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Using speech technology to promote increased pitch variation in oral presentations,Rebecca Hincks; Jens Edlund,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Training novel phonemic contrasts: a comparison of identification and oddity discrimination training,Zöe Handley; Mike Sharples; Dave Moore,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Talkmaths : a speech user interface for dictating mathematical expressions into electronic documents,Angela M. Wigmore; Gordon J. A. Hunter; Eckhard Pflügel; James Denholm-Price,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Automated generation of example contexts for helping children learn vocabulary,Liu Liu; Jack Mostow; Gregory Aist,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Improving phone verification using state-level posterior features and support vector machine for automatic mispronunciation detection,Khe Chai Sim,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Improved structure-based automatic estimation of pronunciation proficiency,Masayuki Suzuki; Dean Luo; Nobuaki Minematsu; Keikichi Hirose,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Predictable and educational spoken dialogues: pilot results,Gregory Aist; Jack Mostow,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,paper,Voice morphing and the manipulation of intra-speaker and cross-speaker phonetic variation to create foreign accent continua: a perceptual study,John Ingram; Hansjörg Mixdorff; Nahyun Kwon,"Topics in SLaTE 1, 2",,slate2009.txt
+2,2009,session,"Demonstrations 1, 2",,,,slate2009.txt
+2,2009,demo,Japanese CALL system based on dynamic question generation and error prediction for ASR,Tatsuya Kawahara; Hongcui Wang; Yasushi Tsubota; Masatake Dantsuji,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Development of a CALL system to enhance ESL/EFL learners² skills of shadowing and reading aloud,Dean Luo; Nobuaki Minematsu; Yutaka Yamauchi,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,"Computer aided pronunciation training (CAPT) system ""AZAR""",Michael Beilig,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Spoken dialog systems for learning foreign language communication skills,Andre Valente; W. Lewis Johnson,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Langofone - language learning in your pocket,Preben Wik,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,COMUNICA: multilevel tools for Spanish CALL,Oscar Saz; William Ricardo Rodríguez; Eduardo Lleida; Carlos Vaquero,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Structure-based pronunciation assessment,Nobuaki Minematsu; Masayuki Suzuki,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Voice race and voice scatter: online educational games for collectingorthographically-labeled speech data,Alexander Gruenstein; Ian McGraw; Andrew Sutherland,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,"REAP.PT, a tutoring system for teaching Portuguese",Luis Marujo; José Lopes; Nuno Mamede; Isabel Trancoso; Juan Pino; Maxine Eskenazi; Jorge Baptista; Ceu Viana,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Virtual Chinese tutor (VCT) - a Chinese language pronunciation learning software,Yow-Bang Wang; Hsin-Min Wang; Lin-Shan Lee,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,Automatic assessment of non-native prosody,Florian Hönig; Anton Batliner; Karl Weilhammer; Elmar Nöth,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,A spoken dialog system for learners of English,Karl Weilhammer; Catharine Oertel; Robin Siegemund; Ricardo Sá; Anton Batliner; Florian Hönig; Elmar Nöth,"Demonstrations 1, 2",,slate2009.txt
+2,2009,demo,CLIMB LEVEL 4 - teaching English for aviation safety,Maxine Eskenazi; Gary Pelton,"Demonstrations 1, 2",,slate2009.txt
+3,2010,session,Perception Of A Second Language,,,,slate2010.txt
+3,2010,paper,Second-language experience and speech-in-noise recognition: the role of L2 experience in the talker- listener accent interaction,Melanie Pinet; Paul Iverson; Mark Huckvale,Perception Of A Second Language,,slate2010.txt
+3,2010,paper,Inter- and intra-L1 differences in L2 speech perception,Jeffrey J. Holliday,Perception Of A Second Language,,slate2010.txt
+3,2010,paper,Categorizing Mandarin tones into Japanese pitch-accent categories: the role of phonetic properties,Connie K. So,Perception Of A Second Language,,slate2010.txt
+3,2010,paper,A pilot study on perception of Spanish stress by Japanese learners of Spanish,Takuya Kimura; Hirotaka Sensui; Miyuki Takasawa; Atsuko Toyomaru; José Joaquín Atria,Perception Of A Second Language,,slate2010.txt
+3,2010,session,Teaching And Learning Environment,,,,slate2010.txt
+3,2010,paper,A resource for learning Swedish oral skills,Linda Ösp Heimisdóttir; Cecilia Ovesdotter Alm; Ian Alden Coots; Kateri Krantz-Odendahl,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Bridging a gap between L2 research and classroom practice (1): English as a lingua franca (ELF) in asia and some assessment based on common european framework of reference for languages (CEFR),Michiko Nakano; Eiichiro Tsutsu; Yusuke Kondo,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Bridging the gap between L2 research and classroom practice (2): evaluation of automatic scoring system for L2 speech,Yusuke Kondo; Eiichiro Tsutsui; Michiko Nakano,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Bridging the gap between L2 research and classroom practice (3) online assessment and practical teaching,Eiichiro Tsutsui; Yusuke Kondo; Michiko Nakano,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Laying the groundwork for ongoing learning: a scaffolded approach to language education in Japanese elementary schools and beyond,Francesco Bolstad; Toshiyuki Kanamaru; Akira Tajino,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Form-focused task-oriented dialogues for computer assisted language learning: a pilot study on German dative,Magdalena Wolska; Sabrina Wilske,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Development of a system to assist simultaneous interpretation and shadowing,Michiko Watanabe; Youichi Tokioka; Keikichi Hirose,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,ARTICULA - a tool for Spanish vowel training in real time,William Ricardo Rodríguez; Oscar Saz; Eduardo Lleida,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,A multilingual platform for building speech-enabled language courses,Manny Rayner; Pierrette Bouillon; Nikos Tsourakis; Johanna Gerlach; Claudia Baur; Maria Georgescul; Yukie Nakao,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Visual articulatory feedback for phonetic correction in second language learning,Pierre Badin; Atef Ben Youssef; Gérard Bailly; Frédéric Elisei; Thomas Hueber,Teaching And Learning Environment,,slate2010.txt
+3,2010,paper,Cognitive effects of robot-assisted language learning on oral skills,Sungjin Lee; Hyungjong Noh; Jonghoon Lee; Kyusong Lee; Gary Geunbae Lee,Teaching And Learning Environment,,slate2010.txt
+3,2010,session,Automatic Pronunciation Assessment,,,,slate2010.txt
+3,2010,paper,Automatic fluency assessment by signal-level measurement of spontaneous speech,Suma Bhat; Mark Hasegawa-Johnson; Richard Sproat,Automatic Pronunciation Assessment,,slate2010.txt
+3,2010,paper,A simple feature normalization scheme for non-native vowel assessment,Mitchell Peabody; Stephanie Seneff,Automatic Pronunciation Assessment,,slate2010.txt
+3,2010,paper,Pronunciation proficiency estimation based on multilayer regression analysis using speaker- independent structural features,Masayuki Suzuki; Yu Qiao; Nobuaki Minematsu; Keikichi Hirose,Automatic Pronunciation Assessment,,slate2010.txt
+3,2010,paper,Automatic pronunciation error detection in repetitor,Eric Sanders; Henk van den Heuvel,Automatic Pronunciation Assessment,,slate2010.txt
+3,2010,paper,How many labellers? modelling inter-labeller agreement and system performance for the automatic assessment of non-native prosody,Florian Hönig; Anton Batliner; Karl Weilhammer; Elmar Nöth,Automatic Pronunciation Assessment,,slate2010.txt
+3,2010,session,Production Of A Second Language,,,,slate2010.txt
+3,2010,paper,Interaction of lexical and sentence prosody in Taiwan L2 English,Tanya Visceglia; Chiu-yu Tseng; Zhao-yu Su; Chi-Feng Huang,Production Of A Second Language,,slate2010.txt
+3,2010,paper,German learners of Japanese - perceptual and prosodic analysis of utterances from a meditative setting,Hansjörg Mixdorff; Ryoko Hayashi; Yoriko Yamada-Bochynek; Keikichi Hirose; Hiroya Fujisaki,Production Of A Second Language,,slate2010.txt
+3,2010,paper,A cross-language study of compensatory response to formant-shifted feedback,Takashi Mitsuya; Ewen N. MacDonald; David W. Purcell; Kevin G. Munhall,Production Of A Second Language,,slate2010.txt
+3,2010,paper,Phoneme errors in read and spontaneous non-native speech: relevance for CAPT system development,Joost van Doremalen; Catia Cucchiarini; Helmer Strik,Production Of A Second Language,,slate2010.txt
+3,2010,session,New Technologies And Methodologies Help Language Learning (Demo Session),,,,slate2010.txt
+3,2010,paper,Changyan interactive English learning system,Guoping Hu,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,A multi-player vocabulary game that teaches while it learns,Adam Skory; Maxine Eskenazi,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,NTU Chinese - a Chinese language pronunciation learning software,Yow-Bang Wang; Lin-Shan Lee,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,REAP.PT,Rui Pedro dos Santos Correia,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,Development of an automatic evaluation system of ESL/EFL learners' skills of shadowing,Dean Luo; Yutaka Yamauchi; Nobuaki Minematsu,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,"Automatic tests of spoken Spanish, Arabic, and Chinese; and 4-skills testing in English",Jared Bernstein; Jian Cheng; Elizabeth Rosenfeld,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,paper,A vowel training system for all,Toshiko Isei-Jaakkola; Takatoshi Naka; Keikichi Hirose,New Technologies And Methodologies Help Language Learning (Demo Session),,slate2010.txt
+3,2010,session,Science And Technology Of Speech And Language For Education,,,,slate2010.txt
+3,2010,paper,A study of pitch patterns of sentence utterances by Japanese speakers of English in comparison with native speakers of English,Tomoko Nariai; Kazuyo Tanaka,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Towards a computer-aided pronunciation training system for German learners of Mandarin - prosodic analysis,Hussein Hussein; Hansjörg Mixdorff; Hue San Do; Si Wei; Shu Gong; Hongwei Ding; Qianyong Gao; Guoping Hu,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Effects of pitch cues on the identification of vowel length in L2 Japanese,Izumi Takiguchi,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Examination of the relationship between L2 perception and production: an investigation of English /r/-/l/ perception and production by adult Japanese speakers,Kota Hattori; Paul Iverson,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Consonant cluster production in Japanese learners of English,Yoshiho Shibuya; Donna Erickson,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Can we predict who will benefit from computer-based phonetic training?,Valerie Hazan; Yoon Hyun Kim,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Attention to critical acoustic features for L2 phonemic identification and its implication on L2 perceptual training,Yoon Hyun Kim; Jung-Oh Kim,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Speech analysis for automatic evaluation of shadowing,Dean Luo; Yutaka Yamauchi; Nobuaki Minematsu,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Synthesizing expressive speech to convey focus using a perturbation model for computer-aided pronunciation training,Fanbo Meng; Helen Meng; Zhiyong Wu; Lianhong Cai,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Multimodal learning of words: a study on the use of speech synthesis to reinforce written text in L2 language learning,Kevin Dela Rosa; Gabriel Parent; Maxine Eskenazi,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Automatic generation of cloze question distractors,Rui Pedro dos Santos Correia; Jorge Baptista; Nuno Mamede; Isabel Trancoso; Maxine Eskenazi,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Automatic selection of collocations for instruction,Adam Skory; Maxine Eskenazi,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Toward a chanting robot for interactively teaching English to children,Ryo Nagata; Tomoya Mizumoto; Kotaro Funakoshi; Mikio Nakano,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,paper,Applications of the buckeye GTA corpus for L2 teaching and research,Jocelyn B. Hardman; Elizabeth McCullough,Science And Technology Of Speech And Language For Education,,slate2010.txt
+3,2010,session,Primary School English Education In Asia (Special Session),,,,slate2010.txt
+3,2010,paper,Primary English curriculum reform in beijing,Zehang Chen; Lingdi Shen,Primary School English Education In Asia (Special Session),,slate2010.txt
+3,2010,paper,"Primary ELT in Korea: start, taxi, take-off and fly",WonKey Lee,Primary School English Education In Asia (Special Session),,slate2010.txt
+3,2010,paper,An overview of English language education at primary level in taiwan,Chiou-lan Chern,Primary School English Education In Asia (Special Session),,slate2010.txt
+3,2010,paper,Elementary school English education in Japan - its history and the sound of its teaching materials --,Kyoko Kasuya; Yuri Kuno,Primary School English Education In Asia (Special Session),,slate2010.txt
+3,2010,session,Prosodic Training And Corrective Feedback,,,,slate2010.txt
+3,2010,paper,Musicspeak: capitalizing on musical rhythm for prosodic training in computer-aided language learning,Hao Wang; Peggy Mok; Helen Meng,Prosodic Training And Corrective Feedback,,slate2010.txt
+3,2010,paper,Lexical tones learning with automatic music composition system considering prosody of Mandarin Chinese,Siwei Qin; Satoru Fukayama; Takuya Nishimoto; Shigeki Sagayama,Prosodic Training And Corrective Feedback,,slate2010.txt
+3,2010,paper,Practicing syntax in spoken interaction: automatic detection of syntactical errors in non-native utterances,Helmer Strik; Janneke van de Loo; Joost van Doremalen; Catia Cucchiarini,Prosodic Training And Corrective Feedback,,slate2010.txt
+3,2010,paper,Simicry - a mimicry-feedback loop for second language learning,Preben Wik; Björn Granström,Prosodic Training And Corrective Feedback,,slate2010.txt
+3,2010,paper,The role of corrective feedback in second language learning: new research possibilities by combining CALL and speech technology,Bart Penning de Vries; Catia Cucchiarini; Helmer Strik; Roeland van Hout,Prosodic Training And Corrective Feedback,,slate2010.txt
+4,2011,session,Language Games,,,,slate2011.txt
+4,2011,paper,An agent based competitive translation game for second language learning,Wang Ling; Isabel Trancoso; Rui Prada,Language Games,,slate2011.txt
+4,2011,paper,Listening comprehension games for portuguese: exploring the best features,Rui Pedro dos Santos Correia; Thomas Pellegrini; Maxine Eskenazi; Isabel Trancoso; Jorge Baptista; Nuno Mamede,Language Games,,slate2011.txt
+4,2011,paper,Generation of educational content through gameplay,Adam Skory; Maxine Eskenazi,Language Games,,slate2011.txt
+4,2011,session,Reading and Literacy,,,,slate2011.txt
+4,2011,paper,Evaluating a text-to-scene generation system as an aid to literacy,Bob Coyne; Cecilia Schudel; Michael Bitz; Julia Hirschberg,Reading and Literacy,,slate2011.txt
+4,2011,paper,Evaluating tracking accuracy of an automatic reading tutor,Morten Højfeldt Rasmussen; Jack Mostow; Zheng-Hua Tan; Børge Lindberg; Yuanpeng Li,Reading and Literacy,,slate2011.txt
+4,2011,paper,Combining acoustic and language model miscue detection methods for adult dyslexic read speech,Morten Højfeldt Rasmussen; Børge Lindberg; Zheng-Hua Tan,Reading and Literacy,,slate2011.txt
+4,2011,session,Speech Synthesis,,,,slate2011.txt
+4,2011,paper,Using speech synthesis to simulate an interlanguage and learn the Italian lexicon,Rodolfo Delmonte; Francesco Stiffoni,Speech Synthesis,,slate2011.txt
+4,2011,paper,"Towards personalised, synthesis-based content in Irish (gaelic) language education",Ailbhe Ní Chasaide; Neasa Ní Chiaráin; Christoph Wendler; Harald Berthelsen; Amelia Kelly; Emer Gilmartin; Elaine Ní Dhonnchadha; Christer Gobl,Speech Synthesis,,slate2011.txt
+4,2011,session,Spoken Language,,,,slate2011.txt
+4,2011,paper,A student-centred evaluation of a web-based spoken translation game,Pierrette Bouillon; Manny Rayner; Nikos Tsourakis; Qinglu Zhang,Spoken Language,,slate2011.txt
+4,2011,paper,Introducing difficulty-levels in pronunciation learning,Mark Kane; João P. Cabral; Amalia Zahra; Julie Carson-Berndsen,Spoken Language,,slate2011.txt
+4,2011,paper,Reliability of non-native speech automatic segmentation for prosodic feedback,Larbi Mesbahi; Denis Jouvet; Anne Bonneau; Dominique Fohr; Irina Illina; Yves Laprie,Spoken Language,,slate2011.txt
+4,2011,paper,Rule-based method for pitch level classification for a Japanese pitch accent CALL system,Greg Short; Keikichi Hirose; Nobuaki Minematsu,Spoken Language,,slate2011.txt
+4,2011,paper,Using an ensemble of classifiers for mispronunciation feedback,Gopal Ananthakrishnan; Preben Wik; Olov Engwall; Sherif Abdou,Spoken Language,,slate2011.txt
+4,2011,paper,English language learning activity using spoken language and intelligent computer-assisted technologies,Maria Fuentes; Meritxell González,Spoken Language,,slate2011.txt
+4,2011,paper,Assessing the effect of type-written form-focused dialogues on spoken language fluency,Magdalena Wolska; Sabrina Wilske,Spoken Language,,slate2011.txt
+4,2011,paper,Improving transcription agreement of non-native English speech corpus transcribed by non-natives,Hyuksu Ryu; Kyuwhan Lee; Sunhee Kim; Minhwa Chung,Spoken Language,,slate2011.txt
+4,2011,paper,Readability index as a design criterion for elicited imitation tasks in automatic oral proficiency assessment,Febe de Wet; Pieter Müller; Christa van der Walt; Thomas Niesler,Spoken Language,,slate2011.txt
+4,2011,paper,Improving ASR processing of ungrammatical utterances through grammatical error modeling,Helmer Strik; Joost van Doremalen; Janneke van de Loo; Catia Cucchiarini,Spoken Language,,slate2011.txt
+4,2011,paper,Feedback in an ASR-based CALL system for L2 syntax: a feasibility study,Stephen Bodnar; Bart Penning de Vries; Catia Cucchiarini; Helmer Strik; Roeland van Hout,Spoken Language,,slate2011.txt
+4,2011,paper,For a fistful of dollars: using crowd-sourcing to evaluate a spoken language CALL application,Manny Rayner; Ian Frank; Cathy Chua; Nikos Tsourakis; Pierrette Bouillon,Spoken Language,,slate2011.txt
+4,2011,session,Written Text,,,,slate2011.txt
+4,2011,paper,Speech technology-based framework for quantitative analysis of German spelling errors in freely composed children’s texts,Kay Berkling; Johanna Fay; Sebastian Stüker,Written Text,,slate2011.txt
+4,2011,paper,Identifying targets for syntactic simplification,Julie Medero; Mari Ostendorf,Written Text,,slate2011.txt
+4,2011,session,CALL,,,,slate2011.txt
+4,2011,paper,A generic framework for building dialogue games for language learning: application in the flight domain,Yushi Xu; Stephanie Seneff,CALL,,slate2011.txt
+4,2011,paper,Evaluation of a mobile language learning system using language-neutral prompts,Nikos Tsourakis; Manny Rayner; Pierrette Bouillon,CALL,,slate2011.txt
+4,2011,paper,A method for predicting stressed words in English jazz chants,Ryo Nagata; Toshiaki Marueki; Kotaro Funakoshi; Tatsuya Kitamura; Mikio Nakano,CALL,,slate2011.txt
+4,2011,paper,Effects of language learning game on Korean elementary school students,Kyusong Lee; Soo-Ok Kweon; Sungjin Lee; Hyungjong Noh; Jinsik Lee; Jonghoon Lee; Hae-Ri Kim; Gary Geunbae Lee,CALL,,slate2011.txt
+4,2011,paper,Semi-automatic test generation for tandem learning,Manfred Klenner; Simon Clematide; Michi Amsler,CALL,,slate2011.txt
+4,2011,paper,Automatic assessment of american English lexical stress using machine learning algorithms,Yeon-Jun Kim; Mark C. Beutnagel,CALL,,slate2011.txt
+4,2011,paper,Optimization of a tutoring system from a fixed set of data,Olivier Pietquin; Lucie Daubigney; Matthieu Geist,CALL,,slate2011.txt
+4,2011,paper,A vocabulary acquisition framework using audio books,Meena Vundela; A.V.S.L.G Swetha; Kishore Prahallad,CALL,,slate2011.txt
+4,2011,session,Pronunciation,,,,slate2011.txt
+4,2011,paper,Identifying confusable contexts for automatic generation of activities in second language pronunciation training,Oscar Saz; Maxine Eskenazi,Pronunciation,,slate2011.txt
+4,2011,paper,Statistical machine translation framework for modeling phonological errors in computer assisted pronunciation training system,Theban Stanley; Kadri Hacioglu; Bryan Pellom,Pronunciation,,slate2011.txt
+4,2011,paper,Acoustic analysis of postvocalic /l/ in Chinese learners of German in the context of an overall perception experiment,Oliver Jokisch; Hongwei Ding; Rüdiger Hoffmann,Pronunciation,,slate2011.txt
+4,2011,paper,Dealing with L1 background and L2 dialects in Norwegian CAPT,Olaf Husby; Åsta Øvregaard; Preben Wik; Øyvind Bech; Egil Albertsen; Sissel Nefzaoui; Eli Skarpnes; Jacques Koreman,Pronunciation,,slate2011.txt
+4,2011,session,L2 Speech Annotation,,,,slate2011.txt
+4,2011,paper,"How many labellers revisited – naïves, experts, and real experts",Florian Hönig; Anton Batliner; Elmar Nöth,L2 Speech Annotation,,slate2011.txt
+4,2011,paper,Analysis of L2 English speech corpus by automatic phoneme alignment,Hajime Tsubaki; Mariko Kondo,L2 Speech Annotation,,slate2011.txt
+4,2011,session,Prosody,,,,slate2011.txt
+4,2011,paper,Comparison of native and non-native evaluations of the naturalness of Japanesewords with prosody modified through voice morphing,Shuhei Kato; Greg Short; Nobuaki Minematsu; Chiharu Tsurutani; Keikichi Hirose,Prosody,,slate2011.txt
+4,2011,paper,Mandarin tone perception and production by German learners,Hussein Hussein; Hue San Do; Hansjörg Mixdorff; Hongwei Ding; Qianyong Gao; Guoping Hue; Si Wei; Zhao Chao,Prosody,,slate2011.txt
+4,2011,paper,What visual feedback should a reading tutor give children on their oral reading prosody?,Sunayana Sitaram; Jack Mostow; Yuanpeng Li; Anders Weinstein; David Yen; Joe Valeri,Prosody,,slate2011.txt
+5,2013,session,Keynotes,,,,slate2013.txt
+5,2013,keynote,Enhancing the effectiveness of spoken dialogue for STEM education,Diane Litman,Keynotes,,slate2013.txt
+5,2013,keynote,The role and shape of speech technologies in well-designed language learning environments,Jozef Colpaert,Keynotes,,slate2013.txt
+5,2013,keynote,Enriched technology-enabled annotation and analyses of child speech,Mary E. Beckman,Keynotes,,slate2013.txt
+5,2013,session,Children's Education / Children ASR,,,,slate2013.txt
+5,2013,paper,Young children's performance on self-administered ipad language activities,Jared Bernstein; Ognjen Todic; Kayla Neumeyer; Katharyn Schultz; Liang Zhao,Children's Education / Children ASR,,slate2013.txt
+5,2013,paper,A survey about ASR for children,Felix Claus; Hamurabi Gamboa Rosales; Rico Petrick; Horst-Udo Hain; Rüdiger Hoffmann,Children's Education / Children ASR,,slate2013.txt
+5,2013,paper,A multimodal educational game for 3-10-year-old children: collecting and automatically recognising European Portuguese children’s speech,Annika Hämäläinen; Fernando Miguel Pinto; Silvia Rodrigues; Ana Júdice; Sandra Morgado Silva; António Calado; Miguel Sales Dias,Children's Education / Children ASR,,slate2013.txt
+5,2013,session,"Computer_Aided Language Learning (CALL) 1, 2",,,,slate2013.txt
+5,2013,paper,A cloud-based personalized recursive dialogue game system for computer-assisted language learning,Pei-hao Su; Tien-han Yu; Ya-Yunn Su; Lin-Shan Lee,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,POLLI: a handheld-based aid for non-native student presentations,Elizabeth M. Davis; Oscar Saz; Maxine Eskenazi,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,GOBL: games online for basic language learning,Helmer Strik; Polina Drozdova; Catia Cucchiarini,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,Enhancing speech recognition in fast-paced educational games using contextual cues,Carrie J. Cai; Robert C. Miller; Stephanie Seneff,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,Spoken grammar practice in an ASR-based CALL system,Bart Penning de Vries; Stephen Bodnar; Catia Cucchiarini; Helmer Strik; Roeland van Hout,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,Learners' situated motivation in oral grammar practice with an ASR-enabled CALL system,Stephen Bodnar; Bart Penning de Vries; Catia Cucchiarini; Helmer Strik; Roeland van Hout,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,Filtering-based automatic cloze test generation,Kyusong Lee; Soo-Ok Kweon; Hae-Ri Kim; Gary Geunbae Lee,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,paper,Methodological issues in evaluating a spoken CALL game: can crowdsourcing help us perform controlled experiments?,Manny Rayner; Nikos Tsourakis,"Computer_Aided Language Learning (CALL) 1, 2",,slate2013.txt
+5,2013,session,Demonstration of Applications and Posters,,,,slate2013.txt
+5,2013,demo,An automatic feedback system for English speaking integrating pronunciation and prosody assessments,Jeesoo Bang; Sechun Kang; Gary Geunbae Lee,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,Visual approach to speech sounds,Haruko Miyakoda,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,OJAD: a free online accent and intonation dictionary for teachers and learners of Japanese,Hiroko Hirano; Ibuki Nakamura; Nobuaki Minematsu; Masayuki Suzuki; Chieko Nakagawa; Noriko Nakamura; Yukinori Tagawa; Keikichi Hirose; Hiroya Hashimoto,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,SPARSAR: a system for Poetry Automatic Rhythm and Style AnalyzeR,Rodolfo Delmonte; Ciprian Bacalu,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,The digital instructor for literacy learning,Catia Cucchiarini; Ineke van de Craats; Jan Deutekom; Helmer Strik,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,Off-line mobile-assisted vocabulary training for the developing world,Nic J. de Vries; Febe de Wet,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,NTU Chinese 2.0: a personalized recursive dialogue game for computer-assisted learning of Mandarin Chinese,Pei-hao Su; Tien-han Yu; Ya-Yunn Su; Lin-Shan Lee,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,COMPASS III: teaching L2 grammar graphically on a tablet computer,Karin Harbusch; Johannes Härtel; Christel-Joy Cameran,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,A suite of mobile applications to assist speaking at right speed,Imran Ahmed; Meghna Pandharipande; Sunil Kumar Kopparapu,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,Automatic detection of the words that will become unintelligible through Japanese accented pronunciation of English,Teeraphon Pongkittiphan; Nobuaki Minematsu; Takehiko Makino; Keikichi Hirose,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,Fusing eye-gaze and speech recognition for tracking in an automatic reading tutor – a step in the right direction?,Morten Højfeldt Rasmussen; Zheng-Hua Tan,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,A speech-based internet game for beginner students of English,Manny Rayner; Nikos Tsourakis,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,demo,Vizart3d – real-time system of visual articulatory feedback,Thomas Hueber; Gérard Bailly; Pierre Badin; Frédéric Elisei,Demonstration of Applications and Posters,,slate2013.txt
+5,2013,session,"Gradation / Evaluation 1, 2",,,,slate2013.txt
+5,2013,paper,Automatic pronunciation feedback for phonemic aspiration,Vaishali Patil; Preeti Rao,"Gradation / Evaluation 1, 2",,slate2013.txt
+5,2013,paper,Pronunciation assessment via a comparison-based system,Ann Lee; James Glass,"Gradation / Evaluation 1, 2",,slate2013.txt
+5,2013,paper,Predicting gradation of L2 English mispronunciations using crowdsourced ratings and phonological rules,Hao Wang; Xiaojun Qian; Helen Meng,"Gradation / Evaluation 1, 2",,slate2013.txt
+5,2013,paper,Determining sentence pronunciation difficulty for non-native speakers,Jeesoo Bang; Gary Geunbae Lee,"Gradation / Evaluation 1, 2",,slate2013.txt
+5,2013,paper,Automated content scoring of spoken responses containing multiple parts with factual information,Wenting Xiong; Keelan Evanini; Klaus Zechner; Lei Chen,"Gradation / Evaluation 1, 2",,slate2013.txt
+5,2013,session,Prosody,,,,slate2013.txt
+5,2013,paper,Naturalness on Japanese pronunciation before and after shadowing training and prosody modified stimuli,A. Rongna; Ryoko Hayashi; Tatsuya Kitamura,Prosody,,slate2013.txt
+5,2013,paper,Quantifying and evaluating the impact of prosodic differences of foreign-accented English,Hansjörg Mixdorff; Murray J. Munro,Prosody,,slate2013.txt
+5,2013,paper,Prosodic chunking of German as a foreign language,Hansjörg Mixdorff; Hamurabi Gamboa Rosales,Prosody,,slate2013.txt
+5,2013,paper,Applying rhythm metrics to non-native spontaneous speech,Catherine Lai; Keelan Evanini; Klaus Zechner,Prosody,,slate2013.txt
+5,2013,session,Phonetics / Phonology,,,,slate2013.txt
+5,2013,paper,Underdifferentiation of English lexical stress contrasts by L2 taiwan speakers,Chiu-yu Tseng; Chao-yu Su; Tanya Visceglia,Phonetics / Phonology,,slate2013.txt
+5,2013,paper,Intermediate phonetic realizations in a Japanese accented L2 Spanish corpus,Mario Carranza,Phonetics / Phonology,,slate2013.txt
+5,2013,paper,Universal contrastive analysis as a learning principle in CAPT,Jacques Koreman; Preben Wik; Olaf Husby; Egil Albertsen,Phonetics / Phonology,,slate2013.txt
+5,2013,paper,Automatic recognition of vowel length in Japanese for a CALL system motivated by perceptual experiments,Greg Short; Keikichi Hirose; Nobuaki Minematsu,Phonetics / Phonology,,slate2013.txt
+5,2013,paper,Speaker-based accented English clustering using a world English archive,Han-Ping Shen; Nobuaki Minematsu; Takehiko Makino; Steven H. Weinberger; Teeraphon Pongkittiphan; Chung-Hsien Wu,Phonetics / Phonology,,slate2013.txt
+5,2013,paper,A corpus-based analysis of Korean segments produced by Japanese learners,Hyejin Hong; Sunhee Kim; Minhwa Chung,Phonetics / Phonology,,slate2013.txt
+6,2015,session,Automatic Assessment,,,,slate2015.txt
+6,2015,paper,"How many speakers, how many texts – the automatic assessment of non-native prosody",Florian Hönig; Anton Batliner; Elmar Nöth,Automatic Assessment,,slate2015.txt
+6,2015,paper,Automatically grading learners’ English using a Gaussian process,Rogier C. van Dalen; Katherine M Knill; Mark Gales,Automatic Assessment,,slate2015.txt
+6,2015,paper,Automatic scoring of non-native children’s spoken language proficiency,Khairun-nisa Hassanali; Su-Youn Yoon; Lei Chen,Automatic Assessment,,slate2015.txt
+6,2015,paper,Automatic prediction of intelligibility of English words spoken with Japanese accents – comparative study of features and models used for prediction,Teeraphon Pongkittiphan; Nobuaki Minematsu; Takehiko Makino; Daisuke Saito; Keikichi Hirose,Automatic Assessment,,slate2015.txt
+6,2015,paper,Word-level F0 modeling in the automated assessment of non-native read speech,Xinhao Wang; Keelan Evanini; Su-Youn Yoon,Automatic Assessment,,slate2015.txt
+6,2015,session,From Pronunciation to Conversation,,,,slate2015.txt
+6,2015,paper,Towards a conversational expert system for rhetorical and vocal quality assessment in call center talks,Mathias Walther; Baldur Neuber; Oliver Jokisch; Taïeb Mellouli,From Pronunciation to Conversation,,slate2015.txt
+6,2015,paper,Corpus-based pronunciation variation rule analysis for singapore English,Wenda Chen; Nancy F. Chen; Boon Pang Lim; Bin Ma,From Pronunciation to Conversation,,slate2015.txt
+6,2015,paper,Declarative and interrogative Mandarin intonation by native speakers and Cantonese L2 learners,Wentao Gu; Lei Liu,From Pronunciation to Conversation,,slate2015.txt
+6,2015,paper,Classtranscribe: a new tool with new educational opportunities for student crowdsourced college lecture transcription,Jia Chen Ren; Mark Hasegawa-Johnson; Lawrence Angrave,From Pronunciation to Conversation,,slate2015.txt
+6,2015,paper,Detection of phone boundaries for non-native speech using French-German models,Dominique Fohr; Odile Mella,From Pronunciation to Conversation,,slate2015.txt
+6,2015,session,Demo Session,,,,slate2015.txt
+6,2015,demo,An open platform that allows non-expert users to build and deploy speech-enabled online CALL courses,Manny Rayner; Claudia Baur; Pierrette Bouillon; Cathy Chua; Nikos Tsourakis,Demo Session,,slate2015.txt
+6,2015,demo,A CAPT tool for training and research on lexical stress errors in German,Anjana Sofia Vakil,Demo Session,,slate2015.txt
+6,2015,demo,Pinpointing the difference – visual comparison of non-native speaker groups,Florian Hönig; Sebastian Wankerl; Anton Batliner; Elmar Nöth,Demo Session,,slate2015.txt
+6,2015,demo,Development of a prosodic reading tutor of Japanese – effective use of TTS and F0 contour modeling techniques for CALL,Nobuaki Minematsu; Hiroya Hashimoto; Hiroko Hirano; Daisuke Saito,Demo Session,,slate2015.txt
+6,2015,demo,Massive pronunciation training via mobile applications,Hui Lin,Demo Session,,slate2015.txt
+6,2015,demo,Lingunia world of learning,Karina Matthes; Rico Petrick; Horst-Udo Hain,Demo Session,,slate2015.txt
+6,2015,session,Assessment and Practice,,,,slate2015.txt
+6,2015,paper,Automatic classification of lexical stress errors for German CAPT,Anjana Sofia Vakil; Jürgen Trouvain,Assessment and Practice,,slate2015.txt
+6,2015,paper,Self-imitation in prosody training: a study on Japanese learners of Italian,Elisa Pellegrino; Debora Vigliano,Assessment and Practice,,slate2015.txt
+6,2015,paper,Using Karaoke to enhance reading while listening: impact on word memorization and eye movements,Emilie Gerbier; Gérard Bailly; Marie-Line Bosse,Assessment and Practice,,slate2015.txt
+6,2015,paper,ASR technology to empower partial and synchronized caption for L2 listening development,Maryam Sadat Mirzaei; Tatsuya Kawahara,Assessment and Practice,,slate2015.txt
+6,2015,paper,An improved DNN-based approach to mispronunciation detection and diagnosis of L2 learners’ speech,Wenping Hu; Yao Qian; Frank K. Soong,Assessment and Practice,,slate2015.txt
+6,2015,session,Grammar,,,,slate2015.txt
+6,2015,paper,Becoming literate while learning a second language – practicing reading aloud,Catia Cucchiarini; Mario Ganzeboom; Joost van Doremalen; Helmer Strik,Grammar,,slate2015.txt
+6,2015,paper,Supervised learning of response grammars in a spoken call system,Manny Rayner; Claudia Baur; Cathy Chua; Nikos Tsourakis,Grammar,,slate2015.txt
+6,2015,paper,Automatic detection of grammatical structures from non-native speech,Suma Bhat; Su-Youn Yoon; Diane Napolitano,Grammar,,slate2015.txt
+6,2015,session,Pronunciation Analysis,,,,slate2015.txt
+6,2015,paper,Modeling pronunciation variations for non-native speech recognition of Korean produced by Chinese learners,Seung Hee Yang; Minsoo Na; Minhwa Chung,Pronunciation Analysis,,slate2015.txt
+6,2015,paper,Analysis of phone errors in computer recognition of children’s speech,Eva Fringi; Jill Fain Lehman; Martin Russell,Pronunciation Analysis,,slate2015.txt
+6,2015,paper,Analysis of phone confusion matrices in a manually annotated French-German learner corpus,Denis Jouvet; Anne Bonneau; Jürgen Trouvain; Frank Zimmerer; Yves Laprie; Bernd Möbius,Pronunciation Analysis,,slate2015.txt
+6,2015,session,From Phones to Serious Games,,,,slate2015.txt
+6,2015,paper,Helping non-expert users develop online spoken CALL courses,Manny Rayner; Claudia Baur; Pierrette Bouillon; Cathy Chua; Nikos Tsourakis,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Integrating acoustic and state-transition models for free phone recognition in L2 English speech using multi-distribution deep neural networks,Kun Li; Xiaojun Qian; Shiying Kang; Pengfei Liu; Helen Meng,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Implementation and test of a serious game based on minimal pairs for pronunciation training,David Escudero; Enrique Cámara Arenas; Cristian Tejedor Garcia; César González Ferreras; Valentín Cardeñoso Payo,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Rapid development of public health education systems in low-literacy multilingual environments: combating ebola through voice messaging,Nikolas Wolfe; Juneki Hong; Agha Ali Raza; Bhiksha Raj; Roni Rosenfeld,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Web-based mini-games for language learning that support spoken interaction,Helmer Strik; Luigi Palumbo; Febe de Wet; Catia Cucchiarini,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Inter-annotator agreement for a speech corpus pronounced by French and German language learners,Odile Mella; Dominique Fohr; Anne Bonneau,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Evaluating synthetic speech in an Irish CALL application: influences of predisposition and of the holistic environment,Neasa Ní Chiaráin; Ailbhe Ní Chasaide,From Phones to Serious Games,,slate2015.txt
+6,2015,paper,Linking MOOC courseware to accommodate diverse learner backgrounds,Shang-Wen Li; Victor Zue,From Phones to Serious Games,,slate2015.txt
+6,2015,session,Text,,,,slate2015.txt
+6,2015,paper,Annotating meta-discourse in academic lectures from different disciplines,Ghada Alharbi; Raymond W. M. Ng; Thomas Hain,Text,,slate2015.txt
+6,2015,paper,German phonics game using speech synthesis – a longitudinal study about the effect on orthography skills,Kay Berkling; Nadine Pflaumer; Rémi Lavalley,Text,,slate2015.txt
+6,2015,paper,Text-to-speech enhanced ebooks for emerging literacy development,Febe de Wet; Laurette Marais; Daleen Klop,Text,,slate2015.txt
+6,2015,session,Organizers,,,,slate2015.txt
+6,2015,talk,Organizing committee,Stefan Steidl (organizer); Anton Batliner (organizer); Oliver Jokisch (organizer),Organizers,,slate2015.txt
+7,2017,session,Robot-assisted language learning,,,,slate2017.txt
+7,2017,paper,Was it something I said? Facial Expressions in Language Learning,John Sloan; Julie Carson-Berndsen,Robot-assisted language learning,,slate2017.txt
+7,2017,paper,A First Visit to the Robot Language Café,José Lopes; Olov Engwall; Gabriel Skantze,Robot-assisted language learning,,slate2017.txt
+7,2017,paper,Measuring Effect of Repetitive Queries and Implicit Learning with Joining-in-type Robot Assisted Language Learning System,Albara Khalifa; Tsuneo Kato; Seiichi Yamamoto,Robot-assisted language learning,,slate2017.txt
+7,2017,paper,Emotion and Memory Model for a Robotic Tutor as a Social Partner in a Learning Environment,Muneeb Ahmad; Omar Mubin; Suleman Shahid; Joanne Orlando,Robot-assisted language learning,,slate2017.txt
+7,2017,session,Poster session 1,,,,slate2017.txt
+7,2017,paper,Evaluating the Efficiency of Synthetic Voice for Providing Corrective Feedback in a Pronunciation Training Tool Based on Minimal Pairs,Cristian Tejedor Garcia; David Escudero; César González Ferreras; Enrique Cámara Arenas; Valentín Cardeñoso Payo,Poster session 1,,slate2017.txt
+7,2017,paper,Investigation of teacher-selected sentences and machine-suggested sentences in terms of correlation between human ratings and GOP-based machine scores,Yutaka Yamauchi; Junwei Yue; Kayoko Ito; Nobuaki Minematsu,Poster session 1,,slate2017.txt
+7,2017,paper,Towards a Tool for Automatic Spelling Error Analysis and Feedback Generation for Freely Written German Texts Produced by Primary School Children,Ronja Laarmann-Quante,Poster session 1,,slate2017.txt
+7,2017,paper,Transfer Learning based Non-native Acoustic Modeling for Pronunciation Error Detection,Richeng Duan; Tatsuya Kawahara; Masatake Dantsuji; Hiroaki Nanjo,Poster session 1,,slate2017.txt
+7,2017,paper,Effects of Educational Context on Learners’ Ratings of a Synthetic Voice,Neasa Ní Chiaráin; Ailbhe Ní Chasaide,Poster session 1,,slate2017.txt
+7,2017,session,Pronunciation assessment,,,,slate2017.txt
+7,2017,paper,Linguistic Factors Affecting Evaluation of L2 Korean Speech Proficiency,Seung Hee Yang; Minhwa Chung,Pronunciation assessment,,slate2017.txt
+7,2017,paper,Automatic Characterisation of the Pronunciation of Non-native English Speakers using Phone Distance Features,Konstantinos Kyriakopoulos; Mark Gales; Katherine M Knill,Pronunciation assessment,,slate2017.txt
+7,2017,paper,Mispronunciation Diagnosis of L2 English at Articulatory Level Using Articulatory Goodness-Of-Pronunciation Features,Hyuksu Ryu; Minhwa Chung,Pronunciation assessment,,slate2017.txt
+7,2017,session,CALL shared task,,,,slate2017.txt
+7,2017,paper,Overview of the 2017 Spoken CALL Shared Task,Claudia Baur; Cathy Chua; Johanna Gerlach; Manny Rayner; Martin Russell; Helmer Strik; Xizi Wei,CALL shared task,,slate2017.txt
+7,2017,paper,Spoken CALL Shared Task system description,Andrew Caines,CALL shared task,,slate2017.txt
+7,2017,paper,The CSU-K Rule-Based Pipeline System for Spoken CALL Shared Task,Nico Axtmann; Carolina Mehmet; Kay Berkling,CALL shared task,,slate2017.txt
+7,2017,paper,The University of Birmingham 2017 SLaTE CALL Shared Task Systems,Mengjie Qian; Xizi Wei; Peter Jančovič; Martin Russell,CALL shared task,,slate2017.txt
+7,2017,paper,Using an Automated Content Scoring Engine for Spoken CALL Responses: The ETS submission for the Spoken CALL Challenge,Keelan Evanini; Matthew Mulholland; Eugene Tsuprun; Yao Qian,CALL shared task,,slate2017.txt
+7,2017,paper,Deep-Learning Based Automatic Spontaneous Speech Assessment in a Data-Driven Approach for the 2017 SLaTE CALL Shared Challenge,Yoo Rhee Oh; Hyung-Bae Jeon; Hwa Jeon Song; Byung Ok Kang; Yun-Kyung Lee; Jeon-Gue Park; Yun-Keun Lee,CALL shared task,,slate2017.txt
+7,2017,paper,Syntactic and semantic features for human like judgement in spoken CALL,Ahmed Magooda; Diane Litman,CALL shared task,,slate2017.txt
+7,2017,session,Reading assessment,,,,slate2017.txt
+7,2017,paper,A System for Asessing Children Readings as School,Stefano Artuso; Luca Cristoforetti; Daniele Falavigna; Roberto Gretter; Nadia Mana; Gianluca Schiavo,Reading assessment,,slate2017.txt
+7,2017,paper,Automatic Assessment of Children's L2 Reading for Accuracy and Fluency,Kamini Sabu; Prakhar Swarup; Hitesh Tulsiani; Preeti Rao,Reading assessment,,slate2017.txt
+7,2017,paper,Improving fluency of young readers: introducing a Karaoke to learn how to breathe during a Reading-while-Listening task,Erika Godde; Gérard Bailly; David Escudero; Marie-Line Bosse; Maryse Bianco; Coriandre Vilain,Reading assessment,,slate2017.txt
+7,2017,session,Discourse and spontaneous speech,,,,slate2017.txt
+7,2017,paper,Modeling Discourse Coherence for the Automated Scoring of Spontaneous Spoken Responses,Xinhao Wang; Keelan Evanini; Klaus Zechner; Matthew Mulholland,Discourse and spontaneous speech,,slate2017.txt
+7,2017,paper,CARAMILLA - Speech Mediated Language Learning Modules for Refugee and High School Learners of English and Irish,Emer Gilmartin; Jaebok Kim; Alpha Diallo; Yong Zhao; Neasa Ní Chiaráin; Ketong Su; Yuyun Huang; Benjamin Cowan; Nick Campbell,Discourse and spontaneous speech,,slate2017.txt
+7,2017,paper,An attention based model for off-topic spontaneous spoken response detection: An Initial Study,Andrey Malinin; Katherine M Knill; Anton Ragni; Yu Wang; Mark Gales,Discourse and spontaneous speech,,slate2017.txt
+7,2017,session,Poster session 2,,,,slate2017.txt
+7,2017,paper,Empirical Evaluation of the Communicative Effectiveness of an Automatic Speech-to-Speech Translation System,Xinhao Wang; Keelan Evanini,Poster session 2,,slate2017.txt
+7,2017,paper,Detecting listening difficulty for second language learners using Automatic Speech Recognition errors,Maryam Sadat Mirzaei; Kourosh Meshgi; Tatsuya Kawahara,Poster session 2,,slate2017.txt
+7,2017,paper,Predicting Clinical Evaluations of Children’s Speech with Limited Data Using Exemplar Word Template References,Gary Yeung; Amber Afshan; Kaan Ege Ozgun; Canton Kaewtip; Steven M. Lulich; Abeer Alwan,Poster session 2,,slate2017.txt
+7,2017,paper,Deep Context Model for Grammatical Error Correction,Chuan Wang; Ruobing Li; Hui Lin,Poster session 2,,slate2017.txt
+7,2017,paper,Studies of a Self-Administered Oral Reading Assessment,Jared Bernstein; Jian Cheng; Jennifer Balogh; Elizabeth Rosenfeld,Poster session 2,,slate2017.txt
+7,2017,session,Serious games,,,,slate2017.txt
+7,2017,paper,Speech perception training as a serious game in the EFL classroom,Marlisa Hommel,Serious games,,slate2017.txt
+7,2017,paper,Menusigne: A Serious Game for Learning Sign Language Grammar,Manny Rayner; Irene Strasly; Nikos Tsourakis; Johanna Gerlach; Pierrette Bouillon,Serious games,,slate2017.txt
+7,2017,session,Demo papers,,,,slate2017.txt
+7,2017,demo,Lärka: an online platform where language learning meets natural language processing,Ildiko Pilan; David Alfter; Elena Volodina,Demo papers,,slate2017.txt
+7,2017,demo,"New Features and Effectiveness of Suzuki-kun, the First and Only Prosodic Reading Tutor of Tokyo Japanese",Nobuaki Minematsu; Daisuke Saito,Demo papers,,slate2017.txt
+7,2017,demo,Development and Maintenance of Practical and In-service Systems for Recording Shadowing Utterances and Their Assessment,Junwei Yue; Daisuke Saito; Nobuaki Minematsu; Yutaka Yamauchi; Kayoko Ito,Demo papers,,slate2017.txt
+7,2017,demo,A pipeline for automatic assessment of foreign language pronunciation,Aku Rouhe; Reima Karhila; Heini Kallio; Mikko Kurimo,Demo papers,,slate2017.txt
+7,2017,session,Organizers,,,,slate2017.txt
+7,2017,talk,Organizing committee,Olov Engwall (organizer); Iolanda Leite (organizer); Helmer Strik (organizer); José Lopes (organizer),Organizers,,slate2017.txt
+8,2019,session,Paper Session I (Spoken CALL Shared Task),,,,slate2019.txt
+8,2019,paper,Overview of the 2019 Spoken CALL Shared Task,Claudia Baur; Andrew Caines; Cathy Chua; Johanna Gerlach; Mengjie Qian; Manny Rayner; Martin Russell; Helmer Strik; Xizi Wei,Paper Session I (Spoken CALL Shared Task),,slate2019.txt
+8,2019,paper,The FBK system for the 2019 Spoken CALL Shared Task,Roberto Gretter; Marco Matassoni; Daniele Falavigna,Paper Session I (Spoken CALL Shared Task),,slate2019.txt
+8,2019,paper,The University of Birmingham 2019 Spoken CALL Shared Task Systems: Exploring the importance of word order in text processing,Mengjie Qian; Peter Jančovič; Martin Russell,Paper Session I (Spoken CALL Shared Task),,slate2019.txt
+8,2019,paper,Embedding-based system for the Text part of CALL v3 shared task,Volodymyr Sokhatskyi; Olga Zvyeryeva; Ievgen Karaulov; Dmytro Tkanov,Paper Session I (Spoken CALL Shared Task),,slate2019.txt
+8,2019,session,Paper Session II (Pronunciation),,,,slate2019.txt
+8,2019,paper,Prototyping a web-based phonetic training game to improve /r/-/l/ identification by Japanese learners of English,Adriana Guevara-Rukoz; Alexander Martin; Yutaka Yamauchi; Nobuaki Minematsu,Paper Session II (Pronunciation),,slate2019.txt
+8,2019,paper,Automatic Scoring Minimal-Pair Pronunciation Drills by Using Recognition Likelihood Scores and Phonological Features,Lei Chen; Qianyong Gao; Qiubing Liang; Jiahong Yuan; Yang Liu,Paper Session II (Pronunciation),,slate2019.txt
+8,2019,paper,Automatic assessment of pronunciation and its dependent factors by exploring their interdependencies using DNN and LSTM,Aparna Srinivasan; Chiranjeevi Yarra; Prasanta Kumar Ghosh,Paper Session II (Pronunciation),,slate2019.txt
+8,2019,session,Demo Session,,,,slate2019.txt
+8,2019,demo,voisTUTOR: Virtual Operator for Interactive Spoken English TUTORing,Chiranjeevi Yarra; Prasanta Kumar Ghosh,Demo Session,,slate2019.txt
+8,2019,demo,Demonstration of LARA: A Learning and Reading Assistant,Elham Akhlaghi; Branislav Bédi; Matthias Butterweck; Cathy Chua; Johanna Gerlach; Hanieh Habibi; Junta Ikeda; Manny Rayner; Sabina Sestigiani; Ghil'ad Zuckermann,Demo Session,,slate2019.txt
+8,2019,demo,Fluidity: Developing second language fluency with real-time feedback during speech practice,Ralph L. Rose,Demo Session,,slate2019.txt
+8,2019,demo,"A robotic interface for the administration of language, literacy, and speech pathology assessments for children",Gary Yeung; Alison L. Bailey; Amber Afshan; Morgan Tinkler; Marlen Q. Pérez; Alejandra Martin; Anahit A. Pogossian; Samuel Spaulding; Hae Won Park; Manushaqe Muco; Abeer Alwan; Cynthia Breazeal,Demo Session,,slate2019.txt
+8,2019,session,"Paper Session III (Comprehensibility, Intelligibility, and Dialect Classification)",,,,slate2019.txt
+8,2019,paper,Native Listeners' Shadowing of Non-native Utterances as Spoken Annotation Representing Comprehensibility of the Utterances,Zhenchao Lin; Yusuke Inoue; Tasavat Trisitichoke; Shintaro Ando; Daisuke Saito; Nobuaki Minematsu,"Paper Session III (Comprehensibility, Intelligibility, and Dialect Classification)",,slate2019.txt
+8,2019,paper,Acoustic correlates of speech intelligibility: the usability of the eGeMAPS feature set for atypical speech,Wei Xue; Catia Cucchiarini; Roeland van Hout; Helmer Strik,"Paper Session III (Comprehensibility, Intelligibility, and Dialect Classification)",,slate2019.txt
+8,2019,paper,Implementing and Evaluating Methods of Dialect Classification on Read and Spontaneous German Speech,Johanna Dobbriner; Oliver Jokisch,"Paper Session III (Comprehensibility, Intelligibility, and Dialect Classification)",,slate2019.txt
+8,2019,session,Poster Session,,,,slate2019.txt
+8,2019,paper,Teaching American English pronunciation using a TTS service,Jorge Proenca; Ganna Raboshchuk; Ângela Costa; Paula Lopez-Otero; Xavier Anguera,Poster Session,,slate2019.txt
+8,2019,paper,Corpora Design and Score Calibration for Text Dependent Pronunciation Proficiency Recognition,Fred Richardson; John Steinberg; Gordon Vidaver; Steve Feinstein; Ray Budd; Jennifer Melot; Paul Gatewood; Douglas Jones,Poster Session,,slate2019.txt
+8,2019,paper,Noise robust goodness of pronunciation measures using teacher's utterance,Sweekar Sudhakara; Manoj Kumar Ramanathi; Chiranjeevi Yarra; Anurag Das; Prasanta Kumar Ghosh,Poster Session,,slate2019.txt
+8,2019,paper,Disfluency Detection for Spoken Learner English,Yiting Lu; Mark Gales; Katherine M Knill; Potsawee Manakul; Yu Wang,Poster Session,,slate2019.txt
+8,2019,paper,Comparison of automatic syllable stress detection quality with time-aligned boundaries and context dependencies,Chiranjeevi Yarra; Manoj Kumar Ramanathi; Prasanta Kumar Ghosh,Poster Session,,slate2019.txt
+8,2019,paper,Using K-Means in SVR-Based Text Difficulty Estimation,Ray Budd; Tamas Marius; Paul Gatewood; Doug Jones,Poster Session,,slate2019.txt
+8,2019,paper,"Tagging child-adult interactions in naturalistic, noisy, daylong school environments using i-vector based diarization system",Prasanna V. Kothalkar; Dwight Irvin; Ying Luo; Joanne Rojas; John Nash; Beth Rous; John H. L. Hansen,Poster Session,,slate2019.txt
+8,2019,session,Paper Session IV (Call Systems and Reading Prosody),,,,slate2019.txt
+8,2019,paper,An Scéalaí: autonomous learners harnessing speech and language technologies,Neasa Ní Chiaráin; Ailbhe Ní Chasaide,Paper Session IV (Call Systems and Reading Prosody),,slate2019.txt
+8,2019,paper,Overview of LARA: A Learning and Reading Assistant,Elham Akhlaghi; Branislav Bédi; Matthias Butterweck; Cathy Chua; Johanna Gerlach; Hanieh Habibi; Junta Ikeda; Manny Rayner; Sabina Sestigiani; Ghil'ad Zuckermann,Paper Session IV (Call Systems and Reading Prosody),,slate2019.txt
+8,2019,paper,Reading Prosody Development: Automatic Assessment for a Longitudinal Study,Erika Godde; Gérard Bailly; Marie-Line Bosse,Paper Session IV (Call Systems and Reading Prosody),,slate2019.txt
+8,2019,session,Paper Session V (Classroom),,,,slate2019.txt
+8,2019,paper,"Transfer Learning based Audio Classification for a noisy and speechless recordings detection task, in a classroom context",Mohamed El Hajji; Morgane Daniel; Lucile Gelin,Paper Session V (Classroom),,slate2019.txt
+8,2019,paper,Students' acceptance of MySpeechTrainer to improve spoken Academic English,Helmer Strik; Anna Ovchinnikova; Camilla Giannini; Angela Pantazi; Catia Cucchiarini,Paper Session V (Classroom),,slate2019.txt
+8,2019,paper,Does Speaking Training Application with Speech Recognition Motivate Junior High School Students in Actual Classroom? -- A Case Study,Satoshi Kobashikawa; Atushi Odakura; Takao Nakamura; Takeshi Mori; Kimitaka Endo; Takafumi Moriya; Ryo Masumura; Yushi Aono; Nobuaki Minematsu,Paper Session V (Classroom),,slate2019.txt
+8,2019,session,Organizers,,,,slate2019.txt
+8,2019,talk,Organizing committee,Barbara Schuppler (organizer); Helmer Strik (organizer); Keelan Evanini (organizer),Organizers,,slate2019.txt
+9,2023,session,Keynote: Nancy F. Chen,,,,slate2023.txt
+9,2023,keynote,Inclusive AI for Language Learning,Nancy F. Chen,Keynote: Nancy F. Chen,,slate2023.txt
+9,2023,session,Oral Session 1 (Reading),,,,slate2023.txt
+9,2023,paper,Analyzing Multiple-Choice Reading and Listening Comprehension Tests,Vatsal Raina; Adian Liusie; Mark Gales,Oral Session 1 (Reading),,slate2023.txt
+9,2023,paper,Comparing phoneme recognition systems on the detection and diagnosis of reading mistakes for young children's oral reading evaluation,Lucile Gelin; Morgane Daniel; Thomas Pellegrini; Julien Pinquier,Oral Session 1 (Reading),,slate2023.txt
+9,2023,paper,"Measuring Word Correctness in Young Initial Readers: Comparing Assessments from Teachers, Phoneticians, and ASR Models",Wieke Harmsen; Ferdy Hubers; Roeland van Hout; Catia Cucchiarini; Helmer Strik,Oral Session 1 (Reading),,slate2023.txt
+9,2023,paper,Enhancing ASR-Based Educational Applications: Peer Evaluation of Non-Native Child Speech,Simone Wills; Cristian Tejedor Garcia; Catia Cucchiarini; Helmer Strik,Oral Session 1 (Reading),,slate2023.txt
+9,2023,session,Oral Session 2 (Pronunciation (segmental)),,,,slate2023.txt
+9,2023,paper,A pronunciation Scoring System Embedded into Children’s Foreign Language Learning Games with Experimental Verification of Learning Benefits,Reima Karhila; Sari Ylinen; Anna-Riikka Smolander; Aku Rouhe; Ragheb Al-Ghezi; Yaroslav Getman; Tamas Grosz; Maria Uther; Mikko Kurimo,Oral Session 2 (Pronunciation (segmental)),,slate2023.txt
+9,2023,paper,SpeechBlender: Speech Augmentation Framework for Mispronunciation Data Generation,Yassine EL Kheir; Shammur Chowdhury; Ahmed Ali; Hamdy Mubarak; Shazia Afzal,Oral Session 2 (Pronunciation (segmental)),,slate2023.txt
+9,2023,paper,Sensitivity to Phonemic Contrasts and Insensitivity to Non-phonemic Contrasts of Various Speech Representations Tested for L2 Speech Assessment,Haitong Sun; Yingxiang Gao; Yusuke Shozui; Tong Ma; Nobuaki Minematsu,Oral Session 2 (Pronunciation (segmental)),,slate2023.txt
+9,2023,paper,Multi-task wav2vec2 Serving as a Pronunciation Training System for Children,Yaroslav Getman; Ragheb Al-Ghezi; Tamas Grosz; Mikko Kurimo,Oral Session 2 (Pronunciation (segmental)),,slate2023.txt
+9,2023,session,Oral Session 3 (L2 Speech),,,,slate2023.txt
+9,2023,paper,Can the decoded text from automatic speech recognition effectively detect spoken grammar errors?,Chowdam Venkata Thirumala Kumar; Meenakshi Sirigiraju; Rakesh Vaideeswaran; Prasanta Kumar Ghosh; Chiranjeevi Yarra,Oral Session 3 (L2 Speech),,slate2023.txt
+9,2023,paper,Learners' Prosodic Control in the Task of Expressive Storytelling and Predicted Native Listeners' Impressions of the Learners' Speech,Chihiro Shoda; Yingxiang Gao; Yurun He; Nobuaki Minematsu; Noriko Nakanishi; Daisuke Saito,Oral Session 3 (L2 Speech),,slate2023.txt
+9,2023,paper,Distinctive Features for Classifying Spoken Native Versus Non-Native Speech,Xing Wei; Catia Cucchiarini; Roeland van Hout; Helmer Strik,Oral Session 3 (L2 Speech),,slate2023.txt
+9,2023,paper,Using Practice Data to Measure the Progress of CALL System Users,Wenwei Dong; Akos Steger; Muzakki Bashori; Roeland van Hout; Helmer Strik,Oral Session 3 (L2 Speech),,slate2023.txt
+9,2023,session,Poster Session 1 (Pronunciation),,,,slate2023.txt
+9,2023,paper,End-to-End Mispronunciation Detection and Diagnosis for Non-native English Speech,Wenwei Dong; Catia Cucchiarini; Helmer Strik,Poster Session 1 (Pronunciation),,slate2023.txt
+9,2023,paper,Towards Acoustic-to-Articulatory Inversion for Pronunciation Training,Charles G McGhee; Katherine M Knill; Mark Gales,Poster Session 1 (Pronunciation),,slate2023.txt
+9,2023,paper,Mispronunciation detection using self-supervised speech representations,Jazmín Vidal; Pablo Riera; Luciana Ferrer,Poster Session 1 (Pronunciation),,slate2023.txt
+9,2023,session,Poster Session 1 (Text),,,,slate2023.txt
+9,2023,paper,Analyzing the Trade Space in Multi-lingual Automatic Text Difficulty Estimation,Esther Gupta; Douglas Jones,Poster Session 1 (Text),,slate2023.txt
+9,2023,paper,Effective Neural Modeling Leveraging Readability Features for Automated Essay Scoring,Tzu-I Wu; Tien-Hong Lo; Fu-An Chao; Yao-Ting Sung; Berlin Chen,Poster Session 1 (Text),,slate2023.txt
+9,2023,session,Poster Session 1 (Early Career),,,,slate2023.txt
+9,2023,paper,Multi-View Multi-Task Representation Learning for Mispronunciation Detection,Yassine EL Kheir; Shammur Chowdhury; Ahmed Ali,Poster Session 1 (Early Career),,slate2023.txt
+9,2023,paper,BERT Models for Disfluency Detection of Spoken Learner English,Lucy Skidmore; Roger Moore,Poster Session 1 (Early Career),,slate2023.txt
+9,2023,session,Poster Session 1 (Demos),,,,slate2023.txt
+9,2023,paper,Flowchase: a Mobile Application for Pronunciation Training,Noé Tits; Zoé Broisson,Poster Session 1 (Demos),,slate2023.txt
+9,2023,paper,ELSA Speech Analyzer: English Communication Assessment of Spontaneous Speech,Xavier Anguera; Jorge Proenca; Kristina Gulordava; Balazs Tarjan; Nicholas Parslow; Vladimir Dobrovolskii; Francisco Valente; Raphael Girard,Poster Session 1 (Demos),,slate2023.txt
+9,2023,paper,ListenHere: a CALL integration resource for migrants in Ireland using local community sourced material,Emer Gilmartin; Anna Zajko; Ciara Hamilton,Poster Session 1 (Demos),,slate2023.txt
+9,2023,session,Poster Session 2 (Spoken Language Analysis),,,,slate2023.txt
+9,2023,paper,Automatic Assessment of Conversational Speaking Tests,Simon W McKnight; Arda Civelekoglu; Mark Gales; Stefano Bannò; Adian Liusie; Katherine M Knill,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Adapting an ASR Foundation Model for Spoken Language Assessment,Rao Ma; Mengjie Qian; Mark Gales; Katherine M Knill,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Graph-Enhanced Transformer Architecture with Novel Use of CEFR Vocabulary Profile and Filled Pauses in Automated Speaking Assessment,Jiun Ting Li; Tien-Hong Lo; Bi-Cheng Yan; Yung-Chang Hsu; Berlin Chen,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Retention Effects of Form-focused English Speaking Training Based on Question-Answering Task in Comparison with Repeating Task using Robot-assisted Language Learning System,Daiki Muramoto; Tsuneo Kato; Akihiro Tamura; Seiichi Yamamoto,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Towards Automatically Assessing Children's Oral Picture Description Tasks,Hariram Veeramani; Natarajan Balaji Shankar; Alexander Johnson; Abeer Alwan,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Measuring Intelligibility in Non-native Speech: The Usability of Automatically Extracted Acoustic-Phonetic Features,Xing Wei; Catia Cucchiarini; Roeland van Hout; Helmer Strik,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Assessment of L2 Oral Proficiency Using Self-Supervised Speech Representation Learning,Stefano Bannò; Katherine M Knill; Marco Matassoni; Vyas Raina; Mark Gales,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Density and Entropy of Spoken Syllables in American English and Japanese English Estimated with Acoustic Word Embeddings,Yusuke Shozui; Nobuaki Minematsu; Noriko Nakanishi; Daisuke Saito,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Grammatical Error Correction for L2 Speech Using Publicly Available Data,Stefano Bannò; Michela Rais; Marco Matassoni,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Unsupervised Multilingual Topic Segmentation of Video Lectures: What can Hierarchical Labels tell us about the Performance?,Steffen Freisinger; Fabian Schneider; Aaricia Herygers; Munir Georges; Tobias Bocklet; Korbinian Riedhammer,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Annotation of L2 English Speech for Developing and Evaluating End-to-End Spoken Grammatical Error Correction,Katherine M Knill; Diane Nicholls; Mark Gales; Pawel Stroinski; Alex Watkinson,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Exploring Speech Representations for Proficiency Assessment in Language Learning,Elaf Islam; Chanho Park; Thomas Hain,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,A Punctuation Restoration System For L2 Speech Using Text And Acoustic Features,Seongjin Park; Aaron Albin; Rutuja Ubale,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,paper,Learner and Linguistic Factors in Commercial ASR Use for Spoken Language Practice: A Focus on Form,Elizabeth Bear; Stephen Bodnar; Xiaobin Chen,Poster Session 2 (Spoken Language Analysis),,slate2023.txt
+9,2023,session,Joint SIGUL-SLaTE Session,,,,slate2023.txt
+9,2023,paper,"New data, benchmark and baseline for L2 speaking assessment for low-resource languages",Mikko Kurimo; Yaroslav Getman; Ekaterina Voskoboinik; Ragheb Al-Ghezi; Heini Kallio; Mikko Kuronen; Anna von Zansen; Raili Hilden; Sirkku Kronholm; Ari Huhta; Krister Linden,Joint SIGUL-SLaTE Session,,slate2023.txt
+9,2023,paper,An Bat Mírialta: Stateful Development of an Irregular Verb Bot for Irish,John Sloan; Neasa Ní Chiaráin,Joint SIGUL-SLaTE Session,,slate2023.txt
+9,2023,paper,Filling the SLaTE: examining the contribution LLMs can make to Irish iCALL content generation,Neasa Ní Chiaráin; Oisín Nolan; Neimhin Robinson Gunning; Madeleine Comtois,Joint SIGUL-SLaTE Session,,slate2023.txt
+9,2023,paper,Mol an Óige: a phonological awareness and early literacy platform for Irish,Ailbhe Ní Chasaide; Neasa Ní Chiaráin; Rian Errity; Oskar Mroz; Ornait Ní hAonghusa; Sibéal Ní Chasaide; Anna Giovannini; Emily Barnes,Joint SIGUL-SLaTE Session,,slate2023.txt
+9,2023,session,Organizers,,,,slate2023.txt
+9,2023,talk,Organizing committee,Helmer Strik (organizer); Rahul Divekar (organizer); Catia Cucchiarini (organizer),Organizers,,slate2023.txt
+10,2025,session,Keynote: Abeer Alwan,,,,slate2025.txt
+10,2025,keynote,Advances and Challenges of Child ASR,Abeer Alwan,Keynote: Abeer Alwan,,slate2025.txt
+10,2025,session,Oral Session 1: Spoken Language Assessment and Scoring,,,,slate2025.txt
+10,2025,paper,Leveraging ASR and LLMs for Automated Scoring and Feedback in Children's Spoken Language Assessments,Natarajan Balaji Shankar; Kaiyuan Zhang; Andre Mai; Mohan Shi; Alaria Long; Julie Washington; Robin Morris; Abeer Alwan,Oral Session 1: Spoken Language Assessment and Scoring,,slate2025.txt
+10,2025,paper,Towards explainable automatic spoken language assessment,Marian Marchal; Joey Stuiver; Nafsika Lachana; Max van der Velde; Josine Verhagen; Joost Kruis,Oral Session 1: Spoken Language Assessment and Scoring,,slate2025.txt
+10,2025,paper,Zero-Shot Speech LLMs for Multi-Aspect Evaluation of L2 Speech: Challenges and Opportunities,Aditya Kamlesh Parikh; Cristian Tejedor Garcia; Catia Cucchiarini; Helmer Strik,Oral Session 1: Spoken Language Assessment and Scoring,,slate2025.txt
+10,2025,paper,Combining word and phoneme speech recognition for fluency assessment of young children's oral reading,Lucile Gelin; Lucas Block Medin; Alexandre Cruel; Alice Liu,Oral Session 1: Spoken Language Assessment and Scoring,,slate2025.txt
+10,2025,session,Oral Session 2: Pronunciation and Mispronunciation Detection,,,,slate2025.txt
+10,2025,paper,Automatic Pronunciation Assessment for L2 English by Incorporating Suprasegmental Features and Weighted Loss Function,Wenwei Dong; Catia Cucchiarini; Roeland van Hout; Helmer Strik,Oral Session 2: Pronunciation and Mispronunciation Detection,,slate2025.txt
+10,2025,paper,Zero-Shot Text-to-Speech as Golden Speech Generator: A Systematic Framework and its Applicability in Automatic Pronunciation Assessment,Tien-Hong Lo; Meng-Ting Tsai; Yao-Ting Sung; Berlin Chen,Oral Session 2: Pronunciation and Mispronunciation Detection,,slate2025.txt
+10,2025,paper,Articulatory-Enhanced Mispronunciation Detection and Diagnosis Models: A Multi-dimensional Error Analysis,Xing Wei; Catia Cucchiarini; Roeland van Hout; Helmer Strik,Oral Session 2: Pronunciation and Mispronunciation Detection,,slate2025.txt
+10,2025,paper,Comparative Pronunciation Assessment and Feedback with Interpretable Speech Features,Charles G McGhee; Mark Gales; Katherine M Knill,Oral Session 2: Pronunciation and Mispronunciation Detection,,slate2025.txt
+10,2025,session,Oral Session 3: Speak and Improve Challenge,,,,slate2025.txt
+10,2025,paper,Speak & Improve Challenge 2025,Mengjie Qian; Katherine M Knill; Stefano Bannò; Siyuan Tang; Penny Karanasou; Mark Gales; Diane Nicholls,Oral Session 3: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,The NTNU System at the S&I Challenge 2025 ASR Open Track,Jhih-Rong Guo; Kuan-Tang Huang; An-Ci Peng; Berlin Chen,Oral Session 3: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,Team Perezoso’s ASR and SLA System for Speak & Improve Challenge 2025,Danwei Cai; Nitin Madnani; Kevin Yancey,Oral Session 3: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,One Whisper to Grade Them All,Nhan Phan; Anusha Porwal; Yaroslav Getman; Ekaterina Voskoboinik; Tamas Grosz; Mikko Kurimo,Oral Session 3: Speak and Improve Challenge,,slate2025.txt
+10,2025,session,Oral Session 4: Fluency Assessment,,,,slate2025.txt
+10,2025,paper,Mutual Shadowing among Speakers of World Englishes and Its Application to Investigating the Influence of Accents on Listening Fluency,Akari Fujiwara; Nobuaki Minematsu; Noriko Nakanishi; Daisuke Saito,Oral Session 4: Fluency Assessment,,slate2025.txt
+10,2025,paper,From quiet to confident: A VR tool for loudness training in educational public speaking,Ïo Valls-Ratés; Oliver Niebuhr,Oral Session 4: Fluency Assessment,,slate2025.txt
+10,2025,paper,Unraveling the relationship between objective and subjective measures of oral reading fluency,Wieke Harmsen; Max van der Velde; Roeland van Hout; Catia Cucchiarini; Helmer Strik,Oral Session 4: Fluency Assessment,,slate2025.txt
+10,2025,paper,Leveraging Articulatory Information to Enhance End-to-End Models for L2 Mispronunciation Detection and Diagnosis,Xing Wei; Wenwei Dong; Catia Cucchiarini; Roeland van Hout; Helmer Strik,Oral Session 4: Fluency Assessment,,slate2025.txt
+10,2025,session,Oral Session 5: Innovative Tools and Techniques in Speech and Language Processing,,,,slate2025.txt
+10,2025,paper,Towards few-shot isolated word reading assessment,Reuben Smit; Retief Louw; Herman Kamper,Oral Session 5: Innovative Tools and Techniques in Speech and Language Processing,,slate2025.txt
+10,2025,paper,Error and Recovery Analysis of Intent-based and LLM-based SDS,Steven Pepe; Rahul Divekar; Veronika Timpe-Laughlin; Tetyana Sydorenko; Judit Dombi; Saerhim Oh,Oral Session 5: Innovative Tools and Techniques in Speech and Language Processing,,slate2025.txt
+10,2025,paper,Harnessing GPT-Image-1 to Create High-Quality Illustrated Texts,Sophie Rendina; Manny Rayner; Branislav Bédi; Hakeem Beedar,Oral Session 5: Innovative Tools and Techniques in Speech and Language Processing,,slate2025.txt
+10,2025,paper,JCAPT: A Joint Modeling Approach for CAPT,Tzu-Hsuan Yang; Yue-Yang He; Berlin Chen,Oral Session 5: Innovative Tools and Techniques in Speech and Language Processing,,slate2025.txt
+10,2025,session,Poster Session 1: Joint with WOCCI,,,,slate2025.txt
+10,2025,paper,Automatically assessing oral narratives of Afrikaans and isiXhosa children,Retief Louw; Emma Sharratt; Febe de Wet; Christiaan Jacobs; Annelien Smith; Herman Kamper,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,Feature-based analysis of oral narratives from Afrikaans and isiXhosa children,Emma Sharratt; Annelien Smith; Retief Louw; Daleen Klop; Febe de Wet; Herman Kamper,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,Fine-Tuning Children's Speech Recognition for Estonian as a First and Second Language,Kelly Lilles; Maarja Männik; Tanel Alumäe,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,Rethinking Reading Miscue Annotation Protocol: Insights from Re-examining Dutch Child Reading Annotation,Lingyun Gao; Cristian Tejedor Garcia; Catia Cucchiarini; Helmer Strik,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,From Features to Fluency: Predicting Perceived Speech Fluency of Preschool Children for Language Proficiency Assessments,Valentin Kany,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,"Best Practices and Considerations for Child Speech Corpus Collection and Curation in Educational, Clinical, and Forensic Scenarios",John H. L. Hansen; Satwik Dutta; Ellen Grand,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,paper,Developing a Cantonese Pronunciation Error Detection System with Attribute-Based Modeling for Educational Applications,Shiqi Han; Mostafa Shahin; Beena Ahmed,Poster Session 1: Joint with WOCCI,,slate2025.txt
+10,2025,session,Poster Session 2: Speak and Improve Challenge,,,,slate2025.txt
+10,2025,paper,Scaling Conformation Bias in Automatic Speech Recognition,Nathan Roll; Calbert Graham,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,The SoapBox Labs ASR System for Speak & Improve Challenge 2025,Siva Reddy Gangireddy; Armin Saeb; Arnaud Letondor; Mauro Nicolao; Amelia Kelly,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,The BU-MEF System for the Speak & Improve Challenge 2025: Spoken Language Assessment Using Speech and Textual Representations,Merve Unlu Menevse; Ebru Arisoy; Arzucan Ozgur,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,The NTNU System at the S&I Challenge 2025 SLA Open Track,Hong-Yun Lin; Tien-Hong Lo; Yu Hsuan Fang; Jhen-Ke Lin; Chung-Chun Wang; Hao-Chien Lu; Berlin Chen,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,Advancing Automated Speaking Assessment Leveraging Multifaceted Relevance and Grammar Information,Hao-Chien Lu; Jhen-Ke Lin; Hong-Yun Lin; Chung-Chun Wang; Berlin Chen,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,Exploring Ordinal Classification for Spoken Language Assessment,Anusha Porwal; Nhan Phan; Yaroslav Getman; Ekaterina Voskoboinik; Tamas Grosz; Mikko Kurimo,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,Acoustically Precise Hesitation Tagging Is Essential for End-to-End Verbatim Transcription Systems,Jhen-Ke Lin; Hao-Chien Lu; Chung-Chun Wang; Hong-Yun Lin; Berlin Chen,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,paper,Introducing the Speak & Improve Corpus 2025: an L2 English Speech Corpus for Language Assessment and Feedback,Katherine M Knill; Diane Nicholls; Mark Gales; Mengjie Qian; Pawel Stroinski,Poster Session 2: Speak and Improve Challenge,,slate2025.txt
+10,2025,session,Poster Session 3,,,,slate2025.txt
+10,2025,paper,ProMoVecs 1.0: Preliminary Label unaware i-vector framework based representations for pronunciation assessment of second language learner's monologue,Meenakshi Sirigiraju; Chiranjeevi Yarra,Poster Session 3,,slate2025.txt
+10,2025,paper,Uncovering Lexical Stress Patterns: A Layered Analysis of Self-Supervised Representations for Automatic Syllable Stress Detection,Jhansi Mallela; Upendra Vishwanath Y.S.; Praneeth Soundaraj; Chiranjeevi Yarra,Poster Session 3,,slate2025.txt
+10,2025,paper,Effect of Prompt Corrective Feedback in Learning Syntactic Form Using Trialogue-based Computer-Assisted Language Learning System,Ryuya Tanaka; Tsuneo Kato; Seiichi Yamamoto; Akihiro Tamura; Mariko Sugahara,Poster Session 3,,slate2025.txt
+10,2025,paper,Question Generation for Assessing Early Literacy Reading Comprehension,Xiaocheng Yang; Sumuk Shashidhar; Dilek Hakkani-Tür,Poster Session 3,,slate2025.txt
+10,2025,paper,Natural Language-based Assessment of L2 Oral Proficiency using LLMs,Stefano Bannò; Rao Ma; Mengjie Qian; Siyuan Tang; Katherine M Knill; Mark Gales,Poster Session 3,,slate2025.txt
+10,2025,paper,Data Augmentation for Spoken Grammatical Error Correction,Penny Karanasou; Mengjie Qian; Stefano Bannò; Mark Gales; Katherine M Knill,Poster Session 3,,slate2025.txt
+10,2025,paper,A Novel Data Augmentation Approach for Automatic Speaking Assessment on Opinion Expressions,Chung-Chun Wang; Jhen-Ke Lin; Hao-Chien Lu; Hong-Yun Lin; Berlin Chen,Poster Session 3,,slate2025.txt
+10,2025,paper,Refined Analysis of Reading Miscues,Gloria María Montoya Gómez; Pol Ghesquière; Hugo Van hamme,Poster Session 3,,slate2025.txt
+10,2025,paper,Synthesizing True Golden Voices to Enhance Pronunciation Training for Individual Language Learners,Ryoga Yamanaka; Kento Osa; Akari Fujiwara; Geng Haopeng; Daisuke Saito; Nobuaki Minematsu; Yusuke Inoue,Poster Session 3,,slate2025.txt
+10,2025,paper,"Towards a Common Phone Space for Arabic, Persian, and Urdu: Leveraging Shared Phonology for Low-Resource G2P",Harinie Sivaramasethu; Bhavana Akkiraju; Narasinga Vamshiraghusimha; Srihari Bandarupalli; Aadil Kak; Anil Kumar Vupulla,Poster Session 3,,slate2025.txt
+10,2025,session,Organizers,,,,slate2025.txt
+10,2025,talk,Organizing committee,Helmer Strik (organizer); Rahul Divekar (organizer); Katherine M Knill (organizer); Keelan Evanini (organizer); Catia Cucchiarini (organizer),Organizers,,slate2025.txt

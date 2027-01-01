@@ -1,0 +1,5 @@
+# MLSLP 2018, held with INTERSPEECH 2018
+# source: https://sites.google.com/view/mlslp/home (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Preethi Jyothi {Preethi Jyothi Dblpabxjabe} [organizer]; Rohit Prabhavalkar {Rohit Prabhavalkar Dblpihxihfi} [organizer]; Liang Lu {Liang Lu Dblpccxbbidyb} [organizer]; Tara N. Sainath {Tara N. Sainath Dblpcixhicf} [organizer]; Negar Saei [organizer]

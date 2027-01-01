@@ -1,0 +1,34 @@
+# DiSS 2025, held with INTERSPEECH 2025
+# source: https://www.isca-archive.org/diss_2025/ (read 2027-01-01)
+# source: https://www.isca-archive.org/diss_2025/ (read 2027-01-01)
+@session Keynote: Petra Wagner and Simon Betz |
+@keynote The dual nature of lengthening | Petra Wagner {Petra Wagner Dblpecxjcdi}; Simon Betz {Simon Betz Dblpbhdxgfhe}
+@session Keynote: Gopala Anumanchipalli |
+@keynote SSDM: Scalable Speech Disfluency Modeling | Gopala Anumanchipalli {Gopala Anumanchipalli Dblpfexhice}
+@session Phonetics |
+The role of speech tempo in turn taking in children's conversations | Judit Bóna {Judit Bóna Dblpdcbxgjda}; Agnes Hámori {Agnes Hámori Dblpdibxigjj}
+The relationships between speech rate, disfluencies and reduction phenomena | Emanuela Gallo; Giuseppe Magistro {Giuseppe Magistro Dblpcjgxabfd}; Francesca Garofalo; Loredana Schettino {Loredana Schettino Dblpcedxajib}
+Prosodic Prototypes of Filler Particles across Three Languages | Marlene Böttcher; Constantijn Kaland {Constantijn Kaland Dblpbcexjcee}
+The Impact of Speaking Task on Disfluency distribution in French: Reading Aloud, Picture Description, and Spontaneous Speech | Laudy Arida; Ivana Didirková {Ivana Didirková Dblpdibxiddj}
+Exploratory Study of Filled Pauses in Ukrainian Broadcast News Speech | Anna Havras {Anna Havras Dblpecaxgbej}; Carlos Mendes {Carlos Mendes Dblpihxcjgj}; Helena Moniz {Helena Moniz Dblpgfxgdgd}; Gueorgui Hristovsky {Gueorgui Hristovsky Dblpecaxgcjd}; João Miranda {João Miranda Dblpegxeebh}
+Segment Lengthening across Inter-pausal Units: Insights from Romanian Monologue Speech | Oana Niculescu {Oana Niculescu Dblpcggxafij}; Monica Vasileanu {Monica Vasileanu Dblpecaxgceg}
+@session L2 + Psycholinguistics |
+Multimodal Self- and Other-Initiated Repairs in L2 Peer Interactions | Loulou Kosmala {Loulou Kosmala Dblpdibxijgb}
+Measuring L2 Speech Fluency Based on Syntactic Distribution of Pauses | Sylvain Coulange {Sylvain Coulange Dblpcggxbajh}; Nivja H. de Jong {Nivja H. De Jong Dblpbhixaaig}
+Disfluencies and Informational Structure in Spontaneous Speech: Classification and a Case Study of Filled Pauses | Átila Vital {Átila Vital Dblpdjjxegig}; Bruno Rocha {Bruno Rocha Dblpbebxgbaf}; Tommaso Raso {Tommaso Raso Dblpfcxbbagd}
+Distinguishing Intentional from Unintentional Disfluencies in Psychotherapy | Maayan Babkoff; Simon Betz {Simon Betz Dblpbhdxgfhe}; Eshkol Rafaeli {Eshkol Rafaeli Dblpdbaxdhef}; Gideon E. Anholt {Gideon E. Anholt Dblpdibxiabj}
+The Effect of Cognitive Demand on L1 and L2 Speech Fluency | Lucia Mareková {Lucia Mareková Dblpeecxghbh}; Štefan Beňuš {Štefan Beňuš Dblpdbxcbcg}
+On variability in the identification and labelling of disfluencies — preliminary results from 23 annotations of the same data | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}; Ludivine Crible {Ludivine Crible Dblpdcixahij}; Malte Belz {Malte Belz Dblpbhixaaij}; Simon Betz {Simon Betz Dblpbhdxgfhe}; Štefan Beňuš {Štefan Beňuš Dblpdbxcbcg}; Lorraine Baqué {Lorraine Baqué Dblpcadxefeh}; Marina Cantarutti {Marina Cantarutti Dblpdhbxbdfd}; Jessica Di Napoli; Ivana Didirková {Ivana Didirková Dblpdibxiddj}; Maria Machuca {Maria Machuca Dblpjfxjddf}; Lucia Mareková {Lucia Mareková Dblpeecxghbh}; Oana Niculescu {Oana Niculescu Dblpcggxafij}; Pauliina Peltonen {Pauliina Peltonen Dblpdibxhifd}; Aurelie Pistono {Aurelie Pistono Dblpeaexgahe}; Loredana Schettino {Loredana Schettino Dblpcedxajib}; Vered Silber-Varod {Vered Silber-Varod Dblphjxibff}; Simon Williams {Simon Williams Dblpifxhbha}
+@session Health Applications |
+Pauses, reformulations and inhibitory control in speakers with non-specific Alzheimer’s Disease | Simon Williams {Simon Williams Dblpifxhbha}
+Prolongations at the Intersection of Autism and Bilingualism: Evidence from Child Narratives | Marianna Beradze; Natalia Meir
+The Effects of Spontaneous Speech on Disfluencies Assessment of Spanish Speakers with Down Syndrome | David Fernández-García {David Fernández-García Dblpdiixgbag}; César González-Ferreras {César González-Ferreras Dblphaxcefg}; Valentín Cardeñoso-Payo {Valentín Cardeñoso-Payo Dblpchxdgbj}; David Escudero-Mancebo {David Escudero-Mancebo Dblpfgxeheb}; Mario Corrales-Astorgano {Mario Corrales-Astorgano Dblpbiexigaj}
+@session Speech and Language Technologies |
+Investigating Inclusivity of Whisper for Dysfluent Speech | Evelyn Starzew {Evelyn Starzew Dblpeacxhijb}; Suhita Ghosh {Suhita Ghosh Dblpcggxjhec}; Valerie Krug {Valerie Krug Dblpdfaxbgfe}
+Adapting Foundation Speech Recognition Models to Impaired Speech: A Semantic Re-chaining Approach for Personalization of German Speech | Niclas Pokel {Niclas Pokel Dblpebaxfjgj}; Pehuén Moure {Pehuén Moure Dblpccaxhgcj}; Roman Boehringer; Yingqiang Gao {Yingqiang Gao Dblpcgexabef}
+Multimodal Disfluency Detection via Acoustic-Text Fusion: Comparing Intended and Verbatim ASR Transcripts | Marcelo Henrique Lopes Ferreira {Marcelo Henrique Lopes Ferreira Dblpecfxhjdi}; Alef Iury Ferreira {Alef Iury Ferreira Dblpdcfxfbgj}; Lucas Rafael Gris {Lucas Rafael Gris Dblpedfxgdbj}; Rodrigo Tanaka {Rodrigo Tanaka Dblpeajxhbce}; Israel Jesus Santos Filho {Israel Jesus Santos Filho Dblpdhbxcjhd}; Frederico Oliveira {Frederico Oliveira Dblpbgjxbjcc}; Arlindo Galvão Filho {Arlindo Galvão Filho Dblpbdexajef}
+Euh... where do interpreters hesitate? An information-theoretic perspective on sentence-initial filler particles in simultaneous interpreting | Christina Pollkläsener {Christina Pollkläsener Dblpdcjxjhhj}; Maria Kunilovskaya {Maria Kunilovskaya Dblpbfaxdgfd}
+Evaluating Data-Efficient LLMs on a Benchmark of Disfluency Minimal Pairs | Sheng-Fu Wang {Sheng-Fu Wang Dblpjcxcgad}; Laurent Prévot {Laurent Prévot Dblpbgxdbfg}
+Smooth Operators: LLMs Translating Imperfect Hints into Disfluency-Rich Transcripts | Duygu Altinok {Duygu Altinok Dblpbhfxbfch}
+@session Organizers |
+@talk Organizing committee | Helena Moniz {Helena Moniz Dblpgfxgdgd} [organizer]; Fernando Batista {Fernando Batista Dblpahxgafc} [organizer]

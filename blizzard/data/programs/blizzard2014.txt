@@ -1,0 +1,14 @@
+# Blizzard Challenge 2014, held with INTERSPEECH 2014
+# source: https://www.isca-archive.org/blizzard_2014/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2014 | Kishore Prahallad {Kishore Prahallad Dblpfgxfehc}; Anandaswarup Vadapalli {Anandaswarup Vadapalli Dblpbdgxigfb}; Santosh Kesiraju {Santosh Kesiraju Dblpbfcxjdfj}; Hema A Murthy {Hema A Murthy Dblpdixffac}; Swaran Lata {Swaran Lata Dblpicxibfh}; T. Nagarajan {T. Nagarajan Dblpeaxgbgb}; Mahadeva Prasanna {Mahadeva Prasanna Dblpdcxfgeh}; Hemath Patil {Hemath Patil Dblpbixida}; Anil Kumar Sao {Anil Kumar Sao Dblpgfxfjce}; Simon King {Simon King Dblpgixcaaf}; Alan W Black {Alan W Black Dblpbxalanwblack}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+@session System Presentations 1 |
+IIT Madras's Submission to the Blizzard Challenge 2014 | Raghava Krishnan {Raghava Krishnan Dblpbhixaihf}; Aswin Shanmugam Subramanian {Aswin Shanmugam Subramanian Dblpbfixebib}; Anusha Prakash {Anusha Prakash Dblpbefxegaeyb}; G R Kasthuri {G R Kasthuri Dblpbjgxgbbh}; Hema A Murthy {Hema A Murthy Dblpdixffac}
+MILE TTS for Tamil for blizzard challenge 2014 | B S R Rajaram {B S R Rajaram Dblpdifxjggg}; H R Shiva Kumar {H R Shiva Kumar Dblpccgxbiba}; A G Ramakrishnan {A G Ramakrishnan Dblpbfxgefg}
+@session System Presentations 2 |
+The Simple4All entry to the Blizzard Challenge 2014 | Antti Suni {Antti Suni Dblpbdxegfb}; Tuomo Raitio {Tuomo Raitio Dblpbjxiiaj}; Dhananjaya Gowda {Dhananjaya Gowda Dblpcffxhbfd}; Reima Karhila {Reima Karhila Dblpiixihfj}; Matt Gibson {Matt Gibson Dblpjbxejda}; Oliver Watts {Oliver Watts Dblphcxiiai}
+Overview of NITECH HMM-based text-to-speech system for Blizzard Challenge 2014 | Kei Sawada {Kei Sawada Dblpbcaxhace}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+The USTC System for Blizzard Challenge 2014 | Ling-Hui Chen {Ling-Hui Chen Dblpifxjihe}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Yi-Qing Zu {Yi-Qing Zu Dblpgaxjchi}; Run-Qiang Yan {Run-Qiang Yan Dblpbgxgjhg}; Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Xian-Jun Xia {Xian-Jun Xia Dblpbcfxcihc}; Ying Wang {Ying Wang Dblpjexdbae}
+The ILSP / INNOETICS Text-to-Speech System for the Blizzard Challenge 2014 | Aimilios Chalamandaris {Aimilios Chalamandaris Dblpgexegcg}; Pirros Tsiakoulis {Pirros Tsiakoulis Dblpffxghc}; Sotiris Karabetsos {Sotiris Karabetsos Dblpdexffdd}; Spyros Raptis {Spyros Raptis Dblpdgxdcbe}

@@ -1,0 +1,120 @@
+# Days and place of the workshops, and their page (the ISCA Archive, or the site of the workshop named in the programme of INTERSPEECH).
+# workshop	year	dates	place	page
+ssw	1990	September 25-28, 1990	Autrans, France	https://www.isca-archive.org/ssw_1990/
+ssw	1994	September 12-15, 1994	Mohonk Mountain House, New Paltz, NY, USA	https://www.isca-archive.org/ssw_1994/
+ssw	1998	November 26-29, 1998	Jenolan Caves House, Blue Mountains, Australia	https://www.isca-archive.org/ssw_1998/
+ssw	2001	August 29 - September 1, 2001	Atholl Palace Hotel, Perthshire, Scotland	https://www.isca-archive.org/ssw_2001/
+ssw	2004	June 14-16, 2004	Pittsburgh, PA, USA	https://www.isca-archive.org/ssw_2004/
+ssw	2007	August 22-24, 2007	Bonn, Germany	https://www.isca-archive.org/ssw_2007/
+ssw	2010	September 22-24, 2010	Kyoto, Japan	https://www.isca-archive.org/ssw_2010/
+ssw	2013	August 31 - September 2, 2013	Barcelona, Catalonia, Spain	https://www.isca-archive.org/ssw_2013/
+ssw	2016	September 13-15, 2016	Sunnyvale, USA	https://www.isca-archive.org/ssw_2016/
+ssw	2019	September 20-22, 2019	Vienna, Austria	https://www.isca-archive.org/ssw_2019/
+ssw	2021	August 26-28, 2021	Budapest, Hungary	https://www.isca-archive.org/ssw_2021/
+ssw	2023	August 26-28, 2023	Grenoble, France	https://www.isca-archive.org/ssw_2023/
+ssw	2025	August 24-27, 2025	Leeuwarden, The Netherlands	https://www.isca-archive.org/ssw_2025/
+avsp	1997	September 26-27, 1997	Rhodes, Greece	https://www.isca-archive.org/avsp_1997/
+avsp	1998	December 4-6, 1998	Terrigal, Sydney, NSW, Australia	https://www.isca-archive.org/avsp_1998/
+avsp	1999	August 7-10, 1999	Santa Cruz, CA, USA	https://www.isca-archive.org/avsp_1999/
+avsp	2001	September 7-9, 2001	Aalborg, Denmark	https://www.isca-archive.org/avsp_2001/
+avsp	2003	September 4-7, 2003	St. Jorioz, France	https://www.isca-archive.org/avsp_2003/
+avsp	2005	July 24-27, 2005	British Columbia, Canada	https://www.isca-archive.org/avsp_2005/
+avsp	2007	August 31 - September 3, 2007	Kasteel Groenendaal, Hilvarenbeek, The Netherlands	https://www.isca-archive.org/avsp_2007/
+avsp	2008	September 26-29, 2008	Tangalooma Wild Dolphin Resort, Moreton Island, Queensland, Australia	https://www.isca-archive.org/avsp_2008/
+avsp	2009	September 10-13, 2009	University of East Anglia, Norwich, UK	https://www.isca-archive.org/avsp_2009/
+avsp	2010	September 30 - October 3, 2010	Hakone, Kanagawa, Japan	https://www.isca-archive.org/avsp_2010/
+avsp	2011	September 1-2, 2011	Volterra, Italy	https://www.isca-archive.org/avsp_2011/
+avsp	2013	August 29 - September 1, 2013	Annecy, France	https://www.isca-archive.org/avsp_2013/
+avsp	2015	September 11-13, 2015	Vienna, Austria	https://www.isca-archive.org/avsp_2015/
+avsp	2017	August 25-26, 2017	Stockholm, Sweden	https://www.isca-archive.org/avsp_2017/
+avsp	2019	August 10-11, 2019	Melbourne, Australia	https://www.isca-archive.org/avsp_2019/
+avsp	2026	October 2, 2026	Sydney, Australia	https://www.isca-archive.org/avsp_2026/
+blizzard	2006	September 16, 2006	Pittsburgh, USA	https://www.isca-archive.org/blizzard_2006/
+blizzard	2007	August 25, 2007	Bonn, Germany	https://www.isca-archive.org/blizzard_2007/
+blizzard	2008	September 21, 2008	Queensland, Australia	https://www.isca-archive.org/blizzard_2008/
+blizzard	2009	September 4, 2009	Edinburgh, Scotland	https://www.isca-archive.org/blizzard_2009/
+blizzard	2010	September 25, 2010	Kansai Science City, Japan	https://www.isca-archive.org/blizzard_2010/
+blizzard	2011	September 2, 2011	Turin, Italy	https://www.isca-archive.org/blizzard_2011/
+blizzard	2012	September 14, 2012	Portland, US	https://www.isca-archive.org/blizzard_2012/
+blizzard	2013	September 3, 2013	Barcelona, Spain	https://www.isca-archive.org/blizzard_2013/
+blizzard	2014	September 19, 2014	Singapore, Singapore	https://www.isca-archive.org/blizzard_2014/
+blizzard	2015	September 11, 2015	Berlin, Germany	https://www.isca-archive.org/blizzard_2015/
+blizzard	2016	September 16, 2016	Cuppertino, US	https://www.isca-archive.org/blizzard_2016/
+blizzard	2017	August 25, 2017	Stockholm, Sweden	https://www.isca-archive.org/blizzard_2017/
+blizzard	2018	September 8, 2018	Hyderabad, India	https://www.isca-archive.org/blizzard_2018/
+blizzard	2019	September 23, 2019	Vienna, Austria	https://www.isca-archive.org/blizzard_2019/
+blizzard	2020	October 30, 2020	Shanghai, China	https://www.isca-archive.org/vccbc_2020/
+blizzard	2021	October 23, 2021	Online event	https://www.isca-archive.org/blizzard_2021/
+blizzard	2023	August 29, 2023	Grenoble, France	https://www.isca-archive.org/blizzard_2023/
+blizzard	2025	August 27, 2025	Gröningen, The Netherlands	https://www.isca-archive.org/blizzard_2025/
+diss	2001	August 29-31, 2001	Edinburgh, Scotland, UK	https://www.isca-archive.org/diss_2001/
+diss	2003	September 5-8, 2003	Göteborg, Sweden	https://www.isca-archive.org/diss_2003/
+diss	2005	September 10-12, 2005	Aix-en-Provence, France	https://www.isca-archive.org/diss_2005/
+diss	2010	September 25-26, 2010	Tokyo, Japan	https://www.isca-archive.org/diss_2010/
+diss	2013	August 21-23, 2013	Stockholm, Sweden	https://www.isca-archive.org/diss_2013/
+diss	2023	August 28-30, 2023	Bielefeld, Germany	https://www.isca-archive.org/diss_2023/
+diss	2025	September 4-5, 2025	Lisbon, Portugal	https://www.isca-archive.org/diss_2025/
+slate	2007	October 1-3, 2007	The Summit Inn, Farmington, PA, USA	https://www.isca-archive.org/slate_2007/
+slate	2009	September 3-5, 2009	Wroxall Abbey Estate, Warwickshire, England	https://www.isca-archive.org/slate_2009/
+slate	2010	September 22-24, 2010	Tokyo, Japan	https://www.isca-archive.org/l2ws_2010/
+slate	2011	August 24-26, 2011	Venice, Italy	https://www.isca-archive.org/slate_2011/
+slate	2013	August 30 - September 1, 2013	Grenoble, France	https://www.isca-archive.org/slate_2013/
+slate	2015	September 4-5, 2015	Leipzig, Germany	https://www.isca-archive.org/slate_2015/
+slate	2017	August 25-26, 2017	Stockholm, Sweden	https://www.isca-archive.org/slate_2017/
+slate	2019	September 20-21, 2019	Graz, Austria	https://www.isca-archive.org/slate_2019/
+slate	2023	August 18-20, 2023	Dublin, Ireland	https://www.isca-archive.org/slate_2023/
+slate	2025	August 22-24, 2025	Nijmegen, Netherlands	https://www.isca-archive.org/slate_2025/
+wocci	2008	October 23, 2008	Chania, Crete, Greece	https://www.isca-archive.org/wocci_2008/
+wocci	2009	November 5, 2009	Cambridge, MA, USA	https://www.isca-archive.org/wocci_2009/
+wocci	2012	September 14, 2012	Portland, OR, USA	https://www.isca-archive.org/wocci_2012/
+wocci	2014	September 19, 2014	Singapore	https://www.isca-archive.org/wocci_2014/
+wocci	2016	September 6-7, 2016	San Francisco, USA	https://www.isca-archive.org/wocci_2016/
+wocci	2017	November 13, 2017	Glasgow, Scotland, UK	https://www.isca-archive.org/wocci_2017/
+wocci	2025	August 22-24, 2025	Nijmegen, The Netherlands	https://www.isca-archive.org/wocci_2025/
+chime	2011	September 1, 2011	Florence, Italy	https://www.isca-archive.org/chime_2011/
+chime	2016	September 13, 2016	San Francisco, CA, USA	http://spandh.dcs.shef.ac.uk/chime_workshop/
+chime	2018	September 7, 2018	Hyderabad, India	https://www.isca-archive.org/chime_2018/
+chime	2020	May 4, 2020	Online Virtual Workshop	https://www.isca-archive.org/chime_2020/
+chime	2023	August 25, 2023	Dublin, Ireland	https://www.isca-archive.org/chime_2023/
+chime	2024	September 6, 2024	Kos, Greece	https://www.isca-archive.org/chime_2024/
+chime	2026	May 4, 2026	Barcelona, Spain	https://www.isca-archive.org/chime_2026/
+mlslp	2011	June 27, 2011	Bellevue, WA, USA	https://www.isca-archive.org/mlslp_2011/
+mlslp	2012	September 14, 2012	Portland, Oregon, USA	https://www.isca-archive.org/mlslp_2012/
+mlslp	2016	September 13, 2016	San Francisco, CA, USA	http://ttic.uchicago.edu/~klivescu/MLSLP2016/
+mlslp	2018	September 7, 2018	Hyderabad, India	https://sites.google.com/view/mlslp/home
+hscr	2015	September 4-5, 2015	Dresden, Germany	https://www.isca-archive.org/hscr_2015/
+hscr	2017	August 18-19, 2017	Helsinki, Finland	https://www.isca-archive.org/hscr_2017/
+hscr	2019	September 13-14, 2019	Vienna, Austria	https://www.isca-archive.org/hscr_2019/
+hscr	2021	August 27-28, 2021	Prague, Czech Republic	https://www.isca-archive.org/hscr_2021/
+hscr	2022	May 28-29, 2022	Porto, Portugal	https://www.isca-archive.org/hscr_2022/
+hscr	2024	September 20-21, 2024	Budapest, Hungary	https://www.isca-archive.org/hscr_2024/
+hscr	2025	September 10-12, 2025	Paris, France	https://www.isca-archive.org/hscr_2025/
+spsc	2021	November 10-12, 2021	Online	https://www.isca-archive.org/spsc_2021/
+spsc	2022	September 23-24, 2022	Incheon, Korea	https://www.isca-archive.org/spsc_2022/
+spsc	2023	August 19, 2023	Dublin, Ireland	https://www.isca-archive.org/spsc_2023/
+spsc	2024	September 6, 2024	Kos, Greece	https://www.isca-archive.org/spsc_2024/
+spsc	2025	August 16, 2025	Delft, The Netherlands	https://www.isca-archive.org/spsc_2025/
+spsc	2026	September 26, 2026	Sydney, Australia	https://www.isca-archive.org/spsc_2026/
+slam	2013	August 22-23, 2013	Marseille, France	https://www.isca-archive.org/slam_2013/
+slam	2014	September 11-12, 2014	Penang, Malaysia	https://www.isca-archive.org/slam_2014/
+sltu	2008	May 5-7, 2008	Hanoi, Vietnam	https://www.isca-archive.org/sltu_2008/
+sltu	2010	May 3-5, 2010	Universiti Sains, Penang, Malaysia	https://www.isca-archive.org/sltu_2010/
+sltu	2012	May 7-9, 2012	Cape Town, South Africa	https://www.isca-archive.org/sltu_2012/
+sltu	2014	May 14-16, 2014	St. Petersburg, Russia	https://www.isca-archive.org/sltu_2014/
+sltu	2018	August 29-31, 2018	Gurugram, India	https://www.isca-archive.org/sltu_2018/
+sigul	2023	August 18-20, 2023	Dublin, Ireland	https://www.isca-archive.org/sigul_2023/
+pqs	2006	September 4-6, 2006	Berlin, Germany	https://www.isca-archive.org/pqs_2006/
+pqs	2010	September 6-8, 2010	Bautzen, Germany	https://www.isca-archive.org/pqs_2010/
+pqs	2013	September 2-4, 2013	Vienna, Austria	https://www.isca-archive.org/pqs_2013/
+pqs	2016	August 29-31, 2016	Berlin, Germany	https://www.isca-archive.org/pqs_2016/
+maveba	1999	September 1-3, 1999	Florence, Italy	https://www.isca-archive.org/maveba_1999/
+maveba	2001	September 13-15, 2001	Florence, Italy	https://www.isca-archive.org/maveba_2001/
+maveba	2003	December 10-12, 2003	Florence, Italy	https://www.isca-archive.org/maveba_2003/
+maveba	2005	October 29-31, 2005	Florence, Italy	https://www.isca-archive.org/maveba_2005/
+maveba	2007	December 13-15, 2007	Florence, Italy	https://www.isca-archive.org/maveba_2007/
+maveba	2009	December 12-14, 2009	Florence, Italy	https://www.isca-archive.org/maveba_2009/
+maveba	2011	August 25-27, 2011	Florence, Italy	https://www.isca-archive.org/maveba_2011/
+dspinv	2005	September 2-3, 2005	Sesimbra, Portugal	https://www.isca-archive.org/dspinv_2005/
+asmmc	2017	August 25, 2017	Stockholm, Sweden	http://www.nwpu-aslp.org/asmmc2017
+vihar	2017	August 25-26, 2017	Skövde, Sweden	http://vihar-2017.vihar.org/
+yrrsds	2017	August 13-14, 2017	Saarbrücken, Germany	http://www.yrrsds.org

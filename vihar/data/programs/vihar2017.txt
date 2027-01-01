@@ -1,0 +1,5 @@
+# VIHAR 2017, held with INTERSPEECH 2017
+# source: http://vihar-2017.vihar.org/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Robert Eklund {Robert Eklund Dblpdfxcega} [organizer]; Angela Dassow [organizer]; Ricard Marxer {Ricard Marxer Dblpfcxhded} [organizer]; Roger K. Moore {Roger K. Moore Dblpcfxghi} [organizer]; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg} [organizer]; Rita Singh {Rita Singh Dblpgdxegd} [organizer]; Serge Thill {Serge Thill Dblphfxiffg} [organizer]; Benjamin Weiss {Benjamin Weiss Dblpgdxgbdeyb} [organizer]

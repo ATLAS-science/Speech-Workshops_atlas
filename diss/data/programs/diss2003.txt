@@ -1,0 +1,30 @@
+# DiSS 2003, held with INTERSPEECH 2003
+# source: https://www.isca-archive.org/diss_2003/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session General Aspects |
+Fluency: Time for a Paradigm Shift | Kim Kirsner {Kim Kirsner Dblpdexgfga}; John Dunn {John Dunn Dblpddxbhfd}; Kathryn Hird {Kathryn Hird Dblpbedxjjch}
+The intentionality of disfluency: Findings from feedback and timing | Hannele Nicholson {Hannele Nicholson Dblphaxibfh}; Ellen Gurman Bard {Ellen Gurman Bard Dblpibxeeha}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Anne H. Anderson {Anne H. Anderson Dblpjexbcgf}; Jim Mullin {Jim Mullin Dblpeexgcb}; David Kenicer {David Kenicer Dblpbchxfeah}; Lucy Smallwood {Lucy Smallwood Dblpgixcgid}
+Effects of the restriction of hand gestures on disfluency | Sheena Finlayson {Sheena Finlayson Dblpbedxjjbi}; Victoria Forrest {Victoria Forrest Dblpbedxjiji}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Janet MacKenzie Beck {Janet MacKenzie Beck Dblpdixjdcj}
+@session Production, Perception, and Monitoring |
+Self-monitoring is the main cause of lexical bias in phonological speech errors | Sieb G. Nooteboom {Sieb G. Nooteboom Dblpeexdda}
+Is a perceptual monitor needed to explain how speech errors are repaired? | Peter Howell {Peter Howell Dblpdfxhbge}
+Perception of disfluency in people who stutter and people who do not stutter: Results from magnitude estimation | Robert J. Hartsuiker {Robert J. Hartsuiker Dblpbedxjjce}; Martin Corley {Martin Corley Dblpgfxibca}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Melanie Russell {Melanie Russell Dblpbedxjjbe}
+@session Disfluency in First and Second Language |
+Disfluencies and hesitation strategies in oral L2 tests | Caroline L. Rieger {Caroline L. Rieger Dblpbedxjjdc}
+Age-dependent types and frequency of disfluencies | Krisztina Menyhárt {Krisztina Menyhárt Dblpbedxjjcd}
+@session Computational Aspects |
+Disfluency and speech recognition profile factors | Matthew P. Aylett {Matthew P. Aylett Dblpcixeadd}
+Evaluation of a robust parser for spoken Japanese | Kotaro Funakoshi {Kotaro Funakoshi Dblpcbxdhaf}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}
+In dialogue with a desktop calculator: A concurrent stream processing approach to building simple conversational agents | Torbjörn Lager {Torbjörn Lager Dblpihxedgi}
+Memory-based disfluency chunking | Piroska Lendvai {Piroska Lendvai Dblpbixdaaa}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+A disfluency study for cleaning spontaneous speech automatic transcripts and improving speech language models | Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}; Benoit Habert {Benoit Habert Dblpcjxegc}; Claude Barras {Claude Barras Dblpajxeccc}; Gilles Adda {Gilles Adda Dblpbgxgbcf}; Philippe Boula de Mareüil {Philippe Boula de Mareüil Dblpiexdejb}; Patrick Paroubek {Patrick Paroubek Dblpaixfgcj}
+@session Repeats and Repairs in Different Languages |
+Repairs and repetitions in spontaneous Mandarin | Shu-Chuan Tseng {Shu-Chuan Tseng Dblpadxbjci}
+Word fragments and repeats in spontaneous spoken French | Sandrine Henry {Sandrine Henry Dblpbedxjcai}; Berthille Pallaud {Berthille Pallaud Dblpdcxibfi}
+Phonetic correlates of self-repair involving word repetition in German spontaneous speech | Ramona Benkenstein {Ramona Benkenstein Dblpbedxjjbj}; Adrian P. Simpson {Adrian P. Simpson Dblpajxjdif}
+@session Phonology and Prosody |
+Some strategies in prolonging speech segments in spontaneous Japanese | Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+Prosodic features of four types of disfluencies | Guergana K. Savova {Guergana K. Savova Dblphdxfefb}; Joan Bachenko {Joan Bachenko Dblpcexfiif}
+@session Corpus and Annotation |
+Acoustically verifying speech repair annotations | Fan Yang {Fan Yang Dblpcjxdaibycc}; Peter A. Heeman {Peter A. Heeman Dblpbixdjag}; Susan E. Strayer {Susan E. Strayer Dblpcbxhbi}

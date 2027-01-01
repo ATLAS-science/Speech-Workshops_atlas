@@ -1,0 +1,38 @@
+# AVSP 1999
+# source: https://www.isca-archive.org/avsp_1999/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Plenary Papers |
+@keynote Maximized Modality or constrained consistency? | Clifford Nass {Clifford Nass Dblpnxcliffordnass}; Li Gong {Li Gong Dblpegxghig}
+@keynote Infants' perception of the audible, visible and bimodal attributes of talking and singing faces | David J. Lewkowicz {David J. Lewkowicz Dblpagxjcjg}
+@keynote Cross-Modal Integration: Bringing Coherence to the Sensory World | Barry E. Stein {Barry E. Stein Dblpehxcchd}; Mark T. Wallace {Mark T. Wallace Dblpbjxciah}; Wan Jiang {Wan Jiang Dblpbeexafih}; Huai Jian {Huai Jian Dblpbeexagab}; J. William Vaughn {J. William Vaughn Dblpbeexafhg}
+@session Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green) |
+Visual context effects on the perception of /r/ and /l/: Varying F1 and F2 acoustic characteristics | Linda W. Norrix {Linda W. Norrix Dblpbeexagaf}; Kerry P. Green {Kerry P. Green Dblpafxjdeb}
+The contribution of visual information to on-line sentence processing: Evidence from phoneme monitoring | Ethan Cox {Ethan Cox Dblpfaxjdej}; Linda W. Norrix {Linda W. Norrix Dblpbeexagaf}; Kerry P. Green {Kerry P. Green Dblpafxjdeb}
+Lateralized event-related cortical potentials in discriminating images of facial speech | M. de Haan {M. de Haan Dblpjbxdbfc}; Ruth Campbell {Ruth Campbell Dblphgxcejh}
+Activation in auditory cortex by speechreading in hearing people: FMRI studies | Ruth Campbell {Ruth Campbell Dblphgxcejh}; Gemma A. Calvert {Gemma A. Calvert Dblpegxbabgh}; Michael J. Brammer {Michael J. Brammer Dblpacxdahf}; Mairéad MacSweeney {Mairéad MacSweeney Dblphjxecdi}; Simon A. Surguladze {Simon A. Surguladze Dblpbbgxdhba}; Philip K. McGuire {Philip K. McGuire Dblpfexbihi}; Bencie Woll {Bencie Woll Dblpajxbdhc}; Steve Williams {Steve Williams Dblpadxgjda}; Edson Amaro Jr. {Edson Amaro Jr. Dblpagxjgde}; Anthony S. David {Anthony S. David Dblpgaxdjhj}
+Effect of facial brightness reversal on visual and audiovisual speech perception | Rika Kanzaki {Rika Kanzaki Dblpbcxjdci}; Ruth Campbell {Ruth Campbell Dblphgxcejh}
+@session Auditory/Visual Speech Perception II |
+An analysis of the effects of clear speech on the visual-speech intelligibility of consonants | Jean-Pierre Gagné {Jean-Pierre Gagné Dblpgixhbfg}; Monique Charest {Monique Charest Dblpajxhbfh}; Anne-Josée Rochette {Anne-Josée Rochette Dblpfixhbfc}
+Modality, perceptual encoding speed, and time-course of phonetic information | Philip Franz Seitz {Philip Franz Seitz Dblpbeexafij}; Ken W. Grant {Ken W. Grant Dblpbixcbce}
+Lexical influences on the McGurk effect | Lawrence Brancazio {Lawrence Brancazio Dblpbeexafej}
+Perception of clearly presented foreign language sounds: The effects of visible speech | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+The integration of auditory and visual speech information with foreign speakers: The role of expectancy | Denis Burnham {Denis Burnham Dblpbexbgce}; Susanna Lau {Susanna Lau Dblpbeexagac}
+@session Speech Analysis and Recognition by Machine |
+Automatic computer lip-reading using fuzzy set theory | James F. Baldwin {James F. Baldwin Dblpgfxgafi}; Trevor P. Martin {Trevor P. Martin Dblpmxtrevorpmartin}; Mehreen Saeed {Mehreen Saeed Dblpijxedcj}
+A diffusion network approach to visual speech recognition | Javier R. Movellan {Javier R. Movellan Dblpebxeefi}; Paul Mineiro {Paul Mineiro Dblpdfxfgbd}
+Feature based representation for audio-visual speech recognition | Partha Niyogi {Partha Niyogi Dblpcaxfddj}; Eric Petajan {Eric Petajan Dblpehxbich}; Jialin Zhong {Jialin Zhong Dblpecxfdhd}
+Audio-visual sensor fusion with neural architectures | Barbara Helga Talle {Barbara Helga Talle Dblpafxbbbhb}; Andreas Wichert {Andreas Wichert Dblpadxdgch}
+On the use of visual information for improving audio-based speaker recognition | Andrew W. Senior {Andrew W. Senior Dblpiixdahb}; Chalapathy Neti {Chalapathy Neti Dblpgcxcbjc}; Benoît Maison {Benoît Maison Dblphcxdcdb}
+@session Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis |
+Estimation of speech acoustics from visual speech features: A comparison of linear and non-linear models | Jon P. Barker {Jon Barker Dblpfaxccbc}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}
+Facial deformation parameters for audiovisual synthesis | Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}; Takaaki Kuratate {Takaaki Kuratate Dblphcxbee}; Miyuki Kamachi {Miyuki Kamachi Dblpibxfcbd}; Hani Yehia {Hani C. Yehia Dblpfgxgdgc}
+Synthetic visual speech driven from auditory speech | Eva Agelfors {Eva Agelfors Dblphexddah}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Björn Granström {Björn Granström Dblpbexbafh}; Magnus Lundeberg {Magnus Lundeberg Dblpaixfch}; Giampiero Salvi {Giampiero Salvi Dblpdjxefef}; Karl-Erik Spens {Karl-Erik Spens Dblpjdxjdda}; Tobias Öhman {Tobias Öhman Dblpcexjdci}
+A text-speech synchronization technique with applications to talking heads | Fabio Vignoli {Fabio Vignoli Dblpagxjfj}; Carlo Braccini {Carlo Braccini Dblpfbxbgbh}
+Picture my voice: Audio to visual speech synthesis using artificial neural networks | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Michael M. Cohen {Michael M. Cohen Dblpabxjcb}; Christopher L. Fry {Christopher L. Fry Dblpjixbdde}; Tony Rodriguez {Tony Rodriguez Dblpedxidfh}
+@session Communicating Characters |
+A symbolic system for multi-purpose description of the mouth shapes | Kazuya Imaizumi {Kazuya Imaizumi Dblpggxjdci}; Shizuo Hiki {Shizuo Hiki Dblpajxhdfc}; Yumiko Fukuda {Yumiko Fukuda Dblpfbxeabj}
+A tool for designing MPEG-4 compliant expressions and animations on VRML cartoon-faces | Georg Fries {Georg Fries Dblphhxfefi}; Aldo Paradiso {Aldo Paradiso Dblpdaxeecj}; Frank Nack {Frank Nack Dblpnxfranknack}; Karlheinz Schuhmacher {Karlheinz Schuhmacher Dblpjfxccii}
+Developing a 3D-agent for the august dialogue system | Magnus Lundeberg {Magnus Lundeberg Dblpaixfch}; Jonas Beskow {Jonas Beskow Dblphjxgbej}
+Audio-visual speech synthesis for finnish | Jean-Luc Olives {Jean-Luc Olives Dblphexgdbf}; Riikka Möttönen {Riikka Möttönen Dblpcixhcch}; Janne Kulju {Janne Kulju Dblpbeexafdh}; Mikko Sams {Mikko Sams Dblpdhxdfbi}
+Face translation: A multimodal translation agent | Max Ritter {Max Ritter Dblpbfxcchg}; Uwe Meier {Uwe Meier Dblpedxeadi}; Jie Yang {Jie Yang Dblpbcxbbjiyb}; Alex Waibel {Alex Waibel Dblpaixcefg}

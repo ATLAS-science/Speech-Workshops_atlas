@@ -1,0 +1,46 @@
+# PQS 2013, held with INTERSPEECH 2013
+# source: https://www.isca-archive.org/pqs_2013/ (read 2027-01-01)
+# source: https://www.isca-archive.org/pqs_2013/ (read 2027-01-01)
+@session Context Factors |
+Evaluating QoE by means of traditional and alternative subjective measures: an exploratory 'living room lab' study on IPTV | Katrien De Moor {Katrien De Moor Dblpjixgeci}; Miguel A. Ríos Quintero; Dominik Strohmeier {Dominik Strohmeier Dblpjaxghec}; Alexander Raake {Alexander Raake Dblpehxbceh}
+Defining the Viewing Conditions in the Home Environment and its Influences | Sara Kepplinger {Sara Kepplinger Dblpffxdhhh}; Christian Jauch {Christian Jauch Dblpcacxdifi}; Denise Tobian
+Effect of Questionnaire Order on Ratings of Perceived Quality and Experienced Affect | Jan-Niklas Antons {Jan-Niklas Antons Dblpdjxbahgc}; Sebastian Arndt {Sebastian Arndt Dblpabxbahgc}; Robert Schleicher {Robert Schleicher Dblpgbxebhi}
+Increasing Payments in Crowdsourcing: Don't look a gift horse in the mouth! | Martin Varela {Martin Varela Dblpabxcafj}; Toni Mäki {Toni Mäki Dblpbcdxeadg}; Lea Skorin-Kapov {Lea Skorin-Kapov Dblpbjxggbe}; Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}
+@session Speech Quality |
+Analyzing Technical Causes and Perceptual Dimensions for Diagnosing the Quality of Transmitted Speech | Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Friedemann Köster {Friedemann Köster Dblpbdfxaahc}; Falk Schiffner; Janto Skowronek {Janto Skowronek Dblpjcxcedc}
+A Phonetic Reference Paradigm for Instrumental Speech Quality Assessment of Artificial Speech Bandwidth Extension | Tim Fingscheidt {Tim Fingscheidt Dblpadxhica}; Patrick Bauer {Patrick Bauer Dblpadxhice}
+Quality Estimation Based on Regular Perception | Christoph Norrenbrock {Christoph Norrenbrock Dblpahxbagej}; Florian Hinterleitner {Florian Hinterleitner Dblpihxjccj}; Ulrich Heute {Ulrich Heute Dblpiixdgdi}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Perceived quality of speech degraded by wind noise: An assessment of sources of variability in a Web experiment | Iain Jackson {Iain Jackson Dblpbdfxfach}
+@session Video Quality |
+Asking costs little? The impact of tasks in video QoE studies on user behavior and user ratings | Andreas Sackl {Andreas Sackl Dblpgexbbdjb}; Michael Seufert {Michael Seufert Dblpajxbahgd}; Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}
+Impact of non-QoS related parameters on video QoE | Hajer Gahbiche Msakni {Hajer Gahbiche Msakni Dblpbcaxbhde}
+You look blocky, is everything alright? Influence of video distortions on facial expression recognition & quality | Yohann Pitrey {Yohann Pitrey Dblphgxhabe}; Helmut Hlavacs {Helmut Hlavacs Dblpeixdaab}
+Toward Certification of 3D Video Quality of Experience through Inter - Laboratory Comparison | Dragana S Djordjevic; David Okolisan; Maja Pokric {Maja Pokric Dblpdfxejgd}; Dragan Kukolj {Dragan Kukolj Dblpijxfgdd}
+@session New Assessment Methods |
+Using fNIRS to Characterize Human Perception of TTS System Quality, Comprehension, and Fluency: Preliminary Findings | Rishabh Gupta {Rishabh Gupta Dblpidxgfff}; Khalil Rehman Laghari; Sebastian Arndt {Sebastian Arndt Dblpabxbahgc}; Robert Schleicher {Robert Schleicher Dblpgbxebhi}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Douglas O'Shaughnessy {Douglas O'Shaughnessy Dblpaixdddd}; Tiago Falk {Tiago Falk Dblpchxbgbb}
+Does Low Quality Audiovisual Content Increase Fatigue of Viewers? | Sebastian Arndt {Sebastian Arndt Dblpabxbahgc}; Robert Schleicher {Robert Schleicher Dblpgbxebhi}; Jan-Niklas Antons {Jan-Niklas Antons Dblpdjxbahgc}
+The NappingPlayer - Projective Mapping Experiments on Android Tablets | Werner Robitza {Werner Robitza Dblpgaxjhij}; Yohann Pitrey {Yohann Pitrey Dblphgxhabe}; Benjamin Kitzinger; Helmut Hlavacs {Helmut Hlavacs Dblpeixdaab}
+@session Quality of Audio and Acoustics |
+Objective Quality Assessment of Target Speaker Separation Performance in Multisource Reverberant Environment | Paco Langjahr {Paco Langjahr Dblpcehxbhfi}; Pejman Mowlaee {Pejman Mowlaee Dblpccxddad}
+Towards an European Sound Label for Household Appliances: Psychoacoustical Aspects and Challenges | M. Ercan Altinsoy
+Maintaining a Sense of Control in Autonomous Vehicles via Auditory Feedback | David Beattie {David Beattie Dblphfxbaeif}; Lynne Baillie {Lynne Baillie Dblpffxejdb}; Martin Halvey {Martin Halvey Dblpchxebh}; Rod McCall {Rod McCall Dblpecxfe}
+A Neurogram Matching Similarity Index (NMSI) for the Assessment of Audio Quality | Michael Drews {Michael Drews Dblpacxffg}; Steffen Schlapak; Stefano Rini {Stefano Rini Dblpgcxhehj}; Michele Nicoletti {Michele Nicoletti Dblpbdgxejjb}; Werner Hemmert {Werner Hemmert Dblpajxfjgc}
+Analytical Analysis of Disturbed Radio Broadcast | Jan Reimes {Jan Reimes Dblpbcjxhide}; Marc Lepage {Marc Lepage Dblpbcaxibig}; Frank Kettler {Frank Kettler Dblpbcaxicfd}; Jörg Zerlik; Frank Homann; Christoph Montag
+@session Sensory Experience and Expectations |
+Measuring Sound Experience with In-Vehicle Speaker Systems | David Wilfinger {David Wilfinger Dblpbexbfii}; Nicole Perterer {Nicole Perterer Dblpbcbxadca}; Arno Laminger {Arno Laminger Dblpbcixjfif}; Alexander Meschtscherjakov {Alexander Meschtscherjakov Dblpaixejib}; Manfred Tscheligi {Manfred Tscheligi Dblpbdxccbd}
+Evaluating the impact of expectations on end-user quality perception | Andreas Sackl {Andreas Sackl Dblpgexbbdjb}; Raimund Schatz {Raimund Schatz Dblpgfxccah}
+Recommendations for the Subjective Evaluation of Sensory Experience | Benjamin Rainer {Benjamin Rainer Dblpjhxbaghd}; Christian Timmerer {Christian Timmerer Dblpibxfdfi}; Markus Waltl {Markus Waltl Dblpfaxbaaec}
+User Experience in Human-Robot Interactions | Kristiina Jokinen {Kristiina Jokinen Dblpgcxbbj}; Graham Wilcock {Graham Wilcock Dblpgaxcjgj}
+@session Conversation Quality |
+On the influence of involvement on the quality of multiparty conferencing | Janto Skowronek {Janto Skowronek Dblpjcxcedc}; Falk Schiffner; Alexander Raake {Alexander Raake Dblpehxbceh}
+Management Conversational Quality Predictor | Jan Holub; Peter Pocta {Peter Pocta Dblpbbxjbhe}; Jean-Yves Monfort {Jean-Yves Monfort Dblpjaxccgj}; Joachim Pomy
+Joint evaluation of communication quality and user experience in an audio-visual virtual reality meeting | Anders Møller; Pablo Hoffmann {Pablo Hoffmann Dblpdddxbbae}; Marcello Carrozzino {Marcello Carrozzino Dblpaixchgj}; Claudia Faita {Claudia Faita Dblpbggxjaib}; Giovanni Avveduto {Giovanni Avveduto Dblpbfdxfhbd}; Franco Tecchia {Franco Tecchia Dblpbixged}; Flemming Christensen {Flemming Christensen Dblpbfxfgai}; Dorte Hammershøi {Dorte Hammershøi Dblpbefxfhba}
+Wizard of Oz Approach for a 3DVO Video Communication System | Sara Kepplinger {Sara Kepplinger Dblpffxdhhh}; Denise Tobian
+@session Web and Cloud Services |
+Improved Internet speed tests can enhance QoS and QoE | Alfred Morton {Alfred Morton Dblpiexhfie}
+Quality of Experience in Telepresence and Remote Collaboration Cloud Services | Pedro Casas {Pedro Casas Dblpdfxfdab}; Dimitra Paraskevopoulou; Giuseppe Settanni {Giuseppe Settanni Dblpbfaxhhif}; Stefan Suette {Stefan Suette Dblpjgxbbeff}; Patrick Zwickl {Patrick Zwickl Dblphgxjfba}; Raimund Schatz {Raimund Schatz Dblpgfxccah}
+Factors Influencing Gaming QoE: Lessons Learned from the Evaluation of Cloud Gaming Services | Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Dennis Pommer; Justus Beyer {Justus Beyer Dblpbdfxaadd}; Jannis Rake-Revelant {Jannis Rake-Revelant Dblpfhxeebd}
+Representation Switch Smoothing for Adaptive HTTP Streaming | Michael Grafl {Michael Grafl Dblpchxbaaec}; Christian Timmerer {Christian Timmerer Dblpibxfdfi}
+Need for Speed? On QoE for File Storage Services | Philipp Amrehn; Karel Vandenbroucke {Karel Vandenbroucke Dblpbdfxaafh}; Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}; Katrien De Moor {Katrien De Moor Dblpjixgeci}; Matthias Hirth {Matthias Hirth Dblpjjxiifb}; Raimund Schatz {Raimund Schatz Dblpgfxccah}; Pedro Casas {Pedro Casas Dblpdfxfdab}
+@session Organizers |
+@talk Organizing committee | Raimund Schatz {Raimund Schatz Dblpgfxccah} [organizer]; Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg} [organizer]

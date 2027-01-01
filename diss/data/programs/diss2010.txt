@@ -1,0 +1,44 @@
+# DiSS 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/diss_2010/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Papers |
+@invited Infant speech database for longitudinal analysis of spoken language development | Shigeaki Amano {Shigeaki Amano Dblphexdgii}
+@invited Disfluency as metacommunication | Dale J. Barr {Dale J. Barr Dblpjcxbadf}
+@session Speech Style |
+LUCID: a corpus of spontaneous and read clear speech in British English | Rachel Baker {Rachel Baker Dblpbecxhccg}; Valérie Hazan {Valérie Hazan Dblpijxhhd}
+Does reading clearly produce the same acoustic-phonetic modifications as spontaneous speech in a clear speaking style? | Valérie Hazan {Valérie Hazan Dblpijxhhd}; Rachel Baker {Rachel Baker Dblpbecxhccg}
+Assessing sentence repetition and narrative speech data produced by hearing-impaired and normally hearing children | Shu-Chuan Tseng {Shu-Chuan Tseng Dblpadxbjci}; Pei-Chen Tsou {Pei-Chen Tsou Dblpbedxieci}; Ko Kuei {Ko Kuei Dblpbedxiebh}; Chien-Wen Lee {Chien-Wen Lee Dblpbedxieef}
+Fluency in non-native read and spontaneous speech | Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Helmer Strik {Helmer Strik Dblpgixbajd}
+@session Filled Pauses and Other Types of Disfluency |
+Periodic cycles of hesitation phenomena in spontaneous speech | Sandra Merlo {Sandra Merlo Dblpdixbabeb}; Plínio Almeida Barbosa {Plínio A. Barbosa Dblpcdxggeh}
+The effect of directed and open disambiguation prompts in authentic call center data on the frequency and distribution of filled pauses and possible implications for filled pause hypotheses and data collection methodology | Robert Eklund {Robert Eklund Dblpdfxcega}
+On the characteristics of three types of Japanese fillers: e- , ma- , and demonstrative-type fillers | Takuya Kawada {Takuya Kawada Dblpecxhjff}
+Utterance-initial elements in Japanese: a comparison among fillers, conjunctions, and topic phrases | Michiko Watanabe {Michiko Watanabe Dblpfcxfgag}; Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+@session Phonological and Phonetic Aspects |
+Investigating the COG ratio as feature for speaker verification on high-effort speech | Corinna Harwardt {Corinna Harwardt Dblpddxbagej}
+Contextual effects in recognizing reduced words in spontaneous speech | Shu-Chuan Tseng {Shu-Chuan Tseng Dblpadxbjci}; Tzu-Lun Lee {Tzu-Lun Lee Dblpgixjchi}
+Phonological competition in casual speech | Anne Cutler {Anne Cutler Dblpgjxbehi}; Holger Mitterer {Holger Mitterer Dblpbaxciaf}; Susanne Brouwer {Susanne Brouwer Dblpbedxiedi}; Annelie Tuinman {Annelie Tuinman Dblpbhxbagei}
+Final lowering and boundary pitch movements in spontaneous Japanese | Kikuo Maekawa {Kikuo Maekawa Dblpejxhjgb}
+@session Dialog and Interaction |
+An annotation scheme for syntactic unit in Japanese dialog | Takehiko Maruyama {Takehiko Maruyama Dblpdbxcgd}; Katsuya Takanashi {Katsuya Takanashi Dblpejxeacd}; Nao Yoshida {Nao Yoshida Dblpacxibfh}
+Towards a precise model of turn-taking for conversation: a quantitative analysis of overlapped utterances | Hanae Koiso {Hanae Koiso Dblpdjxhbfe}; Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+Salientizing the breaks in talk: a study of Japanese segmentizing | Emi Morita {Emi Morita Dblpbedxiedf}
+Prosodic cues to engagement in non-lexical response tokens in Swedish | Joakim Gustafson {Joakim Gustafson Dblpcixgdhg}; Daniel Neiberg {Daniel Neiberg Dblpcfxiedd}
+@session Various Aspects of Spontaneous Speech |
+A socio-phonetic analysis of Taiwan Mandarin interview speech | Shu-Chuan Tseng {Shu-Chuan Tseng Dblpadxbjci}; Yun-Ru Huang {Yun-Ru Huang Dblpbedxidgg}
+Gesture correction in children | Kazuki Sekine {Kazuki Sekine Dblpbedxidfg}
+Meaning and use: a pragmatic and prosodic analysis of interjections in conversational speech | Li-chiung Yang {Li-chiung Yang Dblpaaxjcej}
+euh as cue for speaker confidence and word searching in human spoken answers in French | Anne Garcia-Fernandez {Anne Garcia-Fernandez Dblpecxibff}; Ioana Vasilescu {Ioana Vasilescu Dblpcexccjh}; Sophie Rosset {Sophie Rosset Dblpeaxdaai}
+Modeling conversational interaction using coupled Markov chains | Daniel Neiberg {Daniel Neiberg Dblpcfxiedd}; Joakim Gustafson {Joakim Gustafson Dblpcixgdhg}
+Voice activity detection based on combination of weighted sub-band features using auto-correlation function | Kun-Ching Wang {Kun-Ching Wang Dblpjdxdeaj}; Chiun-Li Chin {Chiun-Li Chin Dblpdbxbebg}; Yi-Hsing Tsai {Yi-Hsing Tsai Dblpjjxhjga}
+“um...i don’t see any”: the function of filled pauses and repairs | Hannele Nicholson {Hannele Nicholson Dblphaxibfh}; Kathleen M. Eberhard {Kathleen M. Eberhard Dblpacxfeig}; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh}
+Pitch patterns in the vocalization of a 3-month-old taiwanese infant | Pei-Yu Hsieh {Pei-Yu Hsieh Dblpjhxjhbc}
+Analysis of prosodic features for end-of-utterance prediction in spontaneous Japanese | Yuichi Ishimoto {Yuichi Ishimoto Dblpdcxhicd}; Mika Enomoto {Mika Enomoto Dblpafxfbab}
+Hesitations in read vs. spontaneous French in a multi-genre corpus | Jean-Philippe Goldman {Jean-Philippe Goldman Dblpcbxjcdg}; Mathieu Avanzi {Mathieu Avanzi Dblphcxbageh}; Antoine Auchlin {Antoine Auchlin Dblphdxjcei}
+Hesitation and uncertainty as feedback | Kristiina Jokinen {Kristiina Jokinen Dblpgcxbbj}
+@session Disfluency and Dialog |
+Autism and the use of fillers: differences between ‘um’ and ‘uh’ | Rebecca Lunsford {Rebecca Lunsford Dblpegxdfjg}; Peter A. Heeman {Peter A. Heeman Dblpbixdjag}; Lois M. Black {Lois M. Black Dblphbxhhca}; Jan P. H. van Santen {Jan P. H. van Santen Dblpbfxgeid}
+On the functions of the vocalic hesitation euh in interactive man-machine question answering dialogs in French | Ioana Vasilescu {Ioana Vasilescu Dblpcexccjh}; Sophie Rosset {Sophie Rosset Dblpeaxdaai}; Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}
+Disfluency patterns in dialogue processing | Etsuko Yoshida {Etsuko Yoshida Dblpbbfxffbd}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}
+The influence of articulation rate, and the disfluency of others, on one's own speech | Ian Finlayson {Ian Finlayson Dblpbbfxgidb}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Martin Corley {Martin Corley Dblpgfxibca}

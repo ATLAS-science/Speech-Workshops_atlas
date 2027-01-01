@@ -1,0 +1,43 @@
+# AVSP 2017, held with INTERSPEECH 2017
+# source: https://www.isca-archive.org/avsp_2017/ (read 2027-01-01)
+# source: https://www.isca-archive.org/avsp_2017/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Special Session |
+Eric Vatikiotis-Bateson and the Birth of AVSP | Denis Burnham {Denis Burnham Dblpbexbgce}
+@session Gaze and Handedness |
+Acoustic cue variability affects eye movement behaviour during non-native speech perception: a GAMM model | Jessie S. Nixon {Jessie S. Nixon Dblpccgxbjhb}; Catherine T. Best {Catherine T. Best Dblphaxjcde}
+The effect of age and hearing loss on partner-directed gaze in a communicative task | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Outi Tuomainen {Outi Tuomainen Dblpbifxjjfe}; Valérie Hazan {Valérie Hazan Dblpijxhhd}
+Referential Gaze Makes a Difference in Spoken Language Comprehension: Human Speaker vs. Virtual Agent Listener Gaze | Eva Maria Nunnemann {Eva Maria Nunnemann Dblpbhgxcbej}; Kirsten Bergmann {Kirsten Bergmann Dblpafxbdj}; Helene Kreysa {Helene Kreysa Dblpbhgxbifi}; Pia Knoeferle {Pia Knoeferle Dblpdbxgfib}
+The influence of handedness and pointing direction on deictic gestures and speech interaction: Evidence from motion capture data on Polish counting-out rhymes | Katarzyna Stoltmann {Katarzyna Stoltmann Dblpccfxfgaa}; Susanne Fuchs {Susanne Fuchs Dblpfjxbcch}
+The Influence of Familial Sinistrality on Audiovisual Speech Perception | Sandhya Vinay {Sandhya Vinay Dblpccgxchic}; Dawn M. Behne {Dawn M. Behne Dblpbdxjcec}
+@session AV by machines |
+Using deep neural networks to estimate tongue movements from speech face motion | Christian Kroos {Christian Kroos Dblphexhjdj}; Rikke L. Bundgaard-Nielsen {Rikke L. Bundgaard-Nielsen Dblpfdxjcde}; Catherine T. Best {Catherine T. Best Dblphaxjcde}; Mark D. Plumbley {Mark D. Plumbley Dblpiexbbgi}
+End-to-End Audiovisual Fusion with LSTMs | Stavros Petridis {Stavros Petridis Dblpfhxcehe}; Yujiang Wang {Yujiang Wang Dblpbcfxaecjyb}; Zuwei Li {Zuwei Li Dblpbjexcjhj}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Using visual speech information and perceptually motivated loss functions for binary mask estimation | Danny Websdale {Danny Websdale Dblpbhdxgdjj}; Ben Milner {Ben Milner Dblpfhxjchh}
+Combining Multiple Views for Visual Speech Recognition | Marina Zimmermann {Marina Zimmermann Dblpbjgxgbhj}; Mostafa Mehdipour-Ghazi {Mostafa Mehdipour-Ghazi Dblpcixbafaf}; Hazim Kemal Ekenel {Hazim Kemal Ekenel Dblpcgxbdjg}; Jean-Philippe Thiran {Jean-Philippe Thiran Dblptxjeanphilippethiran}
+On the quality of an expressive audiovisual corpus: a case study of acted speech | Slim Ouni {Slim Ouni Dblpagxffde}; Sara Dahmani {Sara Dahmani Dblpbjexbcee}; Vincent Colotte {Vincent Colotte Dblpbfxjcda}
+Thin slicing to predict viewer impressions of TED Talks | Ailbhe Cullen {Ailbhe Cullen Dblpbefxegdf}; Naomi Harte {Naomi Harte Dblpfgxfagi}
+@session Lip reading by machines |
+Exploring ROI size in deep learning based lipreading | Alexandros Koumparoulis {Alexandros Koumparoulis Dblpccgxchia}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Youssef Mroueh {Youssef Mroueh Dblpbbjxeihd}; Steven J. Rennie {Steven J. Rennie Dblpefxcehd}
+Towards Lipreading Sentences with Active Appearance Models | George Sterpu {George Sterpu Dblpccaxffgi}; Naomi Harte {Naomi Harte Dblpfgxfagi}
+Lipreading using deep bottleneck features for optical and depth images | Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Koichi Miyazaki {Koichi Miyazaki Dblpchxjgdh}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+Inner Lips Parameter Estimation based on Adaptive Ellipse Model | Li Liu {Li Liu Dblpddxefciydg}; Gang Feng {Gang Feng Dblpjexdgjeyc}; Denis Beautemps {Denis Beautemps Dblpjbxdehb}
+@session Prosody and Timing |
+Processing of visuo-auditory prosodic information in cochlear-implanted patients deaf patients | Pascal Barone {Pascal Barone Dblpedxifdb}; Mathieu Marx {Mathieu Marx Dblpccgxchhi}; Anne Lasfargues-Delannoy {Anne Lasfargues-Delannoy Dblpccgxchhd}
+Acoustic features of multimodal prominences: Do visual beat gestures affect verbal pitch accent realization? | Gilbert Ambrazaitis {Gilbert Ambrazaitis Dblpbhixchaa}; David House {David House Dblpagxcbii}
+Contribution of visual rhythmic information to speech perception in noise | Vincent Aubanel {Vincent Aubanel Dblpeaxiabd}; Cassandra Masters {Cassandra Masters Dblpccgxchhe}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Perceived Audiovisual Simultaneity in Speech by Musicians and Nonmusicians: Preliminary Behavioral and Event-Related Potential (ERP) Findings | Dawn M. Behne {Dawn M. Behne Dblpbdxjcec}; Marzieh Sorati {Marzieh Sorati Dblpccgxchhc}; Magnus Alm {Magnus Alm Dblpeaxjcdf}
+@session Emotion & Attitudes |
+The developmental path of multisensory perception of emotion and phoneme in Japanese speakers | Hisako W. Yamamoto {Hisako W. Yamamoto Dblpccgxchhf}; Misako Kawahara {Misako Kawahara Dblpccgxchhj}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+Impact of Culture on the Development of Multisensory Emotion Perception | Misako Kawahara {Misako Kawahara Dblpccgxchhj}; Disa Sauter {Disa Sauter Dblpccgxchhh}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+Multisensory Perception of Emotion for Human and Chimpanzee Expressions by Humans | Marina Kawase {Marina Kawase Dblpccgxchib}; Ikuma Adachi {Ikuma Adachi Dblpccgxchhg}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+Cross-Language Perception of Audio-visual Attitudinal Expressions | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Albert Rilliard {Albert Rilliard Dblphcxgfag}; Tan Lee {Tan Lee Dblpfhxface}; Matthew K. H. Ma {Matthew K. H. Ma Dblpcbaxcacg}
+Facial activity of attitudinal speech in German | Angelika Hoenemann {Angelika Hönemann Dblpbfjxedba}; Petra Wagner {Petra Wagner Dblpecxjcdi}
+@session AV Perception |
+The McGurk Effect: Auditory Visual Speech Perception’s Piltdown Man | Dominic Massaro {Dominic W. Massaro Dblpbjxe}
+Impact of early bilingualism on infants’ ability to process talking and non-talking faces: new data from 9-month-old infants | Mathilde Fort {Mathilde Fort Dblpcaxiabd}; Núria Sebastián-Gallés {Núria Sebastián-Gallés Dblpeaxfbib}
+Atypical phonemic discrimination but not audiovisual speech integration in children with autism and the broader autism phenotype | Julia Irwin {Julia Irwin Dblpbecxgghb}; Trey Avery; Jacqueline Turcios {Jacqueline Turcios Dblpbjixbggg}; Lawrence Brancazio {Lawrence Brancazio Dblpbeexafej}; Barbara Cook; Nicole Landi {Nicole Landi Dblpdixccjf}
+Learning to recognize unfamiliar talkers from the word-level dynamics of visual speech | Alexandra Jesse {Alexandra Jesse Dblpdcxhafe}; Paul Saba
+Applying the summation model in audiovisual speech perception | Kaisa Tiippana {Kaisa Tiippana Dblpifxdai}; Ilmari Kurki {Ilmari Kurki Dblpddcxjfih}; Tarja Peromaa
+@session Organizers |
+@talk Organizing committee | Chris Davis {Chris Davis Dblpeexfgdeyb} [organizer]; Jonas Beskow {Jonas Beskow Dblphjxgbej} [organizer]; Slim Ouni {Slim Ouni Dblpagxffde} [organizer]; Alexandra Jesse {Alexandra Jesse Dblpdcxhafe} [organizer]

@@ -1,0 +1,147 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Opening Session,,,,hscr2015.txt
+1,2015,paper,A brief history of experimental phonetics in the 18th and 19th centuries,John J. Ohala,Opening Session,,hscr2015.txt
+1,2015,paper,The power of communication. apps as human substitutes in science-fiction films,Walter Schmitz,Opening Session,,hscr2015.txt
+1,2015,paper,Recent development of the historic acoustic-phonetic collection of the TU Dresden,Rüdiger Hoffmann; Dieter Mehnert,Opening Session,,hscr2015.txt
+1,2015,session,Mechanical Speech Synthesis,,,,hscr2015.txt
+1,2015,paper,The history of talking heads: the trick and the research,Massimo Pettorino,Mechanical Speech Synthesis,,hscr2015.txt
+1,2015,paper,Kempelen vs. Kratzenstein – researchers on speech synthesis in times of change,Fabian Brackhane,Mechanical Speech Synthesis,,hscr2015.txt
+1,2015,paper,„eine kempelensche sprechmaschine“. new insights in speaking machines in the late 18th and early 19th centuries,Silke Berdux,Mechanical Speech Synthesis,,hscr2015.txt
+1,2015,paper,Kratzenstein’s vowel resonators – reflections on a revival,Christian Korpiun,Mechanical Speech Synthesis,,hscr2015.txt
+1,2015,paper,Voices for toys – first commercial spin-offs in speech synthesis,Rüdiger Hoffmann,Mechanical Speech Synthesis,,hscr2015.txt
+1,2015,session,Collections,,,,hscr2015.txt
+1,2015,paper,The contribution of the kymograph to the description of african languages,Didier Demolin,Collections,,hscr2015.txt
+1,2015,paper,A 75-year-old Hungarian spontaneous speech database,Mária Gósy,Collections,,hscr2015.txt
+1,2015,paper,The early Swiss dialect recording collection “LA” (1924–1927): a description and a work plan for its comprehensive edition,Dieter Studer-Joho,Collections,,hscr2015.txt
+1,2015,paper,The Prague historical collection of tuning forks: a surviving replica of the Koenig tonometre,Pavel Šturm,Collections,,hscr2015.txt
+1,2015,session,Pioneering Work in Phonetics,,,,hscr2015.txt
+1,2015,paper,William Holder – a pioneer of phonetics,Angelika Braun,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,paper,Experimental phonetics at University College London before World War I,Michael Ashby,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,paper,"The ""bonn connection"" and its consequences: Paul Menzerath and Werner Meyer-Eppler's reunification of phonetics and phonology and the emergence of a new phonetic speech science based on Shannon’s mathematical theory of communication",Hans G. Tillmann; Jessica Siddins,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,paper,Hugo pipping – a pioneer phonetician at the University of Helsinki,Reijo Aulanko,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,paper,A brief history of articulatory-acoustic vowel representation,Coriandre Vilain; Frédéric Berthommier; Louis-Jean Boë,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,paper,Notes on the development of speaking styles over decades – the case of live football commentaries,Jürgen Trouvain,Pioneering Work in Phonetics,,hscr2015.txt
+1,2015,session,Organizers,,,,hscr2015.txt
+1,2015,talk,Organizing committee,Rüdiger Hoffmann (organizer); Jürgen Trouvain (organizer),Organizers,,hscr2015.txt
+2,2017,session,Keynote,,,,hscr2017.txt
+2,2017,keynote,The digital history of phonetic science,Michael Ashby,Keynote,,hscr2017.txt
+2,2017,session,Regular papers,,,,hscr2017.txt
+2,2017,paper,"Editing Kempelen's ""Mechanismus der menschlichen Sprache"": Experiences and findings",Fabian Brackhane; Richard Sproat; Jürgen Trouvain,Regular papers,,hscr2017.txt
+2,2017,paper,Kempelen's speaking machine: experiences with replicas,Fabian Brackhane; Mária Gósy,Regular papers,,hscr2017.txt
+2,2017,paper,The Sennheiser vocoder goes digital - on a German R&D project in the 1970s,Rüdiger Hoffmann; Gritta Gramm,Regular papers,,hscr2017.txt
+2,2017,paper,Standard French vowel formants vs. characteristic tones of Rousselot: tuning forks technique reconsidered,Pavel A. Skrelin; Ulyana E. Kochetkova,Regular papers,,hscr2017.txt
+2,2017,paper,Chiba and Kajiyama measured 3D configurations of the human vocal tract and made physical models based on the measurements,Takayuki Arai,Regular papers,,hscr2017.txt
+2,2017,paper,Origins of source filter theory from Mersenne (1636) to Müller (1839),Daniel Aalto,Regular papers,,hscr2017.txt
+2,2017,paper,From visible speech to voiceprints - blessing and curse of sound spectrography,Angelika Braun,Regular papers,,hscr2017.txt
+2,2017,paper,"Music, notation and the representation of lexical tone",Murray Schellenberg,Regular papers,,hscr2017.txt
+2,2017,paper,On the history of computational modelling and simulations in the phonetic sciences,Daniel Duran,Regular papers,,hscr2017.txt
+2,2017,session,Organizers,,,,hscr2017.txt
+2,2017,talk,Organizing committee,Martti Vainio (organizer); Reijo Aulanko (organizer); Juraj Simko (organizer); Mona Lehtinen (organizer),Organizers,,hscr2017.txt
+3,2019,session,Regular papers 1,,,,hscr2019.txt
+3,2019,paper,Corpus of Austrian dialect recordings from the 20th century - A cooperation project,Christian Huber; Benjamin Fischer; Bernhard Graf,Regular papers 1,,hscr2019.txt
+3,2019,paper,On principles of phonetic archiving: From paleo-phonetics to modern speech data managment,Christoph Draxler; Jürgen Trouvain,Regular papers 1,,hscr2019.txt
+3,2019,session,Keynote 1,,,,hscr2019.txt
+3,2019,keynote,"''Nothing but a lung, a glottis, and a mouth'' - The long way of speech synthesis",Rüdiger Hoffmann,Keynote 1,,hscr2019.txt
+3,2019,session,Regular papers 2,,,,hscr2019.txt
+3,2019,paper,The thought collective behind thirty years of progress in speech systems,Carina Lozo; Jan Luttenberger; Michael Pucher,Regular papers 2,,hscr2019.txt
+3,2019,paper,Speaking apparatus now speaking: A project at the Deutsches Museum in Munich,Silke Berdux; Alexander Steinbeißer,Regular papers 2,,hscr2019.txt
+3,2019,paper,A 'polyglottal' speech synthesis - Modifications for a replica of Kempelen's speaking machine,Fabian Brackhane,Regular papers 2,,hscr2019.txt
+3,2019,session,Regular papers 3,,,,hscr2019.txt
+3,2019,paper,Sound sources used in speech production research with physical models of the human vocal tract,Takayuki Arai,Regular papers 3,,hscr2019.txt
+3,2019,paper,Early indirect techniques for estimating the vocal tract area function,K. S. Nataraj; H. Dasgupta; P. C. Pandey,Regular papers 3,,hscr2019.txt
+3,2019,paper,"Armando de Lacerda and experimental phonetics in the inter-war period: Scientific innovation and circulation between Portugal, Germany and Havard",Quintino Lopes; Elisabete Pereira,Regular papers 3,,hscr2019.txt
+3,2019,paper,Methodological aspects of early experimental phonetics,Rainer Jäckel,Regular papers 3,,hscr2019.txt
+3,2019,session,Regular papers 4,,,,hscr2019.txt
+3,2019,paper,The acoustic analysis of early speech recordings,Michael Ashby,Regular papers 4,,hscr2019.txt
+3,2019,paper,From visible speech to voiceprints - The missing link,Angelika Braun,Regular papers 4,,hscr2019.txt
+3,2019,session,Keynote 2,,,,hscr2019.txt
+3,2019,keynote,From speech- and sound research to applications and products,Peter Donhauser,Keynote 2,,hscr2019.txt
+3,2019,session,Organizers,,,,hscr2019.txt
+3,2019,talk,Organizing committee,Michael Pucher (organizer); Jürgen Trouvain (organizer); Carina Lozo (organizer),Organizers,,hscr2019.txt
+4,2021,session,Keynote 1,,,,hscr2021.txt
+4,2021,keynote,"A history of sound, sign, and meaning: the Prague Centre perspective and prospect",Tomáš Hoskovec,Keynote 1,,hscr2021.txt
+4,2021,session,Regular papers 1,,,,hscr2021.txt
+4,2021,paper,A Prague School psycholinguist in London? The life and career of Frieda Goldman‐Eisler (1907–1982),Michael Ashby,Regular papers 1,,hscr2021.txt
+4,2021,paper,Between science and art: The speech melodies of Leoš Janáček,Markéta Vlková,Regular papers 1,,hscr2021.txt
+4,2021,paper,On phonetic transcription: Achievements of creative minds,Mária Gósy,Regular papers 1,,hscr2021.txt
+4,2021,session,Keynote 2,,,,hscr2021.txt
+4,2021,keynote,Leaving the ivory tower: How real‐life events have impacted phonetics throughout history,Angelika Braun,Keynote 2,,hscr2021.txt
+4,2021,session,Regular papers 2,,,,hscr2021.txt
+4,2021,paper,Honouring historical facts: The case of intonational downtrends,Jan Volín; Pavel Šturm,Regular papers 2,,hscr2021.txt
+4,2021,paper,Aerodynamic voicing constraint in stops: From Wolfgang von Kempelen to John Ohala,Jürgen Trouvain,Regular papers 2,,hscr2021.txt
+4,2021,paper,Roots of electronic speech communication in linguistics and engineering: The genesis of the chair of speech communication of the TU Dresden as a case study,Rüdiger Hoffmann; Dieter Mehnert,Regular papers 2,,hscr2021.txt
+4,2021,paper,Lacerda's chromographs (1930s‐1950s): The circulation and appropriation of knowledge in Europe and the Americas,Quintino Lopes; George Brock‐Nannestad,Regular papers 2,,hscr2021.txt
+4,2021,session,Organizers,,,,hscr2021.txt
+4,2021,talk,Organizing committee,Jan Volín (organizer); Pavel Šturm (organizer),Organizers,,hscr2021.txt
+5,2022,session,Keynote,,,,hscr2022.txt
+5,2022,keynote,Armando de Lacerda: Man of science,António Almeida,Keynote,,hscr2022.txt
+5,2022,session,Regular papers,,,,hscr2022.txt
+5,2022,paper,Armando de Lacerda and his contemporaries: Paul Menzerath,Angelika Braun; Bernd Möbius,Regular papers,,hscr2022.txt
+5,2022,paper,On the early history of the International Congress of Phonetic Sciences: from 1932 to 1938,Jürgen Trouvain,Regular papers,,hscr2022.txt
+5,2022,paper,"Phonetics laboratory technology, 1930–1960",Michael Ashby,Regular papers,,hscr2022.txt
+5,2022,paper,Experimental phonetics in Hungary in the first half of the twentieth century,Mária Gósy,Regular papers,,hscr2022.txt
+5,2022,paper,Photography and cinematography at the Hamburg Phonetics Laboratory. Part 1: photography and cinematography of the larynx,Rüdiger Hoffmann,Regular papers,,hscr2022.txt
+5,2022,paper,The Laboratory of Experimental Phonetics in Prague between 1919 and 1939: research practices and student instruction,Pavel Šturm,Regular papers,,hscr2022.txt
+5,2022,paper,Studies on speech production at the Phonetics Institute of Strasbourg: a historical perspective on the evolution of basic knowledge,Béatrice Vaxelaire; Péla Simon; Gilbert Brock; Jean-Pierre Zerling; Fabrice Hirsch; Fabrice Marsac; Delphine Charuau; Rudolph Sock,Regular papers,,hscr2022.txt
+5,2022,paper,"The Junta de Educação Nacional, Armando de Lacerda and the emergence of experimental phonetics in Portugal",Qunintino Lopes,Regular papers,,hscr2022.txt
+5,2022,paper,Armando de Lacerda and the first phonetics laboratory in Brazil,Jacyra Andrade Mota; Josane Moreira de Oliveira,Regular papers,,hscr2022.txt
+5,2022,session,Lacerda Archive presentation and Exhibition,,,,hscr2022.txt
+5,2022,paper,The Lacerda 120 Exhibition,Quintino Lopes; Paulo Lacerda; Elisabete Pereira,Lacerda Archive presentation and Exhibition,,hscr2022.txt
+5,2022,session,Organizers,,,,hscr2022.txt
+5,2022,talk,Organizing committee,Quintino Lopes (organizer); Angelika Braun (organizer); Michael Ashby (organizer),Organizers,,hscr2022.txt
+6,2024,session,Keynote 1,,,,hscr2024.txt
+6,2024,keynote,"100 years of diversity in the phonetic sciences - Louise Kaiser, Ilse Lehiste and Anne Cutler",Jürgen Trouvain,Keynote 1,,hscr2024.txt
+6,2024,session,Regular papers 1,,,,hscr2024.txt
+6,2024,paper,"Budapest, Britain, Bell: The career of Peter B. Denes (1920-1996)",Michael Ashby,Regular papers 1,,hscr2024.txt
+6,2024,paper,Early experimental phonetics in Germany,Angelika Braun,Regular papers 1,,hscr2024.txt
+6,2024,paper,Rousselot's succession through Pernot and Millet's correspondence to Chlumský,Annie Rialland; Pavel Šturm; Cécile Fougeron,Regular papers 1,,hscr2024.txt
+6,2024,paper,"Pernot, Scripture and Millet: Different ideas for running a journal of experimental phonetics in the early 20th century",Pavel Šturm; Annie Rialland; Cécile Fougeron,Regular papers 1,,hscr2024.txt
+6,2024,paper,Photography and cinematography at the Hamburg Phonetics Laboratory - Part 2: Applications in education and research,Rüdiger Hoffmann,Regular papers 1,,hscr2024.txt
+6,2024,paper,Komáromi: A silent witness to the controversies of early modern English pronunciation,Attila Starčević,Regular papers 1,,hscr2024.txt
+6,2024,paper,The PHONLAB project: Coimbra Phonetics Laboratory - heritage preservation and development,Quintino Lopes; Helena Quaresma; Dayane Farias; M. Teresa Girão da Cruz; Francisco de Lacerda,Regular papers 1,,hscr2024.txt
+6,2024,paper,On the history of a word that is not a word,Mária Gósy; Zsuzsa Vladár,Regular papers 1,,hscr2024.txt
+6,2024,paper,The description of vowel length in the early grammars of Hungarian,András Cser; Beatrix Oszkó; Zsuzsa Várnai,Regular papers 1,,hscr2024.txt
+6,2024,session,Keynote 2,,,,hscr2024.txt
+6,2024,keynote,Voices of the past: Research into old Hungarian newsreels,Ákos Gocsál,Keynote 2,,hscr2024.txt
+6,2024,session,Regular papers 2,,,,hscr2024.txt
+6,2024,paper,Instruments used in experimental phonetics at the beginning of the 20th century at the Institute of Phonetics in Paris,Angélique Amelot; Didier Demolin; Amélie Elmerich,Regular papers 2,,hscr2024.txt
+6,2024,paper,SPICOS - the first speech driven dialogue system,Harald Höge; Hermann Ney; Otto Schmidtbauer; Ute Ziegenhain; Gregor Thurmair; Harry Bunt,Regular papers 2,,hscr2024.txt
+6,2024,paper,The evolution of speech and the experimental method by Rousselot,Didier Demolin,Regular papers 2,,hscr2024.txt
+6,2024,paper,A brief historical survey of artculatory studies on the Hungarian language,Alexandra Markó; Tekla Etelka Gráczi; Kornélia Juhász; Andrea Deme,Regular papers 2,,hscr2024.txt
+6,2024,paper,Pioneering works in modern Chinese phonetics: Fu Liu's tonal studies and other Chinese scholars at the University of Paris (1920s-1940s),Jingyi Sun; Jiayin Gao; Annie Rialland,Regular papers 2,,hscr2024.txt
+6,2024,paper,The history of child language research in ICPhS between 1932 and 2023,Judit Bóna; Sarolta Murányi,Regular papers 2,,hscr2024.txt
+6,2024,paper,The GOH hearing screening method in practice for 40 years: Historical overview,Gábor Olaszy; Mária Gósy; Péter Nikléczy,Regular papers 2,,hscr2024.txt
+6,2024,paper,Stress sensitivity and early studies of South Slavic accentuation,Jacek Kudera,Regular papers 2,,hscr2024.txt
+6,2024,paper,Early Hungarian child language research: Gabriella Viktor's contribution,Boróka Balázs,Regular papers 2,,hscr2024.txt
+6,2024,session,Organizers,,,,hscr2024.txt
+6,2024,talk,Organizing committee,Judit Bóna (organizer); Mária Gósy (organizer),Organizers,,hscr2024.txt
+7,2025,session,Keynote 1,,,,hscr2025.txt
+7,2025,keynote,Transfer of knowledge across spaces and disciplines: the case of Czech phonetics,Pavel Šturm,Keynote 1,,hscr2025.txt
+7,2025,session,Regular papers 1,,,,hscr2025.txt
+7,2025,paper,Phonetic sciences in retrospect - a written interview project,Jürgen Trouvain; Pavel Šturm,Regular papers 1,,hscr2025.txt
+7,2025,paper,From sociophonetics to music and literature: the missions of Jean Piscari and Hubert Pernot to Chios (1886-1899),Christophe Corbier,Regular papers 1,,hscr2025.txt
+7,2025,paper,From Théodore Rosset to Frank C. Chalfant: a transatlantic bridge for the teaching of pronunciation,Laura Abou Haidar,Regular papers 1,,hscr2025.txt
+7,2025,paper,Voiceless evidence: experimental phonetics and the contradictions of linguistics between northern Namibia and colonial Hamburg,Ulrike Kiessling,Regular papers 1,,hscr2025.txt
+7,2025,session,Regular papers 2,,,,hscr2025.txt
+7,2025,paper,Teaching rhetorics in Hungary in the 13th-19th centuries,Péter Libárdi,Regular papers 2,,hscr2025.txt
+7,2025,paper,Between sound and script: Henry Sweet's phonetics in late Victorian Britain,Qi Hong,Regular papers 2,,hscr2025.txt
+7,2025,paper,"Otto Bremer - phonetician, field linguist and founder of the Phonetic Collection at Halle University",Sven Grawunder; Ursula Hirschfeld,Regular papers 2,,hscr2025.txt
+7,2025,paper,"Experimental phonetics on display: heritage, science, and memory at the University of Coimbra Faculty of Letters",Quintino Lopes; Ângela Salgueiro,Regular papers 2,,hscr2025.txt
+7,2025,paper,Impact of background music removal using deep neural models on formant measurements in historical newsreel corpora,Juliusz Cęcelewski; Cédric Gendrot,Regular papers 2,,hscr2025.txt
+7,2025,paper,Speech situations in old sound newsreels,Ákos Gocsál,Regular papers 2,,hscr2025.txt
+7,2025,session,Regular papers 3,,,,hscr2025.txt
+7,2025,paper,A brief history of pitch analysis,Philippe Martin,Regular papers 3,,hscr2025.txt
+7,2025,paper,Tracing pitch on the grid paper: Fu Liu and the logarithmic scale paradigm before the digital era,Jingyi Sun; Jiayin Gao; Annie Rialland,Regular papers 3,,hscr2025.txt
+7,2025,paper,Preserving X-ray films of speech production,K.G. Munhall; F. DiBona; D. Norman; J. Szutka,Regular papers 3,,hscr2025.txt
+7,2025,paper,Ultrasound in Hungarian speech Research: methods and applications,Alexandra Markó; Andrea Deme; Kornélia Juhász; Tekla Etelka Gráczi,Regular papers 3,,hscr2025.txt
+7,2025,paper,Contextualising the wax cylinder recordings of the Institution Nationale des Sords-Muets de Paris,Sarah Fuchs; Apolline Gouzi,Regular papers 3,,hscr2025.txt
+7,2025,paper,A recent history of the ‘modulation spectrum’ for speech science: on the contribution of communication between research fields,Olivier Crouzet,Regular papers 3,,hscr2025.txt
+7,2025,session,Keynote 2,,,,hscr2025.txt
+7,2025,keynote,Early transcriptions of English and French in the International Phonetic Association: the weight of spelling reform on the birth of the IPA,Jacques Durand; Chantal Lyche,Keynote 2,,hscr2025.txt
+7,2025,session,Regular papers 4,,,,hscr2025.txt
+7,2025,paper,The sound charts of Friedrich Rausch and their creator,Rüdiger Hoffmann,Regular papers 4,,hscr2025.txt
+7,2025,paper,The Grenoble Institute of Phonetics and its role in the conceptual transformation of phonetics in the early 20th century,Coriandre Vilain; Nathalie Vallée,Regular papers 4,,hscr2025.txt
+7,2025,paper,Some heritage documents from heritage instruments at the Phonetics Institute of Strasbourg,Béatrice Vaxelaire; Rémi Yirméyan Belem; Anastasia Kananovich; Jinwoo Cha; Mariama Jobe; Lisa Matias-Gaspar; Emma Tasset; Noé Xiu; Fabrice Marsac; Rudolph Sock,Regular papers 4,,hscr2025.txt
+7,2025,paper,The Phonetics Laboratory of Montpellier in early 20th century France,Fabrice Hirsch; Christelle Dodane; Ivana Didirková; Fanny Guitard-Ivent; Laudy Arida; Ahamada Kassime; Lou Brun; Cwiosna Roques; Loreleï Berger,Regular papers 4,,hscr2025.txt
+7,2025,session,Organizers,,,,hscr2025.txt
+7,2025,talk,Organizing committee,Juliusz Cęcelewski (organizer); Cécile Fougeron (organizer); Annie Rialland (organizer); Christelle Dodane (organizer); Jiayin Gao (organizer); Claire Pillot-Loiseau (organizer); Bowei Shao (organizer),Organizers,,hscr2025.txt

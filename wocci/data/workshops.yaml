@@ -1,0 +1,19 @@
+# All WOCCI workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2008, dates: "October 23, 2008", place: "Chania, Crete, Greece", web: "https://www.isca-archive.org/wocci_2008/", program: "wocci2008.txt", checked: true}
+- {n: 2, year: 2009, dates: "November 5, 2009", place: "Cambridge, MA, USA", web: "https://www.isca-archive.org/wocci_2009/", program: "wocci2009.txt", checked: true}
+- {n: 3, year: 2012, dates: "September 14, 2012", place: "Portland, OR, USA", web: "https://www.isca-archive.org/wocci_2012/", program: "wocci2012.txt", checked: true, host: interspeech}
+- {n: 4, year: 2014, dates: "September 19, 2014", place: "Singapore", web: "https://www.isca-archive.org/wocci_2014/", program: "wocci2014.txt", checked: true, host: interspeech}
+- {n: 5, year: 2016, dates: "September 6-7, 2016", place: "San Francisco, USA", web: "https://www.isca-archive.org/wocci_2016/", program: "wocci2016.txt", checked: true, host: interspeech}
+- {n: 6, year: 2017, dates: "November 13, 2017", place: "Glasgow, Scotland, UK", web: "https://www.isca-archive.org/wocci_2017/", program: "wocci2017.txt", checked: true}
+- {n: 7, year: 2025, dates: "August 22-24, 2025", place: "Nijmegen, The Netherlands", web: "https://www.isca-archive.org/wocci_2025/", program: "wocci2025.txt", checked: true, host: interspeech}

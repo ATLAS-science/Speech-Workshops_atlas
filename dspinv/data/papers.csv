@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Noise source contribution of accelerating cars and audibility evaluations,Shunsuke Ishimitsu,,,dspinv2005.txt
+1,2005,paper,On the complexity-performance tradeoff of two active noise control systems for vehicles,Pedro Ramos; Luis Vicente; Roberto Torrubia; Ana López; Ana Salinas; Enrique Masgrau,,,dspinv2005.txt
+1,2005,paper,M1-3 driver recognition using FNN and statistical methods,Abdul Wahab; Chin-Keong Tan; Hüseyin Abut; Kazuya Takeda,,,dspinv2005.txt
+1,2005,paper,Use of lip information for robust speaker identification and speech recognition,Ertan Cetingul; Engin Erzin; Yücel Yemez; A. Murat Tekalp,,,dspinv2005.txt
+1,2005,paper,Experiments on decision fusion for driver recognition,Hakan Erdogan; Ali Nazmi Özyagci; Taner Eskil; Mete Rodoper; Aytül Erçil; Hüseyin Abut,,,dspinv2005.txt
+1,2005,paper,Driver identification based on spectral analysis of driving behavioral signals,Yoshihiro Nishiwaki; Koji Ozawa; Chiyomi Miyajima; Katsunobu Itou; Kazuya Takeda; Toshihiro Wakita,,,dspinv2005.txt
+1,2005,paper,Variable time-scale audio streaming over 802.11 inter-vehicular ad-hoc networks,Antonio Servetti; Juan Carlos De Martin,,,dspinv2005.txt
+1,2005,paper,Adaptive h.264 video transmission over 802.11 inter- vehicular ad hoc networks,Paolo Bucciol; Enrico Masala; Juan Carlos De Martin,,,dspinv2005.txt
+1,2005,paper,AAU-DSR: a user configurable distributed speech recognition system,Haitian Xu; Zheng-Hua Tan; Paul Dalsgaard; Børge Lindberg; Ralf Mattethat,,,dspinv2005.txt
+1,2005,paper,Environment perception environment for vehicle autonomous navigation in urban areas,S. Nogueira; F. Gechter; Y. Ruichek; A. Koukam; F. Charpillet,,,dspinv2005.txt
+1,2005,paper,"An image recognition soc ""viscontiTM"" for automative applications",Ryuzo Okada; Hiroaki Nakai; Kenji Furukawa; Tatsuo Kozakaya; Yasuhiro Taniguchi; Jun Tanabe; Takashi Miyamori; Tatsuya Shimoike,,,dspinv2005.txt
+1,2005,paper,General issues in environmental noise tracking for robust in- vehicle speech applications: supervised vs unsupervised acoustic noise analysis,Murat Akbacak; John H. L. Hansen,,,dspinv2005.txt
+1,2005,paper,Speaker source localization using audio-visual data and array processing based speech enhancement for in-vehicle environments,Xianxian Zhang; John H. L. Hansen; Kazuya Takeda; Toshiki Maeno; Kathryn Arehart,,,dspinv2005.txt
+1,2005,paper,Speech enhancement based on Gaussian mixture modeling in the sub-band log-power domain,Tran Huy Dat; Kazuya Takeda; Fumitada Itakura,,,dspinv2005.txt
+1,2005,paper,Rapid filter adaptation for frequency-domain independent component analysis in various car noise environments,Atsunobu Kaminuma; Daisuke Saitoh; Hiroshi Saruwatari; Tsuyoki Nishikawa; Akinobu Lee,,,dspinv2005.txt
+1,2005,paper,Comparison of signal enhancement techniques in communications and speech control tasks for a single-DSP in-car application,Rico Petrick; Diane Hirschfeld; Christian Gruber; Gregor Kinast,,,dspinv2005.txt
+1,2005,paper,Acoustic echo reduction in a two-channel speech reinforcement system for vehicles,Alfonso Ortega; Eduardo Lleida; Enrique Masgrau; Luis Buera; Antonio Miguel,,,dspinv2005.txt
+1,2005,paper,Multi-environment linear normalization for robust speech analysis in cars,Luis Buera; Eduardo Lleida; Antonio Miguel; Alfonso Ortega,,,dspinv2005.txt
+1,2005,paper,Noise reduction based on microphone array and post-filtering for robust speech recognition in car environments,Junfeng Li; Xugang Lu; Masato Akagi,,,dspinv2005.txt
+1,2005,paper,Estimation of active speaker's direction using particle filtering,Mitsunori Mizumachi; Katsuyuki Niyada,,,dspinv2005.txt
+1,2005,paper,ICA-based technique in air and bone-conductive microphones for speech enhancement,Zhipeng Zhang; Kei Kikuiri; Nobuhiko Naka; Tomoyuki Ohya,,,dspinv2005.txt
+1,2005,paper,A method for solving the permutation problem of frequency-domain blind source separation using reference signal,Takashi Isa; Toshiyuki Sekiya; Tetsuji Ogawa; Tetsunori Kobayashi,,,dspinv2005.txt
+1,2005,paper,A mobile phone embedded digit-recognition,Christophe Levy; Georges Linares; Jean-François Bonastre,,,dspinv2005.txt
+1,2005,paper,Study of effect of speaker variability and driving conditions on the performance of an ASR engine inside a vehicle,Shubha Kadambe,,,dspinv2005.txt
+1,2005,paper,Hands-free in-car speech interaction in the VICO project,Marco Matassoni; Maurizio Omologo; Piergiorgio Svaizer,,,dspinv2005.txt
+1,2005,paper,Towards robust spoken dialog systems using large-scale in-car speech corpus,Yukiko Yamaguchi; Keita Hayashi; Takahiro Ono; Shingo Kato; Yuki Irie; Tomohiro Ohno; Hiroya Murao; Shigeki Matsubara; Nobuo Kawaguchi; Kazuya Takeda,,,dspinv2005.txt
+1,2005,paper,Exploitation of context information for natural speech dialogue management in car environments,Gerhard Rigoll; Markus Ablassmeier,,,dspinv2005.txt
+1,2005,paper,Cross platform solution of communication and voice/graphical user interface for mobile devices in vehicles,Géza Németh; Géza Kiss; Bálint Tóth,,,dspinv2005.txt
+1,2005,paper,Automatic transcription of Tetra transcoded broadcast news,Linares Georges; Nocera Pascal; Ravera Bertrand; Jean-François Bonastre,,,dspinv2005.txt
+1,2005,paper,A study on dialogue management principles corresponding to the driver's workload,Takuya Nishimoto; Makoto Shioya; Juhei Takahashi; Hideharu Daigo,,,dspinv2005.txt
+1,2005,paper,Robust speech dialog management system for mobile and car applications,Nobuo Hataoka; Hirohiko Sagawa; Yasunari Obuchi; Masahiko Tateishi; Ichiro Akahori; Jeongwoo Ko; Fumihiko Murase; Teruko Mitamura; Eric Nyberg,,,dspinv2005.txt

@@ -1,0 +1,33 @@
+# HSCR 2025
+# source: https://www.isca-archive.org/hscr_2025/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2025/ (read 2027-01-01)
+@session Keynote 1 |
+@keynote Transfer of knowledge across spaces and disciplines: the case of Czech phonetics | Pavel Šturm {Pavel Šturm Dblpccxbagei}
+@session Regular papers 1 |
+Phonetic sciences in retrospect - a written interview project | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}; Pavel Šturm {Pavel Šturm Dblpccxbagei}
+From sociophonetics to music and literature: the missions of Jean Piscari and Hubert Pernot to Chios (1886-1899) | Christophe Corbier {Christophe Corbier Dblpbfdxcdea}
+From Théodore Rosset to Frank C. Chalfant: a transatlantic bridge for the teaching of pronunciation | Laura Abou Haidar {Laura Abou Haidar Dblpbedxjjec}
+Voiceless evidence: experimental phonetics and the contradictions of linguistics between northern Namibia and colonial Hamburg | Ulrike Kiessling
+@session Regular papers 2 |
+Teaching rhetorics in Hungary in the 13th-19th centuries | Péter Libárdi
+Between sound and script: Henry Sweet's phonetics in late Victorian Britain | Qi Hong {Qi Hong Dblpbidxbiga}
+Otto Bremer - phonetician, field linguist and founder of the Phonetic Collection at Halle University | Sven Grawunder {Sven Grawunder Dblpecxjcgc}; Ursula Hirschfeld {Ursula Hirschfeld Dblpcadxffcj}
+Experimental phonetics on display: heritage, science, and memory at the University of Coimbra Faculty of Letters | Quintino Lopes {Quintino Lopes Dblpdibxjabd}; Ângela Salgueiro
+Impact of background music removal using deep neural models on formant measurements in historical newsreel corpora | Juliusz Cęcelewski {Juliusz Cęcelewski Dblpdifxjhcb}; Cédric Gendrot {Cédric Gendrot Dblpcexibfd}
+Speech situations in old sound newsreels | Ákos Gocsál
+@session Regular papers 3 |
+A brief history of pitch analysis | Philippe Martin {Philippe Martin Dblpcbxehccyd}
+Tracing pitch on the grid paper: Fu Liu and the logarithmic scale paradigm before the digital era | Jìngyí Sūn {Jingyi Sun Dblpbfdxaaae}; Jiāyīn Gāo {Jiayin Gao Dblpbeaxchfc}; Annie Rialland {Annie Rialland Dblpbhjxigea}
+Preserving X-ray films of speech production | K.G. Munhall; F. DiBona; D. Norman; J. Szutka
+Ultrasound in Hungarian speech Research: methods and applications | Alexandra Markó {Alexandra Markó Dblpbhixabfc}; Andrea Deme {Andrea Deme Dblpbhixabbd}; Kornélia Juhász; Tekla Etelka Gráczi {Tekla Etelka Gráczi Dblpffxjcdi}
+Contextualising the wax cylinder recordings of the Institution Nationale des Sords-Muets de Paris | Sarah Fuchs; Apolline Gouzi
+A recent history of the ‘modulation spectrum’ for speech science: on the contribution of communication between research fields | Olivier Crouzet {Olivier Crouzet Dblpagxjcec}
+@session Keynote 2 |
+@keynote Early transcriptions of English and French in the International Phonetic Association: the weight of spelling reform on the birth of the IPA | Jacques Durand {Jacques Durand Dblpggxghfb}; Chantal Lyche
+@session Regular papers 4 |
+The sound charts of Friedrich Rausch and their creator | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+The Grenoble Institute of Phonetics and its role in the conceptual transformation of phonetics in the early 20th century | Coriandre Vilain {Coriandre Vilain Dblpbcixcfha}; Nathalie Vallée {Nathalie Vallée Dblpiixgeci}
+Some heritage documents from heritage instruments at the Phonetics Institute of Strasbourg | Béatrice Vaxelaire {Béatrice Vaxelaire Dblpgjxjcjf}; Rémi Yirméyan Belem; Anastasia Kananovich; Jinwoo Cha; Mariama Jobe; Lisa Matias-Gaspar; Emma Tasset; Noé Xiu {Noé Xiu Dblpedhxbhgh}; Fabrice Marsac {Fabrice Marsac Dblpdibxjeec}; Rudolph Sock {Rudolph Sock Dblpcjxjcjf}
+The Phonetics Laboratory of Montpellier in early 20th century France | Fabrice Hirsch {Fabrice Hirsch Dblpabxjcdj}; Christelle Dodane {Christelle Dodane Dblpihxjcgb}; Ivana Didirková {Ivana Didirková Dblpdibxiddj}; Fanny Guitard-Ivent {Fanny Guitard-Ivent Dblpcadxfcii}; Laudy Arida; Ahamada Kassime; Lou Brun; Cwiosna Roques {Cwiosna Roques Dblpdigxagbi}; Loreleï Berger
+@session Organizers |
+@talk Organizing committee | Juliusz Cęcelewski {Juliusz Cęcelewski Dblpdifxjhcb} [organizer]; Cécile Fougeron {Cécile Fougeron Dblpaaxibfi} [organizer]; Annie Rialland {Annie Rialland Dblpbhjxigea} [organizer]; Christelle Dodane {Christelle Dodane Dblpihxjcgb} [organizer]; Jiayin Gao {Jiayin Gao Dblpbeaxchfc} [organizer]; Claire Pillot-Loiseau {Claire Pillot-Loiseau Dblphcxibfd} [organizer]; Bowei Shao {Bowei Shao Dblpchixcbec} [organizer]

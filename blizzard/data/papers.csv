@@ -1,0 +1,334 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Session 1 - Presentation of systems 1,,,,blizzard2006.txt
+1,2006,paper,The Cerevoice Blizzard Entry 2006: A prototype Database Unit Selection Engine,Matthew P. Aylett; Christopher J. Pidcock; Mark Fraser,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,Building Probabilistic Corpus-based Speech Synthesis Systems from the Blizzard Challenge 2006 Speech Databases,Sinsuke Sakai,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,The Nitech-NAIST HMM-based speech synthesis system for the Blizzard Challenge 2006,Heiga Zen; Tomoki Toda; Keiichi Tokuda,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,The Blizzard Challenge 2006 CMU Entry introducing hybrid trajectory-selection synthesis,John Kominek; Alan W Black,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,The Jess Blizzard Challenge 2006 Entry,Peter Cahill; Julie Carson-Berndsen,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,USTC System for Blizzard Challenge 2006 an Improved HMM-based Speech Synthesis Method,Zhen-Hua Ling; Yi-Jian Wu; Yu-Ping Wang; Long Qin; Ren-Hua Wang,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,paper,Developing a Test Bed of English Text-to-Speech System XIMERA for the Blizzard Challenge 2006,Tomoki Toda; Hisashi Kawai; Toshio Hirai; Jinfu Ni; Nobuyuki Nishizawa; Junichi Yamagishi; Minoru Tsuzaki; Keiichi Tokuda; Satoshi Nakamura,Session 1 - Presentation of systems 1,,blizzard2006.txt
+1,2006,session,Sesison 2 - Presentation of systems 2,,,,blizzard2006.txt
+1,2006,paper,Multisyn Voice for the Blizzard Challenge 2006,Robert A. J. Clark; Korin Richmond; Volker Strom; Simon King,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,paper,OpenMary - Open Source Unit Selection as the Basis for Research on Expressive Synthesis,Marc Schroeder; Anna Hunecke; Sacha Krstulovic,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,paper,A Study on How Human Annotations Benefit the TTS Voice,Min Chu; Yining Chen; Yong Zhao; Yusheng Li; Frank K. Soong,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,paper,IVO Blizzard 2006 Entry,Lukasz Osowski; Michal Kaszczuk,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,paper,Multi-tier Non-uniform Unit Selection for Corpus-based Speech Synthesis,Jin-Hui Yang; Zhi-Wei Zhao; Yuan Jiang; Guo-Ping Hu; Xiao-Ru Wu,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,paper,The IBM Submission to the 2006 Blizzard Text-to-Speech Challenge,Ellen Eide; Raul Fernandez; Ron Hoory; Wael Hamza; Zvi Kons; Michael Picheny; Ariel Sagi; Slava Shechtman; Zhi Wei Shuang,Sesison 2 - Presentation of systems 2,,blizzard2006.txt
+1,2006,session,Session 3 - Results and discussion,,,,blizzard2006.txt
+1,2006,paper,Blizzard Challenge 2006: Results,Christina L. Bennett; Alan W Black,Session 3 - Results and discussion,,blizzard2006.txt
+2,2007,paper,The Blizzard Challenge 2007,Mark Fraser; Simon King,,,blizzard2007.txt
+2,2007,paper,ATRECSS -- ATR English speech corpus for speech synthesis,Jinfu Ni; Toshio Hirai; Hisashi Kawai; Tomoki Toda; Keiichi Tokuda; Minoru Tsuzaki; Shinsuke Sakai; Ranniery Maia; Satoshi Nakamura,,,blizzard2007.txt
+2,2007,paper,Statistical analysis of the Blizzard Challenge 2007 listening test results,Robert A. J. Clark; Monika Podsiadlo; Mark Fraser; Catherine Mayo; Simon King,,,blizzard2007.txt
+2,2007,paper,The Cerevoice Blizzard entry 2007: are small database errors worse than compression artifacts?,Matthew P. Aylett; J. Sebastian Andersson; Leonardo Badino; Christopher J. Pidcock,,,blizzard2007.txt
+2,2007,paper,CMU Blizzard 2007: a hybrid acoustic unit selection system from statistically predicted parameters,Alan W Black; Christina L. Bennett; Benjamin C. Blanchard; John Kominek; Brian Langner; Kishore Prahallad; Arthur Toth,,,blizzard2007.txt
+2,2007,paper,Festival multisyn voices for the 2007 Blizzard Challenge,Korin Richmond; Volker Strom; Robert A. J. Clark; Junichi Yamagishi; Sue Fitt,,,blizzard2007.txt
+2,2007,paper,MARY TTS participation in the Blizzard Challenge 2007,Marc Schroeder; Anna Hunecke,,,blizzard2007.txt
+2,2007,paper,Speaker-independent HMM-based speech synthesis system - HTS-2007 system for the Blizzard Challenge 2007,Junichi Yamagishi; Heiga Zen; Tomoki Toda; Keiichi Tokuda,,,blizzard2007.txt
+2,2007,paper,Blizzard Entry: integrated voice building and synthesis for unit-selection TTS,Christian Weiss; Sergio Paulo; Luis Figueira; Luis C. Oliveira,,,blizzard2007.txt
+2,2007,paper,The IVO software Blizzard 2007 entry: improving Ivona speech synthesis system,Michal Kaszczuk; Lukasz Osowski,,,blizzard2007.txt
+2,2007,paper,Text-to-speech designed for a massively multiplayer online role-playing game (MMORPG),Mike Rozak,,,blizzard2007.txt
+2,2007,paper,Non-uniform unit selection through search strategy for Blizzard Challenge 2007,Feng Ding; Jari Alhonen,,,blizzard2007.txt
+2,2007,paper,SVOX participation in Blizzard 2007,Johan Wouters,,,blizzard2007.txt
+2,2007,paper,The Toshiba entry for the 2007 Blizzard Challenge,Sabine Buchholz; Norbert Braunschweiler; Masahiro Morita; Gabe Webster,,,blizzard2007.txt
+2,2007,paper,The Jess Blizzard Challenge 2007 entry,Peter Cahill; Julie Carson-Berndsen,,,blizzard2007.txt
+2,2007,paper,The UPC TTS system description for the 2007 Blizzard Challenge,Antonio Bonafonte; Jordi Adell; Pablo D. Aguero; Daniel Erro; Ignasi Esquerra; Asuncion Moreno; Javier Perez; Tatyana Polyakova,,,blizzard2007.txt
+2,2007,paper,The USTC and iflytek speech synthesis systems for Blizzard Challenge 2007,Zhen-Hua Ling; Long Qin; Heng Lu; Yu Gao; Li-Rong Dai; Ren-Hua Wang; Yuan Jiang; Zhi-Wei Zhao; Jin-Hui Yang; Jie Chen; Guo-Ping Hu,,,blizzard2007.txt
+2,2007,paper,The Voicetext text-to-speech system for the Blizzard Challenge 2007,Won-Suk Jun; Deok-Su Na; Seong-Won Kim; Myung Kim; Joon-Woo Lee; Jong-Seok Lee,,,blizzard2007.txt
+3,2008,session,Summary,,,,blizzard2008.txt
+3,2008,paper,The Blizzard Challenge 2008,Vasilis Karaiskos; Simon King; Robert A. J. Clark; Catherine Mayo,Summary,,blizzard2008.txt
+3,2008,session,System Presentations,,,,blizzard2008.txt
+3,2008,paper,The AHOLAB Blizzard Challenge 2008 Entry,Iñaki Sainz; Eva Navas; Inma Hernaéz Rioja,System Presentations,,blizzard2008.txt
+3,2008,paper,The NICT/ATR speech synthesis system for the Blizzard Challenge 2008,Ranniery Maia; Jinfu Ni; Shinsuke Sakai; Tomoki Toda; Keiichi Tokuda; Tohru Shimizu; Satoshi Nakamura,System Presentations,,blizzard2008.txt
+3,2008,paper,CMU Blizzard 2008: Optimally using a large database for unit selection synthesis,Alan W Black; Christina L. Bennett; John Kominek; Brian Langner; Kishore Prahallad; Arthur Toth,System Presentations,,blizzard2008.txt
+3,2008,paper,The CSTR/Cereproc Blizzard Entry 2008: The Inconvenient Data,J. Sebastian Andersson; Leonardo Badino; Oliver Watts; Matthew P. Aylett,System Presentations,,blizzard2008.txt
+3,2008,paper,The MARY TTS entry in the Blizzard Challenge 2008,Marc Schroeder; Marcela Charfuelan; Sathish Pammi; Oytun Turk,System Presentations,,blizzard2008.txt
+3,2008,paper,The HTS-2008 System: Yet Another Evaluation of the Speaker-Adaptive HMM-based Speech Synthesis System in The 2008 Blizzard Challenge,Junichi Yamagishi; Heiga Zen; Yi-Jian Wu; Tomoki Toda; Keiichi Tokuda,System Presentations,,blizzard2008.txt
+3,2008,paper,I2R's Submission to Blizzard Challenge 2008,Minghui Dong; Donglai Zhu; Bin Ma; Haizhou Li,System Presentations,,blizzard2008.txt
+3,2008,paper,The IBM Submission to the 2008 Text-to-Speech Blizzard Challenge,Raul Fernandez; Zvi Kons; Slava Shechtman; Zhi Wei Shuang; Ron Hoory; Bhuvana Ramabhadran; Yong Qin,System Presentations,,blizzard2008.txt
+3,2008,paper,Blizzard 2008: Experiments on Unit Size for Unit Selection Speech Synthesis,E.Veera Raghavendra; Srinivas Desai; B. Yegnanarayana; Alan W Black; Kishore Prahallad,System Presentations,,blizzard2008.txt
+3,2008,paper,The INESC-ID Blizzard Entry: Unsupervised Voice Building and Synthesis,Luis C. Oliveira; Sergio Paulo; Luis Figueira; Carlos Mendes,System Presentations,,blizzard2008.txt
+3,2008,paper,The WISTON Text to Speech System for Blizzard 2008,Jianhua Tao; Jian Yu; Lixing Huang; Fangzhou Liu; Huibin Jia; Meng Zhang,System Presentations,,blizzard2008.txt
+3,2008,paper,CircumReality functionality delta: Blizzard Challenge 2007 to 2008,Mike Rozak,System Presentations,,blizzard2008.txt
+3,2008,paper,NTTS participation in the Blizzard Challenge 2008,Feng Ding; Jari Alhonen,System Presentations,,blizzard2008.txt
+3,2008,paper,The DRESS Blizzard Challenge 2008 Entry,Hamurabi Gamboa Rosales; Oliver Jokisch; Ruediger Hoffmann,System Presentations,,blizzard2008.txt
+3,2008,paper,The Toshiba Mandarin TTS System for the Blizzard Challenge 2008,Jian Li; Dawei Xu; Lifu Yi; Xiaoyan Lou; Jian Luan; Xi Wang; Liqiang He; Jie Hao,System Presentations,,blizzard2008.txt
+3,2008,paper,The UPC TTS System Description for the 2008 Blizzard Challenge,Antonio Bonafonte; Asuncion Moreno; Jordi Adell; Pablo D. Aguero; Eleftherios Banos; Daniel Erro; Ignasi Esquerra; Javier Perez; Tatyana Polyakova,System Presentations,,blizzard2008.txt
+3,2008,paper,The USTC System for Blizzard Challenge 2008,Zhen-Hua Ling; Heng Lu; Guo-Ping Hu; Li-Rong Dai; Ren-Hua Wang,System Presentations,,blizzard2008.txt
+3,2008,paper,Statistical Speech Synthesis for the Blizzard Challenge 2008,Pieter Scholtz; Albert Visagie; Johan du Preez,System Presentations,,blizzard2008.txt
+3,2008,paper,An Overview of the VUB Entry for the 2008 Blizzard Challenge,Lukas Latacz; Yuk On Kong; Wesley Mattheyses; Werner Verhelst,System Presentations,,blizzard2008.txt
+3,2008,paper,Improving Instrumental Quality Prediction Performance for the Blizzard Challenge,Tiago H. Falk; Sebastian Moeller; Vasilis Karaiskos; Simon King,System Presentations,,blizzard2008.txt
+4,2009,session,Summary,,,,blizzard2009.txt
+4,2009,paper,The Blizzard Challenge 2009,Simon King; Vasilis Karaiskos,Summary,,blizzard2009.txt
+4,2009,session,System Presentations,,,,blizzard2009.txt
+4,2009,paper,The AHOLAB Blizzard Challenge 2009 Entry,Iñaki Sainz; Daniel Erro; Eva Navas; Inma Hernaéz Rioja; Ibon Saratxaga; Iker Luengo; Igor Odriozola,System Presentations,,blizzard2009.txt
+4,2009,paper,The WISTON Text-to-Speech System for Blizzard Challenge 2009,Jianhua Tao; Ya Li; Shifeng Pan; Meng Zhang; Hongjun Sun; Zhengqi Wen,System Presentations,,blizzard2009.txt
+4,2009,paper,The CereProc Blizzard Entry 2009: Some dumb algorithms that don't work,Matthew P. Aylett; Christoper J. Pidcock,System Presentations,,blizzard2009.txt
+4,2009,paper,Glottal Source and Prosodic Prominence Modelling in HMM-based Speech Synthesis for the Blizzard Challenge 2009,J. Sebastian Andersson; Joao P. Cabral; Leonardo Badino; Junichi Yamagishi; Robert A. J. Clark,System Presentations,,blizzard2009.txt
+4,2009,paper,Multilingual MARY TTS participation in the Blizzard Challenge 2009,Marc Schröder; Sathish Pammi; Oytun Turk,System Presentations,,blizzard2009.txt
+4,2009,paper,Analysis of Unsupervised and Noise-Robust Speaker-Adaptive HMM-Based Speech Synthesis Systems toward a Unified ASR and TTS Framework,Junichi Yamagishi; Mike Lincoln; Simon King; John Dines; Matthew Gibson; Jilei Tian; Yong Guan,System Presentations,,blizzard2009.txt
+4,2009,paper,I2R Text-to-Speech System for Blizzard Challenge 2009,Minghui Dong; Ling Cen; Paul Chan; Dongyan Huang; Donglai Zhu; Bin Ma; Haizhou Li,System Presentations,,blizzard2009.txt
+4,2009,paper,The IVO Software Blizzard Challenge 2009 Entry: Improving IVONA Text-To-Speech,Michal Kaszczuk; Lukasz Osowski,System Presentations,,blizzard2009.txt
+4,2009,paper,"CircumReality text-to-speech, a talking speech recognizer",Mike Rozak,System Presentations,,blizzard2009.txt
+4,2009,paper,The NICT Entry for the Blizzard Challenge 2009: an Enhanced HMM-based Speech Synthesis System with Trajectory Training considering Global Variance and State-Dependent Mixed Excitation,Ranniery Maia; Tomoki Toda; Shinsuke Sakai; Yoshinori Shiga; Jinfu Ni; Hisashi Kawai; Keiichi Tokuda; Minoru Tsuzaki; Satoshi Nakamura,System Presentations,,blizzard2009.txt
+4,2009,paper,Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2009,Keiichiro Oura; Yi-Jian Wu; Keiichi Tokuda,System Presentations,,blizzard2009.txt
+4,2009,paper,The NTUT Blizzard Challenge 2009 Entry,Yuan-Fu Liao; Ming-Long Wu,System Presentations,,blizzard2009.txt
+4,2009,paper,PKU Mandarin Speech Synthesis System for Blizzard 2009,Zhiping Zhang; Xingchi Xian; Lidong Luo; Xihong Wu,System Presentations,,blizzard2009.txt
+4,2009,paper,The Toshiba Mandarin TTS System for the Blizzard Challenge 2009,Jian Li; Jian Luan; Lifu Yi; Xiaoyan Lou; Xi Wang; Liqiang He; Jie Hao,System Presentations,,blizzard2009.txt
+4,2009,paper,The USTC System for Blizzard Challenge 2009,Heng Lu; Zhen-Hua Ling; Ming Lei; Cheng-Cheng Wang; Huan-Huan Zhao; Ling-Hui Chen; Yu Hu; Li-Rong Dai; Ren-Hua Wang,System Presentations,,blizzard2009.txt
+4,2009,paper,The VUB Blizzard Challenge 2009 Entry,Lukas Latacz; Wesley Mattheyses; Werner Verhelst,System Presentations,,blizzard2009.txt
+5,2010,session,Summary of results,,,,blizzard2010.txt
+5,2010,paper,The Blizzard Challenge 2010,Simon King; Vasilis Karaiskos,Summary of results,,blizzard2010.txt
+5,2010,session,System Presentations 1,,,,blizzard2010.txt
+5,2010,paper,The WISTON Text to Speech System for Blizzard Challenge 2010,Jianhua Tao; Shifeng Pan; Ya Li; Zhengqi Wen; Yang Wang,System Presentations 1,,blizzard2010.txt
+5,2010,paper,I2R Text-to-Speech System for Blizzard Challenge 2010,Minghui Dong; Paul Chan; Ling Cen; Bin Ma; Haizhou Li,System Presentations 1,,blizzard2010.txt
+5,2010,paper,Introducing the Speect speech synthesis platform,Johannes A. Louw; Daniel R. van Niekerk; Georg I. Schlünz,System Presentations 1,,blizzard2010.txt
+5,2010,session,System Presentation & Instrumental Measures,,,,blizzard2010.txt
+5,2010,paper,The ModelTalker System,Timothy Bunnell; Jason Lilley; Chris Pennington; Bill Moyers; James Polikoff,System Presentation & Instrumental Measures,,blizzard2010.txt
+5,2010,paper,Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2010,Keiichiro Oura; Kei Hashimoto; Sayaka Shiota; Keiichi Tokuda,System Presentation & Instrumental Measures,,blizzard2010.txt
+5,2010,paper,The NTNU Concatenative Speech Synthesizer,Dyre Meen; Torbjørn Svendsen,System Presentation & Instrumental Measures,,blizzard2010.txt
+5,2010,paper,The NTUT Blizzard Challenge 2010 Entry,Yuan-Fu Liao; Ming-Long Wu; Shao-He Lyu,System Presentation & Instrumental Measures,,blizzard2010.txt
+5,2010,paper,Comparison of Approaches for Instrumentally Predicting the Quality of Text-to-Speech Systems: Data from Blizzard Challenges 2008 and 2009,Florian Hinterleitner; Sebastian Möller; Tiago H. Falk; Tim Polzehl,System Presentation & Instrumental Measures,,blizzard2010.txt
+5,2010,session,System Presentations 2,,,,blizzard2010.txt
+5,2010,paper,The CSTR/EMIME HTS System for Blizzard Challenge,Junichi Yamagishi; Oliver Watts,System Presentations 2,,blizzard2010.txt
+5,2010,paper,The GlottHMM Speech Synthesis Entry for Blizzard Challenge 2010,Antti Suni; Tuomo Raitio; Martti Vainio; Paavo Alku,System Presentations 2,,blizzard2010.txt
+5,2010,paper,The ILSP Text-to-Speech System for the Blizzard Challenge 2010,Spyros Raptis; Aimilios Chalamandaris; Pirros Tsiakoulis; Sotiris Karabetsos,System Presentations 2,,blizzard2010.txt
+5,2010,paper,The Lessac Technologies System for Blizzard Challenge 2010,Rattima Nitisaroj; Reiner Wilhelms-Tricarico; Brian Mottershead; John Reichenbach; Gary Marple,System Presentations 2,,blizzard2010.txt
+5,2010,paper,An HMM Trajectory Tiling (HTT) Approach to High Quality TTS - Microsoft Entry to Blizzard Challenge 2010,Yao Qian; Zhi-Jie Yan; Yi-Jian Wu; Frank K. Soong; Guoliang Zhang; Lijuan Wang,System Presentations 2,,blizzard2010.txt
+5,2010,paper,NICT Blizzard Challenge 2010 Entry,Yoshinori Shiga; Tomoki Toda; Shinsuke Sakai; Jinfu Ni; Hisashi Kawai; Keiichi Tokuda; Minoru Tsuzaki; Satoshi Nakamura,System Presentations 2,,blizzard2010.txt
+5,2010,paper,Multilingual TTS System of Nokia Entry for Blizzard 2010,Bufan Zhang; Jari Alhonen; Yong Guan; Jilei Tian,System Presentations 2,,blizzard2010.txt
+5,2010,paper,The USTC System for Blizzard Challenge 2010,Yuan Jiang; Zhen-Hua Ling; Ming Lei; Cheng-Cheng Wang; Heng Lu; Yu Hu; Li-Rong Dai; Ren-Hua Wang,System Presentations 2,,blizzard2010.txt
+5,2010,paper,The VUB Blizzard Challenge 2010 Entry: Towards Automatic Voice Building,Lukas Latacz; Wesley Mattheyses; Werner Verhelst,System Presentations 2,,blizzard2010.txt
+6,2011,session,Summary of results,,,,blizzard2011.txt
+6,2011,paper,The Blizzard Challenge 2011,Simon King; Vasilis Karaiskos,Summary of results,,blizzard2011.txt
+6,2011,session,System Presentations 1,,,,blizzard2011.txt
+6,2011,paper,The Lessac Technologies System for Blizzard Challenge 2011,Rattima Nitisaroj; Reiner Wilhelms-Tricarico; Brian Mottershead; Michael Baumgartner; John Reichenbach; Gary Marple,System Presentations 1,,blizzard2011.txt
+6,2011,paper,The ILSP Text-to-Speech System for the Blizzard Challenge 2011,Spyros Raptis; Aimilios Chalamandaris; Pirros Tsiakoulis; Sotiris Karabetsos,System Presentations 1,,blizzard2011.txt
+6,2011,paper,Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2011,Kei Hashimoto; Shinji Takaki; Keiichiro Oura; Keiichi Tokuda,System Presentations 1,,blizzard2011.txt
+6,2011,session,System Presentations 2,,,,blizzard2011.txt
+6,2011,paper,BUCEADOR hybrid TTS for Blizzard Challenge 2011,Iñaki Sainz; Daniel Erro; Eva Navas; Jordi Adell; Antonio Bonafonte,System Presentations 2,,blizzard2011.txt
+6,2011,paper,PUB Entry in the Blizzard Challenge 2011,Marius Cotescu,System Presentations 2,,blizzard2011.txt
+6,2011,paper,The GlottHMM Speech Synthesis Entry for Blizzard Challenge 2011: Utilizing Source Unit Selection in HMM-Based Speech Synthesis for Improved Excitation Generation,Antti Suni; Tuomo Raitio; Martti Vainio; Paavo Alku,System Presentations 2,,blizzard2011.txt
+6,2011,session,System Presentations 3,,,,blizzard2011.txt
+6,2011,paper,I2R Text-to-Speech System for Blizzard Challenge 2011,Minghui Dong; S W Lee; Paul Chan; Ling Cen,System Presentations 3,,blizzard2011.txt
+6,2011,paper,UCD Blizzard Challenge 2011 Entry,Peter Cahill; Udochukwu Ogbureke; Joao P. Cabral; Eva Szekely; Mohamed Abou-Zleikha; Zeeshan Ahmed; Julie Carson-Berndsen,System Presentations 3,,blizzard2011.txt
+6,2011,paper,The USTC System for Blizzard Challenge 2011,Ling-Hui Chen; Chen-Yu Yang; Zhen-Hua Ling; Yuan Jiang; Li-Rong Dai; Yu Hu; Ren-Hua Wang,System Presentations 3,,blizzard2011.txt
+6,2011,session,Evaluation,,,,blizzard2011.txt
+6,2011,paper,An Evaluation Protocol for the Subjective Assessment of Text-to-Speech in Audiobook Reading Tasks,Florian Hinterleitner; Georgina Neitzel; Sebastian Möller; Christoph R. Norrenbrock,Evaluation,,blizzard2011.txt
+7,2012,session,Summary of results,,,,blizzard2012.txt
+7,2012,paper,The Blizzard Challenge 2012,Simon King; Vasilis Karaiskos,Summary of results,,blizzard2012.txt
+7,2012,session,System Presentations 1,,,,blizzard2012.txt
+7,2012,paper,MARYTTS HMM-based voices for the Blizzard Challenge 2012,Marcela Charfuelan,System Presentations 1,,blizzard2012.txt
+7,2012,paper,The ILSP Text-to-Speech System for the Blizzard Challenge 2012,Spyros Raptis; Aimilios Chalamandaris; Pirros Tsiakoulis; Sotiris Karabetsos,System Presentations 1,,blizzard2012.txt
+7,2012,paper,The NTUT Blizzard Challenge 2012 Entry,Yuan-Fu Liao; Chia-Chi Lin; Jiun-Yan Pan,System Presentations 1,,blizzard2012.txt
+7,2012,session,System Presentations 2,,,,blizzard2012.txt
+7,2012,paper,Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2012,Shinji Takaki; Kei Sawada; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations 2,,blizzard2012.txt
+7,2012,paper,The Lessac Technologies Hybrid Concatenated System for Blizzard Challenge 2012,Reiner Wilhelms-Tricarico; Brian Mottershead; John Reichenbach; Gary Marple,System Presentations 2,,blizzard2012.txt
+7,2012,paper,The Lessac Technologies Time Domain Diphone Parametric Synthesis System for Microcontrollers for Blizzard Challenge 2012,Mike Baumgartner; Reiner Wilhelms-Tricarico; John Reichenbach,System Presentations 2,,blizzard2012.txt
+7,2012,session,System Presentations 3,,,,blizzard2012.txt
+7,2012,paper,The GlottHMM Entry for Blizzard Challenge 2012: Hybrid Approach,Antti Suni; Tuomo Raitio; Martti Vainio; Paavo Alku,System Presentations 3,,blizzard2012.txt
+7,2012,paper,I2R Text-to-Speech System for Blizzard Challenge 2012,Minghui Dong; S W Lee; Paul Chan; Ling Cen,System Presentations 3,,blizzard2012.txt
+7,2012,paper,The USTC System for Blizzard Challenge 2012,Zhen-Hua Ling; Xian-Jun Xia; Yang Song; Chen-Yu Yang; Ling-Hui Chen; Li-Rong Dai,System Presentations 3,,blizzard2012.txt
+7,2012,session,Evaluation,,,,blizzard2012.txt
+7,2012,paper,Towards Perceptual Quality Modeling of Synthesized Audiobooks – Blizzard Challenge 2012,Christoph R. Norrenbrock; Florian Hinterleitner; Ulrich Heute; Sebastian Möller,Evaluation,,blizzard2012.txt
+8,2013,session,Summary of results,,,,blizzard2013.txt
+8,2013,paper,The Blizzard Challenge 2013,Simon King; Vasilis Karaiskos,Summary of results,,blizzard2013.txt
+8,2013,paper,The Blizzard Challenge 2013 -- Indian Language Task,Kishore Prahallad; Anandaswarup Vadapalli; Naresh Elluru; Gautam Mantena; Bhargav Pulugundla; Peri Bhaskararao; Hema A Murthy; Simon King; Vasilis Karaiskos; Alan W Black,Summary of results,,blizzard2013.txt
+8,2013,session,System Presentations,,,,blizzard2013.txt
+8,2013,paper,MARY TTS unit selection and HMM-based voices for the Blizzard Challenge 2013,Marcela Charfuelan; Sathish Pammi; Ingmar Steiner,System Presentations,,blizzard2013.txt
+8,2013,paper,I2R Text-to-Speech System for Blizzard Challenge 2013,S W Lee; Minghui Dong; Shen Ting Ang; Min Min Chew,System Presentations,,blizzard2013.txt
+8,2013,paper,The ILSP / INNOETICS Text-to-Speech System for the Blizzard Challenge 2013,Aimilios Chalamandaris; Pirros Tsiakoulis; Sotiris Karabetsos; Spyros Raptis,System Presentations,,blizzard2013.txt
+8,2013,paper,The iSolar Blizzard Challenge 2013 Entry,Anh-Tuan Dinh; Thanh-Son Phan; Dang-Hung Phan; Tung-Lam Phi; Tat-Thang Vu; Chi-Mai Luong,System Presentations,,blizzard2013.txt
+8,2013,paper,The Lessac Technologies Hybrid Concatenated System for Blizzard Challenge 2013,Reiner Wilhelms-Tricarico; John Reichenbach; Gary Marple,System Presentations,,blizzard2013.txt
+8,2013,paper,The Speect text-to-speech system entry for the Blizzard Challenge 2013,Johannes A. Louw; Georg I. Schlünz; Willem van der Walt; Febe de Wet; Laurette Pretorius,System Presentations,,blizzard2013.txt
+8,2013,paper,MILE TTS for Tamil and Kannada for blizzard challenge 2013,H R Shiva Kumar; Ashwini Jaya Kumar; B S R Rajaram; A G Ramakrishnan,System Presentations,,blizzard2013.txt
+8,2013,paper,Overview of NITECH HMM-based speech synthesis system for Blizzard Challenge 2013,Shinji Takaki; Kei Sawada; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations,,blizzard2013.txt
+8,2013,paper,The NTUT Blizzard Challenge 2013 Entry,Yuan-Fu Liao; Jiun-Yan Pan,System Presentations,,blizzard2013.txt
+8,2013,paper,The RACAI Text-to-Speech Synthesis System,Tiberiu Boros; Radu Ion; Stefan Daniel Dumitrescu,System Presentations,,blizzard2013.txt
+8,2013,paper,The Simple4All entry to the Blizzard Challenge 2013,Oliver Watts; Adriana Stan; Yoshitaka Mamiya; Antti Suni; Jose Martin Burgos; Juan Manuel Montero,System Presentations,,blizzard2013.txt
+8,2013,paper,Overview of SHRC-Ginkgo speech synthesis system for Blizzard Challenge 2013,Yansuo Yu; Fengyun Zhu; Xiangang Li; Yi Liu; Jun Zou; Yuning Yang; Guilin Yang; Ziye Fan; Xihong Wu,System Presentations,,blizzard2013.txt
+8,2013,paper,The USTC System for Blizzard Challenge 2013,Ling-Hui Chen; Zhen-Hua Ling; Yuan Jiang; Yang Song; Xian-Jun Xia; Yi-Qing Zu; Run-Qiang Yan; Li-Rong Dai,System Presentations,,blizzard2013.txt
+9,2014,session,Summary of results,,,,blizzard2014.txt
+9,2014,paper,The Blizzard Challenge 2014,Kishore Prahallad; Anandaswarup Vadapalli; Santosh Kesiraju; Hema A Murthy; Swaran Lata; T. Nagarajan; Mahadeva Prasanna; Hemath Patil; Anil Kumar Sao; Simon King; Alan W Black; Keiichi Tokuda,Summary of results,,blizzard2014.txt
+9,2014,session,System Presentations 1,,,,blizzard2014.txt
+9,2014,paper,IIT Madras's Submission to the Blizzard Challenge 2014,Raghava Krishnan; Aswin Shanmugam Subramanian; Anusha Prakash; G R Kasthuri; Hema A Murthy,System Presentations 1,,blizzard2014.txt
+9,2014,paper,MILE TTS for Tamil for blizzard challenge 2014,B S R Rajaram; H R Shiva Kumar; A G Ramakrishnan,System Presentations 1,,blizzard2014.txt
+9,2014,session,System Presentations 2,,,,blizzard2014.txt
+9,2014,paper,The Simple4All entry to the Blizzard Challenge 2014,Antti Suni; Tuomo Raitio; Dhananjaya Gowda; Reima Karhila; Matthew Gibson; Oliver Watts,System Presentations 2,,blizzard2014.txt
+9,2014,paper,Overview of NITECH HMM-based text-to-speech system for Blizzard Challenge 2014,Kei Sawada; Shinji Takaki; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations 2,,blizzard2014.txt
+9,2014,paper,The USTC System for Blizzard Challenge 2014,Ling-Hui Chen; Zhen-Hua Ling; Yi-Qing Zu; Run-Qiang Yan; Yuan Jiang; Xian-Jun Xia; Ying Wang,System Presentations 2,,blizzard2014.txt
+9,2014,paper,The ILSP / INNOETICS Text-to-Speech System for the Blizzard Challenge 2014,Aimilios Chalamandaris; Pirros Tsiakoulis; Sotiris Karabetsos; Spyros Raptis,System Presentations 2,,blizzard2014.txt
+10,2015,session,Summary of results,,,,blizzard2015.txt
+10,2015,paper,The Blizzard Challenge 2015,Kishore Prahallad; Anandaswarup Vadapalli; Sai KrishnaRallabandi; Santosh Kesiraju; Hema A Murthy; T. Nagarajan; Bira Singh; T Sajani; K Sreenivasa Rao; Suryakanth V Gangashetty; Simon King; Keiichi Tokuda; Alan W Black,Summary of results,,blizzard2015.txt
+10,2015,session,System Presentations 1,,,,blizzard2015.txt
+10,2015,paper,"Blizzard Challenge 2015 : Submission by DONLab, IIT Madras",Anusha Prakash; Arun Baby; Aswin Shanmugam Subramanian; Jeena J Prakash; N L Nishanthi; Raghava Krishanan; Rupak Vignesh Swaminathan; Hema A Murthy,System Presentations 1,,blizzard2015.txt
+10,2015,paper,The NITECH HMM-based text-to-speech system for the Blizzard Challenge 2015,Kei Sawada; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations 1,,blizzard2015.txt
+10,2015,paper,The IRISA Text-To-Speech System for the Blizzard Challenge 2015,Pierre Alain; Jonathan Chevelu; David Guennec; Gwénolé Lecorvé; Damien Lolive,System Presentations 1,,blizzard2015.txt
+10,2015,session,System Presentations 2,,,,blizzard2015.txt
+10,2015,paper,The USTC System for Blizzard Challenge 2015,Ling-Hui Chen; Zhen-Hua Ling; Xian-Jun Xia; Yuan Jiang; Yi-Qing Zu; Run-Qiang Yan,System Presentations 2,,blizzard2015.txt
+10,2015,paper,The NST-GlottHMM entry to the Blizzard Challenge 2015,Oliver Watts; Srikanth Ronanki; Zhizeng Wu; Tuomi Raito; Attni Suni,System Presentations 2,,blizzard2015.txt
+10,2015,paper,The NAIST Text-to-Speech System for the Blizzard Challenge 2015,Shinnosuke Takamichi; Kazuhiro Kobayashi; Kou Tanaka; Tomoki Toda; Satoshi Nakamura,System Presentations 2,,blizzard2015.txt
+10,2015,paper,IIIT Hyderabad's submission to the Blizzard Challenge 2015,SaiKrishna Rallabandi; Anandaswarup Vadapalli; Sivanand Achanta; Suryakanth V Gangashetty,System Presentations 2,,blizzard2015.txt
+10,2015,session,Organizers,,,,blizzard2015.txt
+10,2015,talk,Organizing committee,Simon King (organizer); Kishore Prahallad (organizer); Alan W Black (organizer); Keiichi Tokuda (organizer),Organizers,,blizzard2015.txt
+11,2016,session,Summary of results,,,,blizzard2016.txt
+11,2016,paper,The Blizzard Challenge 2016,Simon King; Vasilis Karaiskos,Summary of results,,blizzard2016.txt
+11,2016,session,System Presentations 1,,,,blizzard2016.txt
+11,2016,paper,The NII speech synthesis entry for Blizzard Challenge 2016,Lauri Juvela; Xin Wang; Shinji Takaki; SangJin Kim; Manu Airaksinen; Junichi Yamagishi,System Presentations 1,,blizzard2016.txt
+11,2016,paper,The ADAPT entry to the Blizzard Challenge 2016,Joao P. Cabral; Christian Saam; Eva Vanmassenhove; Stephen Bradley; Fasih Haider,System Presentations 1,,blizzard2016.txt
+11,2016,session,System Presentations 2,,,,blizzard2016.txt
+11,2016,paper,BLSTM Guided Unit Selection Synthesis System for Blizzard Challenge 2016,Jianhua Tao; Yibin Zheng; Zhengqi Wen; Ya Li; Biu Liu,System Presentations 2,,blizzard2016.txt
+11,2016,paper,IIIT Hyderabad's entry to Blizzard Challenge 2016,Sai Sirisha Rallabandi; SaiKrishna Rallabandi; Suryakanth V Gangashetty,System Presentations 2,,blizzard2016.txt
+11,2016,paper,The I2R-NWPU-NTU Text-to-Speech System at Blizzard Challenge 2016,Zhengchen Zhang; Mei Li; Yuchao Zhang; Weini Zhang; Yang Liu; Shan Yang; Yanfeng Lu; Van Tung Pham; Lei Xie; Minghui Dong,System Presentations 2,,blizzard2016.txt
+11,2016,paper,The MaryTTS entry for the Blizzard Challenge 2016,Sébastien Le Maguer; Ingmar Steiner,System Presentations 2,,blizzard2016.txt
+11,2016,paper,The UTokyo System for Blizzard Challenge 2016,Yi Zhao; Xiu You; Daisuke Saito; Nobuaki Minematsu,System Presentations 2,,blizzard2016.txt
+11,2016,session,System Presentations 3,,,,blizzard2016.txt
+11,2016,paper,The Speect text-to-speech entry for the Blizzard Challenge 2016,Johannes A. Louw; Avashlin Moodley; Avashna Govender,System Presentations 3,,blizzard2016.txt
+11,2016,paper,The IRISA Text-To-Speech System for the Blizzard Challenge 2016,Pierre Alain; Jonathan Chevelu; David Guennec; Gwénolé Lecorvé; Damien Lolive,System Presentations 3,,blizzard2016.txt
+11,2016,paper,The NITech text-to-speech system for the Blizzard Challenge 2016,Kei Sawada; Chiaki Asai; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations 3,,blizzard2016.txt
+11,2016,session,System Presentations 4,,,,blizzard2016.txt
+11,2016,paper,The CSTR entry to the Blizzard Challenge 2016,Thomas Merritt; Srikanth Ronanki; Zhizheng Wu; Oliver Watts,System Presentations 4,,blizzard2016.txt
+11,2016,paper,Expressive Speech Synthesis for Storytelling: The INNOETICS' Entry to the Blizzard Challenge 2016,Spyros Raptis; Pirros Tsiakoulis; Aimilios Chalamandaris; Sotiris Karabetsos,System Presentations 4,,blizzard2016.txt
+11,2016,paper,The USTC System for Blizzard Challenge 2016,Ling-Hui Chen; Yuan Jiang; Ming Zhou; Zhen-Hua Ling; Li-Rong Dai,System Presentations 4,,blizzard2016.txt
+12,2017,session,Summary of results,,,,blizzard2017.txt
+12,2017,paper,The Blizzard Challenge 2017,Simon King; Lovisa Wihlborg; Wei Guo,Summary of results,,blizzard2017.txt
+12,2017,session,System Presentations 1,,,,blizzard2017.txt
+12,2017,paper,The Alibaba-iDST Entry to Blizzard Challenge 2017,Heng Lu; Ming Lei; Zeyu Meng; Yu-Ping Wang; Miaomiao Wang,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The CMU System for Blizzard Challenge 2017,SaiKrishna Rallabandi; Pallavi Baljekar; Alan W Black,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The CSTR entry to the Blizzard Challenge 2017,Srikanth Ronanki; Manuel Sam Ribeiro; Felipe Espic; Oliver Watts,System Presentations 1,,blizzard2017.txt
+12,2017,paper,"Light Supervised Data Selection, Voice Quality Normalized Training and Log Domain Pulse Synthesis",Gilles Degottex; Pierre Lanchantin; Mark Gales,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The I2R-NWPU Text-to-Speech System for Blizzard Challenge 2017,Yanfeng Lu; Zhengchen Zhang; Chenyu Yang; Huaiping Ming; Xiaolian Zhu; Yuchao Zhang; Shan Yang; Dongyan Huang; Lei Xie; Minghui Dong,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The IFLYTEK System for Blizzard Challenge 2017,Li-Juan Liu; Chuang Ding; Yuan Jiang; Ming Zhou; Si Wei,System Presentations 1,,blizzard2017.txt
+12,2017,paper,IIITH Submission for Blizzard Challenge 2017: A BLSTM based SPSS System using MatNN,Sivanand Achanta; Anandaswarup Vadapalli; Suryakanth V Gangashetty,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The IRISA Text-To-Speech System for the Blizzard Challenge 2017,Pierre Alain; Nelly Barbot; Jonathan Chevelu; Gwénolé Lecorvé; Damien Lolive; Claude Simon; Marie Tahon,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The 'Uprooted' MaryTTS Entry for the Blizzard Challenge 2017,Sébastien Le Maguer; Ingmar Steiner,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The NITech text-to-speech system for the Blizzard Challenge 2017,Kei Sawada; Kei Hashimoto; Keiichiro Oura; Keiichi Tokuda,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The NLPR Speech Synthesis entry for Blizzard Challenge 2017,Jianhua Tao; Ruibo Fu; Yibin Zheng; Zhengqi Wen; Ya Li; Biu Liu,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The USTC System for Blizzard Challenge 2017,Ya-Jun Hu; Chuang Ding; Li-Juan Liu; Zhen-Hua Ling; Li-Rong Dai,System Presentations 1,,blizzard2017.txt
+12,2017,paper,The UTokyo speech synthesis system for Blizzard Challenge 2017,Shinnosuke Takamichi; Daisuke Saito; Hiroshi Saruwatari; Nobuaki Minematsu,System Presentations 1,,blizzard2017.txt
+13,2018,session,Summary of results,,,,blizzard2018.txt
+13,2018,paper,The Blizzard Challenge 2018,Simon King; Jane Crumlish; Amy Martin; Lovisa Wihlborg,Summary of results,,blizzard2018.txt
+13,2018,session,System Presentations 1,,,,blizzard2018.txt
+13,2018,paper,Submission from CMU for Blizzard Challenge 2018,SaiKrishna Rallabandi; Pallavi Baljekar; Peter Wu; Evangelia Spiliopoulou; Alan W Black,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The CSTR entry to the 2018 Blizzard Challenge,Felipe Espic; Avashna Govender; Manuel Sam Ribeiro; Cassia Valentini-Botinhao; Oliver Watts,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The I2R-NWPU-NUS Text-to-Speech System for Blizzard Challenge 2018,Jinba Xiao; Shan Yang; Mingyang Zhang; Berrak Sisman; Dongyan Huang; Lei Xie; Minghui Dong; Haizhou Li,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The IRISA Text-To-Speech System for the Blizzard Challenge 2018,Pierre Alain; Gwénolé Lecorvé; Damien Lolive; Antoine Perquin,System Presentations 1,,blizzard2018.txt
+13,2018,paper,Agile MaryTTS Architecture for the Blizzard Challenge 2018,Sébastien Le Maguer; Ingmar Steiner; Francesco Tombini; Pradipta Deb; Moitree Basu; Insa Kroeger,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The NITech text-to-speech system for the Blizzard Challenge 2018,Kei Sawada; Takenori Yoshimura; Kei Hashimoto; Keiichiro Oura; Yoshihiko Nankaku; Keiichi Tokuda,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The NTUT's Text-to-Speech System for Blizzard Challenge 2018,Yuan-Fu Liao; Ya-Bo Chai; Cheng-Hung Tsai,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The Sogou speech synthesis system for Blizzard Challenge 2018,Kai Liu; Fanbo Meng; Yang Song; Bo Fan; Wenjun Duan; Wei Chen,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The TL-NTU Text-to-speech System for the Blizzard Challenge 2018,Junchao Wang; Xiaohai Tian; Minghui Dong; Haihua Xu,System Presentations 1,,blizzard2018.txt
+13,2018,paper,The USTC System for Blizzard Challenge 2018,Yuan Jiang; Xiao Zhou; Chuang Ding; Ya-Jun Hu; Zhen-Hua Ling; Li-Rong Dai,System Presentations 1,,blizzard2018.txt
+13,2018,session,Organizers,,,,blizzard2018.txt
+13,2018,talk,Organizing committee,Alan W Black (organizer); Keiichi Tokuda (organizer); Simon King (organizer),Organizers,,blizzard2018.txt
+14,2019,session,Summary of results,,,,blizzard2019.txt
+14,2019,paper,The Blizzard Challenge 2019,Zhizheng Wu; Zhihang Xie; Simon King,Summary of results,,blizzard2019.txt
+14,2019,session,System Presentations,,,,blizzard2019.txt
+14,2019,paper,Submission from CMU for Blizzard Challenge 2019,SaiKrishna Rallabandi; Peter Wu; Alan W Black,System Presentations,,blizzard2019.txt
+14,2019,paper,The DeepSound Text-To-Speech System for Blizzard Challenge 2019,Jianjin Xiao; Donghai Wu; Xu Wang; Boxian Huang,System Presentations,,blizzard2019.txt
+14,2019,paper,The DKU Speech Synthesis System for 2019 Blizzard Challenge,Zexin Cai; Chuxiong Zhang; Yaogen Yang; Ming Li,System Presentations,,blizzard2019.txt
+14,2019,paper,The Horizon TTS System for Blizzard Challenge 2019,Yi Zhang; Dameng Hu; Wuwen Yuan; Wei Jiang,System Presentations,,blizzard2019.txt
+14,2019,paper,The IIM System for Blizzard Challenge 2019,Husen Shi; Xiao Zhou; Jia Li; Lei Xiao; Zengfu Wang,System Presentations,,blizzard2019.txt
+14,2019,paper,The IMU speech synthesis entry for Blizzard Challenge 2019,Rui Liu; Jingdong Li; Feilong Bao; Guanglai Gao,System Presentations,,blizzard2019.txt
+14,2019,paper,The IOA-ThinkIT system for Blizzard Challenge 2019,Ruimin Wang; Chunhui Lu; Xiaoyang Hao; Bolin Zhou; Zengqiang Shang; Pengyuan Zhang,System Presentations,,blizzard2019.txt
+14,2019,paper,The LINGBAN System for Blizzard Challenge 2019,Yansuo Yu; Fengyun Zhu,System Presentations,,blizzard2019.txt
+14,2019,paper,The Mobvoi Text-To-Speech System for Blizzard Challenge 2019,Bing Liu; Yunlin Chen; Hao Yin; Yongqiang Li; Xin Lei; Lei Xie,System Presentations,,blizzard2019.txt
+14,2019,paper,The NLPR Speech Synthesis entry for Blizzard Challenge 2019,Jianhua Tao; Ruibo Fu; Zhengqi Wen,System Presentations,,blizzard2019.txt
+14,2019,paper,The NTUT+III's Chinese Text-to-Speech System for Blizzard Challenge 2019,Yuan-Fu Liao; Cheng-Hung Tsai,System Presentations,,blizzard2019.txt
+14,2019,paper,The RoyalFlush Synthesis System for Blizzard Challenge 2019,Ming Chen; Zeru Lu; Peng Zhang; Jian Lu; Xudong Zhao; Xinkang Xu; Xinhui Hu,System Presentations,,blizzard2019.txt
+14,2019,paper,SJTU Entry in Blizzard Challenge 2019,Bo Chen; Kuan Chen; Zhijun Liu; Zhihang Xu; Songze Wu; Chenpeng Du; Muyang Li; Sijun Li; Kai Yu,System Presentations,,blizzard2019.txt
+14,2019,paper,The STC text-to-speech system for Blizzard Challenge 2019,Roman Korostik; Artem Chirkovskiy; Alexey Svischev; Ilya Kalinovskiy; Andrey Talanov,System Presentations,,blizzard2019.txt
+14,2019,paper,SZ-NPU Team's Entry to Blizzard Challenge 2019,Shan Yang; Wenshuo Ge; Fengyu Yang; Xinyong Zhou; Fanbo Meng; Kai Liu; Lei Xie,System Presentations,,blizzard2019.txt
+14,2019,paper,The Tencent speech synthesis system for Blizzard Challenge 2019,Qiao Tian; Jing Chen; Shan Liu,System Presentations,,blizzard2019.txt
+14,2019,paper,The TJU-Didi-Huiyan system for Blizzard Challenge 2019,Ju Zhang; Shaotong Guo; Cheng Gong; Shuaiting Chen; Yuguang Wang; Longbiao Wang; Wei Zou; Xiangang Li,System Presentations,,blizzard2019.txt
+14,2019,paper,The TL@NTU Text-to-speech System for the Blizzard Challenge 2019,Wenjie Li; Haihua Xu; Eng Siong Chng,System Presentations,,blizzard2019.txt
+14,2019,paper,The USTC System for Blizzard Challenge 2019,Yuan Jiang; Ya-Jun Hu; Li-Juan Liu; Hong-Chuan Wu; Zhi-Kun Wang; Yang Ai; Zhen-Hua Ling; Li-Rong Dai,System Presentations,,blizzard2019.txt
+14,2019,paper,The UTokyo speech synthesis system for Blizzard Challenge 2019,Shunsuke Goto; Yuma Shirahata; Gaku Kotani; Hitoshi Suda; Daisuke Saito; Nobuaki Minematsu,System Presentations,,blizzard2019.txt
+14,2019,paper,Submission from vivo for Blizzard Challenge 2019,Yang Wang; Mingyue Wu; Zhiming Xu; Baoqin Luo; Hao Liang; Binbin Chen; Xiaoxin Chen,System Presentations,,blizzard2019.txt
+15,2020,session,Blizzard Challenge 2020 Session 1: Live Oral Presentation,,,,blizzard2020.txt
+15,2020,paper,The Blizzard Challenge 2020,Xiao Zhou; Zhen-Hua Ling; Simon King,Blizzard Challenge 2020 Session 1: Live Oral Presentation,,blizzard2020.txt
+15,2020,session,Blizzard Challenge 2020 Session 2: Live Oral Presentations,,,,blizzard2020.txt
+15,2020,paper,The SHNU System for Blizzard Challenge 2020,Laipeng He; Qiang Shi; Lang Wu; Jianqing Sun; Renke He; Yanhua Long; Jiaen Liang,Blizzard Challenge 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,paper,The OPPO System for the Blizzard Challenge 2020,Yang Song; Min Liang; Guilin Yang; Kun Xie; Jie Hao,Blizzard Challenge 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,paper,The Tencent speech synthesis system for Blizzard Challenge 2020,Qiao Tian; Zewang Zhang; Ling-Hui Chen; Heng Lu; Chengzhu Yu; Chao Weng; Dong Yu,Blizzard Challenge 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,session,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,,,blizzard2020.txt
+15,2020,paper,The Duke Entry for 2020 Blizzard Challenge,Zexin Cai; Ming Li,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,Submission from SCUT for Blizzard Challenge 2020,Yitao Yang; Jinghui Zhong; Shehui Bu,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,NUS-HLT System for Blizzard Challenge 2020,Yi Zhou; Xiaohai Tian; Xuehao Zhou; Mingyang Zhang; Grandee Lee; Riu Liu; Berrak Sisman; Haizhou Li,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The Sogou System for Blizzard Challenge 2020,Fanbo Meng; Ruimin Wang; Peng Fang; Shuangyuan Zou; Wenjun Duan; Ming Zhou; Kai Liu; Wei Chen,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The RoyalFlush Synthesis System for Blizzard Challenge 2020,Jian Lu; Zeru Lu; Ting He; Peng Zhang; Xinhui Hu; Xinkang Xu,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The Ximalaya TTS System for Blizzard Challenge 2020,Zhiba Su; Wendi He; Yang Sun,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The HITSZ TTS system for Blizzard challenge 2020,Huhao Fu; Yiben Zhang; Kailong Liu; Chao Liu,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The NLPR Speech Synthesis entry for Blizzard Challenge 2020,Tao Wang; Jianhua Tao; Ruibo Fu; Zhengqi Wen; Chunyu Qiang,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The Ajmide Text-To-Speech System for Blizzard Challenge 2020,Beibei Hu; Zilong Bai; Qiang Li,Blizzard Challenge 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,session,VCC 2020 Session 1: Live Oral Presentation,,,,blizzard2020.txt
+15,2020,paper,Voice Conversion Challenge 2020 –- Intra-lingual semi-parallel and cross-lingual voice conversion –-,Zhao Yi; Wen-Chin Huang; Xiaohai Tian; Junichi Yamagishi; Rohan Kumar Das; Tomi Kinnunen; Zhen-Hua Ling; Tomoki Toda,VCC 2020 Session 1: Live Oral Presentation,,blizzard2020.txt
+15,2020,paper,Predictions of Subjective Ratings and Spoofing Assessments of Voice Conversion Challenge 2020 Submissions,Rohan Kumar Das; Tomi Kinnunen; Wen-Chin Huang; Zhen-Hua Ling; Junichi Yamagishi; Zhao Yi; Xiaohai Tian; Tomoki Toda,VCC 2020 Session 1: Live Oral Presentation,,blizzard2020.txt
+15,2020,session,VCC 2020 Session 2: Live Oral Presentations,,,,blizzard2020.txt
+15,2020,paper,Voice Conversion by Cascading Automatic Speech Recognition and Text-to-Speech Synthesis with Prosody Transfer,Jing-Xuan Zhang; Li-Juan Liu; Yan-Nian Chen; Ya-Jun Hu; Yuan Jiang; Zhen-Hua Ling; Li-Rong Dai,VCC 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,paper,Non-Parallel Voice Conversion with Autoregressive Conversion Model and Duration Adjustment,Li-Juan Liu; Yan-Nian Chen; Jing-Xuan Zhang; Yuan Jiang; Ya-Jun Hu; Zhen-Hua Ling; Li-Rong Dai,VCC 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,paper,Submission from SRCB for Voice Conversion Challenge 2020,Qiuyue Ma; Ruolan Liu; Xue Wen; Chunhui Lu; Xiao Chen,VCC 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,paper,CASIA Voice Conversion System for the Voice Conversion Challenge 2020,Zheng Lian; Jianhua Tao; Zhengqi Wen; Rongxiu Zhong,VCC 2020 Session 2: Live Oral Presentations,,blizzard2020.txt
+15,2020,session,VCC 2020 Session 3: Pre-Recorded Video Presentations,,,,blizzard2020.txt
+15,2020,paper,Non-parallel Voice Conversion based on Hierarchical Latent Embedding Vector Quantized Variational Autoencoder,Tuan Vu Ho; Masato Akagi,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,FastVC: Fast Voice Conversion with non-parallel data,Oriol Barbany; Milos Cernak,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,Latent linguistic embedding for cross-lingual text-to-speech and voice conversion,Hieu-Thi Luong; Junichi Yamagishi,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,Baseline System of Voice Conversion Challenge 2020 with Cyclic Variational Autoencoder and Parallel WaveGAN,Patrick Lumban Tobing; Yi-Chiao Wu; Tomoki Toda,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The Sequence-to-Sequence Baseline for the Voice Conversion Challenge 2020: Cascading ASR and TTS,Wen-Chin Huang; Tomoki Hayashi; Shinji Watanabe; Tomoki Toda,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The NU Voice Conversion System for the Voice Conversion Challenge 2020: On the Effectiveness of Sequence-to-sequence Models and Autoregressive Neural Vocoders,Wen-Chin Huang; Patrick Lumban Tobing; Yi-Chiao Wu; Kazuhiro Kobayashi; Tomoki Toda,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The NUS & NWPU system for Voice Conversion Challenge 2020,Xiaohai Tian; Zhichao Wang; Shan Yang; Xinyong Zhou; Hongqiang Du; Yi Zhou; Mingyang Zhang; Kun Zhou; Berrak Sisman; Lei Xie; Haizhou Li,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The NeteaseGames System for Voice Conversion Challenge 2020 with Vector-quantization Variational Autoencoder and WaveNet,Haitong Zhang,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The Academia Sinica Systems of Voice Conversion for VCC2020,YuHuai Peng; Cheng-Hung Hu; Alexander Kang; Hung-Shin Lee; Pin-Yuan Chen; Yu Tsao; Hsin-Min Wang,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,paper,The UFRJ Entry for the Voice Conversion Challenge 2020,Victor P. da Costa; Ranniery Maia; Igor M. Quintanilha; Sergio L. Netto; Luiz W. P. Biscainho,VCC 2020 Session 3: Pre-Recorded Video Presentations,,blizzard2020.txt
+15,2020,session,Organizers,,,,blizzard2020.txt
+15,2020,talk,Organizing committee,Junichi Yamagishi (organizer); Zhen-Hua Ling (organizer); Rohan Kumar Das (organizer); Simon King (organizer); Tomi Kinnunen (organizer); Tomoki Toda (organizer); Wen-Chin Huang (organizer); Xiao Zhou (organizer); Xiaohai Tian (organizer); Yi Zhao (organizer),Organizers,,blizzard2020.txt
+16,2021,session,Summary of results,,,,blizzard2021.txt
+16,2021,paper,The Blizzard Challenge 2021,Zhen-Hua Ling; Xiao Zhou; Simon King,Summary of results,,blizzard2021.txt
+16,2021,session,System Presentations - Session 1,,,,blizzard2021.txt
+16,2021,paper,The IMS Toucan system for the Blizzard Challenge 2021,Florian Lux; Julia Koch; Antje Schweitzer; Ngoc Thang Vu,System Presentations - Session 1,,blizzard2021.txt
+16,2021,paper,The IOA-ThinkIT system for Blizzard Challenge 2021,Zengqiang Shang; Ziyi Chen; Haozhe Zhang; Pengyuan Zhang,System Presentations - Session 1,,blizzard2021.txt
+16,2021,paper,Nana-HDR: A Non-attentive Non-autoregressive Hybrid Model for TTS,Shilun Lin; Wenchao Su; Li Meng; Feng-Long Xie; Xinhui Li; Li Lu,System Presentations - Session 1,,blizzard2021.txt
+16,2021,paper,VRAIN-UPV MLLP’s system for the Blizzard Challenge 2021,Alejandro Pérez-González-de-Martos; Albert Sanchis; Alfons Juan,System Presentations - Session 1,,blizzard2021.txt
+16,2021,session,System Presentations - Session 2,,,,blizzard2021.txt
+16,2021,paper,The CPQD-Unicamp system for Blizzard Challenge 2021,Mário Uliani Neto; Flávio O. Simões; Fernando O. Runstein; Edson J. Nagle; Bianca Dal Bó; Lucas H. Ueda; Paula D. P. Costa,System Presentations - Session 2,,blizzard2021.txt
+16,2021,paper,Using multi-speaker models for single speaker Spanish synthesis in the Blizzard 2021,Christian Saam; Joao P. Cabral,System Presentations - Session 2,,blizzard2021.txt
+16,2021,paper,The SCUT Text-To-Speech System for the Blizzard Challenge 2021,Weiheng Liu; Yitao Yang; Jiangwei Li; Jinghui Zhong,System Presentations - Session 2,,blizzard2021.txt
+16,2021,paper,The CSTR entry to the Blizzard Challenge 2021,Dan Wells; Pilar Oplustil-Gallegos; Simon King,System Presentations - Session 2,,blizzard2021.txt
+16,2021,paper,The SRCB-SL system for Blizzard Challenge 2021,Chunhui Lu; Xue Wen; Ruolan Liu; Xiaoyan Lou; Liming Song; June Sig Sung; Gunu Jho; Hyoungmin Park,System Presentations - Session 2,,blizzard2021.txt
+16,2021,session,System Presentations - Session 3,,,,blizzard2021.txt
+16,2021,paper,The AHOLAB Text-to-Speech system for Blizzard Challenge 2021,Victor García Romillo; Inma Hernaéz Rioja; Eva Navas,System Presentations - Session 3,,blizzard2021.txt
+16,2021,paper,SUTD-NUS System for Blizzard Challenge 2021,Mingyang Zhang; Xuehao Zhou; Kun Zhou; Rui Liu; Perry Lam; Berrak Sisman; Haizhou Li,System Presentations - Session 3,,blizzard2021.txt
+16,2021,paper,The TAL Speech Synthesis System for Blizzard Challenge 2021,Shaotong Guo; Shuaiting Chen; Dao Zhou; Gang He; Changbin Chen,System Presentations - Session 3,,blizzard2021.txt
+16,2021,paper,DelightfulTTS: The Microsoft Speech Synthesis System for Blizzard Challenge 2021,Yanqing Liu; Zhihang Xu; Gang Wang; Kuan Chen; Bohan Li; Xu Tan; Jinzhu Li; Lei He; Sheng Zhao,System Presentations - Session 3,,blizzard2021.txt
+17,2023,session,Summary of Blizzard Challenge 2023 (not peer reviewed),,,,blizzard2023.txt
+17,2023,paper,The Blizzard Challenge 2023,Olivier Perrotin; Brooke Stephenson; Silvain Gerber; Gérard Bailly,Summary of Blizzard Challenge 2023 (not peer reviewed),,blizzard2023.txt
+17,2023,session,Session 1: FastSpeech-based models,,,,blizzard2023.txt
+17,2023,paper,LIUM-TTS entry for Blizzard 2023,Félix Saget; Thibault Gaudier; Meysam Shamsi; Marie Tahon,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,paper,The GIPSA-Lab Text-To-Speech System for the Blizzard Challenge 2023,Martin Lenglet; Olivier Perrotin; Gérard Bailly,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,paper,The IMS Toucan System for the Blizzard Challenge 2023,Florian Lux; Julia Koch; Sarina Meyer; Thomas Bott; Nadja Schauffler; Pavel Denisov; Antje Schweitzer; Ngoc Thang Vu,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,paper,MuLanTTS: The Microsoft Speech Synthesis System for Blizzard Challenge 2023,Zhihang Xu; Shaofei Zhang; Xi Wang; Jiajun Zhang; Wenning Wei; Lei He; Sheng Zhao,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,paper,The Samsung Speech Synthesis System for Blizzard Challenge 2023,Chunhui Lu; Jeasung Lee; Xue Wen; Xiaoyan Lou; Junkwang Oh,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,paper,The SCUT Text-To-Speech System for the Blizzard Challenge 2023,Qiaowei Ma; Weiheng Liu; Yitao Yang; Chao Xu; Hongtao Ling; Jinghui Zhong,Session 1: FastSpeech-based models,,blizzard2023.txt
+17,2023,session,Session 2: Tacotron-based models,,,,blizzard2023.txt
+17,2023,paper,The AudioLabs System for the Blizzard Challenge 2023,Frank Zalkow; Paolo Sani; Michael Fast; Judith Bauer; Mohammad Joshaghani; Kishor Kayyar Lakshminarayana; Emanuël A. P. Habets; Christian Dittmar,Session 2: Tacotron-based models,,blizzard2023.txt
+17,2023,paper,Generative Adversarial Training for Text-to-Speech Synthesis Based on Raw Phonetic Input and Explicit Prosody Modelling,Tiberiu Boros; Stefan Daniel Dumitrescu; Ionut Mironica; Radu Chivereanu,Session 2: Tacotron-based models,,blizzard2023.txt
+17,2023,paper,The La Forge Speech Synthesis System for Blizzard Challenge 2023,Julian Zaïdi; Corentin Duchêne; Hugo Seuté; Marc-André Carbonneau,Session 2: Tacotron-based models,,blizzard2023.txt
+17,2023,paper,The DeepZen Speech Synthesis System for Blizzard Challenge 2023,Christophe Veaux; Ranniery Maia; Spyridoula Papendreou,Session 2: Tacotron-based models,,blizzard2023.txt
+17,2023,paper,FireRedTTS: The Xiaohongshu Speech Synthesis System for Blizzard Challenge 2023,Kun Xie; Yi-Chen Wu; Feng-Long Xie,Session 2: Tacotron-based models,,blizzard2023.txt
+17,2023,session,Session 3: Stochastic models,,,,blizzard2023.txt
+17,2023,paper,The Idiap Speech Synthesis System for the Blizzard Challenge 2023,Haolin Chen; Mutian He; Louise Coppieters de Gibson; Philip N. Garner,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,The BIGAI Text-to-Speech Systems for Blizzard Challenge 2023,Zhihang Xie; Rui Fang; Mingtian Zhao,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,The VIBVG Speech Synthesis System for Blizzard Challenge 2023,Yi Lu; Ruibo Fu; Xin Qi; Zhengqi Wen; Jianhua Tao; Jiangyan Yi; Tao Wang; Yong Ren; Chuyuan Zhang; Chenyu Yang; Wenling Shi,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,The Xiaomi-ASLP Text-to-speech System for Blizzard Challenge 2023,Yuepeng Jiang; Kun Song; Fengyu Yang; Lei Xie; Meng Meng; Yu Ji; Yujun Wang,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,The FruitShell French synthesis system at the Blizzard 2023 Challenge,Xin Qi; Xiaopeng Wang; Zhiyong Wang; Wang Liu; Mingming Ding; ShuchenShi,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,Xpress: The 10AI Speech Synthesis System for Blizzard Challenge 2023,Yaohua Bu; Yang Zhao,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,paper,The IOA-ThinkIT system for Blizzard Challenge 2023,Zengqiang Shang; Xuyuan Li; Peiyang Shi; Hua Hua; Pengyuan Zhang,Session 3: Stochastic models,,blizzard2023.txt
+17,2023,session,Organizers,,,,blizzard2023.txt
+17,2023,talk,Organizing committee,Olivier Perrotin (organizer); Gérard Bailly (organizer); Simon King (organizer),Organizers,,blizzard2023.txt
+18,2025,session,Summary,,,,blizzard2025.txt
+18,2025,paper,The Blizzard Challenge 2025,Phat Do; Matt Coler; Jelske Dijkstra; Igor Marchenko; Vass Verkhodanova; Sébastien Le Maguer,Summary,,blizzard2025.txt
+18,2025,session,Submitted systems,,,,blizzard2025.txt
+18,2025,paper,VO2Lium : Voxygen and LIUM contribution for Blizzard 2025,Pauline Mas; Natacha Miniconi; Kevin Vythelingum; Meysam Shamsi; Aghilas Sini; Lu Zuo; Elias Okat; Marie Tahon,Submitted systems,,blizzard2025.txt
+18,2025,paper,The NRCC Submission to the Blizzard Challenge 2025,Aidan Pine,Submitted systems,,blizzard2025.txt
+18,2025,paper,Submission from ZMM-TTS for Blizzard Challenge 2025,Jesujoba O. Alabi; Cheng Gong; Erica Cooper; Yu Jiang; Dietrich Klakow; Junichi Yamagishi,Submitted systems,,blizzard2025.txt
+18,2025,paper,The GIPSA-Lab Text-To-Speech System for the Blizzard Challenge 2025,Gérard Bailly; Olivier Perrotin,Submitted systems,,blizzard2025.txt
+18,2025,paper,Idiap kNN-TTS System for the Blizzard Challenge 2025,Enno Hermann; Karl El Hajal; Ajinkya Kulkarni; Mathew Magimai.-Doss,Submitted systems,,blizzard2025.txt

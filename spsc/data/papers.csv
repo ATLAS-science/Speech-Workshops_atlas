@@ -1,0 +1,150 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Keynotes,,,,spsc2021.txt
+1,2021,keynote,"From Minsky's Society of Mind to a Society of Minds? Artificial Intelligence, Language Models and Agency",Joscha Bach,Keynotes,,spsc2021.txt
+1,2021,keynote,Racial Disparities in Automated Speech Recognition,Allison Koenecke,Keynotes,,spsc2021.txt
+1,2021,keynote,"Exploiting the Gaps Between Human and Machine Understanding of Audio: Frameworks, Attacks, and Defenses",Patrick Traynor,Keynotes,,spsc2021.txt
+1,2021,session,Privacy and security using speech and speaker recognition technologies,,,,spsc2021.txt
+1,2021,paper,Federated Learning for Privacy Preserving On-Device Speaker Recognition,Abraham Woubie; Tom Bäckström,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,The Use of Audio Fingerprints for Authentication of Speakers on Speech Operated Interfaces,Abraham Woubie; Tom Bäckström; Pablo Pérez Zarazaga,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,Graph2Speak: Improving Speaker Identification using Network Knowledge in Criminal Conversational Data,Maël Fabien; Seyyed Saeed Sarfjoo; Petr Motlicek; Srikanth Madikeri,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,Visualizing Automatic Speech Recognition – Means for a Better Understanding?,Karla Markert; Romain Parracone; Mykhailo Kulakov; Philip Sperl; Ching-Yu Kao; Konstantin Böttinger,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,Open-Set Speaker Identification pipeline in live criminal investigations,Maël Fabien; Petr Motlicek,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,Language Dependencies in Adversarial Attacks on Speech Recognition Systems,Karla Markert; Donika Mirdita; Konstantin Böttinger,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,ROXSD: a Simulated Dataset of Communication in Organized Crime,"Kvetoslav Maly; Gerhard Backfried; Francesco Calderoni; Jan ""Honza"" Černocký; Erinc Dikici; Maël Fabien; Jan Hořínek; Joshua Hughes; Miroslav Janošík; Marek Kovac; Petr Motlicek; Hoang H. Nguyen; Shantipriya Parida; Johan Rohdin; Miroslav Skácel; Sergej Zerr; Dietrich Klakow; Dawei Zhu; Aravind Krishnan",Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,paper,Robustifying automatic speech recognition by extracting slowly varying features,Matias Pizarro; Dorothea Kolossa; Asja Fischer,Privacy and security using speech and speaker recognition technologies,,spsc2021.txt
+1,2021,session,"Speech privacy, speaker anonymization and legal regulations",,,,spsc2021.txt
+1,2021,paper,Revisiting Speech Content Privacy,Jennifer Williams; Junichi Yamagishi; Paul-Gauthier; Cassia Valentini-Botinhao; Jean-François Bonastre,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Implications of the New Regulation Proposed by the European Commission on Automatic Content Moderation,Vera Schmitt; Veronika Solopova; Vinicius Woloszyn; Jessica de Jesus de Pinho Pinhal,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Benchmarking and challenges in security and privacy for voice biometrics,Jean-François Bonastre; Héctor Delgado; Nicholas Evans; Tomi Kinnunen; Kong Aik Lee; Xuechen Liu; Andreas Nautsch; Paul-Gauthier Noé; Jose Patino; Md Sahidullah; Brij Mohan Lal Srivastava; Massimiliano Todisco; Natalia Tomashenko; Emmanuel Vincent; Xin Wang; Junichi Yamagishi,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Intuitive Privacy from Acoustic Reach: A Case for Networked Voice User-Interfaces,Tom Bäckström; Sneha Das; Pablo Pérez Zarazaga; Johannes Fischer; Rainhard Dieter Findling; Stephan Sigg; Le Ngu Nguyen,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Evaluation of Speaker Anonymization on Emotional Speech,Hubert Nourtel; Pierre Champion; Denis Jouvet; Anthony Larcher; Marie Tahon,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Brave New World? Processing of personal data about employees under Art. 9 of GDPR in the context of human-robot interaction,Ivo Emanuilov; Katerina Yordanova,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,A More Holistic View of Literacy Specifications in the Context of Speech-based Systems,Carolin Wienrich; Astrid Carolus,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Design Implications for Human-Machine Interactions from a Qualitative Pilot Study on Privacy,Anna Leschanowsky; Birgit Brüggemeier; Nils Peters,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,paper,Speaker anonymization solution for public voice-assistant interactions – Presentation of a Work in Progress Development,Ingo Siegert,"Speech privacy, speaker anonymization and legal regulations",,spsc2021.txt
+1,2021,session,PhD track,,,,spsc2021.txt
+1,2021,paper,Contributions to neural speech synthesis using limited data enhanced with lexical features,Beáta Lőrincz,PhD track,,spsc2021.txt
+1,2021,session,Workshop,,,,spsc2021.txt
+1,2021,paper,How to collect speech data with human rights in mind – Workshop at the SPSC Symposium 2021,Tom Bäckström; Andreas Nautsch; Karla Markert; Ingo Siegert,Workshop,,spsc2021.txt
+1,2021,paper,‘How to Collect Speech Data with Human Rights in Mind’ - The legal view,Catherine Jasserand-Breeman,Workshop,,spsc2021.txt
+1,2021,paper,‘How to Collect Speech Data with Human Rights in Mind’ - Medical speech data analysis,Ayana Martins,Workshop,,spsc2021.txt
+1,2021,paper,"‘How to Collect Speech Data with Human Rights in Mind’ - Language Resources, ethics and IPR",Khalid Choukri,Workshop,,spsc2021.txt
+1,2021,paper,‘How to Collect Speech Data with Human Rights in Mind’ - The users' view,Julia Krüger,Workshop,,spsc2021.txt
+1,2021,session,Organizers,,,,spsc2021.txt
+1,2021,talk,Organizing committee,Ingo Siegert (organizer); Karla Markert (organizer),Organizers,,spsc2021.txt
+2,2022,session,Keynotes,,,,spsc2022.txt
+2,2022,keynote,Deepfakes: regulatory challenges for the synthetic society,Bart van der Sloot,Keynotes,,spsc2022.txt
+2,2022,keynote,The five issues between voice and its value,Jon Stine,Keynotes,,spsc2022.txt
+2,2022,session,Invited Talks,,,,spsc2022.txt
+2,2022,invited,Detecting manipulated and synthetic audio,Zhizheng Wu,Invited Talks,,spsc2022.txt
+2,2022,invited,Choose a pseudonym. Legal perspective on pseudonymisation of speech data,Pawel Kamocki,Invited Talks,,spsc2022.txt
+2,2022,session,Security and Privacy in Speech Communication Part 1,,,,spsc2022.txt
+2,2022,paper,New challenges for content privacy in speech and audio,Jennifer Williams; Karla Pizzi; Shuvayanti Das; Paul-Gauthier Noé,Security and Privacy in Speech Communication Part 1,,spsc2022.txt
+2,2022,paper,Towards real-time privacy-preserving audio-visual speech enhancement,Mandar Gogate; Kia Dashtipour; Amir Hussain,Security and Privacy in Speech Communication Part 1,,spsc2022.txt
+2,2022,paper,Introducing model inversion attacks on automatic speaker recognition,Karla Pizzi; Franziska Boenisch; Ugur Sahin; Konstantin Böttinger,Security and Privacy in Speech Communication Part 1,,spsc2022.txt
+2,2022,session,Security and Privacy in Speech Communication Part 2,,,,spsc2022.txt
+2,2022,paper,Why Eli Roth should not use TTS-Systems for anonymization,Yamini Sinha; Jan Hintz; Matthias Busch; Tim Polzehl; Matthias Haase; Andreas Wendemuth; Ingo Siegert,Security and Privacy in Speech Communication Part 2,,spsc2022.txt
+2,2022,paper,Zero-shot cross-lingual speech emotion recognition: a study of loss functions and feature importance,Sneha Das; Nicole Nadine Lønfeldt; Anne Katrine Pagsberg; Line. H. Clemmensen; Nicklas Leander Lund,Security and Privacy in Speech Communication Part 2,,spsc2022.txt
+2,2022,paper,Adversarial speaker distillation for countermeasure model on automatic speaker verification,Yen-Lun Liao; Xuanjun Chen; Chung-Che Wang; Jyh-Shing Roger Jang,Security and Privacy in Speech Communication Part 2,,spsc2022.txt
+2,2022,session,VoicePrivacy Challenge,,,,spsc2022.txt
+2,2022,paper,Speaker anonymization by pitch shifting based on time-scale modification,Candy Olivia Mawalim; Shogo Okada; Masashi Unoki,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,paper,Voice Privacy - leveraging multi-scale blocks with ECAPA-TDNN SE-Res2NeXt extension for speaker anonymization,Razieh Khamsehashari; Yamini Sinha; Jan Hintz; Suhita Ghosh; Tim Polzehl; Carlos Franzreb; Sebastian Stober; Ingo Siegert,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,paper,"Cascade of phonetic speech recognition, speaker embeddings gan and multispeaker speech synthesis for the VoicePrivacy 2022 Challenge",Sarina Meyer; Pascal Tilli; Florian Lux; Pavel Denisov; Julia Koch; Ngoc Thang Vu,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,paper,NWPU-ASLP System for the VoicePrivacy 2022 Challenge,Jixun Yao; Qing Wang; Li Zhang; Pengcheng Guo; Yuhao Liang; Lei Xie,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,paper,System description for Voice Privacy Challenge 2022,Xiaojiao Chen; Guangxing Li; Hao Huang; Wangjin Zhou; Sheng Li; Yang Cao; Yi Zhao,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,paper,VoicePrivacy 2022 system description: speaker anonymization with feature-matched f0 trajectories,Unal Ege Gaznepoglu; Anna Leschanowsky; Nils Peters,VoicePrivacy Challenge,,spsc2022.txt
+2,2022,session,Organizers,,,,spsc2022.txt
+2,2022,talk,Organizing committee,Ingo Siegert (organizer); Natalia Tomashenko (organizer); Jennifer Williams (organizer),Organizers,,spsc2022.txt
+3,2023,session,Security and Privacy in Speech Communication Part 1,,,,spsc2023.txt
+3,2023,paper,How Risky is Multimodal Fake News Detection? A Review of Cross-Modal Learning Approaches under EU AI Act Constrains,Razieh Khamsehashari; Vera Schmitt; Tim Polzehl; Salar Mohtaj; Sebastian Möller,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,paper,Unlocking Foundation Models for Privacy-Enhancing Speech Understanding: An Early Study on Low Resource Speech Training Leveraging Label-guided Synthetic Speech Content,Tiantian Feng; Digbalay Bose; Xuan Shi; Shrikanth Narayanan,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,paper,Vocoder drift compensation by x-vector alignment in speaker anonymisation,Michele Panariello; Massimiliano Todisco; Nicholas Evans,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,paper,An Integrated Algorithm for Robust and Imperceptible Audio Adversarial Examples,Armin Ettenhofer; Jan-Philipp Schulze; Karla Pizzi,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,paper,Federated Representation Learning for Automatic Speech Recognition,Guruprasad V Ramesh; Gopinath Chennupati; Milind Rao; Anit Kumar Sahu; Ariya Rastrow; Jasha Droppo,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,paper,Detecting Poisoning Attacks against Speech Datasets using Variational Autoencoders,Nick Mehlman; Xuan Shi; Aditya Kommineni; Shrikanth Narayanan,Security and Privacy in Speech Communication Part 1,,spsc2023.txt
+3,2023,session,Security and Privacy in Speech Communication Part 2,,,,spsc2023.txt
+3,2023,paper,Anonymization of Stuttered Speech -- Removing Speaker Information while Preserving the Utterance,Jan Hintz; Sebastian Bayerl; Yamini Sinha; Suhita Ghosh; Martha Schubert; Sebastian Stober; Korbinian Riedhammer; Ingo Siegert,Security and Privacy in Speech Communication Part 2,,spsc2023.txt
+3,2023,paper,Investigating Biases in COVID-19 Diagnostic Systems Processed with Automated Speech Anonymization Algorithms,Yi Zhu; Mohamed Imoussaïne-Aïkous; Carolyn Côté-Lussier; Tiago H. Falk,Security and Privacy in Speech Communication Part 2,,spsc2023.txt
+3,2023,paper,Privacy and Quality Improvements in Open Offices Using Multi-Device Speech Enhancement,Silas Rech; Mohammad Hassan Vali; Tom Bäckström,Security and Privacy in Speech Communication Part 2,,spsc2023.txt
+3,2023,paper,Evaluation of the Speech Resynthesis Capabilities of the VoicePrivacy Baseline B1,Unal Ege Gaznepoglu; Nils Peters,Security and Privacy in Speech Communication Part 2,,spsc2023.txt
+3,2023,paper,A Comprehensive Evaluation Framework for Speaker Anonymization Systems,Carlos Franzreb; Tim Polzehl; Sebastian Möller,Security and Privacy in Speech Communication Part 2,,spsc2023.txt
+3,2023,session,Organizers,,,,spsc2023.txt
+3,2023,talk,Organizing committee,Ingo Siegert (organizer); Jennifer Williams (organizer); Sneha Das (organizer),Organizers,,spsc2023.txt
+4,2024,session,Security and Privacy in Speech Communication,,,,spsc2024.txt
+4,2024,paper,Examining the Interplay Between Privacy and Fairness for Speech Processing: A Review and Perspective,Anna Leschanowsky; Sneha Das,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,Preserving spoken content in voice anonymisation with character-level vocoder conditioning,Michele Panariello; Massimiliano Todisco; Nicholas Evans,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,CommonBench: A larger Scale Speaker Verification Benchmark,Jan Hintz; Ingo Siegert,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,Scenario of Use Scheme: Threat Modelling for Speaker Privacy Protection in the Medical Domain,Mehtab Ur Rahman; Martha Larson; Louis ten Bosch; Cristian Tejedor-García,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,Reassessing Noise Augmentation Methods in the Context of Adversarial Speech,Karla Pizzi; Matias Pizarro; Asja Fischer,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,Is Greek safer than English? Investigating the Influence of Language on Adversarial Audio Attacks,Karla Pizzi,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,paper,Voice Conversion-based Privacy through Adversarial Information Hiding,Jacob J Webber; Oliver Watts; Gustav Eje Henter; Jennifer Williams; Simon King,Security and Privacy in Speech Communication,,spsc2024.txt
+4,2024,session,Voice Privacy Challenge,,,,spsc2024.txt
+4,2024,paper,Voice Privacy - Investigating Voice Conversion Architecture with Different Bottleneck Features,Seymanur Akti; Tuan Nam Nguyen; Yining Liu; Alex Waibel,Voice Privacy Challenge,,spsc2024.txt
+4,2024,paper,Voice Anonymization Using Emotion-Enriched Feature Integration with STT and TTS Models,Jeongae Lee; Taeje Park; Yeawon You,Voice Privacy Challenge,,spsc2024.txt
+4,2024,paper,Emotional Speech Anonymization: Preserving Emotion Characteristics in Pseudo-speaker Speech Generation,Hua Hua; Zengqiang Shang; Xuyuan Li; Peiyang Shi; Chen Yang; Li Wang; Pengyuan Zhang,Voice Privacy Challenge,,spsc2024.txt
+4,2024,paper,HLTCOE JHU Submission to the Voice Privacy Challenge 2024,Henry Li Xinyuan; Zexin Cai; Ashi Garg; Kevin Duh; Leibny Paola García-Perera; Sanjeev Khudanpur; Nicholas Andrews; Matthew Wiesner,Voice Privacy Challenge,,spsc2024.txt
+4,2024,paper,NPU-NTU System for Voice Privacy 2024 Challenge,Jixun Yao; Nikita Kuzmin; Qing Wang; Pengcheng Guo; Ziqian Ning; Dake Guo; Kong Aik Lee; Eng-Siong Chng; Lei Xie,Voice Privacy Challenge,,spsc2024.txt
+4,2024,paper,NTU-NPU System for Voice Privacy 2024 Challenge,Nikita Kuzmin; Hieu-Thi Luong; Jixun Yao; Lei Xie; Kong Aik Lee; Eng-Siong Chng,Voice Privacy Challenge,,spsc2024.txt
+4,2024,session,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,,,spsc2024.txt
+4,2024,paper,Enhancing Speech Privacy with LPC Modifications,Jule Pohlhausen; Francesco Nespoli; Jörg Bitzer,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Speecher: Towards Privacy Ensuring Decoder Only Speech Reconstruction Through Disentanglement for German Speech Anonymization Using Any-to-Many Voice Conversion,Arnab Das; Carlos Franzreb; Suhita Ghosh; Tim Polzehl; Sebastian Möller,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Safeguarding Speech Content Style: Enhancing Privacy Beyond Speaker Identity,Yamini Sinha; Mykola Raivakhovskyi; Martha Schubert; Ingo Siegert,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Towards Audiovisual Anonymization for Remote Psychotherapy: a Subjective Evaluation,Carlos Franzreb; Arnab Das; Hannes Gieseler; Eva Charlotte Jahn; Tim Polzehl; Sebastian Möller,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Tuning DISSC for Voice Privacy Challenge 2024,Olivier Le Blouch; Rayane Bakari; Nicolas Gengembre,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,A Voice Anonymization Method Based on Content and Non-content Disentanglement for Emotion Preservation,Wenju Gu; Zeyan Liu; Liping Chen; Rui Wang; Chenyang Guo; Wu Guo; Kong Aik Lee; Zhen-Hua Ling,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Comparing Speech Anonymization Efficacy by Voice Conversion Using KNN and Disentangled Speaker Feature Representations,Arnab Das; Carlos Franzreb; Tim Herzig; Philipp Pirlet; Tim Polzehl,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,paper,Exploring VQ-VAE with Prosody Parameters for Speaker Anonymization,Sotheara Leang; Anderson Augusma; Dominique Vaufreydaz; Eric Castelli; Sethserey Sam; Frédérique Letué,Security and Privacy in Speech Communication and The VoicePrivacy Challenge (Poster Session),,spsc2024.txt
+4,2024,session,Organizers,,,,spsc2024.txt
+4,2024,talk,Organizing committee,Ingo Siegert (organizer); Jennifer Williams (organizer); Sneha Das (organizer); Natalia Tomashenko (organizer),Organizers,,spsc2024.txt
+5,2025,session,Oral Sessions,,,,spsc2025.txt
+5,2025,paper,Revealing Cross-Lingual Bias in Synthetic Speech Detection under Controlled Conditions,Victor Moreno; João Lima; Flávio Simões; Ricardo Violato; Mário Uliani Neto; Fernando Runstein; Paula Costa,Oral Sessions,,spsc2025.txt
+5,2025,paper,The Risks and Detection of Overestimated Privacy Protection in Voice Anonymisation,Michele Panariello; Sarina Meyer; Pierre Champion; Xiaoxiao Miao; Massimiliano Todisco; Ngoc Thang Vu; Nicholas Evans,Oral Sessions,,spsc2025.txt
+5,2025,paper,Beyond User-centric: Modelling Privacy and Fairness Effects of Speech Interfaces on Community- and Society-Levels,Tom Bäckström; Fedor Vitiugin,Oral Sessions,,spsc2025.txt
+5,2025,paper,Optimizing the Dataset for the Privacy Evaluation of Speaker Anonymizers,Carlos Franzreb; Arnab Das; Tim Polzehl; Sebastian Möller,Oral Sessions,,spsc2025.txt
+5,2025,paper,Multilingual Source Tracing of Speech Deepfakes: A First Benchmark,Xi Xuan; Yang Xiao; Rohan Kumar Das; Tomi Kinnunen,Oral Sessions,,spsc2025.txt
+5,2025,paper,The influence of non-timbral cues in voice anonymisation and evaluation,Rayane Bakari; Olivier Le Blouch; Nicholas Evans; Nicolas Gengembre; Michele Panariello; Massimiliano Todisco,Oral Sessions,,spsc2025.txt
+5,2025,paper,Video games and speech privacy: A case study of Fortnite,Jarno Van Arkel; Martha Larson; Emmanuel Vincent,Oral Sessions,,spsc2025.txt
+5,2025,paper,Are audio DeepFake detection models polyglots?,Bartomiej Marek; Piotr Kawa; Piotr Syga,Oral Sessions,,spsc2025.txt
+5,2025,session,Poster Session,,,,spsc2025.txt
+5,2025,paper,An Imperceptible Adversarial Watermarking to Prevent Voice Cloning,Seoyoung Park; Thien-Phuc Doan; Souhwan Jung,Poster Session,,spsc2025.txt
+5,2025,paper,"PPX-Anon: Prosody, Pitch and X-Vectors for De-Anonymization; our submission to the Voice Attacker Challenge 2024",Thomas Thebaud; Nicholas Mehlman; Yaohan Guan; Laureano Moro Velazquez; Jesus Villalba Lopez; Shrikanth Narayanan; Najim Dehak,Poster Session,,spsc2025.txt
+5,2025,paper,Defence Against the Deepfake Arts : Improving Audio Deepfake Detection With Context Awareness,Ivanina Ivanova; Abhay Dayal Mathur; Nicoline Nymand-Andersen; Nils Holzenberger,Poster Session,,spsc2025.txt
+5,2025,paper,Use Cases for Voice Anonymization,Sarina Meyer; Ngoc Thang Vu,Poster Session,,spsc2025.txt
+5,2025,paper,"Revisiting the Privacy of Low-Frequency Speech Signals: Exploring Resampling Methods, Evaluation Scenarios, and Speaker Characteristics",Jule Pohlhausen; Joerg Bitzer,Poster Session,,spsc2025.txt
+5,2025,session,Organizers,,,,spsc2025.txt
+5,2025,talk,Organizing committee,Ingo Siegert (organizer); Jennifer Williams (organizer); Sneha Das (organizer); Martha Larson (organizer); Mehtab Ur Rahman (organizer),Organizers,,spsc2025.txt
+6,2026,session,"SPSC Oral Session 1 – Voice Anonymization, Representation & Utility",,,,spsc2026.txt
+6,2026,paper,"Goodbye Equal Error Rate, Hello Local Information Disclosure: Evaluating Voice Anonymisation against 1-to-N Linkage Threats",Dāvis Šterns; Konstantinos Drossos; Natasha Fernandes; Tom Bäckström; Catuscia Palamidessi,"SPSC Oral Session 1 – Voice Anonymization, Representation & Utility",,spsc2026.txt
+6,2026,paper,Prosodic Conditioning and Identity Leakage in Speaker Anonymization for Pathological Speech,Yamini Sinha; Suhita Ghosh; Sebastian Stober; Ingo Siegert,"SPSC Oral Session 1 – Voice Anonymization, Representation & Utility",,spsc2026.txt
+6,2026,paper,Evaluating Parkinson’s Disease Detection in Anonymized Speech: A Performance and Acoustic Analysis,Carlos Franzreb; Francisco Teixeira; Ben Luks; Sebastian Möller; Alberto Abad,"SPSC Oral Session 1 – Voice Anonymization, Representation & Utility",,spsc2026.txt
+6,2026,paper,In Defense of Using Worst-case Privacy Disclosure as Privacy Evaluation Metric of Voice Anonymization,Xin Wang; Xiaoxiao Miao,"SPSC Oral Session 1 – Voice Anonymization, Representation & Utility",,spsc2026.txt
+6,2026,session,"SPSC Oral Session 2 – Privacy Threats, Evaluation & Longitudinal Effects",,,,spsc2026.txt
+6,2026,paper,Non-Uniform Privacy Leakage: Subgroup Disparities in Membership Inference Attacks on Speaker Recognition Systems,Chenyi Lin; Tom Bäckström; Nicholas Evans; Khalid Choukri,"SPSC Oral Session 2 – Privacy Threats, Evaluation & Longitudinal Effects",,spsc2026.txt
+6,2026,paper,How Much Do Speaker Embeddings Age? Model-Dependent Longitudinal Drift Across Parliamentary and Web Speech,Ingo Siegert; Yamini Sinha; Jan Marquenie,"SPSC Oral Session 2 – Privacy Threats, Evaluation & Longitudinal Effects",,spsc2026.txt
+6,2026,paper,Beyond the Signal: A Threat Model and Evaluation Lens for Privacy in Agentic Voice Assistants,Hannah B. Pasandi; Faezeh B. Pasandi,"SPSC Oral Session 2 – Privacy Threats, Evaluation & Longitudinal Effects",,spsc2026.txt
+6,2026,paper,Towards Interpretable Speaker Representations for Controllable Voice Privacy Protection,Jiusi Zheng; Martha Larson; Tom Bäckström,"SPSC Oral Session 2 – Privacy Threats, Evaluation & Longitudinal Effects",,spsc2026.txt
+6,2026,session,VPC Oral Session – Part 1,,,,spsc2026.txt
+6,2026,paper,VoxCPM2 Voice-Design Anonymization for VoicePrivacy 2026: English and Multilingual Systems,Yibo Duan; Xuyang Xing; Zihan Chai; Maquan Yang; Shengchen Li; Sheng Zhao,VPC Oral Session – Part 1,,spsc2026.txt
+6,2026,paper,Radboud-Aalto Submission to the Voice Privacy Challenge 2026,Jiusi Zheng; Martha Larson; Tom Bäckström,VPC Oral Session – Part 1,,spsc2026.txt
+6,2026,paper,RocknRiver: Multilingual Speaker Anonymization System for VoicePrivacy 2026 Challenge,Gia-Huy Bui; Minh-Xuan Phan; Quoc-Huy Nguyen; Candy Olivia Mawalim; Natthawut Kertkeidkachorn; Masashi Unoki,VPC Oral Session – Part 1,,spsc2026.txt
+6,2026,session,VPC Oral Session – Part 2,,,,spsc2026.txt
+6,2026,paper,Emotion-Aware Speaker Anonymization with Zero-Shot TTS Foundation Models for VoicePrivacy 2026,Alef Iury Siqueira Ferreira; Lucas Hideki Ueda; Lucas Rafael Stefanel Gris; Frederico Santos de Oliveira; Augusto Seben da Rosa; Alexandre Costa Ferro Filho; Victor Moreno,VPC Oral Session – Part 2,,spsc2026.txt
+6,2026,paper,Two-Stage Speaker Anonymization with Emotion-Conditioned Resynthesis and Mild McAdams Post-Processing: A CosyVoice2 System for the VoicePrivacy 2026 Challenge,Jiarui Xu; Zhiyu Wan; Sihan Xie,VPC Oral Session – Part 2,,spsc2026.txt
+6,2026,paper,Natural Language Instructions for Voice Anonymization Orange Research submission for the VoicePrivacy 2026 Challenge,Rachid Benhsina; Olivier Le Blouch; Rayane Bakari; Nicolas Gengembre,VPC Oral Session – Part 2,,spsc2026.txt
+6,2026,paper,FAR-CAP-DSF System for the VoicePrivacy 2026 Challenge,Hanbing Tian; Yi Guo; Fuqiang Hu,VPC Oral Session – Part 2,,spsc2026.txt
+6,2026,paper,Enhanced Selection-Based Voice Anonymization via Soft-HuBERT and Statistical Pitch Transformation,Yilin Han; Ruixi Jiang; Tianyu Song; Lijie Liu; Qihang Lu; Wenxin Fu; Yingming Gao; Ya Li,VPC Oral Session – Part 2,,spsc2026.txt
+6,2026,session,Joint SPSC + VPC Poster Session,,,,spsc2026.txt
+6,2026,paper,Can You Simulate Privacy Disclosure with LLM Agents in Conversations?,Silas Rech; Tom Bäckström,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,The Last Mile of Deepfake Speech Detection: An Industry–Academia Experience Report,Anton Firc; Kamil Malinka; Vojtěch Staněk; Miroslav Hlaváček; Marek Bartoň,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Tracking the Trend in How Speech Synthesizers Deceive People,Milan Šalko; Anton Firc; Kamil Malinka; Vojtěch Staněk; Martin Perešini; Filip Pleško; Jakub Reš,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,The Unseen Threat: How Complementary Combinations of Acoustic Features Compromise Speech Privacy,Jule Pohlhausen; Joerg Bitzer,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Modality-Centric Privacy for Audio-Visual Hearing Assistive Devices,Poppy Welch; Stefan Bleeck; Richard Guest; Jennifer Williams,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Leveraging Gradient Reversal Loss and Multitask Learning for Datasets-Aware Audio Deepfake Detection,Mingrui Liang; Thomas Thebaud; Łukasz Wójciak; Laureano Moro Velazquez; Yishay Carmiel; Jesus Villalba Lopez; Najim Dehak,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Is Word Error Rate Enough? Rethinking Privacy Evaluation in Speech with Entity-Aware Metrics,Anjana Rajasekhar; Jule Pohlhausen; Nayana Jacob Alappattu; Anna Leschanowsky,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Learning Temporal-Dynamics Metrics for Attacks on Voice Anonymization,Natalia Tomashenko; Emmanuel Vincent; Marc Tommasi,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,AISRC System Description for Voice Privacy 2026 Challenge,Ngoc Hung Le; Kyujin Kim; Sangjun Park; Souhwan Jung,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,PSST1 System description for VoicePrivacy Challenge 2026,Théo Nguyen; Ben Luks; Tom Bäckström; Rainer Martin,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,Listen to the Features: Voice Anonymization Driven by Content Embedding Matching over Signal Reconstruction,Adrien Schneider; Kacper Zabkowski; Anderson Augusma; Frédérique Letué; Maria Camila Pinzon; Dominique Vaufreydaz,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,paper,"Discrete Units, Adversarial Vocoding, and the Identity That Remains: The FBK-SpeechTek Systems for VoicePrivacy 2026",Siavosh Sepanta; Marco Matassoni; Alessio Brutti,Joint SPSC + VPC Poster Session,,spsc2026.txt
+6,2026,session,Organizers,,,,spsc2026.txt
+6,2026,talk,Organizing committee,Ingo Siegert (organizer); Brij Mohan Lal Srivastava (organizer); Xiaoxiao Miao (organizer); Natalia Tomashenko (organizer),Organizers,,spsc2026.txt

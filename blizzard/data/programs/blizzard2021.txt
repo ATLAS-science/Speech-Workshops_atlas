@@ -1,0 +1,22 @@
+# Blizzard Challenge 2021
+# source: https://www.isca-archive.org/blizzard_2021/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2021 | Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Xiao Zhou {Xiao Zhou Dblpcghxcigeyce}; Simon King {Simon King Dblpgixcaaf}
+@session System Presentations - Session 1 |
+The IMS Toucan system for the Blizzard Challenge 2021 | Florian Lux {Florian Lux Dblpcgexegji}; Julia Koch {Julia Koch Dblpbhbxideh}; Antje Schweitzer {Antje Schweitzer Dblpbgxfghd}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+The IOA-ThinkIT system for Blizzard Challenge 2021 | Zengqiang Shang {Zengqiang Shang Dblpcjgxegig}; Ziyi Chen {Ziyi Chen Dblpdhxbedj}; Haozhe Zhang {Haozhe Zhang Dblpcbixfdhi}; Pengyuan Zhang {Pengyuan Zhang Dblpgfxghje}
+Nana-HDR: A Non-attentive Non-autoregressive Hybrid Model for TTS | Shilun Lin {Shilun Lin Dblpbidxaaij}; Wenchao Su {Wenchao Su Dblpcjgxehah}; Li Meng {Li Meng Dblpgjxfhff}; Fenglong Xie {Feng-Long Xie Dblpchaxefjd}; Xinhui Li {Xinhui Li Dblphcxgffg}; Li Lu {Li Lu Dblpebgxdcib}
+VRAIN-UPV MLLP’s system for the Blizzard Challenge 2021 | Alejandro Pérez-González-de-Martos {Alejandro Pérez-González-de-Martos Dblpbcbxbigb}; Albert Sanchis {Albert Sanchis Dblpdgxgeeb}; Alfons Juan {Alfons Juan Dblpjxalfonsjuan}
+@session System Presentations - Session 2 |
+The CPQD-Unicamp system for Blizzard Challenge 2021 | Mário Uliani Neto {Mário Uliani Neto Dblpccgxdijf}; Flávio O. Simões {Flávio O. Simões Dblpccgxdiej}; Fernando O. Runstein {Fernando O. Runstein Dblpdddxihef}; Edson J. Nagle {Edson J. Nagle Dblpccgxdiig}; Bianca Dal Bó {Bianca Dal Bó Dblpddexabbe}; Lucas H. Ueda {Lucas H. Ueda Dblpdddxjiij}; Paula D. P. Costa {Paula D. P. Costa Dblpeaxbaccd}
+Using multi-speaker models for single speaker Spanish synthesis in the Blizzard 2021 | Christian Saam {Christian Saam Dblpbdixadaa}; João P. Cabral {Joao P. Cabral Dblpfjxjcdf}
+The SCUT Text-To-Speech System for the Blizzard Challenge 2021 | Weiheng Liu {Weiheng Liu Dblpcidxecid}; Yitao Yang {Yitao Yang Dblpahxehjf}; Jiangwei Li {Jiangwei Li Dblpdixgaig}; Jinghui Zhong {Jinghui Zhong Dblpfgxeed}
+The CSTR entry to the Blizzard Challenge 2021 | Dan Wells {Dan Wells Dblpcedxhcfc}; Pilar Oplustil-Gallegos {Pilar Oplustil-Gallegos Dblpcbcxgcdh}; Simon King {Simon King Dblpgixcaaf}
+The SRCB-SL system for Blizzard Challenge 2021 | Chunhui Lu {Chunhui Lu Dblpcedxgiad}; Xue Wen {Xue Wen Dblpicxjcafyc}; Ruolan Liu {Ruolan Liu Dblpchaxehdf}; Xiaoyan Lou {Xiaoyan Lou Dblpbfxhhae}; Liming Song {Liming Song Dblpfbxiafd}; June Sig Sung {June Sig Sung Dblpehxjccj}; Gunu Jho {Gunu Jho Dblpjdxbiae}; Hyoungmin Park {Hyoungmin Park Dblpjaxgaae}
+@session System Presentations - Session 3 |
+The AHOLAB Text-to-Speech system for Blizzard Challenge 2021 | Victor García Romillo {Victor García Romillo Dblpcjixgcah}; Inma Hernaéz Rioja {Inma Hernaez Dblpeexfffi}; Eva Navas {Eva Navas Dblpaaxjge}
+SUTD-NUS System for Blizzard Challenge 2021 | Mingyang Zhang {Mingyang Zhang Dblphgxeiheyd}; Xuehao Zhou {Xuehao Zhou Dblpchaxeidb}; Kun Zhou {Kun Zhou Dblpeixdjchyd}; Rui Liu {Rui Liu Dblpecxegjyi}; Perry Lam {Perry Lam Dblpdcjxgjai}; Berrak Sisman {Berrak Sisman Dblpbiexjfbb}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+The TAL Speech Synthesis System for Blizzard Challenge 2021 | Shaotong Guo {Shaotong Guo Dblpchixjibf}; Shuaiting Chen {Shuaiting Chen Dblpdgjxgbbc}; Dao Zhou {Dao Zhou Dblpchxebic}; Gang He {Gang He Dblpjgxdbid}; Changbin Chen {Changbin Chen Dblpcdjxecie}
+DelightfulTTS: The Microsoft Speech Synthesis System for Blizzard Challenge 2021 | Yanqing Liu {Yanqing Liu Dblpicxhjc}; Zhihang Xu {Zhihang Xu Dblpcgaxejfc}; Gang Wang {Gang Wang Dblphbxecjcyb}; Kuan Chen {Kuan Chen Dblpcbcxjgaj}; Bohan Li {Bohan Li Dblpbcdxcfejyd}; Xu Tan {Xu Tan Dblpjgxbaeieyd}; Jinzhu Li {Jinzhu Li Dblpajxbjch}; Lei He {Lei He Dblphfxfghdyf}; Sheng Zhao {Sheng Zhao Dblpjdxjjbyc}

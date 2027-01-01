@@ -1,0 +1,29 @@
+# HSCR 2024
+# source: https://www.isca-archive.org/hscr_2024/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2024/ (read 2027-01-01)
+@session Keynote 1 |
+@keynote 100 years of diversity in the phonetic sciences - Louise Kaiser, Ilse Lehiste and Anne Cutler | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+@session Regular papers 1 |
+Budapest, Britain, Bell: The career of Peter B. Denes (1920-1996) | Michael Ashby {Michael Ashby Dblpeixbbih}
+Early experimental phonetics in Germany | Angelika Braun {Angelika Braun Dblpfdxiahc}
+Rousselot's succession through Pernot and Millet's correspondence to Chlumský | Annie Rialland {Annie Rialland Dblpbhjxigea}; Pavel Šturm {Pavel Šturm Dblpccxbagei}; Cécile Fougeron {Cécile Fougeron Dblpaaxibfi}
+Pernot, Scripture and Millet: Different ideas for running a journal of experimental phonetics in the early 20th century | Pavel Šturm {Pavel Šturm Dblpccxbagei}; Annie Rialland {Annie Rialland Dblpbhjxigea}; Cécile Fougeron {Cécile Fougeron Dblpaaxibfi}
+Photography and cinematography at the Hamburg Phonetics Laboratory - Part 2: Applications in education and research | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+Komáromi: A silent witness to the controversies of early modern English pronunciation | Attila Starčević
+The PHONLAB project: Coimbra Phonetics Laboratory - heritage preservation and development | Quintino Lopes {Quintino Lopes Dblpdibxjabd}; Helena Quaresma; Dayane Farias; M. Teresa Girão da Cruz; Francisco de Lacerda {Francisco de Lacerda Dblpiaxggj}
+On the history of a word that is not a word | Mária Gósy {Mária Gósy Dblpefxjdbj}; Zsuzsa Vladár
+The description of vowel length in the early grammars of Hungarian | András Cser; Beatrix Oszkó {Beatrix Oszkó Dblpbegxeeie}; Zsuzsa Várnai {Zsuzsa Várnai Dblpbegxechi}
+@session Keynote 2 |
+@keynote Voices of the past: Research into old Hungarian newsreels | Ákos Gocsál
+@session Regular papers 2 |
+Instruments used in experimental phonetics at the beginning of the 20th century at the Institute of Phonetics in Paris | Angélique Amelot {Angélique Amelot Dblphbxbagfa}; Didier Demolin {Didier Demolin Dblphhxjceb}; Amélie Elmerich {Amélie Elmerich Dblpchixbdjc}
+SPICOS - the first speech driven dialogue system | Harald Höge {Harald Höge Dblpibxfhgi}; Hermann Ney {Hermann Ney Dblpnxhermannney}; Otto Schmidtbauer; Ute Ziegenhain {Ute Ziegenhain Dblpecxibgd}; Gregor Thurmair {Gregor Thurmair Dblpjbxbdhi}; Harry Bunt {Harry Bunt Dblphfxgcfb}
+The evolution of speech and the experimental method by Rousselot | Didier Demolin {Didier Demolin Dblphhxjceb}
+A brief historical survey of artculatory studies on the Hungarian language | Alexandra Markó {Alexandra Markó Dblpbhixabfc}; Tekla Etelka Gráczi {Tekla Etelka Gráczi Dblpffxjcdi}; Kornélia Juhász; Andrea Deme {Andrea Deme Dblpbhixabbd}
+Pioneering works in modern Chinese phonetics: Fu Liu's tonal studies and other Chinese scholars at the University of Paris (1920s-1940s) | Jingyi Sun {Jingyi Sun Dblpbfdxaaae}; Jiayin Gao {Jiayin Gao Dblpbeaxchfc}; Annie Rialland {Annie Rialland Dblpbhjxigea}
+The history of child language research in ICPhS between 1932 and 2023 | Judit Bóna {Judit Bóna Dblpdcbxgjda}; Sarolta Murányi
+The GOH hearing screening method in practice for 40 years: Historical overview | Gábor Olaszy {Gábor Olaszy Dblpedxbiib}; Mária Gósy {Mária Gósy Dblpefxjdbj}; Péter Nikléczy {Péter Nikléczy Dblpfdxjcif}
+Stress sensitivity and early studies of South Slavic accentuation | Jacek Kudera {Jacek Kudera Dblpchhxbeje}
+Early Hungarian child language research: Gabriella Viktor's contribution | Boróka Balázs
+@session Organizers |
+@talk Organizing committee | Judit Bóna {Judit Bóna Dblpdcbxgjda} [organizer]; Mária Gósy {Mária Gósy Dblpefxjdbj} [organizer]

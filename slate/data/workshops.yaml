@@ -1,0 +1,22 @@
+# All SLaTE workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2007, dates: "October 1-3, 2007", place: "The Summit Inn, Farmington, PA, USA", web: "https://www.isca-archive.org/slate_2007/", program: "slate2007.txt", checked: true}
+- {n: 2, year: 2009, dates: "September 3-5, 2009", place: "Wroxall Abbey Estate, Warwickshire, England", web: "https://www.isca-archive.org/slate_2009/", program: "slate2009.txt", checked: true, host: interspeech}
+- {n: 3, year: 2010, dates: "September 22-24, 2010", place: "Tokyo, Japan", web: "https://www.isca-archive.org/l2ws_2010/", program: "slate2010.txt", checked: true, host: interspeech}
+- {n: 4, year: 2011, dates: "August 24-26, 2011", place: "Venice, Italy", web: "https://www.isca-archive.org/slate_2011/", program: "slate2011.txt", checked: true, host: interspeech}
+- {n: 5, year: 2013, dates: "August 30 - September 1, 2013", place: "Grenoble, France", web: "https://www.isca-archive.org/slate_2013/", program: "slate2013.txt", checked: true, host: interspeech}
+- {n: 6, year: 2015, dates: "September 4-5, 2015", place: "Leipzig, Germany", web: "https://www.isca-archive.org/slate_2015/", program: "slate2015.txt", checked: true, host: interspeech}
+- {n: 7, year: 2017, dates: "August 25-26, 2017", place: "Stockholm, Sweden", web: "https://www.isca-archive.org/slate_2017/", program: "slate2017.txt", checked: true, host: interspeech}
+- {n: 8, year: 2019, dates: "September 20-21, 2019", place: "Graz, Austria", web: "https://www.isca-archive.org/slate_2019/", program: "slate2019.txt", checked: true, host: interspeech}
+- {n: 9, year: 2023, dates: "August 18-20, 2023", place: "Dublin, Ireland", web: "https://www.isca-archive.org/slate_2023/", program: "slate2023.txt", checked: true, host: interspeech}
+- {n: 10, year: 2025, dates: "August 22-24, 2025", place: "Nijmegen, Netherlands", web: "https://www.isca-archive.org/slate_2025/", program: "slate2025.txt", checked: true, host: interspeech}

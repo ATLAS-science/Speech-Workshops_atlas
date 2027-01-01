@@ -1,0 +1,55 @@
+# SSW 2025, held with INTERSPEECH 2025
+# source: https://www.isca-archive.org/ssw_2025/ (read 2027-01-01)
+# source: https://www.isca-archive.org/ssw_2025/ (read 2027-01-01)
+@session Keynote 1 - Anna-Mari Wallenberg |
+@keynote Fundamental Rights, and the AI Act: Why Too Much is Not Enough | Anna-Mari Wallenberg {Anna-Mari Wallenberg Dblpedixgcif}
+@session Oral Session 1 (Evaluation I) |
+Hot topics in speech synthesis evaluation | Gérard Bailly {Gérard Bailly Dblpeixbadg}; Elisabeth André {Elisabeth André Dblpaxeandre}; Erica Cooper {Erica Cooper Dblpadxhbie}; Esther Klabbers {Esther Klabbers Dblpccxdjhc}; Benjamin Cowan {Benjamin Cowan Dblpejxhgih}; Jens Edlund {Jens Edlund Dblpbaxdaia}; Naomi Harte {Naomi Harte Dblpfgxfagi}; Simon King {Simon King Dblpgixcaaf}; Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Roger K. Moore {Roger K. Moore Dblpcfxghi}; Bernd Möbius {Bernd Möbius Dblphjxedch}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Ayushi Pandey {Ayushi Pandey Dblpbhdxggfc}; Olivier Perrotin {Olivier Perrotin Dblpbfjxejac}; Fritz Seebauer {Fritz Seebauer Dblpddaxjgdh}; Sofia Strömbergsson {Sofia Strömbergsson Dblpdfxjcdi}; David R. Traum {David R. Traum Dblpeixcjdc}; Christina Tånnander {Christina Tånnander Dblpbeaxcghg}; Petra Wagner {Petra Wagner Dblpecxjcdi}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Yusuke Yasuda {Yusuke Yasuda Dblpccixjdec}
+Analyzing and Improving Speaker Similarity Assessment for Speech Synthesis | Marc-André Carbonneau {Marc-André Carbonneau Dblpbggxddaa}; Benjamin van Niekerk {Benjamin van Niekerk Dblpbgjxjacd}; Hugo Seuté {Hugo Seuté Dblpchexgcdj}; Jean-Philippe Letendre {Jean-Philippe Letendre Dblpebcxfecf}; Herman Kamper {Herman Kamper Dblpjjxbagei}; Julian Zaïdi {Julian Zaïdi Dblpcibxhdhd}
+Continual Subjective Evaluation Method of Speech by Merging Sort-based Preference Tests Towards Ever-Expanding Corpus of Human Ratings | Yusuke Yasuda {Yusuke Yasuda Dblpccixjdec}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Tomoki Toda {Tomoki Toda Dblpifxheb}
+@session Oral Session 2 (Prosody & Style Control) |
+Explicit Emphasis Control in Text-to-Speech Synthesis | Judith Bauer {Judith Bauer Dblpdbexiiai}; Frank Zalkow {Frank Zalkow Dblpcadxdebj}; Meinard Müller {Meinard Müller Dblpabxbahb}; Christian Dittmar {Christian Dittmar Dblpjcxgeee}
+Style and Prosody control for Zero-shot Speech Synthesis | Antti Suni {Antti Suni Dblpbdxegfb}; Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Sofoklis Kakouros {Sofoklis Kakouros Dblpgdxhicd}; Tuukka Törö {Tuukka Törö Dblpebaxaihd}; Juraj Šimko {Juraj Šimko Dblphhxjcdi}
+Lina-Style: Word-Level Style Control in TTS via Interleaved Synthetic Data | Théodor Lemerle {Théodor Lemerle Dblpdibxeace}; Nicolas Obin {Nicolas Obin Dblpfhxhicd}; Axel Roebel {Axel Roebel Dblpdexdhac}
+Prosody Labeling with Phoneme-BERT and Speech Foundation Models | Tomoki Koriyama {Tomoki Koriyama Dblpeexjcdc}
+@session Oral Session 3 (Context & Text) |
+Knowledge distillation for Transformer-based text-to-speech models | Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Thomas Merritt {Thomas Merritt Dblpbfixedbi}; Rasmus Dall {Rasmus Dall Dblpbcexjcaf}; Felix Vaughan; Veronica Morfi {Veronica Morfi Dblpbeixjigd}
+Methods of efficient speech tokenization with multilingual semantic distillation | Vadim Popov {Vadim Popov Dblpcbbxiahg}; Tasnima Sadekova {Tasnima Sadekova Dblpchaxegjh}; Assel Yermekova {Assel Yermekova Dblpdhcxfhjc}; Georgii Aparin {Georgii Aparin Dblpecjxgeaf}
+The impact of stress and boundary information in the input to neural TTS | Christina Tånnander {Christina Tånnander Dblpbeaxcghg}; Joakim Gustafsson {Joakim Gustafson Dblpcixgdhg}; Jens Edlund {Jens Edlund Dblpbaxdaia}
+@session Keynote 2 - Alistair Conkie |
+@keynote Scaling TTS to Many Languages | Alistair Conkie {Alistair Conkie Dblpdjxefia}
+@session Oral Session 4 (Evaluation II) |
+TTSDS2: Robust Objective Evaluation for Human-Quality Synthetic Speech | Christoph Minixhofer {Christoph Minixhofer Dblpdajxgbjg}; Ondřej Klejch {Ondřej Klejch Dblpbhcxgfcf}; Peter Bell {Peter Bell Dblpbffxajhg}
+Practical & Contextual Speech Synthesis Evaluation | Aidan Pine {Aidan Pine Dblpccexfjih}; Delaney Lothian {Delaney Lothian Dblpcedxjhcd}; Sonya Bird {Sonya Bird Dblpbdaxiijb}; Marion Caldecott {Marion Caldecott Dblpbigxiiib}; MENETIYE; PENAC; Korin Richmond {Korin Richmond Dblphjxbagc}; Tye Swallow; SXEDTELISIYE; Cassia Valentini-Botinhao {Cassia Valentini-Botinhao Dblphdxjihi}; Dan Wells {Dan Wells Dblpcedxhcfc}; Patrick Littell {Patrick Littell Dblpbegxecfd}
+Using a DeepFake Classifier to Rank Speech Synthesis Quality | Natacha Miniconi {Natacha Miniconi Dblpdifxjiie}; Meysam Shamsi {Meysam Shamsi Dblpcegxgcaa}; Aghilas Sini {Aghilas Sini Dblpbggxggdd}; Anthony Larcher {Anthony Larcher Dblpeexfeaf}
+@session Oral Session 5 (Voice Quality & Expressivity) |
+Creakiness, Breathiness, and Nasality Contribute to the Perceived Suitability of Synthesized Speech in a Pragmatically-Rich Domain | Harm Lameris {Harm Lameris Dblpcjjxcbdj}; Nigel Ward {Nigel Ward Dblphfxcbda}
+Modelling degrees of Spontaneity in Text-to-Speech Synthesis | Adaeze Adigwe {Adaeze Adigwe Dblpcccxcihh}; Simon King {Simon King Dblpgixcaaf}; Catherine Lai {Catherine Lai Dblpgfxeaa}
+NonverbalTTS: A Public English Corpus of Text-Aligned Nonverbal Vocalizations with Emotion Annotations for Text-to-Speech | Maksim Borisov {Maksim Borisov Dblpdeaxbgfh}; Egor Spirin {Egor Spirin Dblpcedxjfbb}; Daria Diatlova {Daria Diatlova Dblpdfbxajba}
+Multi-interaction TTS toward professional recording reproduction | Hiroki Kanagawa {Hiroki Kanagawa Dblpbdgxfdcj}; Kenichi Fujita {Kenichi Fujita Dblpdbexdifj}; Aya Watanabe {Aya Watanabe Dblpddbxffci}; Yusuke Ijima {Yusuke Ijima Dblpghxiafc}
+@session Poster Session |
+SSLZip: Simple Autoencoding for Enhancing Self-Supervised Speech Representations in Speech Generation | Takenori Yoshimura {Takenori Yoshimura Dblpbhdxgdid}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Kazuhiro Nakamura {Kazuhiro Nakamura Dblpgfxffjj}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Takato Fujimoto {Takato Fujimoto Dblpcdhxaadb}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+Speech Synthesis Evaluation from a voting perspective - a starting point | Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Juraj Šimko {Juraj Šimko Dblphhxjcdi}
+RepeaTTS: Towards Feature Discovery through Repeated Fine-Tuning | Atli Sigurgeirsson {Atli Sigurgeirsson Dblpcggxafbb}; Simon King {Simon King Dblpgixcaaf}
+Evaluating Speech Synthesis in a Nonstandardized, Multidialectal Context: A Teochew Case Study | Agathe Wallet; Ilaine Wang {Ilaine Wang Dblpbdgxbfeg}; Emmett Strickland {Emmett Strickland Dblpdhfxhbgf}; Pierre Magistry {Pierre Magistry Dblpbbfxfehg}
+Investigating effects of participant factors on the subjective evaluation of synthetic speech | Fritz Seebauer {Fritz Seebauer Dblpddaxjgdh}; Petra Wagner {Petra Wagner Dblpecxjcdi}
+Integrating Feedback Loss from Bi-modal Sarcasm Detector for Sarcastic Speech Synthesis | Zhu Li {Zhu Li Dblpbdxfida}; Yuqing Zhang {Yuqing Zhang Dblpidxgfdayd}; Xiyuan Gao {Xiyuan Gao Dblpcijxeage}; Devraj Raghuvanshi {Devraj Raghuvanshi Dblpdfixigej}; Nagendra Kumar {Nagendra Kumar Dblpadxfjdyb}; Shekhar Nayak {Shekhar Nayak Dblpbfixebia}; Matt Coler {Matt Coler Dblpbifxggjf}
+How Silent Are Silent Speech Interfaces? Speech Reconstruction From Whispered and Silent Ultrasound Tongue Images | Gábor Gosztolya {Gábor Gosztolya Dblpfbxbcii}; Ibrahim Ibrahimov {Ibrahim Ibrahimov Dblpdicxahbd}; Csaba Zainkó {Csaba Zainkó Dblphixegfd}
+Exploring Language Dependency in Ultrasound-to-Speech Synthesis | Ibrahim Ibrahimov {Ibrahim Ibrahimov Dblpdicxahbd}; Csaba Zainkó {Csaba Zainkó Dblphixegfd}; Gábor Gosztolya {Gábor Gosztolya Dblpfbxbcii}
+Interpolating Speaker Identities for Synthetic Voice Generation | Juliana Francis {Juliana Francis Dblpeafxbiff}; Joakim Gustafsson {Joakim Gustafson Dblpcixgdhg}; Éva Székely {Éva Székely Dblpbgxbagfa}
+SemAlignVC: Enhancing zero-shot timbre conversion using semantic alignment | Shivam Mehta {Shivam Mehta Dblpdaaxiifb}; Yingru Liu {Yingru Liu Dblpbgaxgbbg}; Zhenyu Tang {Zhenyu Tang Dblphcxeedbyb}; Kainan Peng {Kainan Peng Dblpcaaxidjc}; Vimal Manohar {Vimal Manohar Dblpbdjxfeff}; Shun Zhang {Shun Zhang Dblpgjxddda}; Mike Seltzer {Mike Seltzer Dblpbdgxface}; Qing He; Mingbo Ma {Mingbo Ma Dblpaexbaagi}
+Fast-VGAN: Lightweight Voice Conversion with Explicit Control of F0 and Duration Parameters | Mathilde Abrassart {Mathilde Abrassart Dblpddaxedgg}; Nicolas Obin {Nicolas Obin Dblpfhxhicd}; Axel Roebel {Axel Roebel Dblpdexdhac}
+@session Keynote 3 - Hema A. Murthy |
+@keynote Building zero shot and code-mixed/switched synthesis systems for subcontinents with a rich language diversity | Hema A. Murthy {Hema A. Murthy Dblpdixffac}
+@session Oral Session 6 (Multilingual & Low-Resource TTS) |
+Speech synthesis for Walloon, an under-resourced minority language | Jose Felipe Espinosa Orjuela; Philippe Boula de Mareüil {Philippe Boula de Mareüil Dblpiexdejb}; Marc Evrard {Marc Evrard Dblpbhbxbbef}
+Does multilingual and multi-speaker modeling improve low-resource TTS? Experiments on Sámi languages | Katri Hiovain-Asikainen {Katri Hiovain-Asikainen Dblpddaxgjfe}; Antti Suni {Antti Suni Dblpbdxegfb}
+EmoSSLSphere: Multilingual Emotional Speech Synthesis with Spherical Vectors and Discrete Speech Tokens | Joonyong Park {Joonyong Park Dblpcigxeaba}; Kenichi Nakamura {Kenichi Nakamura Dblpdfxhhdg}
+A Multi-dimensional Evaluation of the 2025 Blizzard Challenge | Sajad Shirali-Shahreza {Sajad Shirali-Shahreza Dblpddxffhc}; Gerald Penn {Gerald Penn Dblpdhxbfdb}
+@session Oral Session 7 (Phonetics, L2 & TTS) |
+What is Naturalness? | Ayushi Pandey {Ayushi Pandey Dblpbhdxggfc}; Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Naomi Harte {Naomi Harte Dblpfgxfagi}
+Fricatives in modern Text-to-Speech synthesizers | Sriyugesh Bhyravajulla; Ayushi Pandey {Ayushi Pandey Dblpbhdxggfc}; Arun Baby {Arun Baby Dblpbifxbebf}
+You Sound a Little Tense: L2 Tailored Clear TTS Using Durational Vowel Properties | Paige Tuttösí {Paige Tuttösí Dblpdbjxjfge}; Henny Yeung {Henny Yeung Dblpbhgxddbj}; Yue Wang {Yue Wang Dblpddxeiccygf}; Jean-Julien Aucouturier {Jean-Julien Aucouturier Dblpggxcjjh}; Angelica Lim {Angelica Lim Dblpdbxbaaai}
+Pronunciation Editing for Finnish Speech using Phonetic Posteriorgrams | Zirui Li {Zirui Li Dblpgbxeafj}; Lauri Juvela {Lauri Juvela Dblpbfixecbd}; Mikko Kurimo {Mikko Kurimo Dblpkxmikkokurimo}
+@session Organizers |
+@talk Organizing committee | Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej} [organizer]; Matt Coler {Matt Coler Dblpbifxggjf} [organizer]; Joakim Gustaffson {Joakim Gustafson Dblpcixgdhg} [organizer]; Juraj Šimko {Juraj Šimko Dblphhxjcdi} [organizer]

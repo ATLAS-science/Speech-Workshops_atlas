@@ -1,0 +1,21 @@
+# Blizzard Challenge 2006, held with INTERSPEECH 2006
+# source: https://www.isca-archive.org/blizzard_2006/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Session 1 - Presentation of systems 1 |
+The Cerevoice Blizzard Entry 2006: A prototype Database Unit Selection Engine | Matthew P. Aylett {Matthew P. Aylett Dblpcixeadd}; Christopher J. Pidcock {Christopher J. Pidcock Dblpjjxbhig}; Mark E. Fraser {Mark Fraser Dblpdifxeagg}
+Building Probabilistic Corpus-based Speech Synthesis Systems from the Blizzard Challenge 2006 Speech Databases | Sinsuke Sakai {Sinsuke Sakai Dblpdifxdjjh}
+The Nitech-NAIST HMM-based speech synthesis system for the Blizzard Challenge 2006 | Heiga Zen {Heiga Zen Dblpecxhabe}; Tomoki Toda {Tomoki Toda Dblpifxheb}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+The Blizzard Challenge 2006 CMU Entry introducing hybrid trajectory-selection synthesis | John Kominek {John Kominek Dblpbexdgbj}; Alan W Black {Alan W Black Dblpbxalanwblack}
+The Jess Blizzard Challenge 2006 Entry | Peter Cahill {Peter Cahill Dblpifxjcdb}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+USTC System for Blizzard Challenge 2006 an Improved HMM-based Speech Synthesis Method | Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Yi-Jian Wu {Yi-Jian Wu Dblpjbxgaaa}; Yu-Ping Wang {Yu-Ping Wang Dblpcjxdibe}; Long Qin {Long Qin Dblpbhxfcfb}; Ren-Hua Wang {Ren-Hua Wang Dblpccxbife}
+Developing a Test Bed of English Text-to-Speech System XIMERA for the Blizzard Challenge 2006 | Tomoki Toda {Tomoki Toda Dblpifxheb}; Hisashi Kawai {Hisashi Kawai Dblpdcxedeb}; Toshio Hirai {Toshio Hirai Dblpabxcaff}; Jinfu Ni {Jinfu Ni Dblpdhxcdje}; Nobuyuki Nishizawa {Nobuyuki Nishizawa Dblpjfxhice}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Minoru Tsuzaki {Minoru Tsuzaki Dblpcaxdiee}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}
+@session Sesison 2 - Presentation of systems 2 |
+Multisyn Voice for the Blizzard Challenge 2006 | Robert Clark {Robert A. J. Clark Dblphdxcdi}; Korin Richmond {Korin Richmond Dblphjxbagc}; Volker Strom {Volker Strom Dblpbaxfacf}; Simon King {Simon King Dblpgixcaaf}
+OpenMary - Open Source Unit Selection as the Basis for Research on Expressive Synthesis | Marc Schroeder {Marc Schroeder Dblpbedxfggg}; Anna Hunecke {Anna Hunecke Dblpbhxjcfa}; Sacha Krstulovic {Sacha Krstulovic Dblpifxdfah}
+A Study on How Human Annotations Benefit the TTS Voice | Min Chu {Min Chu Dblphfxbafb}; Yining Chen {Yining Chen Dblpiixcfjc}; Yong Zhao {Yong Zhao Dblpbexbdfgyi}; Yusheng Li {Yusheng Li Dblpaaxfhh}; Frank Soong {Frank K. Soong Dblpiexgeja}
+IVO Blizzard 2006 Entry | Lukasz Osowski {Lukasz Osowski Dblpdifxebfh}; Michal Kaszczuk {Michal Kaszczuk Dblpdifxeahf}
+Multi-tier Non-uniform Unit Selection for Corpus-based Speech Synthesis | Jin-Hui Yang {Jin-Hui Yang Dblpdifxebah}; Zhi-Wei Zhao {Zhi-Wei Zhao Dblpcjexcjfe}; Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Guo-Ping Hu {Guo-Ping Hu Dblpbhexeehd}; Xiao-Ru Wu {Xiao-Ru Wu Dblpdifxebef}
+The IBM Submission to the 2006 Blizzard Text-to-Speech Challenge | Ellen Eide {Ellen Eide Dblpidxbfe}; Raul Fernandez {Raul Fernandez Dblphcxbgbf}; Ron Hoory {Ron Hoory Dblpfaxcfja}; Wael Hamza {Wael Hamza Dblpfixeahf}; Zvi Kons {Zvi Kons Dblphhxjcgj}; Michael Picheny {Michael Picheny Dblphdxefii}; Ariel Sagi {Ariel Sagi Dblpahxjbjc}; Slava Shechtman {Slava Shechtman Dblpffxiafc}; Zhi Wei Shuang {Zhi Wei Shuang Dblpijxfdff}
+@session Session 3 - Results and discussion |
+Blizzard Challenge 2006: Results | Christina L. Bennett {Christina L. Bennett Dblpfbxjcgi}; Alan W Black {Alan W Black Dblpbxalanwblack}

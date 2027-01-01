@@ -1,0 +1,23 @@
+# Blizzard Challenge 2016, held with INTERSPEECH 2016
+# source: https://www.isca-archive.org/blizzard_2016/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2016 | Simon King {Simon King Dblpgixcaaf}; Vasilis Karaiskos {Vasilis Karaiskos Dblpcbxfbce}
+@session System Presentations 1 |
+The NII speech synthesis entry for Blizzard Challenge 2016 | Lauri Juvela {Lauri Juvela Dblpbfixecbd}; Xin Wang {Xin Wang Dblpbaxfgdaydh}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; SangJin Kim {SangJin Kim Dblpffxggjc}; Manu Airaksinen {Manu Airaksinen Dblpbeaxcgde}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+The ADAPT entry to the Blizzard Challenge 2016 | Joao P. Cabral {Joao P. Cabral Dblpfjxjcdf}; Christian Saam {Christian Saam Dblpbdixadaa}; Eva Vanmassenhove {Eva Vanmassenhove Dblpcbcxgaia}; Stephen Bradley {Stephen Bradley Dblpbhfxhgda}; Fasih Haider {Fasih Haider Dblpbhaxegdb}
+@session System Presentations 2 |
+BLSTM Guided Unit Selection Synthesis System for Blizzard Challenge 2016 | Jianhua Tao {Jianhua Tao Dblpegxcjbgyb}; Yibin Zheng {Yibin Zheng Dblphcxeajf}; Zhengqi Wen {Zhengqi Wen Dblpdjxbagfa}; Ya Li {Ya Li Dblpfbxeafgyb}; Biu Liu {Biu Liu Dblpdifxhhca}
+IIIT Hyderabad's entry to Blizzard Challenge 2016 | Sai Sirisha Rallabandi {Sai Sirisha Rallabandi Dblpbhfxiifg}; Sai Krishna Rallabandi {SaiKrishna Rallabandi Dblpbghxedei}; Suryakanth V Gangashetty {Suryakanth V Gangashetty Dblpjcxeebj}
+The I2R-NWPU-NTU Text-to-Speech System at Blizzard Challenge 2016 | Zhengchen Zhang {Zhengchen Zhang Dblpjixigii}; Mei Li {Mei Li Dblpagxbcdd}; Yuchao Zhang {Yuchao Zhang Dblpecxhghe}; Weini Zhang {Weini Zhang Dblpbfgxfgji}; Yang Liu {Yang Liu Dblpfbxdhbayd}; Shan Yang {Shan Yang Dblphcxiehjyb}; Yanfeng Lu {Yanfeng Lu Dblpbhgxgabg}; Van Tung Pham {Van Tung Pham Dblpbeixjfii}; Lei Xie {Lei Xie Dblphaxbhebyb}; Minghui Dong {Minghui Dong Dblpdcxgeac}
+The MaryTTS entry for the Blizzard Challenge 2016 | Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}
+The UTokyo System for Blizzard Challenge 2016 | Yi Zhao {Yi Zhao Dblpfbxebdiyg}; Xiu You {Xiu You Dblpbddxdcaf}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+@session System Presentations 3 |
+The Speect text-to-speech entry for the Blizzard Challenge 2016 | Johannes A. Louw {Johannes A. Louw Dblpcfixaibd}; Avashlin Moodley {Avashlin Moodley Dblpcdcxdbdh}; Avashna Govender {Avashna Govender Dblpbhdxgeae}
+The IRISA Text-To-Speech System for the Blizzard Challenge 2016 | Pierre Alain {Pierre Alain Dblpifxdjae}; Jonathan Chevelu {Jonathan Chevelu Dblpjbxdcbf}; David Guennec {David Guennec Dblpbcexjdbb}; Gwenolé Lecorvé {Gwénolé Lecorvé Dblpchxhicf}; Damien Lolive {Damien Lolive Dblphhxcdjf}
+The NITech text-to-speech system for the Blizzard Challenge 2016 | Kei Sawada {Kei Sawada Dblpbcaxhace}; Chiaki Asai {Chiaki Asai Dblpdifxjfde}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+@session System Presentations 4 |
+The CSTR entry to the Blizzard Challenge 2016 | Thomas Merritt {Thomas Merritt Dblpbfixedbi}; Srikanth Ronanki {Srikanth Ronanki Dblpbiaxcieb}; Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}; Oliver Watts {Oliver Watts Dblphcxiiai}
+Expressive Speech Synthesis for Storytelling: The INNOETICS' Entry to the Blizzard Challenge 2016 | Spyros Raptis {Spyros Raptis Dblpdgxdcbe}; Pirros Tsiakoulis {Pirros Tsiakoulis Dblpffxghc}; Aimilios Chalamandaris {Aimilios Chalamandaris Dblpgexegcg}; Sotiris Karabetsos {Sotiris Karabetsos Dblpdexffdd}
+The USTC System for Blizzard Challenge 2016 | Ling-Hui Chen {Ling-Hui Chen Dblpifxjihe}; Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Ming Zhou {Ming Zhou Dblpbgxbbgb}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}

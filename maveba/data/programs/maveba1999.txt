@@ -1,0 +1,39 @@
+# MAVEBA 1999
+# source: https://www.isca-archive.org/maveba_1999/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Methodological Aspects |
+Characterising vowel phonation by fundamental spectral normalisation of LX-waveforms | C. J. Moore {C. J. Moore Dblphixdii}; N. Slevin {N. Slevin Dblpcdxdhdb}; S. Winstanley {S. Winstanley Dblpbixchfh}
+Analysis of neurological dysphonias: methodological considerations | Ingo Hertrich {Ingo Hertrich Dblpajxbefh}; Hermann Ackermann {Hermann Ackermann Dblpcjjxacee}
+Glottal open quotient estimation using linear prediction | Nathalie Henrich {Nathalie Henrich Dblpbhdxgeje}; Boris Doval {Boris Doval Dblpbixddgg}; Christophe d'Alessandro {Christophe d'Alessandro Dblpdaxfffc}
+@session Singing Voice |
+Sharp tuning in overtone singing by effectively employing anti-resonances | Yuki Kakita {Yuki Kakita Dblpggxjdfd}; Osamu Fujimura {Osamu Fujimura Dblpaixbcba}
+Chromagram visualization of the singing voice | Gregory H. Wakefield {Gregory H. Wakefield Dblpcgxehdb}
+A high-resolution time-frequency analysis of the singing voice | Maureen Mellody {Maureen Mellody Dblpffxfidc}; Gregory H. Wakefield {Gregory H. Wakefield Dblpcgxehdb}
+Wavelet analysis of sustained vowel spectra in view of the characterization of hoarseness | Jean Schoentgen {Jean Schoentgen Dblpcjxdjeh}; Fabrizio Bucella {Fabrizio Bucella Dblpbeexafba}
+Pitch and noise estimation in hoarse voices | Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; Piero Bruscaglioni {Piero Bruscaglioni Dblpddxbaahj}; Massimo D'Aniello {Massimo D'Aniello Dblpbedxjjda}; Luigi Pierazzi {Luigi Pierazzi Dblpbeexagag}; Andrea Ismaelli {Andrea Ismaelli Dblpbeexagae}
+Does it affect feature "sex" on automatic detection of impaired voices? | Juan I. Godino-Llorente {Juan Ignacio Godino-Llorente Dblpcfxbjjg}; Santiago Aguilera-Navarro {Santiago Aguilera-Navarro Dblpgixjdaj}; Sira E. Palazuelos-Cagigas {Sira E. Palazuelos-Cagigas Dblpgbxchei}; José L. Martin-Sánchez {José L. Martin-Sánchez Dblpgjxeb}
+The nonlinear signal decomposition in voice recognition system constructing | Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}; Polina P. Tkachova {Polina P. Tkachova Dblpjfxjdbh}
+The use of nonlinear filtering for the problem of voice variability solving | Polina P. Tkachova {Polina P. Tkachova Dblpjfxjdbh}; Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}
+Speech signal synthesis based on the filter banks in finite and polynomial rings | Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}; Vadim O. Kudryavtsev {Vadim O. Kudryavtsev Dblphhxdgad}
+Effects of an induced asymmetry on the flow through the glottis in relation to voice pathology | Coriandre Vilain {C. Vilain Dblpbcixcfha}; Xavier Pelorson {Xavier Pelorson Dblpigxgjca}; Dorothée Thomas {Dorothée Thomas Dblpbeexagbi}
+A separate detection of the vibration of each vocal fold by a new opto-electronic device | Maurice Ouaknine {M. Ouaknine Dblpbedxiedg}; Laurence Parizot {Laurence Parizot Dblpbeexafbj}; Antoine Giovanni {A. Giovanni Dblpibxjbhh}; Jean Michel Triglia {J. M. Triglia Dblpbedxjcdb}
+APEX - an articulatory model for speech and singing | Christine Ericsdotter {Christine Ericsdotter Dblpbeexagcb}; Johan Sundberg {Johan Sundberg Dblpaexhbgg}; Björn Lindblom {Björn Lindblom Dblpbfxhaff}; Johan Stark {Johan Stark Dblpbeexafcb}
+Acoustic assessment of neurogenic voice disorders in a clinical setting | Michael Merk {Michael Merk Dblpbeexafaf}; Wolfram Ziegler {Wolfram Ziegler Dblphexicfi}; Bettina Brendel {Bettina Brendel Dblpbbgxcehj}
+Application of acoustic speech analysis in amyotrophic lateral sclerosis subjects | Barbara Tomik {Barbara Tomik Dblpbeexafef}; Wieslaw Wszolek {Wieslaw Wszolek Dblpjexdfha}; Lidia Glodzik-Sobanska {Lidia Glodzik-Sobanska Dblpbeexafda}; Anna Lechwacka {Anna Lechwacka Dblpbeexafja}; Andrzej Szczudlik {Andrzej Szczudlik Dblpbeexafdi}; Zbigniew Engel {Zbigniew Engel Dblpbeexafjj}
+Analysis of intraperiodic formant modulations in spoken and sung vowels | Unto K. Laine {Unto K. Laine Dblpdixgidi}; Anne-Maria Laukkanen {A.-M. Laukkanen Dblpfaxbfbj}; Timo Leino {Timo Leino Dblpibxhbgg}
+Analysis of cries of singletons and twins during the first year of life | Kathleen Wermke {Kathleen Wermke Dblpcaxjcaj}; Werner Mende {Werner Mende Dblpbedxieeb}
+A non-linear approach to the parametric analysis of spontaneous and pain cry in the human infant | A. Accardo {A. Accardo Dblpeixejej}; A. Clarici {A. Clarici Dblpbeexafji}; U. de Vonderveidt {U. de Vonderveidt Dblpbeexafjd}; M. Caselli {M. Caselli Dblpbeexaffi}; A. Garau {A. Garau Dblpdhhxadcc}; C. Travan {C. Travan Dblpbeexafaa}
+Autoregressive hidden Markov model for applied tasks of vocal fold pathology detection | Evgeny I. Bovbel {Evgeny I. Bovbel Dblpegxehfh}; Polina P. Tkachova {Polina P. Tkachova Dblpjfxjdbh}; Igor E. Kheidorov {Igor E. Kheidorov Dblpaaxgagc}
+Stochastic approach to vocal fold pathology diagnostics | Evgeny I. Bovbel {Evgeny I. Bovbel Dblpegxehfh}; Mikhail A. Toumilovich {Mikhail A. Toumilovich Dblpbeexafhe}
+Neural networks techniques for vocal fold pathology detection | Vyacheslav V. Parshin {Vyacheslav V. Parshin Dblpcbxbjed}; Mikhail A. Toumilovich {Mikhail A. Toumilovich Dblpbeexafhe}
+Higher prevalence of voice disorders in patients with cleft lip and palate? results from two studies | Tim Bressmann {Tim Bressmann Dblphdxbacgf}; Robert Sader {Robert Sader Dblpgjxegah}; Wolfram Ziegler {Wolfram Ziegler Dblphexicfi}; Shaheen Awan {Shaheen Awan Dblpbeexafdb}; Michael Merk {Michael Merk Dblpbeexafaf}; Hans-Florian Zeilhofer {Hans-Florian Zeilhofer Dblpdgxdhba}; Hans-Henning Horch {Hans-Henning Horch Dblpbeexafhf}
+Automatic assessment of voice quality using fundamental harmonic normalised spectra and Gaussian mixtures | M. A. McGillion {M. A. McGillion Dblpbedxjjcc}; R. T. Ritchings {Tim Ritchings Dblpfixbjjg}; C. J. Moore {C. J. Moore Dblphixdii}
+Methods of deformed speech analysis | Ryszard Tadeusiewicz {Ryszard Tadeusiewicz Dblpebxdcde}; Wieslaw Wszolek {Wieslaw Wszolek Dblpjexdfha}; Andrzej Izworski {Andrzej Izworski Dblpdcxeedj}; Tadeusz Wszolek {Tadeusz Wszolek Dblpddxffdf}
+From signal processing to speech processing analysis by neuro-fuzzy expert system for automatic diagnosis | Mariaisabella Colli {M. Colli Dblpbedxjjag}; Roberto Mondino {Roberto Mondino Dblpbeexafad}; Enrico Ozzano {Enrico Ozzano Dblpbeexafbf}; Alfredo Sacchi {A. Sacchi Dblpbedxjiih}
+The joint speech/video signal processing for persons with limited physical possibilities | Evgeny I. Bovbel {Evgeny I. Bovbel Dblpegxehfh}; P. D. Kukharchik {P. D. Kukharchik Dblpdexcgj}; Igor E. Kheidorov {Igor E. Kheidorov Dblpaaxgagc}
+Waveform modeling of nasal to vocalic voice evolution | Rosana G. Barbuzza {Rosana G. Barbuzza Dblpgcxcbfi}; Jorge H. Doorn {Jorge Doorn Dblpjexfcbb}
+An express-reconstruction of distorted speech by inverse filtering method | Elena B. Minervina {Elena B. Minervina Dblphhxdcdj}
+Active biomedical media exploration by means of spectral analysis approaches and chaotic signal attractor trajectories investigation | Victor F. Dailyudenko {Victor F. Dailyudenko Dblphfxbegh}; Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}; Elena B. Minervina {Elena B. Minervina Dblphhxdcdj}
+Individual differences in speaker idiosyncrasies on phonetic regularities of bilingual subjects | A. Aguilar {A. Aguilar Dblpbexdbfi}; M. C. Diego {M. C. Diego Dblpbeexafac}; E. Sanchez-Lancis {E. Sanchez-Lancis Dblpbeexafhb}
+Speaker idiosyncrasy on phonetic regularities in function of temporal parameters of voice | M. C. Diego {M. C. Diego Dblpbeexafac}; A. Aguilar {A. Aguilar Dblpbexdbfi}

@@ -1,0 +1,28 @@
+# Settings of the PQS atlas. It has no repository of its own: it lives in
+# the folder pqs/ of the atlas of speech workshops, and its page is docs/pqs/
+# (build: ATLAS_SUB=pqs). Made by tools/import_workshops.py.
+id: pqs
+short: "PQS"
+name: "International Workshop on Perceptual Quality of Systems"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/Speech-Workshops_atlas
+site: https://atlas-science.github.io/Speech-Workshops_atlas/pqs/
+intro: >-
+  Every circle is a person who took part in PQS (International Workshop on Perceptual Quality of Systems).
+  It is about how good a sound, a picture or a talking system seems to people.
+  It was held together with INTERSPEECH, the Annual Conference of the International Speech Communication Association (2013), and on its own or with other conferences in 2006, 2010, 2016, and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from the ISCA Archive, the open library of the International Speech Communication Association,
+  the organizers from the archive and the programmes of INTERSPEECH; dblp, the computer science bibliography,
+  gives the authors an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2006 (the ISCA Archive does not name them).
+# Papers of a poster session are papers here: the book prints them like the others.
+kinds:
+  paper: ["Poster"]
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

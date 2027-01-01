@@ -1,0 +1,33 @@
+# DiSS 2023, held with INTERSPEECH 2023
+# source: https://www.isca-archive.org/diss_2023/ (read 2027-01-01)
+# source: https://www.isca-archive.org/diss_2023/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote: Ludivine Crible |
+@keynote Discourse markers and filled pauses: how disfluent are they? | Ludivine Crible {Ludivine Crible Dblpdcixahij}
+@session Keynote: Jürgen Trouvain |
+@keynote More than UH and UM – A phonetician's view on fillers in speech | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+@session Crosslinguistic Studies |
+Cultural differences of gaps and overlapping speech in political interviews | Vered Silber-Varod {Vered Silber-Varod Dblphjxibff}; Oliver Niebuhr {Oliver Niebuhr Dblphaxjcdh}; Loredana Schettino {Loredana Schettino Dblpcedxajib}; Plínio A. Barbosa {Plínio A. Barbosa Dblpcdxggeh}
+The interplay between speech fluency and gesture in L1 Finnish and L2 English task-based interactions | Pauliina Peltonen {Pauliina Peltonen Dblpdibxhifd}; Loulou Kosmala {Loulou Kosmala Dblpdibxijgb}; Sandra Götz {Sandra Götz Dblpdibxiehe}; Pekka Lintunen {Pekka Lintunen Dblpdibxifbh}
+Filled pauses and false starts do not reliably preface longer or more complex utterances across typologically diverse languages | Ludger Paschen {Ludger Paschen Dblpcadxfebi}
+@session Clinical Aspects |
+Inhibitory Control and the production of disfluencies in speakers with Alzheimer’s Disease | Simon Williams {Simon Williams Dblpifxhbha}; Claire Lancaster {Claire Lancaster Dblpdibxhjhi}; Clea Tanner {Clea Tanner Dblpdibxifde}
+Disfluency and speech management in Italian patients with early-stage Parkinson's Disease | Loredana Schettino {Loredana Schettino Dblpcedxajib}; Marta Maffia {Marta Maffia Dblpdaixfjja}; Rosa De Micco {Rosa De Micco Dblpdcdxheid}; Alessandro Tessitore {Alessandro Tessitore Dblpcghxihjh}
+Preliminary thoughts on the role of disfluencies in psychotherapy skill acquisition | Dan Sacks {Dan Sacks Dblpdibxieef}; Gideon E. Anholt {Gideon E. Anholt Dblpdibxiabj}
+@session Laughter |
+The usefulness of phonetically-motivated features for automatic laughter detection | Bogdan Ludusan {Bogdan Ludusan Dblpjcxbagej}
+Laughing in interaction: How phonetic details can coordinate action sequences | Marina N. Cantarutti {Marina Cantarutti Dblpdhbxbdfd}; Richard Ogden {Richard Ogden Dblpbhxhbfj}; Pavel Sturm {Pavel Sturm Dblpccxbagei}; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+How do you laugh in an fMRI scanner? Laughter distribution, mimicry and acoustic analysis | Chiara Mazzocconi {Chiara Mazzocconi Dblpbiixijge}; Benjamin O'Brien {Benjamin O'Brien Dblpcdaxgbja}; Thierry Chaminade {Thierry Chaminade Dblpjfxhdij}
+@session Fillers |
+Register differences in ÄH–ÄHM filler particles? | Daniel Duran {Daniel Duran Dblpibxbagejyb}; Stefanie Jannedy {Stefanie Jannedy Dblphixffd}
+How consistent are non-native speakers in their usage of filler particles when talking to native speakers? | Malte Belz {Malte Belz Dblpbhixaaij}; Miriam Müller {Miriam Müller Dblpdhgxfigd}; Christine Mooshammer {Christine Mooshammer Dblpdexjceb}
+Filled pauses in child-adult conversations: Data from 5- and 9-year old Hungarian children | Judit Bóna {Judit Bóna Dblpdcbxgjda}; Ágnes Hámori {Agnes Hámori Dblpdibxigjj}
+@session Disfluency in Various Languages |
+Silent pauses and disfluencies in consecutively interpreted Hungarian speech | Mária Bakti {Mária Bakti Dblpdibxifed}; Judit Bóna {Judit Bóna Dblpdcbxgjda}
+Exploring (dis)fluency patterns of identical repetitions in Romanian spontaneous speech | Oana Niculescu {Oana Niculescu Dblpcggxafij}; Maria Candea {Maria Candea Dblpfexjcgi}
+Variability in hesitations in Punjabi semi-spontaneous narrative speech: An automatic clustering based analysis | Farhat Jabeen {Farhat Jabeen Dblpbhdxgejf}; Petra Wagner {Petra Wagner Dblpecxjcdi}
+@session Lengthening |
+Disfluencies in continuous speech in French: Prosodic parameters of filled pauses and vowel lengthening | Yaru Wu {Yaru Wu Dblpbhdxgeca}; Ivana Didirková {Ivana Didirková Dblpdibxiddj}; Anne-Catherine Simon {Anne-Catherine Simon Dblphexjcdd}
+Prolongation in Italian | Loredana Schettino {Loredana Schettino Dblpcedxajib}; Robert Eklund {Robert Eklund Dblpdfxcega}
+@session Organizers |
+@talk Organizing committee | Simon Betz {Simon Betz Dblpbhdxgfhe} [organizer]; Bogdan Ludusan {Bogdan Ludusan Dblpjcxbagej} [organizer]; Petra Wagner {Petra Wagner Dblpecxjcdi} [organizer]

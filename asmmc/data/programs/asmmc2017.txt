@@ -1,0 +1,5 @@
+# ASMMC 2017, held with INTERSPEECH 2017
+# source: http://www.nwpu-aslp.org/asmmc2017 (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Dong-Yan Huang {Dong-Yan Huang Dblpcaxfej} [organizer]; Björn W. Schuller {Björn W. Schuller Dblpfexejde} [organizer]; Jianhua Tao {Jianhua Tao Dblpegxcjbgyb} [organizer]; Lei Xie {Lei Xie Dblphaxbhebyb} [organizer]; Jie Yang [organizer]; Sven Bölte {Sven Bölte Dblpbffxhadd} [organizer]; Dongmei Jiang {Dongmei Jiang Dblpehxbjcg} [organizer]; Haizhou Li {Haizhou Li Dblpdgxebbi} [organizer]

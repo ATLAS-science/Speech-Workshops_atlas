@@ -1,0 +1,65 @@
+# SLaTE 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/l2ws_2010/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Perception Of A Second Language |
+Second-language experience and speech-in-noise recognition: the role of L2 experience in the talker- listener accent interaction | Melanie Pinet {Melanie Pinet Dblpcadxejdg}; Paul Iverson {Paul Iverson Dblpdfxhbfg}; Mark Huckvale {Mark Huckvale Dblpjfxgeag}
+Inter- and intra-L1 differences in L2 speech perception | Jeffrey J. Holliday {Jeffrey J. Holliday Dblpchxjcda}
+Categorizing Mandarin tones into Japanese pitch-accent categories: the role of phonetic properties | Connie K. So {Connie K. So Dblpebxjcde}
+A pilot study on perception of Spanish stress by Japanese learners of Spanish | Takuya Kimura {Takuya Kimura Dblphcxfeef}; Hirotaka Sensui {Hirotaka Sensui Dblpcadxfjfe}; Miyuki Takasawa {Miyuki Takasawa Dblpcadxfjfc}; Atsuko Toyomaru {Atsuko Toyomaru Dblpcadxgahb}; José Joaquín Atria {José Joaquín Atria Dblpcadxehfh}
+@session Teaching And Learning Environment |
+A resource for learning Swedish oral skills | Linda Ösp Heimisdóttir; Cecilia Ovesdotter Alm {Cecilia Ovesdotter Alm Dblpfjxbbhf}; Ian Alden Coots; Kateri Krantz-Odendahl
+Bridging a gap between L2 research and classroom practice (1): English as a lingua franca (ELF) in asia and some assessment based on common european framework of reference for languages (CEFR) | Michiko Nakano {Michiko Nakano Dblpccaxbadb}; Eiichiro Tsutsu; Yusuke Kondo {Yusuke Kondo Dblpbdgxjehg}
+Bridging the gap between L2 research and classroom practice (2): evaluation of automatic scoring system for L2 speech | Yusuke Kondo {Yusuke Kondo Dblpbdgxjehg}; Eiichiro Tsutsui; Michiko Nakano {Michiko Nakano Dblpccaxbadb}
+Bridging the gap between L2 research and classroom practice (3) online assessment and practical teaching | Eiichiro Tsutsui; Yusuke Kondo {Yusuke Kondo Dblpbdgxjehg}; Michiko Nakano {Michiko Nakano Dblpccaxbadb}
+Laying the groundwork for ongoing learning: a scaffolded approach to language education in Japanese elementary schools and beyond | Francesco Bolstad; Toshiyuki Kanamaru {Toshiyuki Kanamaru Dblpaexgfae}; Akira Tajino
+Form-focused task-oriented dialogues for computer assisted language learning: a pilot study on German dative | Magdalena Wolska {Magdalena Wolska Dblpfgxjji}; Sabrina Wilske {Sabrina Wilske Dblpdjxbgbj}
+Development of a system to assist simultaneous interpretation and shadowing | Michiko Watanabe {Michiko Watanabe Dblpfcxfgag}; Youichi Tokioka; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+ARTICULA - a tool for Spanish vowel training in real time | William R. Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Oscar Saz {Oscar Saz Dblpdjxbbii}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}
+A multilingual platform for building speech-enabled language courses | Manny Rayner {Manny Rayner Dblpaaxbghf}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}; Johanna Gerlach {Johanna Gerlach Dblpiaxibfe}; Claudia Baur {Claudia Baur Dblpcexibfi}; Maria Georgescul {Maria Georgescul Dblpbcxbccb}; Yukie Nakao {Yukie Nakao Dblpdfxfjde}
+Visual articulatory feedback for phonetic correction in second language learning | Pierre Badin {Pierre Badin Dblphixeabj}; Atef Ben Youssef {Atef Ben Youssef Dblpiexjccj}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Frédéric Elisei {Frédéric Elisei Dblpfcxeiib}; Thomas Hueber {Thomas Hueber Dblpaixiabe}
+Cognitive effects of robot-assisted language learning on oral skills | Sungjin Lee {Sungjin Lee Dblpcjxdghb}; Hyungjong Noh {Hyungjong Noh Dblpebxeihg}; Jonghoon Lee {Jonghoon Lee Dblpacxchhi}; Kyusong Lee {Kyusong Lee Dblpeexjhha}; Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}
+@session Automatic Pronunciation Assessment |
+Automatic fluency assessment by signal-level measurement of spontaneous speech | Suma Bhat {Suma Bhat Dblpggxjabd}; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}; Richard Sproat {Richard Sproat Dblpiaxcdhb}
+A simple feature normalization scheme for non-native vowel assessment | Mitchell Peabody {Mitchell Peabody Dblpjdxfeba}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+Pronunciation proficiency estimation based on multilayer regression analysis using speaker- independent structural features | Masayuki Suzuki {Masayuki Suzuki Dblpegxfcbe}; Yu Qiao {Yu Qiao Dblpbibxciidyf}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+Automatic pronunciation error detection in repetitor | Eric Sanders {Eric Sanders Dblpcbxhefj}; Henk van den Heuvel {Henk van den Heuvel Dblphhxchcj}
+How many labellers? modelling inter-labeller agreement and system performance for the automatic assessment of non-native prosody | Florian Hönig {Florian Hönig Dblpgixhceh}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Karl Weilhammer {Karl Weilhammer Dblpajxdcii}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+@session Production Of A Second Language |
+Interaction of lexical and sentence prosody in Taiwan L2 English | Tanya Visceglia {Tanya Visceglia Dblpjdxjcdi}; Chiu-yu Tseng {Chiu-yu Tseng Dblpcexfeba}; Zhao-yu Su {Zhao-yu Su Dblpghxjcdf}; Chi-Feng Huang {Chi-Feng Huang Dblpacxbagej}
+German learners of Japanese - perceptual and prosodic analysis of utterances from a meditative setting | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Ryoko Hayashi {Ryoko Hayashi Dblphixdeaa}; Yoriko Yamada-Bochynek; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}
+A cross-language study of compensatory response to formant-shifted feedback | Takashi Mitsuya; Ewen N. MacDonald {Ewen N. MacDonald Dblpbfhxcgdc}; David W. Purcell; Kevin G. Munhall {Kevin G. Munhall Dblpcgxicfj}
+Phoneme errors in read and spontaneous non-native speech: relevance for CAPT system development | Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Helmer Strik {Helmer Strik Dblpgixbajd}
+@session New Technologies And Methodologies Help Language Learning (Demo Session) |
+Changyan interactive English learning system | Guoping Hu {Guoping Hu Dblpfjxfdae}
+A multi-player vocabulary game that teaches while it learns | Adam Skory {Adam Skory Dblpbedxiebi}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+NTU Chinese - a Chinese language pronunciation learning software | Yow-Bang Wang {Yow-Bang Wang Dblpcjxjcdc}; Lin-Shan Lee {Lin-Shan Lee Dblpeaxbhg}
+REAP.PT | Rui Pedro dos Santos Correia
+Development of an automatic evaluation system of ESL/EFL learners' skills of shadowing | Dean Luo {Dean Luo Dblpabxjbac}; Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Automatic tests of spoken Spanish, Arabic, and Chinese; and 4-skills testing in English | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Jian Cheng {Jian Cheng Dblpbexgbef}; Elizabeth Rosenfeld {Elizabeth Rosenfeld Dblpcixjchi}
+A vowel training system for all | Toshiko Isei-Jaakkola {Toshiko Isei-Jaakkola Dblpbhxdeje}; Takatoshi Naka {Takatoshi Naka Dblpiexbagei}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+@session Science And Technology Of Speech And Language For Education |
+A study of pitch patterns of sentence utterances by Japanese speakers of English in comparison with native speakers of English | Tomoko Nariai {Tomoko Nariai Dblpfixjcdf}; Kazuyo Tanaka {Kazuyo Tanaka Dblpcjxbcjg}
+Towards a computer-aided pronunciation training system for German learners of Mandarin - prosodic analysis | Hussein Hussein {Hussein Hussein Dblpbgxjcdb}; Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Hue San Do {Hue San Do Dblpcdxbagej}; Si Wei {Si Wei Dblpagxhhca}; Shu Gong {Shu Gong Dblpjjxbagaf}; Hongwei Ding {Hongwei Ding Dblpagxbfab}; Qianyong Gao {Qianyong Gao Dblpbedxiecf}; Guoping Hu {Guoping Hu Dblpfjxfdae}
+Effects of pitch cues on the identification of vowel length in L2 Japanese | Izumi Takiguchi {Izumi Takiguchi Dblpcadxeied}
+Examination of the relationship between L2 perception and production: an investigation of English /r/-/l/ perception and production by adult Japanese speakers | Kota Hattori; Paul Iverson {Paul Iverson Dblpdfxhbfg}
+Consonant cluster production in Japanese learners of English | Yoshiho Shibuya {Yoshiho Shibuya Dblpbjcxaffb}; Donna Erickson {Donna Erickson Dblpcjxdicb}
+Can we predict who will benefit from computer-based phonetic training? | Valerie Hazan {Valerie Hazan Dblpijxhhd}; Yoon Hyun Kim
+Attention to critical acoustic features for L2 phonemic identification and its implication on L2 perceptual training | Yoon Hyun Kim; Jung-Oh Kim
+Speech analysis for automatic evaluation of shadowing | Dean Luo {Dean Luo Dblpabxjbac}; Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Synthesizing expressive speech to convey focus using a perturbation model for computer-aided pronunciation training | Fanbo Meng {Fanbo Meng Dblpcgxeijd}; Helen Meng {Helen Meng Dblpjcxdcha}; Zhiyong Wu {Zhiyong Wu Dblpcexjgiyb}; Lianhong Cai {Lianhong Cai Dblpbdxffhg}
+Multimodal learning of words: a study on the use of speech synthesis to reinforce written text in L2 language learning | Kevin Dela Rosa {Kevin Dela Rosa Dblpdbxidce}; Gabriel Parent {Gabriel Parent Dblpdgxjccj}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Automatic generation of cloze question distractors | Rui Pedro dos Santos Correia {Rui Correia Dblpbdxfcae}; Jorge Baptista {Jorge Baptista Dblpjixgiie}; Nuno Mamede {Nuno Mamede Dblpmxnunojmamede}; Isabel Trancoso {Isabel Trancoso Dblphcxgicj}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Automatic selection of collocations for instruction | Adam Skory {Adam Skory Dblpbedxiebi}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Toward a chanting robot for interactively teaching English to children | Ryo Nagata {Ryo Nagata Dblpadxceha}; Tomoya Mizumoto {Tomoya Mizumoto Dblpghxjcfe}; Kotaro Funakoshi {Kotaro Funakoshi Dblpcbxdhaf}; Mikio Nakano {Mikio Nakano Dblpfdxbcgj}
+Applications of the buckeye GTA corpus for L2 teaching and research | Jocelyn B. Hardman; Elizabeth McCullough
+@session Primary School English Education In Asia (Special Session) |
+Primary English curriculum reform in beijing | Zehang Chen {Zehang Chen Dblpbhixhcfh}; Lingdi Shen
+Primary ELT in Korea: start, taxi, take-off and fly | WonKey Lee
+An overview of English language education at primary level in taiwan | Chiou-lan Chern {Chiou-lan Chern Dblpiaxhcaa}
+Elementary school English education in Japan - its history and the sound of its teaching materials -- | Kyoko Kasuya; Yuri Kuno
+@session Prosodic Training And Corrective Feedback |
+Musicspeak: capitalizing on musical rhythm for prosodic training in computer-aided language learning | Hao Wang {Hao Wang Dblpbibxcibcyhh}; Peggy Mok {Peggy Mok Dblpbcfxcigf}; Helen Meng {Helen Meng Dblpjcxdcha}
+Lexical tones learning with automatic music composition system considering prosody of Mandarin Chinese | Siwei Qin; Satoru Fukayama {Satoru Fukayama Dblpdixhcfc}; Takuya Nishimoto {Takuya Nishimoto Dblpebxfjbi}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Practicing syntax in spoken interaction: automatic detection of syntactical errors in non-native utterances | Helmer Strik {Helmer Strik Dblpgixbajd}; Janneke van de Loo {Janneke van de Loo Dblpbcdxfbbe}; Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+Simicry - a mimicry-feedback loop for second language learning | Preben Wik {Preben Wik Dblpdgxhhca}; Björn Granström {Björn Granström Dblpbexbafh}
+The role of corrective feedback in second language learning: new research possibilities by combining CALL and speech technology | Bart Penning de Vries {Bart Penning de Vries Dblpbedxiefh}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Helmer Strik {Helmer Strik Dblpgixbajd}; Roeland van Hout {Roeland van Hout Dblpjixiagd}
