@@ -1,0 +1,18 @@
+# HSCR 2017, held with INTERSPEECH 2017
+# source: https://www.isca-archive.org/hscr_2017/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2017/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote |
+@keynote The digital history of phonetic science | Michael Ashby {Michael Ashby Dblpeixbbih}
+@session Regular papers |
+Editing Kempelen's "Mechanismus der menschlichen Sprache": Experiences and findings | Fabian Brackhane {Fabian Brackhane Dblpbeaxchai}; Richard Sproat {Richard Sproat Dblpiaxcdhb}; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+Kempelen's speaking machine: experiences with replicas | Fabian Brackhane {Fabian Brackhane Dblpbeaxchai}; Mária Gósy {Mária Gósy Dblpefxjdbj}
+The Sennheiser vocoder goes digital - on a German R&D project in the 1970s | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}; Gritta Gramm {Gritta Gramm Dblpdibxjacj}
+Standard French vowel formants vs. characteristic tones of Rousselot: tuning forks technique reconsidered | Pavel A. Skrelin {Pavel A. Skrelin Dblpcixffed}; Ulyana E. Kochetkova {Ulyana E. Kochetkova Dblpcegxgbci}
+Chiba and Kajiyama measured 3D configurations of the human vocal tract and made physical models based on the measurements | Takayuki Arai {Takayuki Arai Dblpaexbiae}
+Origins of source filter theory from Mersenne (1636) to Müller (1839) | Daniel Aalto {Daniel Aalto Dblpedxbaccf}
+From visible speech to voiceprints - blessing and curse of sound spectrography | Angelika Braun {Angelika Braun Dblpfdxiahc}
+Music, notation and the representation of lexical tone | Murray Schellenberg {Murray Schellenberg Dblpcadxfdej}
+On the history of computational modelling and simulations in the phonetic sciences | Daniel Duran {Daniel Duran Dblpibxbagejyb}
+@session Organizers |
+@talk Organizing committee | Martti Vainio {Martti Vainio Dblpjexcfbe} [organizer]; Reijo Aulanko {Reijo Aulanko Dblpbhixbjjc} [organizer]; Juraj Simko {Juraj Simko Dblphhxjcdi} [organizer]; Mona Lehtinen {Mona Lehtinen Dblpcadxfjci} [organizer]

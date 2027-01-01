@@ -1,0 +1,25 @@
+# MLSLP 2011
+# source: https://www.isca-archive.org/mlslp_2011/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Speakers (Abstracts and presentations only, no full papers) |
+@invited Recent advances in active learning | Sanjoy Dasgupta {Sanjoy Dasgupta Dblpdexfjgh}
+@invited Online learning of large margin hidden Markov models for automatic speech recognition | Lawrence K. Saul {Lawrence K. Saul Dblpggxggbb}; Chih-Chieh Cheng {Chih-Chieh Cheng Dblpgcxedej}; Fei Sha {Fei Sha Dblpbdxdgab}
+@invited On the role of machine learning in NLP | Eduard H. Hovy {Eduard H. Hovy Dblpehxcefe}
+@invited Bayesian sensing hidden Markov models for speech recognition | George Saon {George Saon Dblpfcxghih}; Jen-Tzung Chien {Jen-Tzung Chien Dblpadxdfgj}
+@invited A non-parametric Bayesian approach to inflectional morphology | Jason Eisner {Jason Eisner Dblpdhxdcgd}; Markus Dreyer {Markus Dreyer Dblpdhxecch}
+@invited Unlabeled data and other marginals | Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}; Jui-Ting Huang {Jui-Ting Huang Dblpicxihgc}; Xiaodan Zhuang {Xiaodan Zhuang Dblpcexhcb}
+@invited Structured prediction with indirect supervision | Ming-Wei Chang {Ming-Wei Chang Dblpgjxegbi}; James Clarke {James Clarke Dblpgjxfdej}; Dan Goldwasser {Dan Goldwasser Dblpdixddic}; Lev-Arie Ratinov {Lev-Arie Ratinov Dblpafxddcf}; Vivek Srikumar {Vivek Srikumar Dblpdhxee}; Dan Roth {Dan Roth Dblprxdanroth}
+@invited Applications of submodular functions in speech and NLP | Jeff A. Bilmes {Jeff A. Bilmes Dblpbxjeffabilmes}; Hui Lin {Hui Lin Dblplxhuilinb}; Andrew Guillory {Andrew Guillory Dblpgexgccj}
+@invited Generalization bounds and consistency for latent-structural probit and ramp loss | David A. McAllester {David A. McAllester Dblpmxdavidamcallester}
+@invited Some open problems in machine learning for NLP | Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+@invited Performance prediction and shrinking language models | Stanley F. Chen {Stanley F. Chen Dblphdxecac}; Stephen M. Chu {Stephen M. Chu Dblpeixhfc}; Ahmad Emami {Ahmad Emami Dblpijxdijg}; Lidia Mangu {Lidia Mangu Dblpiaxdfj}; Bhuvana Ramabhadran {Bhuvana Ramabhadran Dblpdjxbiej}; Ruhi Sarikaya {Ruhi Sarikaya Dblpgixfjfd}; Abhinav Sethy {Abhinav Sethy Dblpbcxcied}
+@invited On learning distributed representations of semantics | Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+@session Poster Session (Full papers) |
+L1 and L2 regularization for multiclass hinge loss models | Robert Moore {Robert Moore Dblpjjxcfjg}; John DeNero {John DeNero Dblpjbxedba}
+A comparison of performance monitoring approaches to fusing spectrogram channels in speech recognition | Shirin Badiezadegan {Shirin Badiezadegan Dblpjgxjcda}; Richard C. Rose {Richard C. Rose Dblpiaxdba}
+A two-layer non-negative matrix factorization model for vocabulary discovery | Meng Sun {Meng Sun Dblpibxbcdhyb}; Hugo Van hamme {Hugo Van hamme Dblphhxgfbj}
+Automating the scoring of elicited imitation tests | Deryle Lonsdale {Deryle Lonsdale Dblpffxdhgd}; Carl Christensen {Carl Christensen Dblpcjxgiab}
+Improving cross-document co-reference with semi-supervised information extraction modelsi | Rushin Shah {Rushin Shah Dblpdjxjabd}; Bo Lin {Bo Lin Dblpjhxddj}; Kevin Dela Rosa {Kevin Dela Rosa Dblpdbxidce}; Anatole Gershman {Anatole Gershman Dblphhxdiic}; Robert E. Frederking {Robert E. Frederking Dblpaaxeieh}
+Panning for gold: finding relevant semantic content for grounded language learning | David L. Chen {David L. Chen Dblpicxfaej}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Performance monitoring for robustness in automatic recognition of speechi | Hynek Hermansky {Hynek Hermansky Dblphaxbfi}; Nima Mesgarani {Nima Mesgarani Dblpcdxbdfd}; Samuel Thomas {Samuel Thomas Dblpjjxbffc}

@@ -1,0 +1,19 @@
+# HSCR 2021, held with INTERSPEECH 2021
+# source: https://www.isca-archive.org/hscr_2021/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2021/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote 1 |
+@keynote A history of sound, sign, and meaning: the Prague Centre perspective and prospect | Tomáš Hoskovec {Tomáš Hoskovec Dblpdibxjeah}
+@session Regular papers 1 |
+A Prague School psycholinguist in London? The life and career of Frieda Goldman‐Eisler (1907–1982) | Michael Ashby {Michael Ashby Dblpeixbbih}
+Between science and art: The speech melodies of Leoš Janáček | Markéta Vlková {Markéta Vlková Dblpdibxjffe}
+On phonetic transcription: Achievements of creative minds | Mária Gósy {Mária Gósy Dblpefxjdbj}
+@session Keynote 2 |
+@keynote Leaving the ivory tower: How real‐life events have impacted phonetics throughout history | Angelika Braun {Angelika Braun Dblpfdxiahc}
+@session Regular papers 2 |
+Honouring historical facts: The case of intonational downtrends | Jan Volín {Jan Volín Dblphgxhbic}; Pavel Šturm {Pavel Šturm Dblpccxbagei}
+Aerodynamic voicing constraint in stops: From Wolfgang von Kempelen to John Ohala | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+Roots of electronic speech communication in linguistics and engineering: The genesis of the chair of speech communication of the TU Dresden as a case study | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}; Dieter Mehnert {Dieter Mehnert Dblpedxjdbf}
+Lacerda's chromographs (1930s‐1950s): The circulation and appropriation of knowledge in Europe and the Americas | Quintino Lopes {Quintino Lopes Dblpdibxjabd}; George Brock‐Nannestad {George Brock‐Nannestad Dblpdibxjfag}
+@session Organizers |
+@talk Organizing committee | Jan Volín {Jan Volín Dblphgxhbic} [organizer]; Pavel Šturm {Pavel Šturm Dblpccxbagei} [organizer]

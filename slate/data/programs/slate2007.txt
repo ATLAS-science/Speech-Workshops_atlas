@@ -1,0 +1,42 @@
+# SLaTE 2007
+# source: https://www.isca-archive.org/slate_2007/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynotes |
+@keynote Speech and language technology in education: the perspective from SLA research and practice | Nick C. Ellis {Nick C. Ellis Dblpbedxjcej}; Pamela S. H. Bogart {Pamela S. H. Bogart Dblpbedxjbif}
+@keynote Web-based dialogue and translation games for spoken language learning | Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+@session Technology Supporting Learning Experiments |
+Developing pedagogically effective tutorial dialogue tactics: experiments and a testbed | Kurt VanLehn {Kurt VanLehn Dblpbfxfhbi}; Pamela Jordan; Diane Litman {Diane Litman Dblplxdianejlitman}
+Doing more than teaching students: opportunities for CALL in the learning sciences | Ruth Wylie {Ruth Wylie Dblpdcxbhh}; Teruko Mitamura {Teruko Mitamura Dblpjaxhif}; Ken Koedinger {Ken Koedinger Dblpjdxdheb}; Jim Rankin {Jim Rankin Dblpegxibhd}
+The effect of oral repetition on L2 speech fluency: an experimental tool and language tutor | Yuki Yoshimura {Yuki Yoshimura Dblpeexhheh}; Brian MacWhinney {Brian MacWhinney Dblpdjxecd}
+Using visual speech for training Chinese pronunciation: an in-vivo experiment | Ying Liu {Ying Liu Dblpjbxbbc}; Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}; Trevor H. Chen {Trevor H. Chen Dblpcbxjcde}; Derek Chan {Derek Chan Dblpahxiaad}; Charles Perfetti {Charles Perfetti Dblpcdxjcgc}
+@session Language Learning Systems |
+Improving the authoring of foreign language interactive lessons in the tactical language training system | Joram Meron {Joram Meron Dblpjdxjcjg}; Andre Valente {Andre Valente Dblphcxbajj}; W. Lewis Johnson {W. Lewis Johnson Dblpfhxeced}
+Speech interaction with Saybot, a CALL software to help Chinese learners of English | Sylvain Chevalier {Sylvain Chevalier Dblpegxedci}
+An interactive interpretation game for learning Chinese | Chih-yu Chao; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Chao Wang {Chao Wang Dblpbiixhhfj}
+DeSIGN: an intelligent tutor to teach american sign language | Ling Xu {Ling Xu Dblpbgxffg}; Vinithra Varadharajan {Vinithra Varadharajan Dblpbedxjcga}; Joyce Maravich {Joyce Maravich Dblpbedxjcei}; Rahul Tongia {Rahul Tongia Dblpgbxchgf}; Jack Mostow {Jack Mostow Dblpmxjackmostow}
+@session Dialogue I (Methods) |
+The effects of speech recognition errors on learner²s contributions, knowledge, emotions, and interaction experience | Sidney K. D'Mello {Sidney K. D'Mello Dblpecxbgic}; Brandon King; Michal Stolarski {Michal Stolarski Dblpbedxjcch}; Patrick Chipman {Patrick Chipman Dblpfdxfeaa}; Arthur Graesser
+Using transactivity in conversation for summarization of educational dialogue | Mahesh Joshi {Mahesh Joshi Dblpfcxdgie}; Carolyn Penstein Rosé {Carolyn Penstein Rosé Dblprxcarolynpensteinrose}
+Automatically measuring lexical and acoustic/prosodic convergence in tutorial dialog corpora | Arthur Ward {Arthur Ward Dblpigxfgbi}; Diane Litman {Diane Litman Dblplxdianejlitman}
+A combined method for discovering short-term affect-based response rules for spoken tutorial dialog | Tasha K. Hollingsed; Nigel G. Ward {Nigel G. Ward Dblpfdxjccj}
+@session Dialogue II (Systems) |
+Immersive second language acquisition in narrow domains: a prototype ISLAND dialogue system | Ian McGraw {Ian McGraw Dblpgaxefae}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+DEAL - a serious game for CALL practicing conversational skills in the trade domain | Preben Wik {Preben Wik Dblpdgxhhca}; Anna Hjalmarson; Jenny Brusk {Jenny Brusk Dblpcaxdggj}
+The Beetle and BeeDiff tutoring systems | Charles Callaway {Charles Callaway Dblpcbdxdebh}; Myroslava Dzikovska {Myroslava Dzikovska Dblpgdxdia}; Elaine Farrow {Elaine Farrow Dblpggxddgi}; Manuel Marques-Pita {Manuel Marques-Pita Dblpagxffcc}; Colin Matheson {Colin Matheson Dblpddxccjd}; Johanna Moore {Johanna Moore Dblpmxjohannadmoore}
+Supporting students working together on math with social dialogue | Rohit Kumar {Rohit Kumar Dblpbjxbdjyb}; Gahgene Gweon {Gahgene Gweon Dblpjcxchgc}; Mahesh Joshi {Mahesh Joshi Dblpfcxdgie}; Yue Cui; Carolyn Penstein Rosé {Carolyn Penstein Rosé Dblprxcarolynpensteinrose}
+@session Natural Language Processing Applications for Education |
+Application of automatic thesaurus extraction for computer generation of vocabulary questions | Michael Heilman {Michael Heilman Dblpdhxcheb}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Text simplification for language learners: a corpus analysis | Sarah E. Petersen {Sarah E. Petersen Dblpgbxhbfh}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+Dictionary definitions: the likes and the unlikes | Anagha Kulkarni; Jamie Callan {Jamie Callan Dblpcxjamespcallan}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Using natural language parsers in plagiarism detection | Maxim Mozgovoy {Maxim Mozgovoy Dblphgxbeeh}; Tuomo Kakkonen {Tuomo Kakkonen Dblpfgxeehh}; Erkki Sutinen {Erkki Sutinen Dblpsxerkkisutinen}
+Sourcefinder: a construct-driven approach for locating appropriately targeted reading comprehension source texts | Kathleen M. Sheehan; Irene Kostin {Irene Kostin Dblpbedxjbhf}; Yoko Futagi {Yoko Futagi Dblpaixiifh}
+@session Challenges for Speech Technologies |
+Are learners myna birds to the averaged distributions of native speakers? - a note ofwarning from a serious speech engineer - | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Speech synthesis for educational technology | Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Challenges for computer recognition of children²s speech | Martin Russell {Martin Russell Dblpcixgdj}; Shona D'Arcy {Shona D'Arcy Dblpjbxjcdf}
+@session Pronunciation and Fluency |
+Automatic evaluation of reading accuracy: assessing machine scores | Jennifer Balogh {Jennifer Balogh Dblpjgxeeac}; Jared Bernstein {Jared Bernstein Dblpdexdibb}; Jian Cheng {Jian Cheng Dblpbexgbef}; Brent Townshend {Brent Townshend Dblpbedxjcci}
+Structural representation of pronunciation and its application for classifying Japanese learners of English | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; K. Kamata {K. Kamata Dblpjbxjcej}; S. Asakawa {S. Asakawa Dblpcbxhicd}; T. Makino {Takehiko Makino Dblpbfexajia}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+Automatic evaluation of children's performance on an English syllable blending task | Shizhen Wang {Shizhen Wang Dblpeixfejf}; Patti Price {Patti Price Dblpfdxcece}; Margaret Heritage {Margaret Heritage Dblpabxhhca}; Abeer Alwan {Abeer Alwan Dblpeaxgfig}
+The Nativeaccent™ pronunciation tutor: measuring success in the real world | Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Angela Kennedy {Angela Kennedy Dblpbedxjcfa}; Carlton Ketchum {Carlton Ketchum Dblpbedxjbjf}; Robert Olszewski {Robert Olszewski Dblpbedxjcdc}; Garrett Pelton {Garrett Pelton Dblpbedxjcie}
+Speechrater™: a construct-driven approach to scoring spontaneous non-native speech | Klaus Zechner {Klaus Zechner Dblpgjxfifc}; Derrick Higgins {Derrick Higgins Dblphdxbcic}; Xiaoming Xi {Xiaoming Xi Dblpefxhhca}

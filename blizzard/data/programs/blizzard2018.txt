@@ -1,0 +1,19 @@
+# Blizzard Challenge 2018, held with INTERSPEECH 2018
+# source: https://www.isca-archive.org/blizzard_2018/ (read 2027-01-01)
+# source: https://www.isca-archive.org/blizzard_2018/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Summary of results |
+The Blizzard Challenge 2018 | Simon King {Simon King Dblpgixcaaf}; Jane Crumlish {Jane Crumlish Dblpdifxgdag}; Amy Martin {Amy Martin Dblpfcxidbg}; Lovisa Wihlborg {Lovisa Wihlborg Dblpcadxffbf}
+@session System Presentations 1 |
+Submission from CMU for Blizzard Challenge 2018 | SaiKrishna Rallabandi {SaiKrishna Rallabandi Dblpbghxedei}; Pallavi Baljekar {Pallavi Baljekar Dblpbgaxieif}; Peter Wu {Peter Wu Dblpeexdahc}; Evangelia Spiliopoulou {Evangelia Spiliopoulou Dblpbgaxedbj}; Alan W Black {Alan W Black Dblpbxalanwblack}
+The CSTR entry to the 2018 Blizzard Challenge | Felipe Espic {Felipe Espic Dblpbfhxcfag}; Avashna Govender {Avashna Govender Dblpbhdxgeae}; Manuel Sam Ribeiro {Manuel Sam Ribeiro Dblpbggxggjd}; Cassia Valentini-Botinhao {Cassia Valentini-Botinhao Dblphdxjihi}; Oliver Watts {Oliver Watts Dblphcxiiai}
+The I2R-NWPU-NUS Text-to-Speech System for Blizzard Challenge 2018 | Jinba Xiao {Jinba Xiao Dblpcgcxiigb}; Shan Yang {Shan Yang Dblphcxiehjyb}; Mingyang Zhang {Mingyang Zhang Dblphgxeiheyd}; Berrak Sisman {Berrak Sisman Dblpbiexjfbb}; Dongyan Huang {Dongyan Huang Dblpcaxfej}; Lei Xie {Lei Xie Dblphaxbhebyb}; Minghui Dong {Minghui Dong Dblpdcxgeac}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+The IRISA Text-To-Speech System for the Blizzard Challenge 2018 | Pierre Alain {Pierre Alain Dblpifxdjae}; Gwénole Lecorvé {Gwénolé Lecorvé Dblpchxhicf}; Damien Lolive {Damien Lolive Dblphhxcdjf}; Antoine Perquin {Antoine Perquin Dblpcchxeiga}
+Agile MaryTTS Architecture for the Blizzard Challenge 2018 | Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}; Francesco Tombini {Francesco Tombini Dblpdifxgdaf}; Pradipta Deb {Pradipta Deb Dblpdifxgdai}; Moitree Basu {Moitree Basu Dblpciexdjdh}; Insa Kroeger
+The NITech text-to-speech system for the Blizzard Challenge 2018 | Kei Sawada {Kei Sawada Dblpbcaxhace}; Takenori Yoshimura {Takenori Yoshimura Dblpbhdxgdid}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+The NTUT's Text-to-Speech System for Blizzard Challenge 2018 | Yuan-Fu Liao {Yuan-Fu Liao Dblpbhxchdg}; Ya-Bo Chai {Ya-Bo Chai Dblpcbdxeidh}; Cheng-Hung Tsai {Cheng-Hung Tsai Dblpddxgjb}
+The Sogou speech synthesis system for Blizzard Challenge 2018 | Kai Liu {Kai Liu Dblphdxefggyfd}; Fanbo Meng {Fanbo Meng Dblpcgxeijd}; Yang Song {Yang Song Dblpcexeeha}; Bo Fan {Bo Fan Dblpjexcaca}; Wenjun Duan {Wenjun Duan Dblpbfdxahhg}; Wei Chen {Wei Chen Dblpbibxcidcyhb}
+The TL-NTU Text-to-speech System for the Blizzard Challenge 2018 | Junchao Wang {Junchao Wang Dblpbcexfgic}; Xiaohai Tian {Xiaohai Tian Dblpbfdxahci}; Minghui Dong {Minghui Dong Dblpdcxgeac}; Haihua Xu {Haihua Xu Dblpcgxbbib}
+The USTC System for Blizzard Challenge 2018 | Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Xiao Zhou {Xiao Zhou Dblpcghxcigeyce}; Chuang Ding {Chuang Ding Dblpbfixecaa}; Ya-jun Hu {Ya-Jun Hu Dblpbhgxeahf}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}
+@session Organizers |
+@talk Organizing committee | Alan W. Black {Alan W Black Dblpbxalanwblack} [organizer]; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj} [organizer]; Simon King {Simon King Dblpgixcaaf} [organizer]

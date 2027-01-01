@@ -1,0 +1,44 @@
+# PQS 2016
+# source: https://www.isca-archive.org/pqs_2016/ (read 2027-01-01)
+# source: https://www.isca-archive.org/pqs_2016/ (read 2027-01-01)
+@session Eye |
+Eye-gaze Based Service Provision and QoE Optimization | Pietro Lungaro {Pietro Lungaro Dblpiexgbg}; Konrad Tollmar {Konrad Tollmar Dblpjaxdacj}
+Enhancing Video Streaming Using Real-Time Gaze Tracking | Sebastian Arndt {Sebastian Arndt Dblpabxbahgc}; Jan Niklas Antons {Jan-Niklas Antons Dblpdjxbahgc}
+@session Special Session: Gaming |
+Impact of Simplemux Traffic Optimisation on MMORPG QoE | Mirko Suznjevic {Mirko Suznjevic Dblpgexhcic}; Jose Saldana {Jose Saldana Dblpicxhhae}; Maja Matijasevic {Maja Matijasevic Dblpidxgdia}; Matko Vuga
+A Comprehensive End-to-End Lag Model for Online and Cloud Video Gaming | Florian Metzger {Florian Metzger Dblpiaxhjbc}; Albert Rafetseder {Albert Rafetseder Dblpijxjjjc}; Christian Schwartz {Christian Schwartz Dblpfaxicdi}
+Assessing the Accuracy of Network Estimations in the DOTA 2 Game Client | Matthias Hirth {Matthias Hirth Dblpjjxiifb}; Fabian Allendorf {Fabian Allendorf Dblpcfbxegei}; Florian Metzger {Florian Metzger Dblpiaxhjbc}; Christian Schwartz {Christian Schwartz Dblpfaxicdi}
+@session HCI |
+Analyzing the Usability and User Experience of an Adaptive Geographic Information System | Dénes Máté Bencze; Axel Lüdtke; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Contextual Sidebar: Effect of Context Information Quality on the Usability of a Context-aware Application | Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Hantang Liu {Hantang Liu Dblpbhcxaici}; Axel Spriestersbach {Axel Spriestersbach Dblpidxgbac}
+User Experience in Authentication Research: A Survey | Lydia Kraus {Lydia Kraus Dblpecxjjia}; Jan Niklas Antons {Jan-Niklas Antons Dblpdjxbahgc}; Felix Kaiser {Felix Kaiser Dblpciaxcfab}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+@session Fundamentals |
+A Theoretical Approach to the Formation of Quality of Experience and User Behavior in Multimedia Services | Werner Robitza {Werner Robitza Dblpgaxjhij}; Sabine Schönfellner; Alexander Raake {Alexander Raake Dblpehxbceh}
+On Additive and Multiplicative QoS-QoE Models for Multiple QoS Parameters | Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}; Lea Skorin-Kapov {Lea Skorin-Kapov Dblpbjxggbe}; Poul E. Heegaard {Poul E. Heegaard Dblpbaxddah}; Martı́n Varela {Martin Varela Dblpabxcafj}; Kuan-Ta Chen {Kuan-Ta Chen Dblpacxbhid}
+Experiential Qualities and Quality of Experience in Storytelling, and Their Measurability | Chenyan Zhang {Chenyan Zhang Dblphdxhhgd}; Aud Sissel Hoel {Aud Sissel Hoel Dblphjxjdga}; Andrew Perkis {Andrew Perkis Dblpfcxbgfh}
+Towards context-aware interactive Quality of Experience evaluation for audiovisual multiparty conferencing | Marwin Schmitt {Marwin Schmitt Dblpebxjjfi}; Judith Redi {Judith Redi Dblpghxbfcg}; Pablo Cesar {Pablo Cesar Dblpadxgici}
+@session Audio & Conferencing |
+The impact of bandwidth limitations and video resolution size on QoE for WebRTC-based mobile multi-party video conferencing | Dunja Vucic {Dunja Vucic Dblpcbbxjcgj}; Lea Skorin-Kapov {Lea Skorin-Kapov Dblpbjxggbe}; Mirko Suznjevic {Mirko Suznjevic Dblpgexhcic}
+Instrumental Assessment of Near-end Perceived Listening Effort | Jan Reimes {Jan Reimes Dblpbcjxhide}
+Objective Speech Quality Estimation of In-Ear Microphone Speech | João Felipe Santos {João Felipe Santos Dblpeixfbei}; Rachel Bouserhal {Rachel Bouserhal Dblpbggxghce}; Jeremie Voix {Jeremie Voix Dblpbdcxiihg}; Tiago Falk {Tiago Falk Dblpchxbgbb}
+Non-intrusive Estimation of Noisiness as a Perceptual Quality Dimension of Transmitted Speech | Friedemann Köster {Friedemann Köster Dblpbdfxaahc}; Gabriel Mittag {Gabriel Mittag Dblpbjjxjfea}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+@session Networking |
+Effects of Network Performance on Smartphone User Behavior | Luis Guillermo Martinez Ballesteros {Luis Guillermo Martinez Ballesteros Dblpbcdxddfg}; Markus Örblom; Jan Markendahl {Jan Markendahl Dblpijxffcf}; Per Skillermark {Per Skillermark Dblpgexcabg}; Konrad Tollmar {Konrad Tollmar Dblpjaxdacj}
+User Experience Measurement of a Static Website Compared to a Responsive Website Using AttrakDiff Mini | Alexander Fiebig {Alexander Fiebig Dblpcicxdaea}; Marc Halbrügge {Marc Halbrügge Dblpbfbxdbgd}; Lydia Kraus {Lydia Kraus Dblpecxjjia}
+Investigating the Extent and Impact of Time-Scaling in WebRTC Voice Over IP Traffic Under Light, Moderate and Heavily Congested Wi-Fi APs | Mohannad Alahmadi {Mohannad Alahmadi Dblpdbbxjcfc}; Yusuf Cinar {Yusuf Cinar Dblpjdxbbacc}; Hugh Melvin {Hugh Melvin Dblpefxfjge}; Peter Pocta {Peter Pocta Dblpbbxjbhe}
+@session Video |
+Comparison of EWPSNR and MOS on an Eye-tracking Labelled Video Dataset | Saman Zadtootaghaj {Saman Zadtootaghaj Dblpbfbxbecc}; Hamed Ahmadi {Hamed Ahmadi Dblpbaxdf}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Impact of user emotion and video content on video Quality of Experience | Hajer Gahbiche Msaknil; Habib Youssef {Habib Youssef Dblpdcxgbic}
+Perceived Intra-Frame Dynamic Range In Cinema Environments | Tine Vyvey {Tine Vyvey Dblpcigxgigc}; Elena Nunez Castellar {Elena Nunez Castellar Dblpbecxefbd}; Dirk Maes {Dirk Maes Dblpbjgxhjdf}; Bruno Vandevelde {Bruno Vandevelde Dblpdhcxedfd}; Jan Van Looy {Jan Van Looy Dblpehxbadf}
+Viva la Resolution: The Perceivable Differences between Image Resolutions for Light Field Displays | Peter Kara; Peter Tamas Kovacs {Peter Tamas Kovacs Dblpehxbhab}; Maria G. Martini {Maria G. Martini Dblpahxcgif}; Attila Barsi {Attila Barsi Dblpbcbxbeaj}; Kristof Lackner {Kristof Lackner Dblpfixjiab}; Tibor Balogh {Tibor Balogh Dblpbdcxfijf}
+@session Special Session:Crowd |
+Worker's Cognitive Abilities and Personality Traits as Predictors of Effective Task Performance on Crowdsourcing Tasks | Vaggelis Mourelatos; Manolis Tzagarakis {Manolis Tzagarakis Dblpdjxdgag}
+Reported Attention as a Promising Alternative to Gaze in IQA Tasks | Vlad Hosu {Vlad Hosu Dblpbehxefif}; Franz Hahn {Franz Hahn Dblpbjjxahdb}; Igor Zingman {Igor Zingman Dblpjaxcehi}; Dietmar Saupe {Dietmar Saupe Dblpeaxdhe}
+One Shot Crowdtesting: Approaching the Extremes of Crowdsourced Subjective Quality Testing | Michael Seufert {Michael Seufert Dblpajxbahgd}; Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}
+Size does matter. Comparing the results of a lab and a crowdsourcing file download QoE study | Andreas Sackl {Andreas Sackl Dblpgexbbdjb}; Bruno Gardlo {Bruno Gardlo Dblpbcxihaf}; Raimund Schatz {Raimund Schatz Dblpgfxccah}
+@session Methodology |
+Longitudinal User Experience of a Mobile Service | Stefan Schaffer {Stefan Schaffer Dblpfjxhbib}; Rene Kelpin {Rene Kelpin Dblpbhixcffd}; Norbert Reithinger {Norbert Reithinger Dblpadxbgch}
+Exemplary Test Design and Evaluation of an Autostereoscopic 3DTV considering Display Operating Parameters | Ruth Schultheis; Sara Kepplinger {Sara Kepplinger Dblpffxdhhh}; Frank Hofmeyer {Frank Hofmeyer Dblpbdfxaadi}; Nikolaus Hottong {Nikolaus Hottong Dblpbicxaiig}
+Containerisation in Multimedia Research Test Beds | Yusuf Cinar {Yusuf Cinar Dblpjdxbbacc}; Hugh Melvin {Hugh Melvin Dblpefxfjge}; Peter Pocta {Peter Pocta Dblpbbxjbhe}; Mohannad Alahmadi {Mohannad Alahmadi Dblpdbbxjcfc}
+@session Organizers |
+@talk Organizing committee | Sebastian Möller {Sebastian Möller Dblpdhxfiej} [organizer]; Sebastian Egger {Sebastian Egger Dblpddxbidg} [organizer]

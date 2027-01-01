@@ -1,0 +1,27 @@
+# DiSS 2013, held with INTERSPEECH 2013
+# source: https://www.isca-archive.org/diss_2013/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Papers (Abstracts) |
+@keynote Conceptions of disfluencies | Herbert H. Clark {Herbert H. Clark Dblpeaxdhgf}
+@keynote Disfluency in speech: the listener’s perspective | Martin Corley {Martin Corley Dblpgfxibca}
+@session Contributed Papers |
+Disfluency and discursive markers: when prosody and syntax plan discourse | Julie Beliao {Julie Beliao Dblpbegxecjf}; Anne Lacheret {Anne Lacheret Dblpebxhbgd}
+Pauses following fillers in L1 and L2 German map task dialogues | Malte Belz {Malte Belz Dblpbhixaaij}; Myriam Klapi {Myriam Klapi Dblpbhixaajd}
+HESITA(tions) in Portuguese: a database | Sara Candeias {Sara Candeias Dblpfexbbagc}; Dirce Celorico {Dirce Celorico Dblpgixbbagd}; Jorge Proença {Jorge Proença Dblpcdxbbage}; Arlindo Veiga {Arlindo Veiga Dblpgfxfefe}; Fernando Perdigão {Fernando Perdigão Dblpdfxecje}
+Choosing a threshold for silent pauses to measure second language fluency | Nivja H. De Jong {Nivja H. De Jong Dblpbhixaaig}; Hans Rutger Bosker {Hans Rutger Bosker Dblpbhixabdi}
+Lengthenings aand filled pauses in Hungarian adults’ and children’s speech | Andrea Deme {Andrea Deme Dblpbhixabbd}; Alexandra Markó {Alexandra Markó Dblpbhixabfc}
+Anti-zero pronominalization: when Japanese speakers overtly express omissible topic phrases | Yasuharu Den {Yasuharu Den Dblpbgxbifi}; Natsuko Nakagawa {Natsuko Nakagawa Dblpbcgxiheh}
+Self-repairs in German children’s peer interaction – initial explorations | Laura E. de Ruiter {Laura E. de Ruiter Dblphjxjcdf}
+Self-addressed questions in disfluencies | Jonathan Ginzburg {Jonathan Ginzburg Dblpehxciec}; Raquel Fernández {Raquel Fernández Dblpacxfdie}; David Schlangen {David Schlangen Dblpbbxbbij}
+Acoustic and linguistics features related to speech planning appearing at weak clause boundaries in Japanese monologs | Hanae Koiso {Hanae Koiso Dblpdjxhbfe}; Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+Prediction of F 0 height of filled pauses in spontaneous Japanese: a preliminary report | Kikuo Maekawa {Kikuo Maekawa Dblpejxhjgb}
+Analysis of parenthetical clauses in spontaneous Japanese | Takehiko Maruyama {Takehiko Maruyama Dblpdbxcgd}
+Automatic structural metadata identification based on multilayer prosodic information | Helena Moniz {Helena Moniz Dblpgfxgdgd}; Fernando Batista {Fernando Batista Dblpahxgafc}; Isabel Trancoso {Isabel Trancoso Dblphcxgicj}; Ana Isabel Mata {Ana Isabel Mata Dblpcfxhjia}
+Which kind of hesitations can be found in Estonian spontaneous speech? | Rena Nemoto {Rena Nemoto Dblpifxcggj}
+Self-monitoring as reflected in identification of misspoken segments | Sieb G. Nooteboom {Sieb G. Nooteboom Dblpeexdda}; Hugo Quené {Hugo Quené Dblpggxghde}
+Catogorizing syntactic chunks for marking disfluent speech in French language | Klim Peshkov {Klim Peshkov Dblpbegxdicj}; Laurent Prévot {Laurent Prévot Dblpbgxdbfg}; Stéphane Rauzy {Stéphane Rauzy Dblpdixbebh}; Berthille Pallaud {Berthille Pallaud Dblpdcxibfi}
+Acoustical characterization of vocalic fillers in European Portuguese | Jorge Proença {Jorge Proença Dblpcdxbbage}; Dirce Celorico {Dirce Celorico Dblpgixbbagd}; Arlindo Veiga {Arlindo Veiga Dblpgfxfefe}; Sara Candeias {Sara Candeias Dblpfexbbagc}; Fernando Perdigão {Fernando Perdigão Dblpdfxecje}
+The linguistic role of hesitation disfluencies: evidence from Hebrew and Japanese | Vered Silber-Varod {Vered Silber-Varod Dblphjxibff}; Takehiko Maruyama {Takehiko Maruyama Dblpdbxcgd}
+Phrasal complexity and the occurrence of filled pauses in presentation speeches in Japanese | Michiko Watanabe {Michiko Watanabe Dblpfcxfgag}
+Disfluencies and uncertainty perception – evidence from a human–machine scenario | Charlotte Wollermann {Charlotte Wollermann Dblpiixjcdb}; Eva Lasarcyk {Eva Lasarcyk Dblpdfxjcdh}; Ulrich Schade {Ulrich Schade Dblpfexbjah}; Bernhard Schröder {Bernhard Schröder Dblpjcxhgg}

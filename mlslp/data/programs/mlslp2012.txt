@@ -1,0 +1,25 @@
+# MLSLP 2012, held with INTERSPEECH 2012
+# source: https://www.isca-archive.org/mlslp_2012/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Oral and Invited Talks (abstracts and presentations; no full papers) |
+Structured discriminative models for speech recognition | Mark J. F. Gales {Mark J. F. Gales Dblphexeebj}; Anton Ragni {Anton Ragni Dblpgixjihi}; Austin Zhang {Austin Zhang Dblpbecxihch}; Rogier C. van Dalen {Rogier C. van Dalen Dblpjhxebch}
+Theoretical analysis of domain adaptation - current state of the art | Shai Ben-David {Shai Ben-David Dblpbfxgdbj}
+Hallucinating system outputs for discriminative language modeling | Brian Roark {Brian Roark Dblpajxceg}; Arda Çelebi {Arda Çelebi Dblpiaxcjcc}; Erinç Dikici {Erinç Dikici Dblpdjxhgfe}; Sanjeev Khudanpur {Sanjeev Khudanpur Dblphhxejbj}; Maider Lehr {Maider Lehr Dblphgxbice}; Emily Prud'hommeaux {Emily Prud'hommeaux Dblpchxhhca}; Kenji Sagae {Kenji Sagae Dblpbixbeb}; Murat Saraclar {Murat Saraclar Dblpcgxbdje}; Izhak Shafran {Izhak Shafran Dblpggxdfjb}; Puyang Xu {Puyang Xu Dblpbjxjcdj}
+Large vocabulary template based speech recognition | Dirk Van Compernolle {Dirk Van Compernolle Dblpajxceeg}
+An integrated framework for "margin" based sequential discriminative training over lattices based on differenced maximum mutual information (dMMI) | Erik McDermott {Erik McDermott Dblpfgxdifb}
+Sparse inverse covariance matrix estimation using quadratic approximation | Inderjit S. Dhillon {Inderjit S. Dhillon Dblpdxinderjitsdhillon}; Cho-Jui Hsieh {Cho-Jui Hsieh Dblpbexchha}; Mátyás A. Sustik {Mátyás A. Sustik Dblpgfxcdja}; Pradeep Ravikumar {Pradeep Ravikumar Dblpjexdfje}
+Unsupervised semantic parsing | Hoifung Poon {Hoifung Poon Dblphixegaj}
+Exemplar-based speech recognition in a rescoring approach | Georg Heigold {Georg Heigold Dblpegxccdg}
+Transfer learning in language | Hal Daumé III {Hal Daumé III Dblphhxcifg}
+Learning deep architectures using kernel modules | Li Deng {Li Deng Dblpdbxbjheyb}
+@session Poster Session (full papers) |
+Iterative classification of regional British accents in i-vector space | Andrea DeMarco {Andrea DeMarco Dblpgexbagej}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}
+Domain adaptation with augmented space method for multi-domain contact center dialogue summarization | Hitoshi Nishikawa {Hitoshi Nishikawa Dblpjhxfcda}; Toshiro Makino {Toshiro Makino Dblpiexgeh}; Yoshihiro Matsuo {Yoshihiro Matsuo Dblpjbxccbf}
+Dynamic variance adaptation using differenced maximum mutual information | Marc Delcroix {Marc Delcroix Dblpejxgede}; Atsunori Ogawa {Atsunori Ogawa Dblpdcxcbfh}; Tomohiro Nakatani {Tomohiro Nakatani Dblpdixfbhj}; Atsushi Nakamura {Atsushi Nakamura Dblpgfxicd}
+Semi-supervised learning for speech recognition in the context of accent adaptation | Udhyakumar Nallasamy {Udhyakumar Nallasamy Dblphgxhffb}; Florian Metze {Florian Metze Dblpcgxbgfc}; Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}
+Boosting localized binary features for speech recognition | Anindya Roy {Anindya Roy Dblpgexgdcb}; Mathew Magimai-Doss {Mathew Magimai-Doss Dblphgxdhci}; Sébastien Marcel {Sébastien Marcel Dblpdbxfaeg}
+Discriminative spoken term detection with limited data | Rohit Prabhavalkar {Rohit Prabhavalkar Dblpihxihfi}; Joseph Keshet {Joseph Keshet Dblpefxeefb}; Karen Livescu {Karen Livescu Dblpfbxcege}; Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}
+Semi-supervised learning for text classification using feature affinity regularization | Bin Zhang {Bin Zhang Dblpbdxfcdgyj}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+Combining exemplar-based matching and exemplar-based sparse representations of speech | Emre Yilmaz {Emre Yilmaz Dblpaixbfgdyb}; Dirk Van Compernolle {Dirk Van Compernolle Dblpajxceeg}; Hugo Van hamme {Hugo Van hamme Dblphhxgfbj}
+Kernel CCA for multi-view learning of acoustic features using articulatory measurements | Raman Arora {Raman Arora Dblpfexdcac}; Karen Livescu {Karen Livescu Dblpfbxcege}

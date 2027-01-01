@@ -1,0 +1,38 @@
+# DiSS 2005
+# source: https://www.isca-archive.org/diss_2005/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+Characteristics of final part-word repetitions | Jan McAllister {Jan McAllister Dblpbedxjcfd}; Mary Kingston {Mary Kingston Dblpbedxjccb}
+A comparison of disfluency patterns in normal and stuttered speech | Timothy Arbisi-Kelm {Timothy Arbisi-Kelm Dblpdgxjcgh}; Sun-Ah Jun {Sun-Ah Jun Dblpgcxhhca}
+Extracting the acoustic features of interruption points using non-lexical prosodic analysis | Matthew P. Aylett {Matthew P. Aylett Dblpcixeadd}
+Prosodic cues of spontaneous speech in French | Katarina Bartkova {Katarina Bartkova Dblpcexchbh}
+A quantitative study of disfluencies in French broadcast interviews | Philippe Boula de Mareüil {Philippe Boula de Mareüil Dblpiexdejb}; Benoit Habert {Benoit Habert Dblpcjxegc}; Frédérique Bénard {Frédérique Bénard Dblpbedxjcde}; Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}; Claude Barras {Claude Barras Dblpajxeccc}; Gilles Adda {Gilles Adda Dblpbgxgbcf}; Patrick Paroubek {Patrick Paroubek Dblpaixfgcj}
+Disfluency phenomena in an apprenticeship corpus | Jean Léon Bouraoui {Jean Léon Bouraoui Dblpjhxfbgi}; Nadine Vigouroux {Nadine Vigouroux Dblpahxebfi}
+Improvement of verbal behavior after pharmacological treatment of developmental stuttering: a case study | Pierpaolo Busan {Pierpaolo Busan Dblpbedxjcid}; Giovanna Pelamatti {Giovanna Pelamatti Dblpbedxjccf}; Alessandro Tavano {Alessandro Tavano Dblphbxgeib}; Michele Grassi {Michele Grassi Dblpbedxjbji}; Franco Fabbro {Franco Fabbro Dblpgcxbbbbb}
+Pauses and hesitations in French spontaneous speech | Estelle Campione {Estelle Campione Dblpegxjdch}; Jean Véronis {Jean Véronis Dblpvxjeanveronis}
+Inter- and intra-language acoustic analysis of autonomous fillers | Maria Candea {Maria Candea Dblpfexjcgi}; Ioana Vasilescu {Ioana Vasilescu Dblpcexccjh}; Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}
+Prosodic parallelism as a cue to repetition and error correction disfluency | Jennifer Cole {Jennifer Cole Dblpggxechj}; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}; Chilin Shih {Chilin Shih Dblpjfxebji}; Heejin Kim {Heejin Kim Dblpbcxhae}; Eun-Kyung Lee {Eun-Kyung Lee Dblpdbxjhcg}; Hsin-Yi Dora Lu {Hsin-Yi Dora Lu Dblpbedxjcff}; Yoonsook Mo {Yoonsook Mo Dblpggxjcdi}; Taejin Yoon {Taejin Yoon Dblpbfxdffb}
+Promotion of disfluency in syntactic parallelism | Andrew A. Cooper {Andrew A. Cooper Dblpbedxjcfi}; John T. Hale {John T. Hale Dblpdgxfbjg}
+Modeling conversational styles in Italian by means of overlaps | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}
+Hesitations and repair in German | Kristy Beers Fägersten {Kristy Beers Fägersten Dblpbedxjcaj}
+The intra-word pause and disfluency in Dalabon | Janet Fletcher {Janet Fletcher Dblphcxhbfb}; Nicholas Evans {Nicholas Evans Dblpgbxed}; Belinda Ross {Belinda Ross Dblpdhxjcde}
+Repair-initiating particles and um-s in Estonian spontaneous speech | Tiit Hennoste {Tiit Hennoste Dblpccxfjfi}
+Repeats in spontaneous spoken French: the influence of the complexity of phrases | Sandrine Henry {Sandrine Henry Dblpbedxjcai}
+Simulations of the types of disfluency produced in spontaneous utterances by fluent speakers, and the change in disfluency type seen as speakers who stutter get older | Peter Howell {Peter Howell Dblpdfxhbge}; Olatunji O. Akande {Olatunji O. Akande Dblpcexehag}
+Factors that determine the form and position of disfluencies in spontaneous utterances | Peter Howell {Peter Howell Dblpdfxhbge}; Jennifer Hayes {Jennifer Hayes Dblpbedxjbhb}; Ceri Savage {Ceri Savage Dblpbedxjchb}; Jane Ladd {Jane Ladd Dblpbedxjcgf}; Nafisa Patel {Nafisa Patel Dblpbedxjbjh}
+Optional that indicates production difficulty: evidence from disfluencies | T. Florian Jaeger {T. Florian Jaeger Dblpfgxdhfa}
+Phrase-final rise-fall intonation and disfluency in Japanese - a preliminary study | Jumpei Kaneda {Jumpei Kaneda Dblpbedxjbjb}
+Evaluation of vowel hiatus in prosodic boundaries of Japanese | Shigeyoshi Kitazawa {Shigeyoshi Kitazawa Dblpcexccig}
+Important and new features with analysis for disfluency interruption point (IP) detection in spontaneous Mandarin speech | Che-Kuang Lin {Che-Kuang Lin Dblpbaxhfde}; Shu-Chuan Tseng {Shu-Chuan Tseng Dblpadxbjci}; Lin-Shan Lee {Lin-Shan Lee Dblpeaxbhg}
+Influence of manipulation of short silent pause duration on speech fluency | Tobias Lövgren {Tobias Lövgren Dblpbedxjbhh}; Jan van Doorn {Jan van Doorn Dblpbaxjcif}
+Disfluency markers and their facial and gestural correlates. preliminary observations on a dialogue in French | Elgar-Paul Magro {Elgar-Paul Magro Dblpbedxjbha}
+Disfluency and behaviour in dialogue: evidence from eye-gaze | Hannele Nicholson {Hannele Nicholson Dblphaxibfh}; Ellen Gurman Bard {Ellen Gurman Bard Dblpibxeeha}; Robin J. Lickley {Robin J. Lickley Dblpfbxjcid}; Anne H. Anderson {Anne H. Anderson Dblpjexbcgf}; Catriona Havard {Catriona Havard Dblpbedxjcba}; Yiya Chen {Yiya Chen Dblpgixjcab}
+Lexical bias re-re-visited. some further data on its possible cause | Sieb G. Nooteboom {Sieb G. Nooteboom Dblpeexdda}
+The re-adjustment of word-fragments in spontaneous spoken French | Berthille Pallaud {Berthille Pallaud Dblpdcxibfi}
+Disfluencies as a window on cognitive processing. an analysis of silent pauses in simultaneous interpreting | Myriam Piccaluga {Myriam Piccaluga Dblpbcexjacg}; Jean-Luc Nespoulous {Jean-Luc Nespoulous Dblpghxeeii}; Bernard Harmegnies {Bernard Harmegnies Dblpbcxhbfc}
+Disfluency in speech input to infants? the interaction of mother and child to create error-free speech input for language acquisition | Melanie Soderstrom {Melanie Soderstrom Dblpbedxjchf}; James L. Morgan {James L. Morgan Dblpbedxjbje}
+A cross-linguistic look at VP-ellipsis and verbal speech errors | Ellen Thompson {Ellen Thompson Dblpbedxjcbd}
+Acoustic-phonetic decoding of different types of spontaneous speech in Spanish | Doroteo T. Toledano {Doroteo T. Toledano Dblpadxbigb}; Antonio Moreno-Sandoval {Antonio Moreno-Sandoval Dblpbgxdgbh}; José Colás Pasamontes {José Colás Pasamontes Dblpebxcegb}; Javier Garrido Salas {Javier Garrido Salas Dblpgfxigic}
+The effects of filled pauses on native and non-native listeners² speech processing | Michiko Watanabe {Michiko Watanabe Dblpfcxfgag}; Yasuharu Den {Yasuharu Den Dblpbgxbifi}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Gesture marking of disfluencies in spontaneous speech | Yelena Yasinnik {Yelena Yasinnik Dblpaixfeii}; Stefanie Shattuck-Hufnagel {Stefanie Shattuck-Hufnagel Dblpbgxfjdf}; Nanette Veilleux {Nanette Veilleux Dblpgbxhhca}
+A preliminary study of Mandarin filled pauses | Yuan Zhao {Yuan Zhao Dblpgfxcbaf}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}

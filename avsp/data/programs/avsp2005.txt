@@ -1,0 +1,44 @@
+# AVSP 2005
+# source: https://www.isca-archive.org/avsp_2005/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Lectures |
+@invited Appreciating face-to-face dialogue | Janet Beavin Bavelas {Janet Beavin Bavelas Dblpdexhfbj}
+@invited How to model face and tongue biomechanics for the study of speech production? | Yohan Payan {Yohan Payan Dblpaixcbaj}
+@invited Structure and function in the human jaw | Alan G. Hannam {Alan G. Hannam Dblpfixccci}
+@session Human Perception and Processing of Auditory-Visual Speech |
+Auditory-visual perception of syllabic tones in Thai | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Patavee Charnvivit {Patavee Charnvivit Dblphcxjced}; Denis K. Burnham {Denis Burnham Dblpbexbgce}
+Read my lips: an animated face helps communicate musical lyrics | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}; Miguel Hidalgo-Barnes {Miguel Hidalgo-Barnes Dblpbecxigia}
+McGurk fusion effects in Arabic words | Azra Nahid Ali {Azra Nahid Ali Dblpbecxicbb}; Ashraf Hassan-Haj {Ashraf Hassan-Haj Dblpbecxigdf}; Michael Ingleby {Michael Ingleby Dblpjaxdiac}; Ali Idrissi {Ali Idrissi Dblpbecxifhj}
+A visual concomitant of the Lombard reflex | Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}; Guillaume Vignali {Guillaume Vignali Dblpgbxjcej}; Harold Hill {Harold Hill Dblphhxjcdg}
+Facilitating speech detection in style!: the effect of visual speaking style on the detection of speech in noise | Nicole Lees {Nicole Lees Dblpdixfeah}; Denis K. Burnham {Denis Burnham Dblpbexbgce}
+Cognitive processing of audiovisual cues to prominence | Marc Swerts {Marc Swerts Dblpdixhjf}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+Reading speech and emotion from still faces: fMRI findings | Cheryl M. Capek {Cheryl M. Capek Dblpajxfhhh}; Ruth Campbell {Ruth Campbell Dblphgxcejh}; Mairéad MacSweeney {Mairéad MacSweeney Dblphjxecdi}; Marc L. Seal {Marc L. Seal Dblpeaxbbfea}; Dafydd Waters {Dafydd Waters Dblpjjxedeh}; Bencie Woll {Bencie Woll Dblpajxbdhc}; Tony David {Tony David Dblpbecxigfi}; Philip K. McGuire {Philip K. McGuire Dblpfexbihi}; Mick Brammer {Michael J. Brammer Dblpacxdahf}
+Towards a lexical fuzzy logical model of perception: the time-course of audiovisual speech processing in word identification | Alexandra Jesse {Alexandra Jesse Dblpdcxhafe}; Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+The integration of coarticulated segments in visual speech | Jacques C. Koreman {Jacques C. Koreman Dblphbxbghg}; Georg Meyer {Georg Meyer Dblpiaxfcja}
+Perception of congruent and incongruent audiovisual speech stimuli | Jintao Jiang {Jintao Jiang Dblpehxecia}; Lynne E. Bernstein {Lynne E. Bernstein Dblpaixedcd}; Edward T. Auer Jr. {Edward T. Auer Jr. Dblpfbxgcgf}
+Visual contribution to speech perception: measuring the intelligibility of talking heads | Slim Ouni {Slim Ouni Dblpagxffde}; Michael M. Cohen {Michael M. Cohen Dblpabxjcb}; Hope Ishak {Hope Ishak Dblpahxjcag}; Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+An agent-based framework for auditory-visual speech investigation | Michael Walsh {Michael Walsh Dblpdhxedcfyb}; Stephen Wilson {Stephen Wilson Dblpdgxjb}
+Internal models differentially implicated in audiovisual perception of non-native vowel contrasts | Daniel E. Callan {Daniel E. Callan Dblpbcfxhdhg}
+Audiovisual processing of Lombard speech | Victor Chung {Victor Chung Dblpbecxigaa}; Nicole Mirante {Nicole Mirante Dblpbecxigcj}; Jolien Otten {Jolien Otten Dblpbecxigea}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+Development of auditory-visual speech perception in English-speaking children: the role of language-specific factors | V. Dogu Erdener {V. Dogu Erdener Dblpbixjcjg}; Denis K. Burnham {Denis Burnham Dblpbexbgce}
+Using graphics to study the perception of speech-in-noise, and vice versa | Harold Hill {Harold Hill Dblphhxjcdg}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+Inter speaker variability of labial coarticulation with the view of developing a formal coarticulation model for French | Vincent Robert {Vincent Robert Dblphexbbih}; Brigitte Wrobel-Dautcourt {Brigitte Wrobel-Dautcourt Dblpjexgfff}; Yves Laprie {Yves Laprie Dblpgcxchjc}; Anne Bonneau {Anne Bonneau Dblpdgxeabc}
+@session Machine-based Recognition and Processing of Auditory-Visual Speech |
+Problems associated with current area-based visual speech feature extraction techniques | Patrick Lucey {Patrick Lucey Dblpiixefje}; David Dean {David Dean Dblpbjxeaed}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}
+Exploiting lower face symmetry in appearance-based automatic speechreading | Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Patricia Scanlon {Patricia Scanlon Dblpfbxdjfc}
+Improved speech reading through a free-parts representation | Simon Lucey {Simon Lucey Dblpabxdfec}; Patrick Lucey {Patrick Lucey Dblpiixefje}
+A coding method for visual telephony sequences | Edson Bárcenas {Edson Bárcenas Dblphjxedjf}; Mauricio Díaz {Mauricio Díaz Dblpbcxhfea}; Rafael Carrillo {Rafael Carrillo Dblpbecxifia}; Ricardo Solano {Ricardo Solano Dblpbecxigbg}; Carolina Soto {Carolina Soto Dblpfixdfej}; Luis Valderrama {Luis Valderrama Dblpbecxigac}; Javier Villegas {Javier Villegas Dblpagxhefj}; Pedro R. Vizcaya {Pedro R. Vizcaya Dblpcjxgjgj}
+Design and recording of Czech speech corpus for audio-visual continuous speech recognition | Petr Císar {Petr Císar Dblpfcxbejh}; Milos Zelezný {Milos Zelezný Dblpehxbdbh}; Zdenek Krnoul {Zdenek Krnoul Dblpjixdggc}; Jakub Kanis {Jakub Kanis Dblpfgxgeh}; Jan Zelinka {Jan Zelinka Dblphjxgfhd}; Ludek Müller {Ludek Müller Dblpehxddh}
+Audio-visual speaker identification using the CUAVE database | David Dean {David Dean Dblpbjxeaed}; Patrick Lucey {Patrick Lucey Dblpiixefje}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}
+Consonant confusion structure based on machine classification of visual features in continuous speech | Jianxia Xue {Jianxia Xue Dblpgaxfaje}; Jintao Jiang {Jintao Jiang Dblpehxecia}; Abeer Alwan {Abeer Alwan Dblpeaxgfig}; Lynne E. Bernstein {Lynne E. Bernstein Dblpaixedcd}
+@session The Production of Auditory-Visual Speech |
+3d lip tracking and co-inertia analysis for improved robustness of audio-video automatic speech recognition | Roland Goecke {Roland Goecke Dblpgxrolandgocke}
+A multi-measurement approach to the identification of the audiovisual facial correlates of contrastive focus in French | Marion Dohen {Marion Dohen Dblpdaxddja}; Hélène Loevenbruck {Hélène Loevenbruck Dblpijxdbba}; Harold Hill {Harold Hill Dblphhxjcdg}
+The history of articulatory synthesis at Haskins laboratories | Philip Rubin {Philip Rubin Dblpbfxchcf}; Gordon Ramsay {Gordon Ramsay Dblpjhxjceb}; Mark Tiede {Mark Tiede Dblpjbxjddg}
+Artisynth: an extensible, cross-platform 3d articulatory speech synthesizer | Sidney S. Fels {Sidney S. Fels Dblpfxsidneyfels}; Florian Vogt {Florian Vogt Dblpbdxcfb}; Kees van den Doel {Kees van den Doel Dblphhxegef}; John E. Lloyd {John E. Lloyd Dblpjdxfjii}; Oliver Guenther {Oliver Guenther Dblpbecxifhg}
+Capturing data and realistic 3d models for cued speech analysis and audiovisual synthesis | Frédéric Elisei {Frédéric Elisei Dblpfcxeiib}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Guillaume Gibert {Guillaume Gibert Dblpdfxhjdh}; Rémi Brun {Rémi Brun Dblpgexffee}
+Statistical analysis and synthesis of 3d faces for auditory-visual speech animation | Takaaki Kuratate {Takaaki Kuratate Dblphcxbee}
+Computational model of some communication head movements in a speech act | Sonia Sangari {Sonia Sangari Dblpbecxighh}; Mustapha Skhiri {Mustapha Skhiri Dblpbecxigie}; Bertil Lyberg {Bertil Lyberg Dblpcbxjdbb}
+Finite element modeling of the tongue | Florian Vogt {Florian Vogt Dblpbdxcfb}
+A low-cost stereovision based system for acquisition of visible articulatory data | Brigitte Wrobel-Dautcourt {Brigitte Wrobel-Dautcourt Dblpjexgfff}; Marie-Odile Berger {Marie-Odile Berger Dblpigxchji}; Blaise Potard {Blaise Potard Dblpidxiea}; Yves Laprie {Yves Laprie Dblpgcxchjc}; Slim Ouni {Slim Ouni Dblpagxffde}

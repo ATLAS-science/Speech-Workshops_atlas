@@ -1,0 +1,17 @@
+# WOCCI 2017
+# source: https://www.isca-archive.org/wocci_2017/ (read 2027-01-01)
+# source: https://www.isca-archive.org/wocci_2017/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Automatic recognition of children's read speech for stuttering application | Sadeen Alharbi {Sadeen Alharbi Dblpcagxiiea}; Anthony J. H. Simons {Anthony J. H. Simons Dblpsxanthonyjhsimons}; Shelagh Brumfitt {Shelagh Brumfitt Dblpcagxiicj}; Phil D. Green {Phil D. Green Dblphjxjcdc}
+Phontasia: A phonics game for German and its effect on orthographic skills–first corpus explorations | Kay Berkling {Kay Berkling Dblpgexbhjd}
+A natural user interface game for the evaluation of children with learning difficulties | Eleni Chatzidaki {Eleni Chatzidaki Dblpdaxbadjj}; Michalis Xenos {Michalis Xenos Dblpehxcafb}; Charikleia Machaira {Charikleia Machaira Dblpcbixfahf}
+Evaluation of reading performance of primary school children: Objective measurements vs. subjective ratings | Erika Godde {Erika Godde Dblpcbixfahh}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; David Escudero {David Escudero Dblpfgxeheb}; Marie-Line Bosse {Marie-Line Bosse Dblpbhixajga}; Estelle Gillet-Perret {Estelle Gillet-Perret Dblpbeaxcgic}
+Can you teach me?: Children teaching new words to a robot in a book reading scenario | Angela Grimminger {Angela Grimminger Dblpcbixfahe}; Katharina J. Rohlfing {Katharina J. Rohlfing Dblphjxgaej}
+Visual-feedback in an interactive environment for speech-language therapy | André Grossinho {André Grossinho Dblpbfhxfbbe}; João Magalhães {João Magalhães Dblpaixbhja}; Sofia Cavaco {Sofia Cavaco Dblpdfxgaic}
+Lexical and affective models in early acquisition of semantics | Athanasia Kolovou {Athanasia Kolovou Dblpbigxhdce}; Elias Iosif {Elias Iosif Dblpigxejec}; Alexandros Potamianos {Alexandros Potamianos Dblpbhxccac}
+Developing speech processing technologies for shared book reading with a computer | Anastassia Loukina {Anastassia Loukina Dblpjaxjcdh}; Beata Beigman Klebanov {Beata Beigman Klebanov Dblpkxbeatabeigmanklebanov}; Patrick L. Lange {Patrick L. Lange Dblpbiixijfh}; Binod Gyawali {Binod Gyawali Dblpajxbabad}; Yao Qian {Yao Qian Dblpghxccceyc}
+Figurines, a multimodal framework for tangible storytelling | Maxime Portaz {Maxime Portaz Dblpbhaxefbd}; Maxime Garcia {Maxime Garcia Dblphdxbbaab}; Adela Barbulescu {Adela Barbulescu Dblpbcgxbafd}; Antoine Bégault {Antoine Bégault Dblpbecxicdc}; Laurence Boissieux {Laurence Boissieux Dblphbxfbcf}; Marie-Paule Cani {Marie-Paule Cani Dblpcxmariepaulecani}; Rémi Ronfard {Rémi Ronfard Dblpcdxeaee}; Dominique Vaufreydaz {Dominique Vaufreydaz Dblpbgxdag}
+Comparison of two scoring method within i-vector framework for speaker recognition from children's speech | Saeid Safavi {Saeid Safavi Dblpbcaxahih}; Lily Meng {Lily Meng Dblpgjxfhffyb}
+Can you guess who I am?: An interactive task for young learners to practice yes/no question formation in English | Veronika Timpe-Laughlin {Veronika Timpe-Laughlin Dblpcbixfaci}; Jeremy Lee {Jeremy Lee Dblpbjxfeif}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; James V. Bruno {James V. Bruno Dblpbjfxacgi}; Ian Blood {Ian Blood Dblpcbixfagi}
+@session Organizers |
+@talk Organizing committee | Keelan Evanini {Keelan Evanini Dblphcxiaff} [organizer]; Maryam Najafian {Maryam Najafian Dblpbcexjbci} [organizer]; Saeid Safavi {Saeid Safavi Dblpbcaxahih} [organizer]; Kay Berkling {Kay Berkling Dblpgexbhjd} [organizer]

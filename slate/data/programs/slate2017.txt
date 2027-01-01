@@ -1,0 +1,50 @@
+# SLaTE 2017, held with INTERSPEECH 2017
+# source: https://www.isca-archive.org/slate_2017/ (read 2027-01-01)
+# source: https://www.isca-archive.org/slate_2017/ (read 2027-01-01)
+@session Robot-assisted language learning |
+Was it something I said? Facial Expressions in Language Learning | John Sloan {John Sloan Dblpcbixhifj}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+A First Visit to the Robot Language Café | José Lopes {José Lopes Dblphgxfdfayb}; Olov Engwall {Olov Engwall Dblpdixgcjf}; Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+Measuring Effect of Repetitive Queries and Implicit Learning with Joining-in-type Robot Assisted Language Learning System | Albara Khalifa {Albara Khalifa Dblpbiexifih}; Tsuneo Kato {Tsuneo Kato Dblpbdxcghc}; Seiichi Yamamoto {Seiichi Yamamoto Dblphjxcbaf}
+Emotion and Memory Model for a Robotic Tutor as a Social Partner in a Learning Environment | Muneeb Ahmad {Muneeb Ahmad Dblpcacxffac}; Omar Mubin {Omar Mubin Dblphaxdibe}; Suleman Shahid {Suleman Shahid Dblpbfxbfea}; Joanne Orlando {Joanne Orlando Dblpbjcxgbai}
+@session Poster session 1 |
+Evaluating the Efficiency of Synthetic Voice for Providing Corrective Feedback in a Pronunciation Training Tool Based on Minimal Pairs | Cristian Tejedor-García {Cristian Tejedor Garcia Dblpbhixaiff}; David Escudero {David Escudero Dblpfgxeheb}; César González-Ferreras {César González Ferreras Dblphaxcefg}; Enrique Cámara-Arenas {Enrique Cámara Arenas Dblpbhixajij}; Valentín Cardeñoso-Payo {Valentín Cardeñoso Payo Dblpchxdgbj}
+Investigation of teacher-selected sentences and machine-suggested sentences in terms of correlation between human ratings and GOP-based machine scores | Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}; Junwei Yue {Junwei Yue Dblpbfcxhibe}; Kayoko Ito {Kayoko Ito Dblpcbcxgeig}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Towards a Tool for Automatic Spelling Error Analysis and Feedback Generation for Freely Written German Texts Produced by Primary School Children | Ronja Laarmann-Quante {Ronja Laarmann-Quante Dblpbifxjhgj}
+Transfer Learning based Non-native Acoustic Modeling for Pronunciation Error Detection | Richeng Duan {Richeng Duan Dblpbfdxahah}; Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}; Masatake Dantsuji {Masatake Dantsuji Dblpbhxjcei}; Hiroaki Nanjo {Hiroaki Nanjo Dblpijxhbga}
+Effects of Educational Context on Learners’ Ratings of a Synthetic Voice | Neasa Ní Chiaráin {Neasa Ní Chiaráin Dblpbedxiefc}; Ailbhe Ní Chasaide {Ailbhe Ní Chasaide Dblpggxifc}
+@session Pronunciation assessment |
+Linguistic Factors Affecting Evaluation of L2 Korean Speech Proficiency | Seung Hee Yang {Seung Hee Yang Dblpbedxdjgg}; Minhwa Chung {Minhwa Chung Dblpfdxfdjd}
+Automatic Characterisation of the Pronunciation of Non-native English Speakers using Phone Distance Features | Konstantinos Kyriakopoulos {Konstantinos Kyriakopoulos Dblpdgxfcg}; Mark Gales {Mark Gales Dblphexeebj}; Kate Knill {Kate M. Knill Dblpagxjcgc}
+Mispronunciation Diagnosis of L2 English at Articulatory Level Using Articulatory Goodness-Of-Pronunciation Features | Hyuksu Ryu {Hyuksu Ryu Dblpbcexjbbc}; Minhwa Chung {Minhwa Chung Dblpfdxfdjd}
+@session CALL shared task |
+Overview of the 2017 Spoken CALL Shared Task | Claudia Baur {Claudia Baur Dblpcexibfi}; Cathy Chua {Cathy Chua Dblpbedxiecj}; Johanna Gerlach {Johanna Gerlach Dblpiaxibfe}; Manny Rayner {Manny Rayner Dblpaaxbghf}; Martin Russell {Martin Russell Dblpcixgdj}; Helmer Strik {Helmer Strik Dblpgixbajd}; Xizi Wei {Xizi Wei Dblpcbixhhhh}
+Spoken CALL Shared Task system description | Andrew Caines {Andrew Caines Dblpbcgxihdc}
+The CSU-K Rule-Based Pipeline System for Spoken CALL Shared Task | Nico Axtmann {Nico Axtmann Dblpcbixhjaf}; Carolina Mehmet {Carolina Mehmet Dblpcbixhhej}; Kay Berkling {Kay Berkling Dblpgexbhjd}
+The University of Birmingham 2017 SLaTE CALL Shared Task Systems | Mengjie Qian {Mengjie Qian Dblpbjjxhgeeyb}; Xizi Wei {Xizi Wei Dblpcbixhhhh}; Peter Jančovič {Peter Jančovič Dblpegxgbbd}; Martin Russell {Martin Russell Dblpcixgdj}
+Using an Automated Content Scoring Engine for Spoken CALL Responses: The ETS submission for the Spoken CALL Challenge | Keelan Evanini {Keelan Evanini Dblphcxiaff}; Matthew Mulholland {Matthew Mulholland Dblpbeixijba}; Eugene Tsuprun {Eugene Tsuprun Dblpcbdxfcci}; Yao Qian {Yao Qian Dblpghxccceyc}
+Deep-Learning Based Automatic Spontaneous Speech Assessment in a Data-Driven Approach for the 2017 SLaTE CALL Shared Challenge | Yoo Rhee Oh {Yoo Rhee Oh Dblpdexdhci}; Hyung-Bae Jeon {Hyung-Bae Jeon Dblpgixjchj}; Hwa Jeon Song {Hwa Jeon Song Dblpdfxbfjf}; Byung Ok Kang {Byung Ok Kang Dblpbhdxgihd}; Yun-Kyung Lee {Yun-Kyung Lee Dblpbcexeaif}; Jeon-Gue Park {Jeon-Gue Park Dblphexhbgc}; Yun-Keun Lee {Yun-Keun Lee Dblpihxjcej}
+Syntactic and semantic features for human like judgement in spoken CALL | Ahmed Magooda {Ahmed Magooda Dblpbgaxjdif}; Diane Litman {Diane Litman Dblplxdianejlitman}
+@session Reading assessment |
+A System for Asessing Children Readings as School | Stefano Artuso {Stefano Artuso Dblpcbixhghh}; Luca Cristoforetti {Luca Cristoforetti Dblpjaxfccc}; Daniele Falavigna {Daniele Falavigna Dblpbfxfieh}; Roberto Gretter {Roberto Gretter Dblpcaxgiia}; Nadia Mana {Nadia Mana Dblpcaxgbie}; Gianluca Schiavo {Gianluca Schiavo Dblpfgxjfjh}
+Automatic Assessment of Children's L2 Reading for Accuracy and Fluency | Kamini Sabu {Kamini Sabu Dblpcaixabca}; Prakhar Swarup {Prakhar Swarup Dblpcbdxjfgh}; Hitesh Tulsiani {Hitesh Tulsiani Dblpbgjxaeeg}; Preeti Rao {Preeti Rao Dblpfexhja}
+Improving fluency of young readers: introducing a Karaoke to learn how to breathe during a Reading-while-Listening task | Erika Godde {Erika Godde Dblpcbixfahh}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; David Escudero {David Escudero Dblpfgxeheb}; Marie-Line Bosse {Marie-Line Bosse Dblpbhixajga}; Maryse Bianco {Maryse Bianco Dblpbdbxcjeh}; Coriandre Vilain {Coriandre Vilain Dblpbcixcfha}
+@session Discourse and spontaneous speech |
+Modeling Discourse Coherence for the Automated Scoring of Spontaneous Spoken Responses | Xinhao Wang {Xinhao Wang Dblpdgxdfga}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; Klaus Zechner {Klaus Zechner Dblpgjxfifc}; Matthew Mulholland {Matthew Mulholland Dblpbeixijba}
+CARAMILLA - Speech Mediated Language Learning Modules for Refugee and High School Learners of English and Irish | Emer Gilmartin {Emer Gilmartin Dblpbcgxiici}; Jaebok Kim {Jaebok Kim Dblpbhbxfhjf}; Alpha Diallo {Alpha Diallo Dblpbbxfidb}; Yong Zhao {Yong Zhao Dblpbexbdfgyi}; Neasa Ni Chiarain {Neasa Ní Chiaráin Dblpbedxiefc}; Ketong Su {Ketong Su Dblpbhixchbf}; Yuyun Huang {Yuyun Huang Dblpbgfxeigh}; Benjamin Cowan {Benjamin Cowan Dblpejxhgih}; Nick Campbell {Nick Campbell Dblpecxih}
+An attention based model for off-topic spontaneous spoken response detection: An Initial Study | Andrey Malinin {Andrey Malinin Dblpbhexfhaf}; Kate Knill {Kate M. Knill Dblpagxjcgc}; Anton Ragni {Anton Ragni Dblpgixjihi}; Yu Wang {Yu Wang Dblpacxfiijych}; Mark Gales {Mark Gales Dblphexeebj}
+@session Poster session 2 |
+Empirical Evaluation of the Communicative Effectiveness of an Automatic Speech-to-Speech Translation System | Xinhao Wang {Xinhao Wang Dblpdgxdfga}; Keelan Evanini {Keelan Evanini Dblphcxiaff}
+Detecting listening difficulty for second language learners using Automatic Speech Recognition errors | Maryam Sadat Mirzaei {Maryam Sadat Mirzaei Dblpbhixajeg}; Kourosh Meshgi {Kourosh Meshgi Dblpdfxjejc}; Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}
+Predicting Clinical Evaluations of Children’s Speech with Limited Data Using Exemplar Word Template References | Gary Yeung {Gary Yeung Dblpgaxbibc}; Amber Afshan {Amber Afshan Dblpbfcxbffj}; Kaan Ege Ozgun {Kaan Ege Ozgun Dblpcbixhigg}; Canton Kaewtip {Canton Kaewtip Dblpcbixhgjg}; Steven M. Lulich {Steven M. Lulich Dblpjaxhice}; Abeer Alwan {Abeer Alwan Dblpeaxgfig}
+Deep Context Model for Grammatical Error Correction | Chuan Wang {Chuan Wang Dblpgixdgd}; Ruobing Li {Ruobing Li Dblpbccxchdb}; Hui Lin {Hui Lin Dblpdhxdfef}
+Studies of a Self-Administered Oral Reading Assessment | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Jian Cheng {Jian Cheng Dblpbexgbef}; Jennifer Balogh {Jennifer Balogh Dblpjgxeeac}; Elizabeth Rosenfeld {Elizabeth Rosenfeld Dblpcixjchi}
+@session Serious games |
+Speech perception training as a serious game in the EFL classroom | Marlisa Hommel {Marlisa Hommel Dblpcbixhhdg}
+Menusigne: A Serious Game for Learning Sign Language Grammar | Manny Rayner {Manny Rayner Dblpaaxbghf}; Irene Strasly {Irene Strasly Dblpbhaxaabd}; Nikolaos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}; Johanna Gerlach {Johanna Gerlach Dblpiaxibfe}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}
+@session Demo papers |
+@demo Lärka: an online platform where language learning meets natural language processing | Ildiko Pilan {Ildiko Pilan Dblpbegxeadc}; David Alfter {David Alfter Dblpbgixaedh}; Elena Volodina {Elena Volodina Dblpbcgxiied}
+@demo New Features and Effectiveness of Suzuki-kun, the First and Only Prosodic Reading Tutor of Tokyo Japanese | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}
+@demo Development and Maintenance of Practical and In-service Systems for Recording Shadowing Utterances and Their Assessment | Junwei Yue {Junwei Yue Dblpbfcxhibe}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}; Kayoko Ito {Kayoko Ito Dblpcbcxgeig}
+@demo A pipeline for automatic assessment of foreign language pronunciation | Aku Rouhe {Aku Rouhe Dblpbjexbbfe}; Reima Karhila {Reima Karhila Dblpiixihfj}; Heini Kallio {Heini Kallio Dblpbjexbcdi}; Mikko Kurimo {Mikko Kurimo Dblpkxmikkokurimo}
+@session Organizers |
+@talk Organizing committee | Olov Engwall {Olov Engwall Dblpdixgcjf} [organizer]; Iolanda Leite {Iolanda Leite Dblpcdxgdej} [organizer]; Helmer Strik {Helmer Strik Dblpgixbajd} [organizer]; José Lopes {José Lopes Dblphgxfdfayb} [organizer]

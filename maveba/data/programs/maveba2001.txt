@@ -1,0 +1,63 @@
+# MAVEBA 2001
+# source: https://www.isca-archive.org/maveba_2001/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Tutorial Papers |
+Physical models of the vocal folds including pathologies | Xavier Pelorson {Xavier Pelorson Dblpigxgjca}; Mico Hirschberg {Mico Hirschberg Dblpbedxjjdj}
+The real and the non-real in speech measurements | David M. Howard {David M. Howard Dblpjhxghggyb}
+Analysis of cries of singletons and twins during the first year of life | Kathleen Wermke {Kathleen Wermke Dblpcaxjcaj}; Werner Mende {Werner Mende Dblpbedxieeb}
+Voice quality as an aspect of prosodic control in speech utterance: the base function representation of the c/d model | Osamu Fujimura {Osamu Fujimura Dblpaixbcba}
+Speech processing and recognition using artificial intelligence methods | Andrzej Izworski {Andrzej Izworski Dblpdcxeedj}
+@session Physical and Mechanical Models |
+Measurement of the vocal-fold vibration behaviour in excised human larynges | Jaromír Horáček {Jaromír Horáček Dblphbxiedi}; Jan G. Švec {J. G. Švec Dblpehxjcjf}; Jan Veselý {J. Veselý Dblpbhdxjibc}; Erkki Vilkman {Erkki Vilkman Dblpddxhbfe}; Ivo Klepáček {I. Klepáček Dblpbedxhidi}; Aleš Vetešník {Aleš Vetešník Dblpbedxjjba}
+Study of the airflow through in-vitro oscillating pathological vocal folds | C. Vilain {C. Vilain Dblpbcixcfha}; Xavier Pelorson {Xavier Pelorson Dblpigxgjca}; A. Hirschberg {A. Hirschberg Dblpbedxjjdd}; J. F. H. Willems {J. F. H. Willems Dblpehxjcej}; L. Le Marre {L. Le Marre Dblpbedxjjbh}
+Experimental comparison between Staffieri and new tracheo-oesophageal prostheses | Guido Belforte {G. Belforte Dblpbedxjchj}; Massimiliana Carello {M. Carello Dblpbexjbhh}
+Effects of transglottal pressure on fundamental frequency of phonation: study with a rubber model | Kazutomo Kitajima {Kazutomo Kitajima Dblpbedxjjde}; Hideyuki Kataoka {Hideyuki Kataoka Dblpbedxjjbd}; Shigehiro Owaki {Shigehiro Owaki Dblpbedxjjca}
+Detecting asymmetries in high speed observations of vocal folds during phonation | Michael Döllinger {Michael Döllinger Dblpeixfji}; Ulrich Hoppe {Ulrich Hoppe Dblphxheinzulrichhoppe}; Stefan Schuberth {Stefan Schuberth Dblpeaxfdbi}; Frank Hettlich {Frank Hettlich Dblpdfxjih}; Ulrich Eysholdt {Ulrich Eysholdt Dblpaixej}
+@session Problems and Pitfalls in Modelling and Analyis of Speech Signals |
+Problems and pitfalls in pitch estimation of infant cries and voice signals | Werner Mende {Werner Mende Dblpbedxieeb}
+Stimulated production of vowel-like LX-waveforms and spectral damping in the absence of phonation | Christopher J. Moore {C. J. Moore Dblphixdii}; Susan Jones {S. Jones Dblpahxeefb}
+The sound-damping characteristics of the vocal tract cavities | Vojtěch Mišun {V. Misun Dblpbedxieaa}
+@session Software / Multi-Parametric Analysis of Speech Signals |
+Aperiodicity extraction and control using mixed mode excitation and group delay manipulation for a high quality speech analysis, modification and synthesis system STRAIGHT | Hideki Kawahara {Hideki Kawahara Dblpiexdcej}; Jo Estill {Jo Estill Dblphcxjeae}; Osamu Fujimura {Osamu Fujimura Dblpaixbcba}
+Pitch control in tracheoesophageal voice | A. Schindler {A. Schindler Dblpbedxjiij}; M. L. Garetto {M. L. Garetto Dblpbedxjjcj}; M. Spadola Bisetti {M. Spadola Bisetti Dblpbedxjjah}; F. Ottaviani {F. Ottaviani Dblpacxjgie}; O. Schindler {O. Schindler Dblpbedxjijd}
+Mathematical modelling of male vocal tract | Karel Dedouch {K. Dedouch Dblpbedxjjaf}; Jaromír Horáček {Jaromír Horáček Dblphbxiedi}; Tomáš Vampola {T. Vampola Dblpbedxhiid}; Přemysl Kršek {Přemysl Kršek Dblpddxebei}; Jan G. Švec {J. G. Švec Dblpehxjcjf}
+@session Infant Cry and Its Relation to Neurological Disfunction |
+Acoustic features of voice of children with motoric disorders | Natalija Bolfan-Stošiċ {Natalija Bolfan-Stošiċ Dblpafxjddb}; Emica Farago {Emica Farago Dblpbedxjjcg}
+Rising shift of pitch frequency in the infant cry of some pathologic cases | Daniel I. Escobedo Beceiro {Daniel I. Escobedo Beceiro Dblpafxbadf}; Sergio D. Cano Ortiz {Sergio D. Cano Ortiz Dblphdxciea}; Eddy Coello Frometa {Eddy Coello Frometa Dblpbedxjjab}; Luis Regüeiferos Prego {Luis Regüeiferos Prego Dblpbedxjjbg}; Leonardo Capdevila Bravo {Leonardo Capdevila Bravo Dblpbedxjjbc}
+Some acoustical features of the cry and speech signals in infants with epilepsy | Daniel I. Escobedo Beceiro {Daniel I. Escobedo Beceiro Dblpafxbadf}; Sergio D. Cano Ortiz {Sergio D. Cano Ortiz Dblphdxciea}; Francisco J. Ruiz Miyares {Francisco J. Ruiz Miyares Dblpbedxjjbb}
+@session Voice Quality in Relation to Physical and Neurological Disfunctions |
+Analysis of vocal tract characteristics for near-term suicidal risk assessment | Asli Ozdas {Asli Ozdas Dblpdhxiadd}; Richard G. Shiavi {Richard G. Shiavi Dblpdfxhjebyb}; D. Mitchell Wilkes {D. Mitchell Wilkes Dblpafxgifa}; Marilyn K. Silverman {Marilyn K. Silverman Dblpbbjxchai}; Stephen E. Silverman {Stephen E. Silverman Dblpbbjxcghh}
+The squirrel monkey as a model in the study of the central control of vocalization | Uwe Jürgens {Uwe Jürgens Dblpbedxjjcb}
+Towards a systematic quantification of the speech speed | Rubén Wainschenker {Rubén Wainschenker Dblpbchxccgj}; Jorge Doorn {Jorge Doorn Dblpjexfcbb}; Marcela Castro {Marcela Castro Dblpbdxhbb}
+A relation between voice quality and acoustic features | Hisao Kuwabara {Hisao Kuwabara Dblpjaxgidi}
+A physically-informed model of the glottis with application to voice quality assessment | Carlo Drioli {Carlo Drioli Dblpbcxcige}; Federico Avanzini {Federico Avanzini Dblpeexfcfe}
+@session Voice Parameters Measurement |
+Understanding of vocal tract pathology using speech signals analysis | Ryszard Tadeusiewicz {Ryszard Tadeusiewicz Dblpebxdcde}; Wieslaw Wszolek {Wieslaw Wszolek Dblpjexdfha}; Andrzej Izworski {Andrzej Izworski Dblpdcxeedj}; Tadeusz Wszolek {Tadeusz Wszolek Dblpddxffdf}
+Quantitative assessment of the use of continuous wavelet transform in the analysis of the fundamental frequency disturb of the synthetic voice | Adriane Parraga {Adriane Parraga Dblpdbxbbcb}; Milton A. Zaro {Milton A. Zaro Dblpbbfxjjia}; Adalberto Schuck Jr
+A method for measurement of the vocal tract mouth impedance | Malte Kob {Malte Kob Dblpidxjfac}; Christiane Neuschaefer-Rube {Christiane Neuschaefer-Rube Dblpiixhhca}
+@session Speech Denoising, Reconstruction, and Rehabilitation |
+Reconstruction of speech from whispers | Robert W. Morris {Robert W. Morris Dblpifxjcid}; Mark A. Clements {Mark A. Clements Dblphhxgaai}
+Quality of voice signal after ENT surgery | Wieslaw Wszolek {Wieslaw Wszolek Dblpjexdfha}; Maciej Modrzejewski {Maciej Modrzejewski Dblpejxdeci}; Ryszard Tadeusiewicz {Ryszard Tadeusiewicz Dblpebxdcde}; Tadeusz Wszolek {Tadeusz Wszolek Dblpddxffdf}
+Noise reduction for vocal pathologies | Lorenzo Matassini {Lorenzo Matassini Dblphgxeaij}; Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}
+Speech production after glossectomy and reconstructive lingual surgery: a longitudinal study | Christophe Savariaux {Christophe Savariaux Dblpcgxiabd}; Pascal Perrier {Pascal Perrier Dblpadxebhe}; Daniel Pape {Daniel Pape Dblpacxbbage}; Jacques Lebeau {Jacques Lebeau Dblpdixdjea}
+@session Poster Session |
+Medical images compression by neural networks | Z. Benahmed Daho {Z. Benahmed Daho Dblpcgxffgb}; N. Benamrane {N. Benamrane Dblpfhxbfja}; A. Freville {A. Freville Dblpaixdjcf}
+Medical image interpretation by fuzzy neural networks and expert system | N. Benamrane {N. Benamrane Dblpfhxbfja}; R. Abderahim {R. Abderahim Dblpbedxjjdh}; L. Nemmiche {L. Nemmiche Dblpbedxjijg}
+Degree of sub-harmonic components in infant cries and in Down Syndrome children and children with dysphonia | Natalija Bolfan-Stošiċ {Natalija Bolfan-Stošiċ Dblpafxjddb}; Mladen Hedjever {Mladen Hedjever Dblpcaxjddd}
+Study of EEG signals to build a man-computer interface | L. Faenza {L. Faenza Dblpbedxjjea}; G. Sciolla {G. Sciolla Dblpbedxjjac}; M. Colli {M. Colli Dblpbedxjjag}; A. Sacchi {A. Sacchi Dblpbedxjiih}
+Clinical significance of the two-mass-model | Ulrich Hoppe {Ulrich Hoppe Dblphxheinzulrichhoppe}; Michael Döllinger {Michael Döllinger Dblpeixfji}; Stefan Schuberth {Stefan Schuberth Dblpeaxfdbi}; Frank Rosanowski {Frank Rosanowski Dblpfaxfjii}; Ulrich Eysholdt {Ulrich Eysholdt Dblpaixej}
+Analysis of attractors of complex dynamical systems based on matrix decomposition | Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}
+Estimation of minimal chaotic attractor embedding dimension on the basis of matrix decomposition for biomedical signal processing | Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}; Helena B. Minervina {Elena B. Minervina Dblphhxdcdj}
+Filter bank realizations of Volterra kernels | Vadim O. Kudryavtsev {Vadim O. Kudryavtsev Dblphhxdgad}
+Comparison between AR and SVD approaches for speech denoising | Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; Massimo D'Aniello {Massimo D'Aniello Dblpbedxjjda}; Piero Bruscaglioni {Piero Bruscaglioni Dblpddxbaahj}
+Independent component analysis of electromyographic signal | Ajay Somkuwar {Ajay Somkuwar Dblpbdcxijcd}; Sujoy K. Guha {Sujoy K. Guha Dblpegxebba}; Sudhir Atreya {Sudhir Atreya Dblpbedxjjbf}
+Assessing the sound of cough towards vocality | Annemie van Hirtum {A. Van Hirtum Dblpcixfigg}; Daniel Berckmans {Daniel Berckmans Dblpchxeehe}
+@session Voice Analysis and Classification with AI, NN, Fuzzy Logic Techniques |
+Pathological voice quality assesment using artificial neural networks | R. T. Ritchings {Tim Ritchings Dblpfixbjjg}; M. McGillion {M. A. McGillion Dblpbedxjjcc}; Christopher J. Moore {C. J. Moore Dblphixdii}
+Automated recognition of spontaneous versus voluntary cough | Annemie van Hirtum {A. Van Hirtum Dblpcixfigg}; Daniel Berckmans {Daniel Berckmans Dblpchxeehe}
+Screening of pathological voice from ARS using neural networks | Cheolwoo Jo {Cheolwoo Jo Dblpdfxbhgg}; Kwangin Kim {Kwangin Kim Dblpbedxjjcf}; Daehyun Kim {Daehyun Kim Dblpifxfbej}; Soogeon Wang {Soogeon Wang Dblpgbxjchj}
+@session Nonlinear Models for Voice Analysis |
+Fast algorithms for Wiener kernels computing in speech phoneme recognition | Alexander M. Krot {Alexander M. Krot Dblpdgxdjcj}; Polina P. Tkachova {Polina P. Tkachova Dblpjfxjdbh}
+Principal differential analysis of lip motion signals | Jorge C. Lucero {Jorge C. Lucero Dblpcfxjcjg}
+A time-varying complex ARMA speech modeling based on IV method | Keiichi Funaki {Keiichi Funaki Dblpgixchhc}

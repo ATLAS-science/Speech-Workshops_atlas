@@ -1,0 +1,74 @@
+# SSW 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/ssw_2010/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Tutorials |
+Exploration of the other aspect of vocoder revisited: A-Z STRAIGHT, TANDEM-STRAIGHT and morphing | Hideki Kawahara {Hideki Kawahara Dblpiexdcej}
+Speech synthesis without the right data | Simon King {Simon King Dblpgixcaaf}
+@session Concatenative Speech Synthesis |
+Crafting small databases for unit selection TTS: effects on intelligibility | H. Timothy Bunnell {H. Timothy Bunnell Dblpjjxehdd}
+Composite TTS voices | Alistair Conkie {Alistair Conkie Dblpdjxefia}; Ann K. Syrdal {Ann K. Syrdal Dblpgbxhbfb}
+Compression of line spectral frequency parameters using the asynchronous interpolation model | Alexander Kain {Alexander Kain Dblpbjxejgg}; Todd K. Leen {Todd K. Leen Dblpicxedca}
+@session Voice Conversion |
+GMM-PCA based speaker-timbre conversion on full-quality speech | Fernando Villavicencio {Fernando Villavicencio Dblpgexccig}; Esteban Maestre {Esteban Maestre Dblpcaxdejb}
+Voice conversion using precise speech alignment based on spectral property and eigen-codeword distribution | Yi-Chin Huang {Yi-Chin Huang Dblpgjxdbeb}; Chung-Hsien Wu {Chung-Hsien Wu Dblpcaxjce}; Chung-Han Lee {Chung-Han Lee Dblpihxhafa}; Yu-Ting Chao {Yu-Ting Chao Dblpbccxbfdc}
+On transforming spectral peaks in voice conversion | Elizabeth Godoy {Elizabeth Godoy Dblpadxjcdj}; Olivier Rosec {Olivier Rosec Dblpbbxgebh}; Thierry Chonavel {Thierry Chonavel Dblphcxbheg}
+Linear transformation approaches to many-to-one voice conversion | Chie Hayashida {Chie Hayashida Dblpbecxhcha}; Tomoki Toda {Tomoki Toda Dblpifxheb}; Yamato Ohtani {Yamato Ohtani Dblpdexihgd}; Hiroshi Saruwatari {Hiroshi Saruwatari Dblpihxgcj}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}
+HMM-based robust voice conversion using adaptive F0 quantization | Takashi Nose {Takashi Nose Dblpidxdhid}; Takao Kobayashi {Takao Kobayashi Dblpiixbgei}
+@session Statistical Parametric Speech Synthesis |
+Statistical parametric speech synthesis with joint estimation of acoustic and excitation model parameters | Ranniery Maia {Ranniery Maia Dblpbfxhicf}; Heiga Zen {Heiga Zen Dblpecxhabe}; Mark J. F. Gales {Mark J. F. Gales Dblphexeebj}
+From discontinuous to continuous F0 modelling in HMM-based speech synthesis | Kai Yu {Kai Yu Dblpbjhxbdccye}; Blaise Thomson {Blaise Thomson Dblpeexcifa}; Steve J. Young {Steve J. Young Dblpbbxjdbb}
+Spectral modeling with contextual additive structure for HMM-based speech synthesis | Shinji Takaki {Shinji Takaki Dblpefxjihe}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+Bayesian speech synthesis framework integrating training and synthesis processes | Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+@session Expressive Speech Synthesis |
+Symbolic vs. acoustics-based style control for expressive unit selection | Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}; Marc Schröder {Marc Schröder Dblpiixeaaayb}; Marcela Charfuelan {Marcela Charfuelan Dblpajxeffd}; Annette Klepp {Annette Klepp Dblpbecxhceg}
+Application of expressive TTS synthesis in an advanced ECA system | Jan Romportl {Jan Romportl Dblpgcxgbc}; Enrico Zovato {Enrico Zovato Dblpeaxjcdc}; Raúl Aquino-Santos {Raúl Aquino-Santos Dblphixeeeg}; Pavel Ircing {Pavel Ircing Dblpjcxeief}; José Relaño-Gil {José Relaño-Gil Dblpbfxeecd}; Morena Danieli {Morena Danieli Dblpcdxciff}
+A hidden Markov model-based approach for emotional speech synthesis | Chih-Yung Yang {Chih-Yung Yang Dblpbecxhcfe}; Chia-Ping Chen {Chia-Ping Chen Dblpabxdhgd}
+Two vocoder techniques for neutral to emotional timbre conversion | Fabio Tesser {Fabio Tesser Dblpjixgbbb}; Enrico Zovato {Enrico Zovato Dblpeaxjcdc}; Mauro Nicolao {Mauro Nicolao Dblpahxjcgb}; Piero Cosi {Piero Cosi Dblpbgxbacj}
+@session Evaluation and Applications |
+Evaluating speech synthesis intelligibility using Amazon Mechanical Turk | Maria K. Wolters {Maria K. Wolters Dblpbgxjfeg}; Karl Isaac {Karl Isaac Dblpigxbbefe}; Steve Renals {Steve Renals Dblpddxdhjc}
+Further exploration of the possibilities and pitfalls of multidimensional scaling as a tool for the evaluation of the quality of synthesized speech | Anna C. Janska {Anna C. Janska Dblpefxjcda}; Robert A. J. Clark {Robert A. J. Clark Dblphdxcdi}
+Handling large audio files in audio books for building synthetic voices | Kishore Prahallad {Kishore Prahallad Dblpfgxfehc}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Improving speech synthesis for noisy environments | Gopala Krishna Anumanchipalli {Gopala Krishna Anumanchipalli Dblpfexhice}; Prasanna Kumar Muthukumar {Prasanna Kumar Muthukumar Dblpbcaxhcai}; Udhyakumar Nallasamy {Udhyakumar Nallasamy Dblphgxhffb}; Alok Parlikar {Alok Parlikar Dblpabxjcdc}; Alan W. Black {Alan W. Black Dblpbxalanwblack}; Brian Langner {Brian Langner Dblpcfxibga}
+@session Prosody and Conversation |
+Learning speaker-specific phrase breaks for text-to-speech systems | Kishore Prahallad {Kishore Prahallad Dblpfgxfehc}; E. Veera Raghavendra {E. Veera Raghavendra Dblpjexiafe}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Substitution of state distributions to reproduce natural prosody on HMM-based speech synthesizers | Nobuyuki Nishizawa {Nobuyuki Nishizawa Dblpjfxhice}; Tsuneo Kato {Tsuneo Kato Dblpbdxcghc}
+Utilising spontaneous conversational speech in HMM-based speech synthesis | J. Sebastian Andersson {J. Sebastian Andersson Dblpifxjcdh}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Robert A. J. Clark {Robert A. J. Clark Dblphdxcdi}
+Speech acts and dialog TTS | Ann K. Syrdal {Ann K. Syrdal Dblpgbxhbfb}; Alistair Conkie {Alistair Conkie Dblpdjxefia}; Yeon-Jun Kim {Yeon-Jun Kim Dblpcixjcdc}; Mark C. Beutnagel {Mark C. Beutnagel Dblpcixecda}
+@session Multi-Lingual Speech Synthesis |
+HMM-based polyglot speech synthesis by speaker and language adaptive training | Heiga Zen {Heiga Zen Dblpecxhabe}; Norbert Braunschweiler {Norbert Braunschweiler Dblpcbxbiff}; Sabine Buchholz {Sabine Buchholz Dblpedxgdc}; Kate M. Knill {Kate M. Knill Dblpagxjcgc}; Sacha Krstulovic {Sacha Krstulovic Dblpifxdfah}; Javier Latorre {Javier Latorre Dblpabxceeh}
+Speaker adaptation and the evaluation of speaker similarity in the EMIME speech-to-speech translation project | Mirjam Wester {Mirjam Wester Dblpdaxbihj}; John Dines {John Dines Dblpdhxfagj}; Matthew Gibson {Matthew Gibson Dblpjbxejda}; Hui Liang {Hui Liang Dblpbgxgfab}; Yi-Jian Wu {Yi-Jian Wu Dblpjbxgaaa}; Lakshmi Babu Saheer {Lakshmi Babu Saheer Dblpcggxdeei}; Simon King {Simon King Dblpgixcaaf}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Philip N. Garner {Philip N. Garner Dblpecxhfdd}; William Byrne {William Byrne Dblpbxwilliamjbyrne}; Yong Guan {Yong Guan Dblpaexgag}; Teemu Hirsimäki {Teemu Hirsimäki Dblphbxddej}; Reima Karhila {Reima Karhila Dblpiixihfj}; Mikko Kurimo {Mikko Kurimo Dblpkxmikkokurimo}; Matt Shannon {Matt Shannon Dblpdixjabc}; Sayaka Shiota {Sayaka Shiota Dblpcbxjcdf}; Jilei Tian {Jilei Tian Dblpgixbced}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+@session Selected Topics |
+Toward naturally expressive speech synthesis: data–driven emotion detection using latent affective analysis | Jerome R. Bellegarda {Jerome R. Bellegarda Dblpaexdgfh}
+KLATTSTAT: knowledge-based parametric speech synthesis | Gopala Krishna Anumanchipalli {Gopala Krishna Anumanchipalli Dblpfexhice}; Ying-Chang Cheng {Ying-Chang Cheng Dblpeixdcbc}; Joseph Fernandez {Joseph Fernandez Dblpbecxhcbb}; Xiaohan Huang {Xiaohan Huang Dblpbhxeceiyg}; Qi Mao {Qi Mao Dblphixjdgd}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Recent development of the HMM-based singing voice synthesis system — Sinsy | Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Ayami Mase {Ayami Mase Dblpahxjcdb}; Tomohiko Yamada {Tomohiko Yamada Dblpbecxhcch}; Satoru Muto {Satoru Muto Dblpbecxhbjc}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+Photo-real lips synthesis with trajectory-guided sample selection | Lijuan Wang {Lijuan Wang Dblpbexebbj}; Xiaojun Qian {Xiaojun Qian Dblpiixjccj}; Wei Han {Wei Han Dblpicxbjbb}; Frank K. Soong {Frank K. Soong Dblpiexgeja}
+@session Poster Sessions |
+Implementation of VTLN for statistical speech synthesis | Lakshmi Babu Saheer {Lakshmi Babu Saheer Dblpcggxdeei}; John Dines {John Dines Dblpdhxfagj}; Philip N. Garner {Philip N. Garner Dblpecxhfdd}; Hui Liang {Hui Liang Dblpbgxgfab}
+Do prosodic cues influence uncertainty perception in articulatory speech synthesis? | Eva Lasarcyk {Eva Lasarcyk Dblpdfxjcdh}; Charlotte Wollermann {Charlotte Wollermann Dblpiixjcdb}
+An unified and automatic approach of Mandarin HTS system | Yong Guan {Yong Guan Dblpaexgag}; Jilei Tian {Jilei Tian Dblpgixbced}; Yi-Jian Wu {Yi-Jian Wu Dblpjbxgaaa}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Jani Nurminen {Jani Nurminen Dblpjgxhice}
+Synthesis of listener vocalisations with imposed intonation contours | Sathish Pammi {Sathish Pammi Dblphfxbaha}; Marc Schröder {Marc Schröder Dblpiixeaaayb}; Marcela Charfuelan {Marcela Charfuelan Dblpajxeffd}; Oytun Türk {Oytun Türk Dblpedxgded}; Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}
+An investigation of the impact of speech transcript errors on HMM voices | Jinfu Ni {Jinfu Ni Dblpdhxcdje}; Hisashi Kawai {Hisashi Kawai Dblpdcxedeb}
+An HMM-based singing style modeling system for singing voice synthesizers | Keijiro Saino {Keijiro Saino Dblpiaxjcdc}; Makoto Tachibana {Makoto Tachibana Dblpgbxbgfc}; Hideki Kenmochi {Hideki Kenmochi Dblphaxjcdb}
+Lombard effect mimicking | Dong-Yan Huang {Dong-Yan Huang Dblpcaxfej}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Ee Ping Ong {Ee Ping Ong Dblpoxeepingong}
+Unsupervised prosody labeling for constructing Mandarin TTS | Chen-Yu Chiang {Chen-Yu Chiang Dblpigxhice}; Sin-Horng Chen {Sin-Horng Chen Dblpaaxdbah}; Yih-Ru Wang {Yih-Ru Wang Dblpfexdbfd}
+Analysis and synthesis of hypo- and hyperarticulated speech | Benjamin Picart {Benjamin Picart Dblpeaxibfd}; Thomas Drugman {Thomas Drugman Dblpfdxefij}; Thierry Dutoit {Thierry Dutoit Dblphjxcfgj}
+Evaluating prosody in synthetic speech with online (eye-tracking) and offline (rating) methods | Rajakrishnan Rajkumar {Rajakrishnan Rajkumar Dblpdgxibfj}; Michael White {Michael White Dblphgxghgdyb}; Shari R. Speer {Shari R. Speer Dblpfhxjcdj}; Kiwako Ito {Kiwako Ito Dblpccxjcdj}
+Refined statistical model tuning for speech synthesis | Xu Shao {Xu Shao Dblpchxgdbj}; Vincent Pollet {Vincent Pollet Dblpgfxjcdf}; Andrew P. Breen {Andrew P. Breen Dblpbcxjcjc}
+High quality TTS voices within one day | Didier Cadic {Didier Cadic Dblphdxibff}; Christophe d'Alessandro {Christophe d'Alessandro Dblpdaxfffc}
+Nativization of English words in Spanish using analogy | Tatyana Polyakova {Tatyana Polyakova Dblpddxhice}; Antonio Bonafonte {Antonio Bonafonte Dblpddxdicb}
+Automatic prosodic labeling of accent information for Japanese spoken sentences | Asami Yamamoto {Asami Yamamoto Dblpbecxhcfj}; Kazuhiro Suzuki {Kazuhiro Suzuki Dblpabxdbaj}; Kook Cho {Kook Cho Dblpfaxddcc}; Yoichi Yamashita {Yoichi Yamashita Dblpefxccfj}
+An automatic pitch model with distance function | Mohamed Abou-Zleikha {Mohamed Abou-Zleikha Dblpfcxdgaf}; Peter Cahill {Peter Cahill Dblpifxjcdb}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+Considering readability in text-to-speech recording script design | Minghui Dong {Minghui Dong Dblpdcxgeac}; Ling Cen {Ling Cen Dblpehxbeeg}; Paul Y. Chan {Paul Y. Chan Dblpfbxbaiaj}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+Letter-based speech synthesis | Oliver Watts {Oliver Watts Dblphcxiiai}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Simon King {Simon King Dblpgixcaaf}
+Joint prosodic and segmental unit selection for expressive speech synthesis | Christophe Veaux {Christophe Veaux Dblpdixcfja}; Pierre Lanchantin {Pierre Lanchantin Dblpagxedjj}; Xavier Rodet {Xavier Rodet Dblpbdxgjad}
+Speech synthesis in the mobile user interface | Pieter Scholtz {Pieter Scholtz Dblpcaxibfg}; Justus C. Roux {Justus C. Roux Dblpjfxjceb}; Jacques P. du Toit {Jacques P. du Toit Dblpbecxhcdj}
+Comparison of formant enhancement methods for HMM-based speech synthesis | Tuomo Raitio {Tuomo Raitio Dblpbjxiiaj}; Antti Suni {Antti Suni Dblpbdxegfb}; Hannu Pulakka {Hannu Pulakka Dblphaxffdf}; Martti Vainio {Martti Vainio Dblpjexcfbe}; Paavo Alku {Paavo Alku Dblpjjxchcg}
+EM-HTS: real-time HMM-based Malay emotional speech synthesis | Mumtaz B. Mustafa {Mumtaz B. Mustafa Dblpbbxbagei}; Raja Noor Ainon {Raja Noor Ainon Dblpbbxcjb}; Roziati Zainuddin {Roziati Zainuddin Dblpjhxjge}
+High level emotional speech morphing using STRAIGHT | Dong-Yan Huang {Dong-Yan Huang Dblpcaxfej}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Ee Ping Ong {Ee Ping Ong Dblpoxeepingong}
+Adding speaking style to a TTS system | Jean-Philippe Goldman {Jean-Philippe Goldman Dblpcbxjcdg}; Sophie Roekhaut {Sophie Roekhaut Dblpcixjabd}; Anne-Catherine Simon {Anne-Catherine Simon Dblphexjcdd}
+Synthesizing fast speech by implementing multi-phone units in unit selection speech synthesis | Donata Moers {Donata Moers Dblpaaxjcdh}; Igor Jauk {Igor Jauk Dblpiaxbaeig}; Bernd Möbius {Bernd Möbius Dblphjxedch}; Petra Wagner {Petra Wagner Dblpecxjcdi}
+Improved generation of prosodic features in HMM-based Mandarin speech synthesis | Miaomiao Wang {Miaomiao Wang Dblpghxddbh}; Miaomiao Wen {Miaomiao Wen Dblpdcxjcdc}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+An HMM-based speech synthesiser using glottal post-filtering | João P. Cabral {João P. Cabral Dblpfjxjcdf}; Steve Renals {Steve Renals Dblpddxdhjc}; Korin Richmond {Korin Richmond Dblphjxbagc}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+A study of lexical stress patterns in unit selection synthesis | Yeon-Jun Kim {Yeon-Jun Kim Dblpcixjcdc}; Mark C. Beutnagel {Mark C. Beutnagel Dblpcixecda}
+Automatic prominence annotation of a German speech synthesis corpus: towards prominence-based prosody generation for unit selection synthesis | Andreas Windmann {Andreas Windmann Dblpbdxjcdj}; Petra Wagner {Petra Wagner Dblpecxjcdi}; Fabio Tamburini {Fabio Tamburini Dblpcixdabi}; Denis Arnold {Denis Arnold Dblpifxbagej}; Catharine Oertel {Catharine Oertel Dblpcexbafhd}

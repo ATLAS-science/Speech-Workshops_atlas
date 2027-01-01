@@ -1,0 +1,42 @@
+# PQS 2006
+# source: https://www.isca-archive.org/pqs_2006/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Papers |
+@keynote Quality in context - an ecological approach to assessing QoS for mobile TV | M. Angela Sasse {M. Angela Sasse Dblpsxmasasse}; Hendrik Knoche {Hendrik Knoche Dblpejxcdfa}
+@keynote Real worlds, virtual worlds - and the roots of psychoacoustics | Jens Blauert {Jens Blauert Dblpbdfxaaee}
+@session Sound Design |
+Sound perception and sound design | Ute Jekosch {Ute Jekosch Dblpgbxhbfe}
+A neuropsychological theory of sound design: implications for auditory icons in vehicles | Daniel Västfjäll {Daniel Västfjäll Dblpcgxdcii}; Pontus Larsson {Pontus Larsson Dblpdaxbdeb}; Anders Genell; Anders Sköld; Mendel Kleiner {Mendel Kleiner Dblpbbxdbcb}
+@session Quality of Virtual Environments |
+Towards a new method for developing objective quality taxonomies | Andreas Silzle {Andreas Silzle Dblpbjfxecie}
+Interior car sound simulation using binaural processing for wave field synthesis reproduction | Clemens Kuhn {Clemens Kuhn Dblpbcjxjicj}; Renato S. Pellegrini {Renato S. Pellegrini Dblpdexbbage}
+Measurement and prediction of speech intelligibility in a virtual chat room | Alexander Raake {Alexander Raake Dblpehxbceh}; Brian F. G. Katz {Brian F. G. Katz Dblpbaxede}
+@session Quality of Music |
+Subjective evaluation of musical instruments on the basis of solo pieces of music | Sebastian Merchel {Sebastian Merchel Dblpjhxhche}; Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+Quality of music classification systems: how to build the reference? | Janto Skowronek {Janto Skowronek Dblpjcxcedc}; Martin F. McKinney {Martin F. McKinney Dblpegxcddc}
+@session Quality of Speech Technology |
+Estimation of TTS quality in telephone environments using a reference-free quality prediction model | Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Johannes Heimansberg
+The relationship between user errors and perceived usability of a spoken dialogue system | Antti Oulasvirta {Antti Oulasvirta Dblpjdxjj}; Klaus-Peter Engelbrecht {Klaus-Peter Engelbrecht Dblpeaxdaia}; Anthony Jameson {Anthony Jameson Dblpjxanthonyjameson}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+User expectations and selected notions in the context of the spoken dialogue system INSPIRE | Rosa Pegam Krebber
+Usability of telephone-based speech dialog systems as experienced by user groups of different age and background | Thomas Hempel {Thomas Hempel Dblpfdxcgdi}
+@session Methodologies and Methods |
+Comparison and analysis of listening test methods for development of perceptual speech quality assessment | Shi-Han Chen {Shi-Han Chen Dblpeexjceh}; Shun-Ju Chen {Shun-Ju Chen Dblpjfxbbefc}; Chih-Chung Kuo {Chih-Chung Kuo Dblpggxdihg}
+On the relevance of auditory feedback for subjective and objective quality of control in a balancing task | Matthias Rath
+Redrawing the link between customer satisfaction and speech quality | Noël Chateau {Noël Chateau Dblpgdxefha}; Laetitia Gros {Laetitia Gros Dblpibxdef}; Virginie Durin {Virginie Durin Dblpffxjcde}; Amélie Macé
+@session Quality in Telecommunications |
+Advances in perceptual speech quality assessment | Abdulhussain E. Mahdi {Abdulhussain E. Mahdi Dblpgcxfedd}
+Perceptual dimensions of wideband-transmitted speech | Marcel Wältermann {Marcel Wältermann Dblpdaxdgbj}; Alexander Raake {Alexander Raake Dblpehxbceh}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Idealized system for studying the speech-quality dimension "directness/frequency content" | Lu Huo {Lu Huo Dblpegxjcdf}; Kirstin Scholz {Kirstin Scholz Dblpeexjcde}; Ulrich Heute {Ulrich Heute Dblpiixdgdi}
+Analysis of a quality prediction model for wideband speech quality, the WB-PESQ | Nicolas Côté {Nicolas Côté Dblpcaxjcag}; Valérie Gautier-Turbin {Valérie Gautier-Turbin Dblpchxjbhh}; Alexander Raake {Alexander Raake Dblpehxbceh}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Non-intrusive SOM-based speech quality assessment for telephony applications | Abdulhussain E. Mahdi {Abdulhussain E. Mahdi Dblpgcxfedd}
+Speech quality for mobile phones: what is achievable with today²s technology? | Frank Kettler {Frank Kettler Dblpbcaxicfd}; H. W. Gierlich; S. Poschen; S. Dyrbusch
+@session Audio and Video Quality |
+Effects of network architecture on perceived audio quality | Jan Erik Voldhaug {Jan Erik Voldhaug Dblpeajxgifh}; Erik Hellerud {Erik Hellerud Dblphixiafd}; Astrid Undheim {Astrid Undheim Dblpahxebbh}; Erling Austreim; U. Peter Svensson; Peder J. Emstad {Peder J. Emstad Dblpjgxgafh}
+Verification of video quality opinion model for videophone services | Kazuhisa Yamagishi {Kazuhisa Yamagishi Dblpacxbj}; Takanori Hayashi
+@session Quality in Cars and Rooms |
+Perceptual quality of speech transmission and speech enhancement systems in vehicles | Gudrun Klasmeyer {Gudrun Klasmeyer Dblpagxjcie}
+Objective assessment of speech distribution quality by means of unconventional PESQ application - a case study | Jan Holub; Jana Motlová; Radislav Smíd {Radislav Smíd Dblpeixijcg}; Ondøej Tomíska
+@session Other topics |
+Closing the loop of sound evaluation and design | Patrick Susini {Patrick Susini Dblphjxeijc}; Nicolas Misdariis {Nicolas Misdariis Dblpgcxiadd}; Guillaume Lemaitre {Guillaume Lemaitre Dblpfdxiadd}; Olivier Houix {Olivier Houix Dblpgfxiadd}; Davide Rocchesso {Davide Rocchesso Dblpijxdgfa}; Pietro Polotti {Pietro Polotti Dblpajxeah}; Karmen Franinovic {Karmen Franinovic Dblpdhxfgbh}; Yon Visell {Yon Visell Dblpbdxghic}; Klaus Obermayer {Klaus Obermayer Dblpoxklausobermayer}; Hendrik Purwins {Hendrik Purwins Dblpfexdbib}; Kamil Adiloglu {Kamil Adiloglu Dblpgexcehh}
+The rhetoric of HCI: a communication model for the design and evaluation process | Gesche Joost {Gesche Joost Dblpfhxfgde}
+Charging for quality-of-experience: a new paradigm for pricing IP-based service | Peter Reichl {Peter Reichl Dblpebxcgid}; Florian Hammer {Florian Hammer Dblpahxdjgi}

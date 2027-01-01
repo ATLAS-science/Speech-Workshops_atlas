@@ -1,0 +1,29 @@
+# AVSP 2019
+# source: https://www.isca-archive.org/avsp_2019/ (read 2027-01-01)
+# source: https://www.isca-archive.org/avsp_2019/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Modality, stress and atypical processing |
+Do visual cues to interrogativity vary between language modalities? Evidence from spoken Portuguese and Portuguese Sign Language | Marisa Cruz {Marisa Cruz Dblpbeaxchgi}; Marc Swerts {Marc Swerts Dblpdixhjf}; Sónia Frota {Sónia Frota Dblpbeaxcief}
+Do gestures during training facilitate L2 lexical stress acquisition by Dutch learners of Spanish? | Lieke van Maastricht {Lieke van Maastricht Dblpbifxgbaj}; Marieke Hoetjes {Marieke Hoetjes Dblpbecxhcdg}; Ellen van Drie {Ellen van Drie Dblpdibxijad}
+Auditory-visual speech perception in bipolar disorder: behavioural data and physiological predictions | V. Dogu Erdener {V. Dogu Erdener Dblpbixjcjg}; Sefik Evren Erdener {Sefik Evren Erdener Dblpdibxhjga}; Arzu Yordaml {Arzu Yordaml Dblpdibxiefb}
+@session Emotion 1 |
+Multi-Modal Speech Emotion Recognition Using Speech Embeddings and Audio Features | Krishna D. N {Krishna D. N Dblpccgxbigj}; Sai Sumith Reddy {Sai Sumith Reddy Dblpchaxeead}
+Learning Salient Features for Multimodal Emotion Recognition with Recurrent Neural Networks and Attention Based Fusion | Darshana Priyasad {Darshana Priyasad Dblpcgcxdeib}; Tharindu Fernando {Tharindu Fernando Dblpbjfxficd}; Simon Denman {Simon Denman Dblpggxchfi}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}; Clinton Fookes {Clinton Fookes Dblpadxffcj}
+The Development of Eye Gaze Patterns during Audiovisual Perception of Affective and Phonetic Information | Hisako W. Yamamoto {Hisako W. Yamamoto Dblpccgxchhf}; Misako Kawahara {Misako Kawahara Dblpccgxchhj}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+@session Emotion 2 |
+Auditory and Visual Emotion Recognition: Investigating why some portrayals are better recognized than others | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+Unbalanced visuo-auditory interactions for gender and emotions processing | Jimmy Debladis {Jimmy Debladis Dblpdibxiaif}; Kuzma Strelnikov {Kuzma Strelnikov Dblpbejxgifc}; Shally Marc {Shally Marc Dblpdibxihjf}; Maïthé Tauber {Maïthé Tauber Dblpdibxiibh}; Pascal Barone {Pascal Barone Dblpedxifdb}
+@session Children/infants |
+Auditory-Visual Speech Segmentation in Infants | Sok Hui Jessica Tan {Sok Hui Jessica Tan Dblpdcbxbcif}; Denis Burnham {Denis Burnham Dblpbexbgce}
+Audiovisual benefits for speech processing speed among children with hearing loss | Rebecca Holt {Rebecca Holt Dblpddixggcf}; Laurence Bruggeman {Laurence Bruggeman Dblpbeaxchhc}; Katherine Demuth {Katherine Demuth Dblpcbxjcic}
+Four-Year-Olds’ Cortical Tracking to Continuous Auditory-Visual Speech | Sok Hui Jessica Tan {Sok Hui Jessica Tan Dblpdcbxbcif}; Michael J. Crosse {Michael J. Crosse Dblpcaixfeec}; Giovanni M. Di Liberto {Giovanni M. Di Liberto Dblpbdcxjafh}; Denis Burnham {Denis Burnham Dblpbexbgce}
+@session Visual speech processing |
+Neural processing of degraded speech using speaker’s mouth movement | Tomomi Mizuochi-Endo {Tomomi Mizuochi-Endo Dblpdibxijai}; Michiru Makuuchi {Michiru Makuuchi Dblpdibxihdi}
+Auditory-Visual Integration During the Attentional Blink | April Shi Min Ching {April Shi Min Ching Dblpdibxifhg}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Visual Correlates of Thai Lexical Tone Production:Motion of the Head, Eyebrows and Larynx? | Denis Burnham {Denis Burnham Dblpbexbgce}; Weicong Li {Weicong Li Dblpcbcxgbcc}; Christopher Carignan {Christopher Carignan Dblpbeaxcicf}; Virginie Attina {Virginie Attina Dblpcixcbie}; Benjawan Kasisopa {Benjawan Kasisopa Dblpbeaxchjd}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+@session Artificial agents/smart devices |
+Embodied Conversational Agents and Interactive Virtual Humans for Training Simulators | Girija Chetty {Girija Chetty Dblpcexcjai}; Matthew White {Matthew White Dblpjjxgbhd}
+Audio-visual synthesized attitudes presented by the German speaking robot SMiRAE | Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Casey Bennett {Casey Bennett Dblpbcgxjfgh}; Petra Wagner {Petra Wagner Dblpecxjcdi}; Selma Sabanovic {Selma Sabanovic Dblpidxcja}
+LiP25w: Word-level Lip Reading Web Application for Smart Device | Takeshi Saitoh {Takeshi Saitoh Dblphexjge}; Michiko Kubokawa {Michiko Kubokawa Dblpcadxdcci}
+@session Organizers |
+@talk Organizing committee | Chris Davis {Chris Davis Dblpeexfgdeyb} [organizer]

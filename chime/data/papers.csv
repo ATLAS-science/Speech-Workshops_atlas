@@ -1,0 +1,143 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,session,Oral Sessions,,,,chime2011.txt
+1,2011,paper,Exemplar-based recognition of speech in highly variable noise,Antti Hurmalainen; Katariina Mahkonen; Jort F. Gemmeke; Tuomas Virtanen,Oral Sessions,,chime2011.txt
+1,2011,paper,CHiME challenge: approaches to robustness using beamforming and uncertainty-of-observation techniques,Dorothea Kolossa; Ramón Fernandez Astudillo; Alberto Abad; Steffen Zeiler; Rahim Saeidi; Pejman Mowlaee; João Paulo da Silva Neto; Rainer Martin,Oral Sessions,,chime2011.txt
+1,2011,paper,"Speech recognition in the presence of highly non-stationary noise based on spatial, spectral and temporal speech/noise modeling combined with dynamic variance adaptation",Marc Delcroix; Keisuke Kinoshita; Tomohiro Nakatani; Shoko Araki; Atsunori Ogawa; Takaaki Hori; Shinji Watanabe; Masakiyo Fujimoto; Takuya Yoshioka; Takanobu Oba; Yotaro Kubo; Mehrez Souden; Seong-Jun Hahm; Atsushi Nakamura,Oral Sessions,,chime2011.txt
+1,2011,paper,Robust automatic speech recognition through on-line semi blind source extraction,Francesco Nesta; Marco Matassoni,Oral Sessions,,chime2011.txt
+1,2011,paper,The Munich 2011 CHiME challenge contribution: NMF-BLSTM speech enhancement and recognition for reverberated multisource environments,Felix Weninger; Jürgen Geiger; Martin Wöllmer; Björn Schuller; Gerhard Rigoll,Oral Sessions,,chime2011.txt
+1,2011,paper,GMM-based classification from noisy features,Alexey Ozerov; Mathieu Lagrange; Emmanuel Vincent,Oral Sessions,,chime2011.txt
+1,2011,paper,Sound event detection in multisource environments using source separation,Toni Heittola; Annamaria Mesaros; Tuomas Virtanen; Antti Eronen,Oral Sessions,,chime2011.txt
+1,2011,session,Poster Session,,,,chime2011.txt
+1,2011,paper,A two-channel acoustic front-end for robust automatic speech recognition in noisy and reverberant environments,Roland Maas; Andreas Schwarz; Yuanhang Zheng; Klaus Reindl; Stefan Meier; Armin Sehr; Walter Kellermann,Poster Session,,chime2011.txt
+1,2011,paper,CHiME data separation based on target signal cancellation and noise masking,Zbynĕk Koldovský; Jiří Málek; Jan Nouza; Miroslav Balík,Poster Session,,chime2011.txt
+1,2011,paper,Designing multimodal acoustic environment corpus to improve speech interaction in living room,Kenichi Shibata; Kengo Ikeya; Yuki Deguchi; Yoichi Takebayashi; Shigeyoshi Kitazawa; Shinya Kiriyama,Poster Session,,chime2011.txt
+1,2011,paper,Exemplar-based speech enhancement and its application to noise-robust automatic speech recognition,Jort F. Gemmeke; Tuomas Virtanen; Antti Hurmalainen,Poster Session,,chime2011.txt
+1,2011,paper,Mask estimation and sparse imputation for missing data speech recognition in multisource reverberant environments,Heikki Kallasjoki; Sami Keronen; Guy J. Brown; Jort F. Gemmeke; Ulpu Remes; Kalle J. Palomäki,Poster Session,,chime2011.txt
+1,2011,paper,Multi-stage collaborative microphone array beamforming in presence of nonstationary interfering signals,Danilo Comminiello; Michele Scarpiniti; Raffaele Parisi; Albenzio Cirillo; Mauro Falcone; Aurelio Uncini,Poster Session,,chime2011.txt
+1,2011,paper,Recent advances in fragment-based speech recognition in reverberant multisource environments,Ning Ma; Jon Barker; Heidi Christensen; Phil Green,Poster Session,,chime2011.txt
+1,2011,paper,Robust speech recognition in multi-source noise environments using convolutive non-negative matrix factorization,Ravichander Vipperla; Simon Bozonnet; Dong Wang; Nicholas Evans,Poster Session,,chime2011.txt
+1,2011,paper,Source separation using the spectral flatness measure,Rolf Bardeli,Poster Session,,chime2011.txt
+1,2011,paper,Using the FASST source separation toolbox for noise robust speech recognition,Alexey Ozerov; Emmanuel Vincent,Poster Session,,chime2011.txt
+2,2016,session,Organizers,,,,chime2016.txt
+2,2016,talk,Organizing committee,Emmanuel Vincent (organizer); Shinji Watanabe (organizer); Jon Barker (organizer); Ricard Marxer (organizer); Kean K. Chin (organizer),Organizers,,chime2016.txt
+3,2018,session,Oral Session 1,,,,chime2018.txt
+3,2018,paper,The STC System for the CHiME 2018 Challenge,Ivan Medennikov; Ivan Sorokin; Aleksei Romanenko; Dmitry Popov; Yuri Khokhlov; Tatiana Prisyach; Nikolay Malkovskiy; Vladimir Bataev; Sergei Astapov; Maxim Korenevsky; Alexander Zatvornitskiy,Oral Session 1,,chime2018.txt
+3,2018,paper,The Hitachi/JHU CHiME-5 system: Advances in speech recognition for everyday home environments using multiple microphone arrays,Naoyuki Kanda; Rintaro Ikeshita; Shota Horiguchi; Yusuke Fujita; Kenji Nagamatsu; Xiaofei Wang; Vimal Manohar; Nelson Enrique Yalta Soplin; Matthew Maciejewski; Szu-Jui Chen; Aswin Shanmugam Subramanian; Ruizhi Li; Zhiqi Wang; Jason Naradowsky; Leibny Paola Garcia Perera; Gregory Sell,Oral Session 1,,chime2018.txt
+3,2018,paper,The USTC-iFlytek systems for CHiME-5 Challenge,Jun Du; Tian Gao; Lei Sun; Feng Ma; Yi Fang; Di-Yuan Liu; Qiang Zhang; Xiang Zhang; Hai-Kun Wang; Jia Pan; Jian-Qing Gao; Chin-Hui Lee; Jing-Dong Chen,Oral Session 1,,chime2018.txt
+3,2018,session,Keynote: Florian Metze,,,,chime2018.txt
+3,2018,keynote,Open-domain audiovisual speech recognition and video summarization,Florian Metze,Keynote: Florian Metze,,chime2018.txt
+3,2018,session,Oral Session 2,,,,chime2018.txt
+3,2018,paper,The NWPU System for CHiME-5 Challenge,Zhiwei Zhao; Jian Wu; Lei Xie,Oral Session 2,,chime2018.txt
+3,2018,paper,Channel selection using neural network posterior probability for speech recognition with distributed microphone arrays in everyday environments,Feifei Xiong; Jisi Zhang; Bernd Meyer; Heidi Christensen; Jon Barker,Oral Session 2,,chime2018.txt
+3,2018,paper,Scaling speech enhancement in unseen environments with noise embeddings,Gil Keren; Jing Han; Björn Schuller,Oral Session 2,,chime2018.txt
+3,2018,session,Poster Session,,,,chime2018.txt
+3,2018,paper,Acoustic features fusion using attentive multi-channel deep architecture,Gaurav Bhatt; Akshita Gupta; Aditya Arora; Balasubramanian Raman,Poster Session,,chime2018.txt
+3,2018,paper,Front-end processing for the CHiME-5 dinner party scenario,Christoph Boeddecker; Jens Heitkaemper; Joerg Schmalenstroeer; Lukas Drude; Jahn Heymann; Reinhold Haeb-Umbach,Poster Session,,chime2018.txt
+3,2018,paper,The Toshiba entry to the CHiME 2018 Challenge,Rama Doddipatla; Takehiko Kagoshima; Cong-Thanh Do; Petko Petkov; Cătălin Zorilă; Euihyun Kim; Daichi Hayakawa; Hiroshi Fujimura; Yannis Stylianou,Poster Session,,chime2018.txt
+3,2018,paper,CHiME 2018 Workshop: Enhancing beamformed audio using time delay neural network denoising autoencoder,Sonal Joshi; Ashish Panda; Meet Soni; Rupayan Chakraborty; Sunilkumar Kopparapu; Nikhil Mohanan; Premanand Nayak; Rajbabu Velmurugan; Preeti Rao,Poster Session,,chime2018.txt
+3,2018,paper,Situation informed end-to-end ASR for noisy environments,Siddharth Dalmia; Suyoun Kim; Florian Metze,Poster Session,,chime2018.txt
+3,2018,paper,The RWTH/UPB system combination for the CHiME 2018 Workshop,Markus Kitza; Wilfried Michel; Christoph Boeddeker; Jens Heitkaemper; Tobias Menne; Ralf Schlüter; Hermann Ney; Joerg Schmalenstroeer; Lukas Drude; Jahn Heymann; Reinhold Haeb-Umbach,Poster Session,,chime2018.txt
+3,2018,paper,The ZTSpeech system for CHiME-5 Challenge: A far-field speech recognition system with front-end and robust back-end,Chenxing Li; Tieqiang Wang,Poster Session,,chime2018.txt
+3,2018,paper,The SHNU system for the CHiME-5 Challenge,Yanhua Long; Renke He,Poster Session,,chime2018.txt
+3,2018,paper,Robust network structures for acoustic model on CHiME5 Challenge dataset,Alim Misbullah,Poster Session,,chime2018.txt
+3,2018,paper,NMF based front-end processing in multi-channel distant speech recognition,Nikhil Mohanan; Premanand Nayak; Rajbabu Velmurugan; Preeti Rao; Sonal Joshi; Ashish Panda; Meet Soni; Rupayan Chakraborty; Sunilkumar Kopparapu,Poster Session,,chime2018.txt
+3,2018,paper,DA-IICT/IIITV system for the 5th CHiME 2018 Challenge,Ankur Patil; Maddala V. Siva Krishna; Mehak Piplani; Pulikonda Aditya Sai; Hardik B. Sailor; Hemant A. Patil,Poster Session,,chime2018.txt
+3,2018,paper,The NDSC transcription system for the 2018 CHiME-5 Challenge,Dan Qu; Cheng-Ran Liu; Xu-Kiu Yang; Wen-lin Zhang,Poster Session,,chime2018.txt
+3,2018,paper,Multiple beamformers with ROVER for the CHiME-5 Challenge,Sining Sun; Yangyang Shi; Ching-Feng Yeh; Suliang Bu; Mei-Yuh Hwang; Lei Xie,Poster Session,,chime2018.txt
+3,2018,paper,Channel-selection for distant-speech recognition on CHiME-5 dataset,Hannes Unterholzner; Lukas Pfeifenberger; Franz Pernkopf; Marco Matassoni; Alessio Brutti; Daniele Falavigna,Poster Session,,chime2018.txt
+3,2018,session,Keynote: John H.L. Hansen,,,,chime2018.txt
+3,2018,keynote,Robust speaker diarization and recognition in naturalistic data streams: Challenges for multi-speaker tasks & learning spaces,John H L Hansen,Keynote: John H.L. Hansen,,chime2018.txt
+3,2018,session,Organizers,,,,chime2018.txt
+3,2018,talk,Organizing committee,Jon Barker (organizer); Shinji Watanabe (organizer); Emmanuel Vincent (organizer),Organizers,,chime2018.txt
+4,2020,session,Oral Session 1,,,,chime2020.txt
+4,2020,paper,Overview of the 6th CHiME Challenge,Shinji Watanabe; Michael Mandel; Jon Barker; Emmanuel Vincent,Oral Session 1,,chime2020.txt
+4,2020,paper,CHiME-6 Challenge: Tackling Multispeaker Speech Recognition for Unsegmented Recordings,Shinji Watanabe; Michael Mandel; Jon Barker; Emmanuel Vincent; Ashish Arora; Xuankai Chang; Sanjeev Khudanpur; Vimal Manohar; Daniel Povey; Desh Raj; David Snyder; Aswin Shanmugam Subramanian; Jan Trmal; Bar Ben Yair; Christoph Boeddeker; Zhaoheng Ni; Yusuke Fujita; Shota Horiguchi; Naoyuki Kanda; Takuya Yoshioka; Neville Ryant,Oral Session 1,,chime2020.txt
+4,2020,paper,The IOA Systems for CHiME-6 Challenge,Hangting Chen; Pengyuan Zhang; Qian Shi; Zuozhen Liu,Oral Session 1,,chime2020.txt
+4,2020,paper,The OPPO System for CHiME-6 Challenge,Xiaoming Ren; Huifeng Zhu; Liuwei Wei; Linju Yang; Ming Yu; Chenxing Li; Dong Wei; Jie Hao,Oral Session 1,,chime2020.txt
+4,2020,paper,The Qdreamer Systems for CHiME-6 Challenge,Haoyuan Tang; Huanliang Wang; Jiajun Wang; Li Zhang; Jia Bin; Zhi Li,Oral Session 1,,chime2020.txt
+4,2020,session,Keynote 1: Leibny Paola Garcia Perara,,,,chime2020.txt
+4,2020,keynote,"Diarization, the Missing Link in Speech Technologies",Leibny Paola Garcia Perera,Keynote 1: Leibny Paola Garcia Perara,,chime2020.txt
+4,2020,session,Oral Session 2,,,,chime2020.txt
+4,2020,paper,The USTC-NELSLIP Systems for CHiME-6 Challenge,Jun Du; Yan-Hui Tu; Lei Sun; Li Chai; Xin Tang; Mao-Kui He; Feng Ma; Jia Pan; Jian-Qing Gao; Dan Liu; Chin-Hui Lee; Jing-Dong Chen,Oral Session 2,,chime2020.txt
+4,2020,paper,The CW-XMU System For CHiME-6 Challenge,Xuerui Yang; Yongyu Gao; Shi Qiu; Song Li; Qingyang Hong; Xuesong Liu; Lin Li; Dexin Liao; Hao Lu; Feng Tong; Qiuhan Guo; Huixiang Huang; Jiwei Li,Oral Session 2,,chime2020.txt
+4,2020,paper,The Academia Sinica Systems of Speech Recognition and Speaker Diarization for the CHiME-6 Challenge,Hung-Shin Lee; Yu-Huai Peng; Pin-Tuan Huang; Ying-Chun Tseng; Chia-Hua Wu; Yu Tsao; Hsin-Min Wang,Oral Session 2,,chime2020.txt
+4,2020,paper,LEAP Submission to CHiME-6 ASR Challenge,Anirudh Sreeram; Anurenjan Purushothaman; Rohit Kumar; Sriram Ganapathy,Oral Session 2,,chime2020.txt
+4,2020,session,Keynote 2: Dong Yu,,,,chime2020.txt
+4,2020,keynote,Solving Cocktail Party Problem – From Single Modality to Multi-Modality,Dong Yu,Keynote 2: Dong Yu,,chime2020.txt
+4,2020,session,Oral Session 3,,,,chime2020.txt
+4,2020,paper,The STC System for the CHiME-6 Challenge,Ivan Medennikov; Maxim Korenevsky; Tatiana Prisyach; Yuri Khokhlov; Mariya Korenevskaya; Ivan Sorokin; Tatiana Timofeeva; Anton Mitrofanov; Andrei Andrusenko; Ivan Podluzhny; Aleksandr Laptev; Aleksei Romanenko,Oral Session 3,,chime2020.txt
+4,2020,paper,Towards a Speaker Diarization System for the CHiME 2020 Dinner Party Transcription,Christoph Boeddeker; Tobias Cord-Landwehr; Jens Heitkaemper; Cătălin Zorilă; Reinhold Haeb-Umbach,Oral Session 3,,chime2020.txt
+4,2020,paper,The JHU Multi-Microphone Multi-Speaker ASR System for the CHiME-6 Challenge,Ashish Arora; Desh Raj; Aswin Shanmugam Subramanian; Ke Li; Bar Ben Yair; Matthew Maciejewski; Piotr Zelasko; Leibny Paola Garcia Perera; Shinji Watanabe; Sanjeev Khudanpur,Oral Session 3,,chime2020.txt
+4,2020,paper,CUNY Speech Diarization System for the CHiME-6 Challenge,Zhaoheng Ni; Michael Mandel,Oral Session 3,,chime2020.txt
+4,2020,paper,BUT System for CHiME-6 Challenge,"Katerina Zmolikova; Martin Kocour; Federico Landini; Karel Benes; Martin Karafiat; Hari Krishna Vydana; Alicia Lozano-Diez; Oldřich Plchot; Murali Karthick Baskar; Ján Svec; Ladislav Mosner; Vladimir Malenovský; Lukáš Burget; Bolaji Yusuf; Ondrej Novotný; František Grezl; Igor Szoke; Jan ""Honza"" Černocký",Oral Session 3,,chime2020.txt
+4,2020,paper,Toshiba’s Speech Recognition System for the CHiME 2020 Challenge,Cătălin Zorilă; Mohan Li; Daichi Hayakawa; Min Liu; Ning Ding; Rama Doddipatla,Oral Session 3,,chime2020.txt
+4,2020,session,Organizers,,,,chime2020.txt
+4,2020,talk,Organizing committee,Jon Barker (organizer); Emmanuel Vincent (organizer); Shinji Watanabe (organizer); Michael Mandel (organizer),Organizers,,chime2020.txt
+5,2023,session,Keynote 1: Wei-Ning Hsu,,,,chime2023.txt
+5,2023,keynote,Multimodal and Large-Scale Generative Models for Enhancement,Wei-Ning Hsu,Keynote 1: Wei-Ning Hsu,,chime2023.txt
+5,2023,session,Task Overviews,,,,chime2023.txt
+5,2023,paper,The CHiME-7 DASR Challenge: Distant Meeting Transcription with Multiple Devices in Diverse Scenarios,Samuele Cornell; Matthew S Wiesner; Shinji Watanabe; Desh Raj; Xuankai Chang; Leibny Paola Garcia Perera; Yoshiki Masuyam; Zhong-Qiu Wang; Stefano Squartini; Sanjeev Khudanpur,Task Overviews,,chime2023.txt
+5,2023,paper,The CHiME-7 UDASE task: Unsupervised domain adaptation for conversational speech enhancement,Simon Leglaive; Léonie Borne; Efthymios Tzinis; Mostafa Sadeghi; Matthieu Fraticelli; Scott Wisdom; Manuel Pariente; Daniel Pressnitzer; John Hershey,Task Overviews,,chime2023.txt
+5,2023,session,Oral Session,,,,chime2023.txt
+5,2023,paper,The USTC-NERCSLIP Systems for CHiME-7 Challenge,Ruoyu Wan; Mao-Kui He; Jun Du; Hengshun Zhou; Shutong Niu; Hang Chen; Yanyan Yue; Gaobin Yang; Shilong Wu; Lei Sun; Yanhui Tu; Haitao Tang; Shuangqing Qian; Tian Gao; Mengzhi Wang; Genshun Wan; Jia Pan; Jianqing Gao; Chin-Hui Lee,Oral Session,,chime2023.txt
+5,2023,paper,The NWPU-ByteAudio System for CHiME-7 Task 2 UDASE Challenge,Zihan Zhang; Runduo Han; Ziqian Wang; Xianjun Xia; Yijian Xiao; Lei Xie,Oral Session,,chime2023.txt
+5,2023,paper,The IACAS-Thinkit System for CHiME-7 Challenge,Lingxuan Ye; Haitian Lu; Gaofeng Cheng; Yifan Chen; Zengqiang Shang; Xuyuan Li,Oral Session,,chime2023.txt
+5,2023,paper,MeetEval: A Toolkit for Computation of Word Error Rates for Meeting Transcription Systems,Thilo von Neumann; Christoph Boeddeker; Marc Delcroix; Reinhold Haeb-Umbach,Oral Session,,chime2023.txt
+5,2023,session,Keynote 2: Naomi Harte,,,,chime2023.txt
+5,2023,keynote,Understanding Speech in Everyday Environments – Is Multimodality the Answer?,Naomi Harte,Keynote 2: Naomi Harte,,chime2023.txt
+5,2023,session,Poster Session,,,,chime2023.txt
+5,2023,paper,The University of Sheffield CHiME-7 UDASE Challenge Speech Enhancement System,George L. Close; William Ravenscroft; Thomas Hain; Stefan Goetze,Poster Session,,chime2023.txt
+5,2023,paper,The SGU Systems for the CHiME-7 UDASE Challenge,Jaehoo Jang; Myoung-Wan Koo,Poster Session,,chime2023.txt
+5,2023,paper,NTT Multi-Speaker ASR System for the DASR Task of CHiME-7 Challenge,Naoyuki Kamo; Naohiro Tawara; Kohei Matsuura; Takanori Ashihara; Takafumi Moriya; Atsunori Ogawa; Hiroshi Sato; Tsubasa Ochiai; Atsushi Ando; Rintaro Ikeshita; Takatomo Kano; Marc Delcroix; Tomohiro Nakatani; Taichi Asami; Shoko Araki,Poster Session,,chime2023.txt
+5,2023,paper,Multi-stage diarization refinement for the CHiME-7 DASR scenario,Christoph Boeddeker; Tobias Cord-Landwehr; Thilo von Neumann; Reinhold Haeb-Umbach,Poster Session,,chime2023.txt
+5,2023,paper,The CHiME-7 Challenge: System Description and Performance of NeMo Team’s DASR System,Tae Jin Park; He Huang; Ante Jukić; Kunal Dhawan; Krishna C. Puvvada; Nithin Rao Koluguri; Nikolay Karpov; Aleksandr Laptev; Jagadeesh Balam; Boris Ginsburg,Poster Session,,chime2023.txt
+5,2023,paper,The NPU System for DASR Task of CHiME-7 Challenge,Bingshen Mu; Pengcheng Guo; He Wang; Yangze Li; Yang Li; Pan Zhou; Wei Chen; Lei Xie,Poster Session,,chime2023.txt
+5,2023,paper,BUT CHiME-7 system description,Martin Karafiat; Karel Veselý; Igor Szoke; Ladislav Mosner; Karel Benes; Marcin Witkowski; Ricardo German Barchi; Leonardo D. Pepino,Poster Session,,chime2023.txt
+5,2023,paper,The University of Cambridge System for the CHiME-7 DASR Task,Keqi Deng; Xianrui Zheng; Phil Woodland,Poster Session,,chime2023.txt
+5,2023,paper,Do We Hyperarticulate on Zoom?,Sam O’Connor Russell; Ayushi Pandey; Naomi Harte,Poster Session,,chime2023.txt
+5,2023,paper,Property-Aware Multi-Speaker Data Simulation: A Probabilistic Modelling Technique for Synthetic Data Generation,Tae Jin Park; He Huang; Coleman Hooper; Nithin Rao Koluguri; Kunal Dhawan; Ante Jukić; Jagadeesh Balam; Boris Ginsburg,Poster Session,,chime2023.txt
+5,2023,paper,STCON System for the CHiME-7 Challenge,Tatiana Prisyach; Yuri Khokhlov; Maxim Korenevsky; Anton Mitrofanov; Tatiana Timofeeva; Ilia Odegov; Rauf Nasretdinov; Iurii Lezhenin; Dmitriy Miroshnichenko; Arsenii Karelin; Mariya Mitrofanova; Roman Svechnikov; Sergey Novoselov; Aleksei Romanenko,Poster Session,,chime2023.txt
+5,2023,session,Organizers,,,,chime2023.txt
+5,2023,talk,Organizing committee,Jon Barker (organizer); Emmanuel Vincent (organizer); Shinji Watanabe (organizer); Michael Mandel (organizer); Marc Delcroix (organizer); Leibny Paola Garcia Perera (organizer),Organizers,,chime2023.txt
+6,2024,session,Task Overviews,,,,chime2024.txt
+6,2024,paper,The CHiME-8 DASR Challenge for Generalizable and Array Agnostic Distant Automatic Speech Recognition and Diarization,Samuele Cornell; Tae Jin Park; He Huang; Christoph Boeddeker; Xuankai Chang; Matthew Maciejewski; Matthew S Wiesner; Leibny Paola Garcia Perera; Shinji Watanabe,Task Overviews,,chime2024.txt
+6,2024,paper,"NOTSOFAR-1 Challenge: New Datasets, Baseline, and Tasks for Distant Meeting Transcription",Alon Vinnikov; Amir Ivry Mark; Aviv Hurvitz; Igor Abramovski; Sharon Koubi; Ilya Gurvich; Shai Peer; Xiong Xiao; Benjamin Elizalde; Naoyuki Kanda; Xiaofei Wang; Shalev Shaer; Stav Yagev; Yossi Asher; Sunit Sivasankaran; Yifan Gong; Min Tang; Huaming Wang; Eyal Krupka,Task Overviews,,chime2024.txt
+6,2024,paper,The CHiME-8 MMCSG Challenge: Multi-modal conversations in smart glasses,Katerina Zmolikova; Simone Merello; Kaustubh Kalgaonkar; Ju Lin; Niko Moritz; Pingchuan Ma; Ming Sun; Honglie Chen; Antoine Saliou; Stavros Petridis; Christian Fuegen; Michael Mandel,Task Overviews,,chime2024.txt
+6,2024,session,Poster Session 1,,,,chime2024.txt
+6,2024,paper,STCON System for the CHiME-8 Challenge,Anton Mitrofanov; Tatiana Prisyach; Tatiana Timofeeva; Sergey Novoselov; Maxim Korenevsky; Yuri Khokhlov; Artem Akulov; Aleksandr Anikin; Roman Khalili; Iurii Lezhenin; Aleksandr Melnikov; Dmitriy Miroshnichenko; Nikita Mamaev; Ilya Odegov; Olga Rudnitskaya; Aleksei Romanenko,Poster Session 1,,chime2024.txt
+6,2024,paper,BUT/JHU System Description for CHiME-8 NOTSOFAR-1 Challenge,Alexander Polok; Dominik Klement; Jiangyu Han; Šimon Sedláček; Bolaji Yusuf; Matthew Maciejewski; Matthew S Wiesner; Lukáš Burget,Poster Session 1,,chime2024.txt
+6,2024,paper,ToTaTo System Descriptions for the NOTSOFAR1 Challenge,Joonas Kalda; Tanel Alumae; Séverin Baroudi; Martin Lebourdais; Hervé Bredin; Ricard Marxer,Poster Session 1,,chime2024.txt
+6,2024,paper,System Description of NJU-AALab's Submission for the CHiME-8 NOTSOFAR-1 Challenge,Qinwen Hu; Tianchi Sun; Xinan Chen; Xiaobin Rong; Jing Lu,Poster Session 1,,chime2024.txt
+6,2024,paper,The USTC-NERCSLIP Systems for the CHiME-8 NOTSOFAR-1 Challenge,Shutong Niu; Ruoyu Wang; Jun Du; Gaobin Yang; Yanhui Tu; Siyuan Wu; Shuangqing Qian; Huaxin Wu; Haitao Xu; Xueyang Zhang; Guolong Zhong; Xindi Yu; Jieru Chen; Mengzhi Wang; Di Cai; Tian Gao; Genshun Wan; Feng Ma; Jia Pan; Jianqing Gao,Poster Session 1,,chime2024.txt
+6,2024,paper,The NPU-TEA System Report for the CHiME-8 MMCSG Challenge,Kaixun Huang; Wei Rao; Yue Li; Hongji Wang; Shen Huang; Yannan Wang; Lei Xie,Poster Session 1,,chime2024.txt
+6,2024,paper,The USTC-NERCSLIP Systems for the CHiME-8 MMCSG Challenge,Ya Jiang; Hongbo Lan; Jun Du; Qing Wang; Shutong Niu,Poster Session 1,,chime2024.txt
+6,2024,paper,The NPU-TEA System for the CHiME-8 NOTSOFAR-1 Challenge,Kaixun Huang; Yue Li; Ziqian Wang; Hongji Wang; Wei Rao; Zhaokai Sun; Zhiyuan Tang; Shen Huang; Yannan Wang; Tao Yu; Lei Xie; Shi-dong Shang,Poster Session 1,,chime2024.txt
+6,2024,paper,The Sounds of Home: A Speech-Removed Residential Audio Dataset for Sound Event Detection,Gabriel Bibbó; Thomas Deacon; Arshdeep Singh; Mark D. Plumbley,Poster Session 1,,chime2024.txt
+6,2024,session,Keynote: Hung-yi Lee,,,,chime2024.txt
+6,2024,keynote,Teaching Foundation Models New Skills: Insights and Experiences,Hung-yi Lee,Keynote: Hung-yi Lee,,chime2024.txt
+6,2024,session,Poster Session 2,,,,chime2024.txt
+6,2024,paper,The Fano Labs System for the CHiME-8 NOTSOFAR-1 Challenge Single-channel Track,Samuel J Broughton; Lahiru T Samarakoon; Harrison Zhu,Poster Session 2,,chime2024.txt
+6,2024,paper,The NAIST System for the CHiME-8 NOTSOFAR-1 Task,Yuta Hirano; Mau Nguyen; Kakeru Azuma; Jan Meyer Saragih; Sakriani Sakti,Poster Session 2,,chime2024.txt
+6,2024,paper,The FOSAFER system for the CHiME-8 MMCSG Challenge,Shangkun Huang; Dejun Zhang; Yankai Wang; Jing Deng; Rong Zheng,Poster Session 2,,chime2024.txt
+6,2024,paper,NTT Multi-Speaker ASR System for the DASR Task of CHiME-8 Challenge,Naoyuki Kamo; Naohiro Tawara; Atsushi Ando; Takatomo Kano; Hiroshi Sato; Rintaro Ikeshita; Takafumi Moriya; Shota Horiguchi; Kohei Matsuura; Atsunori Ogawa; Alexis Plaquet; Takanori Ashihara; Tsubasa Ochiai; Masato Mimura; Marc Delcroix; Tomohiro Nakatani; Taichi Asami; Shoko Araki,Poster Session 2,,chime2024.txt
+6,2024,paper,The SEUEE System for the CHiME-8 MMCSG Challenge,Cong Pang; Feifei Xiong; Ye Ni; Lin Zhou; Jinwei Feng,Poster Session 2,,chime2024.txt
+6,2024,session,Organizers,,,,chime2024.txt
+6,2024,talk,Organizing committee,Jon Barker (organizer); Shinji Watanabe (organizer); Michael Mandel (organizer); Marc Delcroix (organizer); Leibny Paola Garcia Perera (organizer),Organizers,,chime2024.txt
+7,2026,session,Task 1 MCoRec,,,,chime2026.txt
+7,2026,paper,The USTC-NERCSLIP Systems for the CHiME-9 MCoRec Challenge,Ya Jiang; Ruoyu Wang; Jingxuan Zhang; Jun Du; Yi Han; Zihao Quan; Hang Chen; Yeran Yang; Kongzhi Zheng; Zhuo Chen; Yanhui Tu; Shutong Niu; Changfeng Xi; Mengzhi Wang; Zhongbin Wu; Jieru Chen; Henghui Zhi; Weiyi Shi; Shuhang Wu; Genshun Wan; Jia Pan; Jianqing Gao,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,BUT System Description for CHiME-9 MCoRec Challenge,Dominik Klement; Alexander Polok; Nguyen Hai Phong; Prachi Singh; Lukáš Burget,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,The SUSTech AILab System Description for CHiME-9 MCoRec Challenge,Tongtao Ling; Pengjie Shen; Zhong-Qiu Wang,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,Conversation Clustering by Mutual Gaze Estimation and AV-ASR by Dual Model Output Fusion,Zhengyang Li; Aziz Hakiri; Zehang Wu; Thomas Graave; Ernst Seidel; Yihui Fu; Björn Möller; Patrick Blumenberg; Tim Fingscheidt,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,Science Tokyo CHiME-9 MCoRec System Description,Roland Hartanto; Daichi Nitsu; Nhu Minh Phuong Dinh; Koichi Shinoda,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,The NJU-AALAB Systems for the CHiME-9 MCoRec Challenge,Zeyan Song; Yushi Wang; Jing Lu,Task 1 MCoRec,,chime2026.txt
+7,2026,paper,The AUVIS System for the CHiME-9 Multi-Modal Context-aware Recognition (MCoRec) Challenge,Sean Ackermann; Michael Becker; Erol Celik; Magdalena Eggers; Johannes Anton Kaiser; Hendrik Leddin; Adrian Nowak; Alexander Reimann; Dagmar Schönenberg; Johanna Schulze; Alison Vanzetta; Alexandra Wasilkow; Stefan Goetze,Task 1 MCoRec,,chime2026.txt
+7,2026,session,Task 2 ECHI,,,,chime2026.txt
+7,2026,paper,"A Three-Stage System for CHiME-9 ECHI: Self-Interference Suppression, Target Speaker Extraction, and Post-Processing",Fei Zhao; Changjiang Zhao; Zhenlong Guo; Wenzheng Zhang; Yongjie Yan; Xueliang Zhang,Task 2 ECHI,,chime2026.txt
+7,2026,paper,Reinforcement Learning for Multi-Channel Speech Enhancement,Afrooz Haghbin; Rodney Vaughan,Task 2 ECHI,,chime2026.txt
+7,2026,paper,A Low-Latency Multi-Stage MIMO System with Cross-beam Interaction for CHiME-9 Task 2 (ECHI),Yan-Hui Tu; Rui He; Lele Xu; Xiao Wang; Changyin Sun; Yi Fang,Task 2 ECHI,,chime2026.txt
+7,2026,paper,A Unified Latency-Flexible Framework with a Causal Mamba Core for Multichannel Speech Enhancement,Rong Chao; Zeen Jhou; You-Jin Li; Sung-Feng Huang; Moreno La Quatra; Sabato Marco Siniscalchi; Wen-Huang Cheng; Szu-Wei Fu; Yu Tsao,Task 2 ECHI,,chime2026.txt
+7,2026,paper,Training Low-Latency Target Speech Extraction for Wearable Devices Using Phase- and Amplitude-Aligned Data in the CHiME-9 ECHI Task,Dengxiang Hu; Tomohiro Nakatani; Naoyuki Kamo; Marc Delcorix; Tsubasa Ochiai; Shoji Makino,Task 2 ECHI,,chime2026.txt
+7,2026,paper,A Multichannel Band-split Recurrent Architecture for Real-time Speaker-conditioned Speech Enhancement,Zeen Jhou; Rong Chao; You-Jin Li; Yu Tsao,Task 2 ECHI,,chime2026.txt
+7,2026,paper,Perceptually Motivated Low-Latency Target Speaker Extraction for CHiME-9 ECHI,Prachi Sharma; Ferdinand Campe; Dorothea Kolossa,Task 2 ECHI,,chime2026.txt
+7,2026,session,Organizers,,,,chime2026.txt
+7,2026,talk,Organizing committee,Jon Barker (organizer); Shinji Watanabe (organizer); Michael Mandel (organizer); Marc Delcroix (organizer); Leibny Paola Garcia Perera (organizer),Organizers,,chime2026.txt

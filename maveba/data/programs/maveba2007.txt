@@ -1,0 +1,69 @@
+# MAVEBA 2007
+# source: https://www.isca-archive.org/maveba_2007/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Theoretical Models I, II |
+Towards the simulation of pathological voice qualities | S. Ben Elhadj Fraj {S. Ben Elhadj Fraj Dblpfgxjcdi}; Francis Grenez {Francis Grenez Dblpgdxbiac}; Jean Schoentgen {Jean Schoentgen Dblpcjxdjeh}
+A mathematical model for accurate measurement of jitter | Miltiadis Vasilakis {Miltiadis Vasilakis Dblpbedxhiie}; Yannis Stylianou {Yannis Stylianou Dblpbexbcaj}
+Towards a temporal high-resolution formant analysis | Wolfgang Wokurek {Wolfgang Wokurek Dblpjgxdcjc}
+Improvement of source-tract decomposition of speech using analogy with LF model for glottal source and tube model for vocal tract | T. Dubuisson {T. Dubuisson Dblpiexhcgg}; Thierry Dutoit {Thierry Dutoit Dblphjxcfgj}
+Methodology of fundamental frequency extraction and analysis using microphone speech signal and vocal tract model | Zygmunt Ciota {Zygmunt Ciota Dblpaaxfgfj}
+A fluid-structure interaction model of vocal fold oscillation | A. Gömmel {A. Gömmel Dblpbedxhieg}; C. Butenweg {C. Butenweg Dblpbedxhigg}; Malte Kob {Malte Kob Dblpidxjfac}
+Estimation of a physical model of the vocal folds via dynamic programming techniques | E. Marchetto {E. Marchetto Dblpbedxhiia}; Federico Avanzini {Federico Avanzini Dblpeexfcfe}; Carlo Drioli {Carlo Drioli Dblpbcxcige}
+@session Pathology Detection/Classification I, II |
+Physical and perceptual correlates of voice using acoustic analysis | Peter J. Murphy {Peter J. Murphy Dblpjjxedjd}
+The effect of visible speech on perceptual rating of pathological voices, and on correlation between perception and acoustics | Philippe H. Dejonckere {Philippe H. Dejonckere Dblpigxhdei}; J. W. M. A. F. Martens {J. W. M. A. F. Martens Dblpbedxhijc}; H. Versnel {H. Versnel Dblpbedxhidh}; M. B. J. Moerman {M. B. J. Moerman Dblpbedxggcc}
+Automatic detection of voice impairments from text-dependent running speech using a discriminative approach | Juan Ignacio Godino-Llorente {Juan Ignacio Godino-Llorente Dblpcfxbjjg}; Rubén Fraile {Rubén Fraile Dblpjgxegeg}; Nicolás Sáenz-Lechón {Nicolás Sáenz-Lechón Dblphexhfd}; Víctor Osma-Ruiz {Víctor Osma-Ruiz Dblpdexejib}; Pedro Gómez-Vilda {Pedro Gómez-Vilda Dblpjbxfgdb}
+Early detection of voice diseases via a web-based system | F. Amato {F. Amato Dblpefxchebyb}; Mario Cannataro {Mario Cannataro Dblpcxmariocannataro}; C. Cosentino {C. Cosentino Dblpddxffi}; A. Garozzo {A. Garozzo Dblpaixbccg}; N. Lombardo {N. Lombardo Dblpgixeecc}; Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; F. Montefusco {F. Montefusco Dblphbxbbaee}; G. Tradigo {G. Tradigo Dblpjfxbhhi}; Pierangelo Veltri {Pierangelo Veltri Dblpvxpierangeloveltri}
+Visualization of normal and pathological speech data | J. C. Goddard {J. C. Goddard Dblpdhxjcjg}; F. M. Martínez {F. M. Martínez Dblpbedxhifj}; G. Schlotthauer {G. Schlotthauer Dblpgcxhgbe}; M. E. Torres {M. E. Torres Dblphaxhgbe}; H. L. Rufiner {H. L. Rufiner Dblpfjxdidh}
+A clinical comparison between MDVP and Praat softwares: is there a difference? | O. Amir; M. Wolf {M. Wolf Dblpgjxbabf}; N. Amir {N. Amir Dblpgdxjdcj}
+Detecting pathology in the glottal spectral signature of female voice | Pedro Gómez-Vilda {Pedro Gómez-Vilda Dblpjbxfgdb}; Roberto Fernández-Baíllo {Roberto Fernández-Baíllo Dblpbfxehgh}; R. Martínez {R. Martínez Dblpbfxgdja}; C. Muñoz; L. M. Mazaira; A. Álvarez {A. Álvarez Dblpfdxbijh}; Juan Ignacio Godino-Llorente {Juan Ignacio Godino-Llorente Dblpcfxbjjg}
+A physiological basis for two group, healthy male voicing identified using spectral approximate entropy | C. J. Moore {C. J. Moore Dblphixdii}; Kathiresan Manickam {Kathiresan Manickam Dblpjgxddae}; N. Slevin {N. Slevin Dblpcdxdhdb}
+Fuzzy wavelet packet based feature extraction method applied to pathological voice signals classification | B. S. Aghazadeh; H. Khadivi Heris; H. Ahmadi; M. Nikkhah-Bahrami
+Multiple feature sets and genetic search based discrimination of pathological voices | M. Bacauskiene {M. Bacauskiene Dblpghxgggj}; Adas Gelzinis {A. Gelzinis Dblpdixgdi}; M. Kaseta {M. Kaseta Dblpcjxiaja}; M. Kovalenko {M. Kovalenko Dblpcfxigdf}; R. Pribuisiene {R. Pribuisiene Dblpbedxhiic}; V. Uloza {V. Uloza Dblpjfxfihf}; Antanas Verikas {Antanas Verikas Dblpvxantanasverikas}
+@session Mechanical Models I, II |
+Three-dimensional finite element modelling of vocal folds vibration in the human larynx | T. Vampola {T. Vampola Dblpbedxhiid}; Jaromír Horáček {Jaromír Horáček Dblphbxiedi}; I. Klepáček {I. Klepáček Dblpbedxhidi}
+Relating vocal fold amplitude of vibration to skin acceleration level on the anterior neck | P. S. Popolo {P. S. Popolo Dblpbedxhija}; Ingo R. Titze {Ingo R. Titze Dblpihxhbfb}
+Improved fold closure in mass-spring low-dimensional glottal models | Carlo Drioli {Carlo Drioli Dblpbcxcige}; Federico Avanzini {Federico Avanzini Dblpeexfcfe}
+Numerical simulation of airflow through the oscillating glottis | P. Punčochářová; Jaromír Horáček {Jaromír Horáček Dblphbxiedi}; K. Kozel {K. Kozel Dblpibxejed}; J. Fürst {J. Fürst Dblpfhxcfcb}
+Recording speech during magnetic resonance imaging | T. Lukkari {T. Lukkari Dblpbedxhijj}; J. Malinen {J. Malinen Dblpjhxbaccg}; P. Palo {P. Palo Dblphaxbaccf}
+Articulatory oral space measures using the modified a-space | Luis M. T. Jesus {Luis M. T. Jesus Dblpfaxcjfb}; André Araújo {André Araújo Dblphfxbbcidye}; Isabel M. Costa {Isabel M. Costa Dblpaexjcei}
+Mucosal waves on the vocal folds: conceptualization based on videokymography | J. G. Švec {J. G. Švec Dblpehxjcjf}; M. Frič {M. Fric Dblpbedxhifa}; F. Šram {F. Šram Dblpbdxjcjh}; H. K. Schutte {H. K. Schutte Dblpbedxhiej}
+A biomechanical model of the face including muscles for the prediction of deformations during speech production | Julie Groleau {Julie Groleau Dblpbedxhjad}; Matthieu Chabanas {Matthieu Chabanas Dblpjjxdaig}; Christophe Marécaux {Christophe Marécaux Dblpghxcdg}; Natacha Payrard {Natacha Payrard Dblpbedxhifc}; Brice Segaud {Brice Segaud Dblpbedxhifd}; Michel Rochette {Michel Rochette Dblpdexfffd}; Pascal Perrier {Pascal Perrier Dblpadxebhe}; Yohan Payan {Yohan Payan Dblpaixcbaj}
+PIV measurements of velocity fields in glottis on a physical vocal fold model | P. Šidlof {P. Šidlof Dblpbedxhief}; Olivier Doaré {Olivier Doaré Dblpbedxhigi}; Olivier Cadot {Olivier Cadot Dblpbedxhide}; Antoine Chaigne {Antoine Chaigne Dblpbedxhifb}; Jaromír Horáček {Jaromír Horáček Dblphbxiedi}
+@session Poster Session |
+Advanced voice assessment. a prospective case-control study of jitter%, shimmer% and Qx%, glottis closure cohesion factor (spead by laryngograph ltd.) and long time average spectra | Mette Pedersen {Mette Pedersen Dblpbedxhiib}; Kasper Munck {Kasper Munck Dblpbedxhihj}
+Pre-post surgery evaluation based on the profile of glottal source | Roberto Fernández-Baíllo {Roberto Fernández-Baíllo Dblpbfxehgh}; Pedro Gómez-Vilda {Pedro Gómez-Vilda Dblpjbxfgdb}; C. Ramirez; B. Scola {B. Scola Dblpbfhxgccd}
+Data warehouse for prosody features | Jana Krutišová {Jana Krutišová Dblpbedxgfjd}; Jana Klečková {Jana Klečková Dblpafxdhci}
+Detection of pathological diseases using a parametric model of vocal folds and neural networks | P. Chytil {P. Chytil Dblpbedxhidb}; Cheolwoo Jo {Cheolwoo Jo Dblpdfxbhgg}; K. Drake {K. Drake Dblpbedxhije}; D. Graville {D. Graville Dblpbedxhifh}; M. Wax {M. Wax Dblpbedxhidc}; M. Pavel {M. Pavel Dblpbixfigi}
+Characterisation of cough sounds to monitor respiratory infections in intensive pig farming | Sara Ferrari {Sara Ferrari Dblpigxgegg}; Mitchell Silva {Mitchell Silva Dblpbedxhihb}; Marcella Guarino {Marcella Guarino Dblpbedxhidf}; Daniel Berckmans {Daniel Berckmans Dblpchxeehe}
+Use of a biomechanical tongue model to predict the impact of tongue surgery on speech production | Stéphanie Buchaillard {Stéphanie Buchaillard Dblpbdxdfjf}; Muriel Brix {Muriel Brix Dblpbeaxcige}; Pascal Perrier {Pascal Perrier Dblpadxebhe}; Yohan Payan {Yohan Payan Dblpaixcbaj}
+Using nonverbal communication in dialog system | Jana Klečková {Jana Klečková Dblpafxdhci}; Jana Krutišová {Jana Krutišová Dblpbedxgfjd}
+Classification of pathological voice signals using self-similarity based wavelet packet feature extraction and Davies-bouldin criterion | H. Khadivi Heris; B. S. Aghazadeh; M. Nikkhah-Bahrami
+SMS-FESTIVAL: a new TTS framework | Giacomo Sommavilla {Giacomo Sommavilla Dblpjfxbaejf}; Piero Cosi {Piero Cosi Dblpbgxbacj}; Carlo Drioli {Carlo Drioli Dblpbcxcige}; Giulio Paci {Giulio Paci Dblpifxibff}
+Properties of the cepstral peak prominence and its usefulness in vocal quality measurements | C. A. Ferrer {C. A. Ferrer Dblpdbfxgdhf}; M. S. de Bodt {M. S. de Bodt Dblpgexjbhg}; Y. Maryn {Y. Maryn Dblphaxiiah}; P. Van de Heyning {P. Van de Heyning Dblpbedxhiig}; Maria E. Hernández-Díaz Huici {Maria E. Hernández-Díaz Huici Dblpaaxjbhf}
+Correlates of temporal high-resolution formant analysis and glottal excitation in laryngeal dystonia before and after botulinum toxin treatment: a case study | Manfred Pützer {Manfred Pützer Dblpbecxihbi}; Wolfgang Wokurek {Wolfgang Wokurek Dblpjgxdcjc}
+An experiment in vocal tract length estimation | A. Sitchi {A. Sitchi Dblpbedxhijf}; Francis Grenez {Francis Grenez Dblpgdxbiac}; Jean Schoentgen {Jean Schoentgen Dblpcjxdjeh}
+Estimation of output-cost–ratio using an aeroelastic model of voice production | Jaromír Horáček {Jaromír Horáček Dblphbxiedi}; A.-M. Laukkanen {A.-M. Laukkanen Dblpfaxbfbj}; P. Šidlof {P. Šidlof Dblpbedxhief}
+A system for parallel measurement of glottis opening and larynx position | Malte Kob {Malte Kob Dblpidxjfac}; Tobias Frauenrath {Tobias Frauenrath Dblpbcfxebac}
+A multi-purpose user-friendly voice analysis tool: application to lipofilling treatment | Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; Giovanna Cantarella {G. Cantarella Dblphixbagej}
+@session Continuous Speech/Prosody |
+Laryngeal voice quality changes in expression of prominence in continuous speech | M. Airas {M. Airas Dblphbxdga}; Paavo Alku {Paavo Alku Dblpjjxchcg}; M. Vainio {M. Vainio Dblpjexcfbe}
+Spectral transition features in dysarthric speech | María E. Hernández-Díaz Huici {Maria E. Hernández-Díaz Huici Dblpaaxjbhf}; Werner Verhelst {Werner Verhelst Dblpgjxcdff}
+Real-life emotions detection on human-human medical call center interactions | L. Devillers {L. Devillers Dblpcaxedbb}; L. Vidrascu {L. Vidrascu Dblpjfxdicf}
+Estimation of vocal noise and cycle duration jitter in connected speech | A. Alpan {A. Alpan Dblpeexiiba}; Francis Grenez {Francis Grenez Dblpgdxbiac}; Jean Schoentgen {Jean Schoentgen Dblpcjxdjeh}
+@session Neurological Dysfunctions |
+Predicting severity of mental state using vocal output characteristics | M. Landau {M. Landau Dblpbedxhihi}; T. Yingthawornsuk {T. Yingthawornsuk Dblpacxjcfa}; D. Mitchell Wilkes {D. Mitchell Wilkes Dblpafxgifa}; Richard G. Shiavi {Richard G. Shiavi Dblpdfxhjebyb}; R. M. Salomon {R. M. Salomon Dblpbgxjbjd}
+Distinguishing high risk suicidal subjects among depressed subjects using mel-frequency cepstrum coefficients and cross validation technique | H. Kaymaz Keskinpala {H. Kaymaz Keskinpala Dblpabxecfg}; T. Yingthawornsuk {T. Yingthawornsuk Dblpacxjcfa}; D. Mitchell Wilkes {D. Mitchell Wilkes Dblpafxgifa}; Richard G. Shiavi {Richard G. Shiavi Dblpdfxhjebyb}; R. M. Salomon {R. M. Salomon Dblpbgxjbjd}
+@session A-Laryngeal Speech |
+Towards a basic protocol for functional assessment of substitution voices: preliminary results of an international trial | M. B. J. Moerman {M. B. J. Moerman Dblpbedxggcc}; J. P. Martens {J. P. Martens Dblpecxeggd}; D. Chevalier {D. Chevalier Dblpbedxhihg}; G. Friedrich {G. Friedrich Dblpehxbjif}; M. Hess {M. Hess Dblpcfxgidf}; G. Lawson {G. Lawson Dblpbdaxhigi}; A. K. Licht {A. K. Licht Dblpbedxhiii}; F. Ogut {F. Ogut Dblpbedxhifg}; E. Reckenzaun {E. Reckenzaun Dblpbedxhjaf}; M. Remacle {M. Remacle Dblpcgxjbhf}; V. Woisard {V. Woisard Dblpdixbagej}; Philippe H. Dejonckere {Philippe H. Dejonckere Dblpigxhdei}
+Pitch contour from formants for alaryngeal speech | Martin Hagmüller {Martin Hagmüller Dblpehxffgj}
+@session Newborn Infant Cry |
+Analysis of noise in cry signal using frequency and time-frequency tools | F. M. Martínez {F. M. Martínez Dblpbedxhifj}; J. J. Azpiroz {J. J. Azpiroz Dblpbedxhjaj}; A. E. Martínez {A. E. Martínez Dblpgexfjgb}
+Blood oxygenation vs. cry in preterm newborn infants | L. Bocchi {L. Bocchi Dblpgixgbhf}; L. Spaccaterra {L. Spaccaterra Dblpbedxhiif}; S. Orlandi {S. Orlandi Dblpbecxihac}; F. Acciai {F. Acciai Dblpbedxhicj}; F. Favilli {F. Favilli Dblpbedxhiji}; E. Atrei {E. Atrei Dblpbedxhjba}; Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; G. P. Donzelli {G. Donzelli Dblpbedxgfed}
+Towards a cry classification based on articulated signal processing | Sergio Daniel Cano Ortiz {Sergio D. Cano Ortiz Dblphdxciea}; Israel Suaste; Daniel Escobedo {Daniel Escobedo Dblpbbfxhgfh}; Taco Ekkel {Taco Ekkel Dblpgixbbhg}; Carlos Alberto Reyes García {Carlos Alberto Reyes García Dblpiaxejib}
+@session Non-Human Sounds |
+Vocal tract modeling as a tool to investigate species-specific cues in vocalization | M. Gamba {M. Gamba Dblpbedxhife}; J. Medard {J. Medard Dblpbedxhjai}; H. Andriamialison {H. Andriamialison Dblpbedxhihd}; G. Rakotoarisoa {G. Rakotoarisoa Dblpbedxhich}; C. Giacoma {C. Giacoma Dblpbedxhiei}
+@session Singing Voice |
+Objective analysis of the singing voice as related to singer posture | T. Sangiorgi {T. Sangiorgi Dblpbedxhigf}; L. Mazzei {L. Mazzei Dblphixjead}; F. Felici {F. Felici Dblpigxfbhf}; S. Lapi {S. Lapi Dblpffxbacdc}; G. Testi {G. Testi Dblpbedxhigd}; Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; Piero Bruscaglioni {Piero Bruscaglioni Dblpddxbaahj}
+mozart's voice - a cultural appetizer | Philippe H. Dejonckere {Philippe H. Dejonckere Dblpigxhdei}

@@ -1,0 +1,31 @@
+# SLTU 2010
+# source: https://www.isca-archive.org/sltu_2010/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Papers |
+@invited BISTRA: Malay-English bidirectional speech translation | Haizhou Li {Haizhou Li Dblpdgxebbi}
+@invited Towards building effective language translation systems | Ruhi Sarikaya {Ruhi Sarikaya Dblpgixfjfd}
+@invited Speech translators for humanitarian projects | Alexander Waibel {Alex Waibel Dblpaixcefg}
+@session Contributed Papers |
+Exploiting morphology in speech translation with phrase-based finite-state transducers | Alicia Pérez {Alicia Pérez Dblpgixhag}; M. Inés Torres {M. Inés Torres Dblptxminestorres}; Francisco Casacuberta {Francisco Casacuberta Dblpcxfcasacuberta}
+On morph-based LVCSR improvements | Balázs Tarján {Balázs Tarján Dblpfaxiiai}; Péter Mihajlik {Péter Mihajlik Dblpfcxecdf}
+Pooling ASR data for closely related languages | Charl Johannes van Heerden {Charl Johannes van Heerden Dblpajxdbja}; Neil Kleynhans {Neil Kleynhans Dblphdxbagej}; Etienne Barnard {Etienne Barnard Dblphbxgiai}; Marelie H. Davel {Marelie H. Davel Dblphjxhbfi}
+Vietnamese multimodal social affects: how prosodic attitudes can be recognized and confused | Dang-Khoa Mac {Dang-Khoa Mac Dblpegxjcdi}; Véronique Aubergé {Véronique Aubergé Dblpfexdjhd}; Albert Rilliard {Albert Rilliard Dblphcxgfag}; Eric Castelli {Eric Castelli Dblpigxeiaf}
+From tone to pitch in Sepedi | Etienne Barnard {Etienne Barnard Dblphbxgiai}; Sabine Zerbian {Sabine Zerbian Dblpjdxjcdd}
+Development of annotated Bangla speech corpora | Firoj Alam {Firoj Alam Dblpbcgxcaid}; S. M. Murtoza Habib {S. M. Murtoza Habib Dblpbedxhaca}; Dil Afroza Sultana {Dil Afroza Sultana Dblpbedxgjfg}; Mumit Khan {Mumit Khan Dblpbaxgahj}
+Mo Piu minority language: data base, first steps and first experiments | Geneviève Caelen-Haumont {Geneviève Caelen-Haumont Dblpdaxjddf}; Brigitte Cortial {Brigitte Cortial Dblpbedxgjha}; Christian Culas {Christian Culas Dblpbedxgjgf}; Tran Tri Doi {Tran Tri Doi Dblpbedxgjgd}; Thom Dinh Hong {Thom Dinh Hong Dblpbedxgjea}; Xuyen Lê Thi {Xuyen Lê Thi Dblpbedxgjhb}; Hung Phan Luong {Hung Phan Luong Dblpbedxgjij}; Thanh Nguyen Ngoc {Thanh Nguyen Ngoc Dblpcaexiahd}; Emmanuel Pannier {Emmanuel Pannier Dblpbedxgjff}; Vanessa Roux {Vanessa Roux Dblpbedxgjfd}; Jean-Pierre Salmon {Jean-Pierre Salmon Dblpdexefg}; Alice Vittrant {Alice Vittrant Dblpbedxhada}; Hoang Thi Vuong {Hoang Thi Vuong Dblpbedxhacf}; Ly A. Song {Ly A. Song Dblpbedxgjje}
+Adaptation techniques for speech synthesis in under-resourced languages | Gopala Krishna Anumanchipalli {Gopala Krishna Anumanchipalli Dblpfexhice}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Malay language modeling in large vocabulary continuous speech recognition with linguistic information | Hong Kai Sze {Hong Kai Sze Dblpbbxecdj}; Tan Tien Ping {Tien-Ping Tan Dblpgexhbdf}; Tang Enya Kong {Tang Enya Kong Dblpfcxbhii}; Yu-N Cheah {Yu-N Cheah Dblpfixfdjh}
+Development of a speech-to-text transcription system for Finnish | Lori Lamel {Lori Lamel Dblpbexcdad}; Bianca Vieru {Bianca Vieru Dblphhxjcgb}
+Morpheme-based automatic speech recognition for a morphologically rich language - Amharic | Martha Yifiru Tachbelie {Martha Yifiru Tachbelie Dblpcbxjdfi}; Solomon Teferra Abate {Solomon Teferra Abate Dblpjdxjcei}; Wolfgang Menzel {Wolfgang Menzel Dblpmxwolfgangmenzel}
+Initializing acoustic phone models of under-resourced languages: a case-study of Luxembourgish | Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}; Lori Lamel {Lori Lamel Dblpbexcdad}; Natalie D. Snoeren {Natalie D. Snoeren Dblpegxibff}
+MotÀmot project: building a multilingual lexical system via bilingual dictionaries | Mathieu Mangeot {Mathieu Mangeot Dblpijxfdij}; Sereysethy Touch {Sereysethy Touch Dblpbedxhacj}
+English-latvian SMT: the challenge of translating into a free word order language | Maxim Khalilov {Maxim Khalilov Dblpfexhde}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}; Inguna Skadina {Inguna Skadina Dblpdgxibff}; Edgars Bralitis {Edgars Bralitis Dblphbxibfg}; Lauma Pretkalnina {Lauma Pretkalnina Dblpeaxibfi}
+Analysis of Noori Nasta'leeq for major Pakistani languages | Muhammad Ghulam Abbas Malik {Muhammad Ghulam Abbas Malik Dblpbicxhjaa}; Christian Boitet {Christian Boitet Dblpjjxcefj}; Pushpak Bhattacharyya {Pushpak Bhattacharya Dblppxpushpakbhattacharyya}
+Optimization on Vietnamese large vocabulary speech recognition | Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}; Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}
+Voice aided input for phrase selection using a low level ASR approach – application to French and Khmer phrasebooks | Sereysethy Touch {Sereysethy Touch Dblpbedxhacj}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Eric Castelli {Eric Castelli Dblpigxeiaf}; Christian Boitet {Christian Boitet Dblpjjxcefj}
+Autonomous acoustic model adaptation for multilingual meeting transcription involving high- and low-resourced languages | Sethserey Sam {Sethserey Sam Dblpeaxibgc}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Eric Castelli {Eric Castelli Dblpigxeiaf}; Bin Ma {Bin Ma Dblphaxgbhgyb}; Cheung-Chi Leung {Cheung-Chi Leung Dblpbfxcbdd}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+Modeling of geminate duration in an amharic text-to-speech synthesis system | Tadesse Anberbir {Tadesse Anberbir Dblpgexjcgb}; Tomio Takara {Tomio Takara Dblpcdxgfhf}; Dong Yoon Kim {Dong Yoon Kim Dblpgdxee}
+Unsupervised SMT for a low-resourced language pair | Thi-Ngoc-Diep Do {Thi-Ngoc-Diep Do Dblpbchxadcf}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Eric Castelli {Eric Castelli Dblpigxeiaf}
+Production and perception of Vietnamese final stop consonants /p, t, k/ | Viet Son Nguyen {Viet Son Nguyen Dblpicxiefb}; Eric Castelli {Eric Castelli Dblpigxeiaf}; René Carré {René Carré Dblpfgxhde}
+Language identification of code switching Malay-English words using syllable structure information | Yin-Lai Yeong {Yin-Lai Yeong Dblpbedxgjih}; Tien-Ping Tan {Tien-Ping Tan Dblpgexhbdf}

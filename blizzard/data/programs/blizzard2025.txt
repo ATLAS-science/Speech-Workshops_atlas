@@ -1,0 +1,11 @@
+# Blizzard Challenge 2025, held with INTERSPEECH 2025
+# source: https://www.isca-archive.org/blizzard_2025/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary |
+The Blizzard Challenge 2025 | Phat Do {Phat Do Dblpdbfxgfaf}; Matt Coler {Matt Coler Dblpbifxggjf}; Jelske Dijkstra {Jelske Dijkstra Dblpbecxhcec}; Igor Marchenko {Igor Marchenko Dblpdbjxjfba}; Vass Verkhodanova {Vass Verkhodanova Dblpchfxjbjj}; Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}
+@session Submitted systems |
+VO2Lium : Voxygen and LIUM contribution for Blizzard 2025 | Pauline Mas {Pauline Mas Dblpeecxggfb}; Natacha Miniconi {Natacha Miniconi Dblpdifxjiie}; Kevin Vythelingum {Kevin Vythelingum Dblpbjfxacjb}; Meysam Shamsi {Meysam Shamsi Dblpcegxgcaa}; Aghilas Sini {Aghilas Sini Dblpbggxggdd}; Lu Zuo {Lu Zuo Dblpcfjxfjed}; Elias Okat {Elias Okat Dblpdigxjgcc}; Marie Tahon {Marie Tahon Dblphbxbagej}
+The NRCC Submission to the Blizzard Challenge 2025 | Aidan Pine {Aidan Pine Dblpccexfjih}
+Submission from ZMM-TTS for Blizzard Challenge 2025 | Jesujoba O. Alabi {Jesujoba O. Alabi Dblpcffxeica}; Cheng Gong {Cheng Gong Dblpbixiehi}; Erica Cooper {Erica Cooper Dblpadxhbie}; Yu Jiang {Yu Jiang Dblpcbxegdd}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+The GIPSA-Lab Text-To-Speech System for the Blizzard Challenge 2025 | Gérard Bailly {Gérard Bailly Dblpeixbadg}; Olivier Perrotin {Olivier Perrotin Dblpbfjxejac}
+Idiap kNN-TTS System for the Blizzard Challenge 2025 | Enno Hermann {Enno Hermann Dblpcbhxcbcd}; Karl El Hajal {Karl El Hajal Dblpcedxdcbi}; Ajinkya Kulkarni {Ajinkya Kulkarni Dblpjfxbbaia}; Mathew Magimai.-Doss {Mathew Magimai.-Doss Dblphgxdhci}

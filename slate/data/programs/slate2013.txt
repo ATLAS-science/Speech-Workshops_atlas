@@ -1,0 +1,52 @@
+# SLaTE 2013, held with INTERSPEECH 2013
+# source: https://www.isca-archive.org/slate_2013/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynotes |
+@keynote Enhancing the effectiveness of spoken dialogue for STEM education | Diane J. Litman {Diane Litman Dblplxdianejlitman}
+@keynote The role and shape of speech technologies in well-designed language learning environments | Jozef Colpaert {Jozef Colpaert Dblpbcgxiijc}
+@keynote Enriched technology-enabled annotation and analyses of child speech | Mary E. Beckman {Mary E. Beckman Dblpaixhbff}
+@session Children's Education / Children ASR |
+Young children's performance on self-administered ipad language activities | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Ognjen Todic {Ognjen Todic Dblpigxjddd}; Kayla Neumeyer {Kayla Neumeyer Dblpbfexaiec}; Katharyn Schultz {Katharyn Schultz Dblpbfexajdf}; Liang Zhao {Liang Zhao Dblpgdxfecc}
+A survey about ASR for children | Felix Claus {Felix Claus Dblpbeaxchdbyc}; Hamurabi Gamboa Rosales {Hamurabi Gamboa Rosales Dblpedxjcdj}; Rico Petrick {Rico Petrick Dblpcbxddee}; Horst-Udo Hain {Horst-Udo Hain Dblpfjxibgd}; Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+A multimodal educational game for 3-10-year-old children: collecting and automatically recognising European Portuguese children’s speech | Annika Hämäläinen {Annika Hämäläinen Dblpehxcjci}; Fernando Miguel Pinto {Fernando Miguel Pinto Dblpedxbacdc}; Silvia Rodrigues; Ana Júdice {Ana Júdice Dblpbddxbcci}; Sandra Morgado Silva {Sandra Morgado Silva Dblpbddxbbjd}; António Calado {António Calado Dblpfcxjij}; Miguel Sales Dias {Miguel Sales Dias Dblpabxdcjh}
+@session Computer_Aided Language Learning (CALL) 1, 2 |
+A cloud-based personalized recursive dialogue game system for computer-assisted language learning | Pei-hao Su {Pei-hao Su Dblpbdgxfajd}; Tien-han Yu {Tien-han Yu Dblpbdgxfaab}; Ya-Yunn Su {Ya-Yunn Su Dblpgaxcege}; Lin-shan Lee {Lin-Shan Lee Dblpeaxbhg}
+POLLI: a handheld-based aid for non-native student presentations | Elizabeth M. Davis {Elizabeth M. Davis Dblpeaxhjdc}; Oscar Saz {Oscar Saz Dblpdjxbbii}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+GOBL: games online for basic language learning | Helmer Strik {Helmer Strik Dblpgixbajd}; Polina Drozdova {Polina Drozdova Dblpbeaxchjb}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+Enhancing speech recognition in fast-paced educational games using contextual cues | Carrie J. Cai {Carrie J. Cai Dblpbcixjfih}; Robert C. Miller {Robert C. Miller Dblpmxrobmiller}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+Spoken grammar practice in an ASR-based CALL system | Bart Penning de Vries {Bart Penning de Vries Dblpbedxiefh}; Stephen Bodnar {Stephen Bodnar Dblphixibhd}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Helmer Strik {Helmer Strik Dblpgixbajd}; Roeland van Hout {Roeland van Hout Dblpjixiagd}
+Learners' situated motivation in oral grammar practice with an ASR-enabled CALL system | Stephen Bodnar {Stephen Bodnar Dblphixibhd}; Bart Penning de Vries {Bart Penning de Vries Dblpbedxiefh}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Helmer Strik {Helmer Strik Dblpgixbajd}; Roeland van Hout {Roeland van Hout Dblpjixiagd}
+Filtering-based automatic cloze test generation | Kyusong Lee {Kyusong Lee Dblpeexjhha}; Soo-Ok Kweon {Soo-Ok Kweon Dblpbcfxheea}; Hae-Ri Kim {Hae-Ri Kim Dblpbcgxihfa}; Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}
+Methodological issues in evaluating a spoken CALL game: can crowdsourcing help us perform controlled experiments? | Manny Rayner {Manny Rayner Dblpaaxbghf}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}
+@session Demonstration of Applications and Posters |
+@demo An automatic feedback system for English speaking integrating pronunciation and prosody assessments | Jeesoo Bang {Jeesoo Bang Dblpbeixjhgi}; Sechun Kang {Sechun Kang Dblpbbhxeabg}; Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}
+@demo Visual approach to speech sounds | Haruko Miyakoda {Haruko Miyakoda Dblpgexgjbd}
+@demo OJAD: a free online accent and intonation dictionary for teachers and learners of Japanese | Hiroko Hirano {Hiroko Hirano Dblpccxjcfa}; Ibuki Nakamura {Ibuki Nakamura Dblpbeaxchef}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Masayuki Suzuki {Masayuki Suzuki Dblpegxfcbe}; Chieko Nakagawa {Chieko Nakagawa Dblpbeaxcjac}; Noriko Nakamura {Noriko Nakamura Dblpbbhxbdah}; Yukinori Tagawa {Yukinori Tagawa Dblpbeaxciab}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Hiroya Hashimoto {Hiroya Hashimoto Dblpcixbagei}
+@demo SPARSAR: a system for Poetry Automatic Rhythm and Style AnalyzeR | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}; Ciprian Bacalu {Ciprian Bacalu Dblpjcxjdde}
+@demo The digital instructor for literacy learning | Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Ineke van de Craats {Ineke van de Craats Dblpbegxeegb}; Jan Deutekom {Jan Deutekom Dblpbfexaieg}; Helmer Strik {Helmer Strik Dblpgixbajd}
+@demo Off-line mobile-assisted vocabulary training for the developing world | Nic J. de Vries {Nic J. de Vries Dblpehxbagei}; Febe de Wet {Febe de Wet Dblpjdxdeec}
+@demo NTU Chinese 2.0: a personalized recursive dialogue game for computer-assisted learning of Mandarin Chinese | Pei-hao Su {Pei-hao Su Dblpbdgxfajd}; Tien-han Yu {Tien-han Yu Dblpbdgxfaab}; Ya-Yunn Su {Ya-Yunn Su Dblpgaxcege}; Lin-shan Lee {Lin-Shan Lee Dblpeaxbhg}
+@demo COMPASS III: teaching L2 grammar graphically on a tablet computer | Karin Harbusch {Karin Harbusch Dblphxkarinharbusch}; Johannes Härtel {Johannes Härtel Dblpbfaxdica}; Christel-Joy Cameran {Christel-Joy Cameran Dblpbfexaief}
+@demo A suite of mobile applications to assist speaking at right speed | Imran Ahmed {Imran Ahmed Dblpadxdfceyh}; Meghna Pandharipande {Meghna Pandharipande Dblpdbxjceg}; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj}
+@demo Automatic detection of the words that will become unintelligible through Japanese accented pronunciation of English | Teeraphon Pongkittiphan {Teeraphon Pongkittiphan Dblpbdjxfefj}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Takehiko Makino {Takehiko Makino Dblpbfexajia}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+@demo Fusing eye-gaze and speech recognition for tracking in an automatic reading tutor – a step in the right direction? | Morten Højfeldt Rasmussen {Morten Højfeldt Rasmussen Dblpbhxjcdh}; Zheng-Hua Tan {Zheng-Hua Tan Dblpdjxeiji}
+@demo A speech-based internet game for beginner students of English | Manny Rayner {Manny Rayner Dblpaaxbghf}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}
+@demo Vizart3d – real-time system of visual articulatory feedback | Thomas Hueber {Thomas Hueber Dblpaixiabe}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Pierre Badin {Pierre Badin Dblphixeabj}; Frédéric Elisei {Frédéric Elisei Dblpfcxeiib}
+@session Gradation / Evaluation 1, 2 |
+Automatic pronunciation feedback for phonemic aspiration | Vaishali Patil {Vaishali Patil Dblpehxjcdi}; Preeti Rao {Preeti Rao Dblpfexhja}
+Pronunciation assessment via a comparison-based system | Ann Lee {Ann Lee Dblphhxhjhjyb}; James Glass {James Glass Dblpdhxgfia}
+Predicting gradation of L2 English mispronunciations using crowdsourced ratings and phonological rules | Hao Wang {Hao Wang Dblpbibxcibcyhh}; Xiaojun Qian {Xiaojun Qian Dblpiixjccj}; Helen Meng {Helen Meng Dblpjcxdcha}
+Determining sentence pronunciation difficulty for non-native speakers | Jeesoo Bang {Jeesoo Bang Dblpbeixjhgi}; Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}
+Automated content scoring of spoken responses containing multiple parts with factual information | Wenting Xiong {Wenting Xiong Dblpjcxibhb}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; Klaus Zechner {Klaus Zechner Dblpgjxfifc}; Lei Chen {Lei Chen Dblpcxleichenaaae}
+@session Prosody |
+Naturalness on Japanese pronunciation before and after shadowing training and prosody modified stimuli | A. Rongna; Ryoko Hayashi {Ryoko Hayashi Dblphixdeaa}; Tatsuya Kitamura {Tatsuya Kitamura Dblpfcxdfbh}
+Quantifying and evaluating the impact of prosodic differences of foreign-accented English | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Murray J. Munro {Murray J. Munro Dblpaixhbgh}
+Prosodic chunking of German as a foreign language | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Hamurabi Gamboa Rosales {Hamurabi Gamboa Rosales Dblpedxjcdj}
+Applying rhythm metrics to non-native spontaneous speech | Catherine Lai {Catherine Lai Dblpgfxeaa}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; Klaus Zechner {Klaus Zechner Dblpgjxfifc}
+@session Phonetics / Phonology |
+Underdifferentiation of English lexical stress contrasts by L2 taiwan speakers | Chiu-yu Tseng {Chiu-yu Tseng Dblpcexfeba}; Chao-yu Su {Chao-yu Su Dblpbcfxciab}; Tanya Visceglia {Tanya Visceglia Dblpjdxjcdi}
+Intermediate phonetic realizations in a Japanese accented L2 Spanish corpus | Mario Carranza {Mario Carranza Dblpbfexajed}
+Universal contrastive analysis as a learning principle in CAPT | Jacques Koreman {Jacques Koreman Dblphbxbghg}; Preben Wik {Preben Wik Dblpdgxhhca}; Olaf Husby {Olaf Husby Dblpbedxidfd}; Egil Albertsen {Egil Albertsen Dblpbedxieec}
+Automatic recognition of vowel length in Japanese for a CALL system motivated by perceptual experiments | Greg Short {Greg Short Dblpbddxddec}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+Speaker-based accented English clustering using a world English archive | Han-Ping Shen {Han-Ping Shen Dblpgdxjcdg}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Takehiko Makino {Takehiko Makino Dblpbfexajia}; Steven H. Weinberger {Steven H. Weinberger Dblpifxibfj}; Teeraphon Pongkittiphan {Teeraphon Pongkittiphan Dblpbdjxfefj}; Chung-Hsien Wu {Chung-Hsien Wu Dblpcaxjce}
+A corpus-based analysis of Korean segments produced by Japanese learners | Hyejin Hong {Hyejin Hong Dblpicxjcdb}; Sunhee Kim {Sunhee Kim Dblpacxjcde}; Minhwa Chung {Minhwa Chung Dblpfdxfdjd}

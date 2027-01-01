@@ -1,0 +1,410 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Methodological Aspects,,,,maveba1999.txt
+1,1999,paper,Characterising vowel phonation by fundamental spectral normalisation of LX-waveforms,Christopher J. Moore; N. Slevin; S. Winstanley,Methodological Aspects,,maveba1999.txt
+1,1999,paper,Analysis of neurological dysphonias: methodological considerations,Ingo Hertrich; Hermann Ackermann,Methodological Aspects,,maveba1999.txt
+1,1999,paper,Glottal open quotient estimation using linear prediction,Nathalie Henrich; Boris Doval; Christophe d'Alessandro,Methodological Aspects,,maveba1999.txt
+1,1999,session,Singing Voice,,,,maveba1999.txt
+1,1999,paper,Sharp tuning in overtone singing by effectively employing anti-resonances,Yuki Kakita; Osamu Fujimura,Singing Voice,,maveba1999.txt
+1,1999,paper,Chromagram visualization of the singing voice,Gregory H. Wakefield,Singing Voice,,maveba1999.txt
+1,1999,paper,A high-resolution time-frequency analysis of the singing voice,Maureen Mellody; Gregory H. Wakefield,Singing Voice,,maveba1999.txt
+1,1999,paper,Wavelet analysis of sustained vowel spectra in view of the characterization of hoarseness,Jean Schoentgen; Fabrizio Bucella,Singing Voice,,maveba1999.txt
+1,1999,paper,Pitch and noise estimation in hoarse voices,Claudia Manfredi; Piero Bruscaglioni; Massimo D'Aniello; Luigi Pierazzi; Andrea Ismaelli,Singing Voice,,maveba1999.txt
+1,1999,paper,"Does it affect feature ""sex"" on automatic detection of impaired voices?",Juan Ignacio Godino-Llorente; Santiago Aguilera-Navarro; Sira E. Palazuelos-Cagigas; José L. Martin-Sánchez,Singing Voice,,maveba1999.txt
+1,1999,paper,The nonlinear signal decomposition in voice recognition system constructing,Alexander M. Krot; Polina P. Tkachova,Singing Voice,,maveba1999.txt
+1,1999,paper,The use of nonlinear filtering for the problem of voice variability solving,Polina P. Tkachova; Alexander M. Krot,Singing Voice,,maveba1999.txt
+1,1999,paper,Speech signal synthesis based on the filter banks in finite and polynomial rings,Alexander M. Krot; Vadim O. Kudryavtsev,Singing Voice,,maveba1999.txt
+1,1999,paper,Effects of an induced asymmetry on the flow through the glottis in relation to voice pathology,Coriandre Vilain; Xavier Pelorson; Dorothée Thomas,Singing Voice,,maveba1999.txt
+1,1999,paper,A separate detection of the vibration of each vocal fold by a new opto-electronic device,Maurice Ouaknine; Laurence Parizot; Antoine Giovanni; Jean Michel Triglia,Singing Voice,,maveba1999.txt
+1,1999,paper,APEX - an articulatory model for speech and singing,Christine Ericsdotter; Johan Sundberg; Björn Lindblom; Johan Stark,Singing Voice,,maveba1999.txt
+1,1999,paper,Acoustic assessment of neurogenic voice disorders in a clinical setting,Michael Merk; Wolfram Ziegler; Bettina Brendel,Singing Voice,,maveba1999.txt
+1,1999,paper,Application of acoustic speech analysis in amyotrophic lateral sclerosis subjects,Barbara Tomik; Wieslaw Wszolek; Lidia Glodzik-Sobanska; Anna Lechwacka; Andrzej Szczudlik; Zbigniew Engel,Singing Voice,,maveba1999.txt
+1,1999,paper,Analysis of intraperiodic formant modulations in spoken and sung vowels,Unto K. Laine; Anne-Maria Laukkanen; Timo Leino,Singing Voice,,maveba1999.txt
+1,1999,paper,Analysis of cries of singletons and twins during the first year of life,Kathleen Wermke; Werner Mende,Singing Voice,,maveba1999.txt
+1,1999,paper,A non-linear approach to the parametric analysis of spontaneous and pain cry in the human infant,A. Accardo; A. Clarici; U. de Vonderveidt; M. Caselli; A. Garau; C. Travan,Singing Voice,,maveba1999.txt
+1,1999,paper,Autoregressive hidden Markov model for applied tasks of vocal fold pathology detection,Evgeny I. Bovbel; Polina P. Tkachova; Igor E. Kheidorov,Singing Voice,,maveba1999.txt
+1,1999,paper,Stochastic approach to vocal fold pathology diagnostics,Evgeny I. Bovbel; Mikhail A. Toumilovich,Singing Voice,,maveba1999.txt
+1,1999,paper,Neural networks techniques for vocal fold pathology detection,Vyacheslav V. Parshin; Mikhail A. Toumilovich,Singing Voice,,maveba1999.txt
+1,1999,paper,Higher prevalence of voice disorders in patients with cleft lip and palate? results from two studies,Tim Bressmann; Robert Sader; Wolfram Ziegler; Shaheen Awan; Michael Merk; Hans-Florian Zeilhofer; Hans-Henning Horch,Singing Voice,,maveba1999.txt
+1,1999,paper,Automatic assessment of voice quality using fundamental harmonic normalised spectra and Gaussian mixtures,M. A. McGillion; Tim Ritchings; Christopher J. Moore,Singing Voice,,maveba1999.txt
+1,1999,paper,Methods of deformed speech analysis,Ryszard Tadeusiewicz; Wieslaw Wszolek; Andrzej Izworski; Tadeusz Wszolek,Singing Voice,,maveba1999.txt
+1,1999,paper,From signal processing to speech processing analysis by neuro-fuzzy expert system for automatic diagnosis,Mariaisabella Colli; Roberto Mondino; Enrico Ozzano; Alfredo Sacchi,Singing Voice,,maveba1999.txt
+1,1999,paper,The joint speech/video signal processing for persons with limited physical possibilities,Evgeny I. Bovbel; P. D. Kukharchik; Igor E. Kheidorov,Singing Voice,,maveba1999.txt
+1,1999,paper,Waveform modeling of nasal to vocalic voice evolution,Rosana G. Barbuzza; Jorge H. Doorn,Singing Voice,,maveba1999.txt
+1,1999,paper,An express-reconstruction of distorted speech by inverse filtering method,Elena B. Minervina,Singing Voice,,maveba1999.txt
+1,1999,paper,Active biomedical media exploration by means of spectral analysis approaches and chaotic signal attractor trajectories investigation,Victor F. Dailyudenko; Alexander M. Krot; Elena B. Minervina,Singing Voice,,maveba1999.txt
+1,1999,paper,Individual differences in speaker idiosyncrasies on phonetic regularities of bilingual subjects,A. Aguilar; M. C. Diego; E. Sanchez-Lancis,Singing Voice,,maveba1999.txt
+1,1999,paper,Speaker idiosyncrasy on phonetic regularities in function of temporal parameters of voice,M. C. Diego; A. Aguilar,Singing Voice,,maveba1999.txt
+2,2001,session,Tutorial Papers,,,,maveba2001.txt
+2,2001,paper,Physical models of the vocal folds including pathologies,Xavier Pelorson; Mico Hirschberg,Tutorial Papers,,maveba2001.txt
+2,2001,paper,The real and the non-real in speech measurements,David M. Howard,Tutorial Papers,,maveba2001.txt
+2,2001,paper,Analysis of cries of singletons and twins during the first year of life,Kathleen Wermke; Werner Mende,Tutorial Papers,,maveba2001.txt
+2,2001,paper,Voice quality as an aspect of prosodic control in speech utterance: the base function representation of the c/d model,Osamu Fujimura,Tutorial Papers,,maveba2001.txt
+2,2001,paper,Speech processing and recognition using artificial intelligence methods,Andrzej Izworski,Tutorial Papers,,maveba2001.txt
+2,2001,session,Physical and Mechanical Models,,,,maveba2001.txt
+2,2001,paper,Measurement of the vocal-fold vibration behaviour in excised human larynges,Jaromír Horáček; Jan G. Švec; Jan Veselý; Erkki Vilkman; Ivo Klepáček; Aleš Vetešník,Physical and Mechanical Models,,maveba2001.txt
+2,2001,paper,Study of the airflow through in-vitro oscillating pathological vocal folds,Coriandre Vilain; Xavier Pelorson; A. Hirschberg; J. F. H. Willems; L. Le Marre,Physical and Mechanical Models,,maveba2001.txt
+2,2001,paper,Experimental comparison between Staffieri and new tracheo-oesophageal prostheses,Guido Belforte; Massimiliana Carello,Physical and Mechanical Models,,maveba2001.txt
+2,2001,paper,Effects of transglottal pressure on fundamental frequency of phonation: study with a rubber model,Kazutomo Kitajima; Hideyuki Kataoka; Shigehiro Owaki,Physical and Mechanical Models,,maveba2001.txt
+2,2001,paper,Detecting asymmetries in high speed observations of vocal folds during phonation,Michael Döllinger; Ulrich Hoppe; Stefan Schuberth; Frank Hettlich; Ulrich Eysholdt,Physical and Mechanical Models,,maveba2001.txt
+2,2001,session,Problems and Pitfalls in Modelling and Analyis of Speech Signals,,,,maveba2001.txt
+2,2001,paper,Problems and pitfalls in pitch estimation of infant cries and voice signals,Werner Mende,Problems and Pitfalls in Modelling and Analyis of Speech Signals,,maveba2001.txt
+2,2001,paper,Stimulated production of vowel-like LX-waveforms and spectral damping in the absence of phonation,Christopher J. Moore; Susan Jones,Problems and Pitfalls in Modelling and Analyis of Speech Signals,,maveba2001.txt
+2,2001,paper,The sound-damping characteristics of the vocal tract cavities,Vojtěch Mišun,Problems and Pitfalls in Modelling and Analyis of Speech Signals,,maveba2001.txt
+2,2001,session,Software / Multi-Parametric Analysis of Speech Signals,,,,maveba2001.txt
+2,2001,paper,"Aperiodicity extraction and control using mixed mode excitation and group delay manipulation for a high quality speech analysis, modification and synthesis system STRAIGHT",Hideki Kawahara; Jo Estill; Osamu Fujimura,Software / Multi-Parametric Analysis of Speech Signals,,maveba2001.txt
+2,2001,paper,Pitch control in tracheoesophageal voice,A. Schindler; M. L. Garetto; M. Spadola Bisetti; F. Ottaviani; O. Schindler,Software / Multi-Parametric Analysis of Speech Signals,,maveba2001.txt
+2,2001,paper,Mathematical modelling of male vocal tract,Karel Dedouch; Jaromír Horáček; Tomáš Vampola; Přemysl Kršek; Jan G. Švec,Software / Multi-Parametric Analysis of Speech Signals,,maveba2001.txt
+2,2001,session,Infant Cry and Its Relation to Neurological Disfunction,,,,maveba2001.txt
+2,2001,paper,Acoustic features of voice of children with motoric disorders,Natalija Bolfan-Stošiċ; Emica Farago,Infant Cry and Its Relation to Neurological Disfunction,,maveba2001.txt
+2,2001,paper,Rising shift of pitch frequency in the infant cry of some pathologic cases,Daniel I. Escobedo Beceiro; Sergio Daniel Cano Ortiz; Eddy Coello Frometa; Luis Regüeiferos Prego; Leonardo Capdevila Bravo,Infant Cry and Its Relation to Neurological Disfunction,,maveba2001.txt
+2,2001,paper,Some acoustical features of the cry and speech signals in infants with epilepsy,Daniel I. Escobedo Beceiro; Sergio Daniel Cano Ortiz; Francisco J. Ruiz Miyares,Infant Cry and Its Relation to Neurological Disfunction,,maveba2001.txt
+2,2001,session,Voice Quality in Relation to Physical and Neurological Disfunctions,,,,maveba2001.txt
+2,2001,paper,Analysis of vocal tract characteristics for near-term suicidal risk assessment,Asli Ozdas; Richard G. Shiavi; D. Mitchell Wilkes; Marilyn K. Silverman; Stephen E. Silverman,Voice Quality in Relation to Physical and Neurological Disfunctions,,maveba2001.txt
+2,2001,paper,The squirrel monkey as a model in the study of the central control of vocalization,Uwe Jürgens,Voice Quality in Relation to Physical and Neurological Disfunctions,,maveba2001.txt
+2,2001,paper,Towards a systematic quantification of the speech speed,Rubén Wainschenker; Jorge H. Doorn; Marcela Castro,Voice Quality in Relation to Physical and Neurological Disfunctions,,maveba2001.txt
+2,2001,paper,A relation between voice quality and acoustic features,Hisao Kuwabara,Voice Quality in Relation to Physical and Neurological Disfunctions,,maveba2001.txt
+2,2001,paper,A physically-informed model of the glottis with application to voice quality assessment,Carlo Drioli; Federico Avanzini,Voice Quality in Relation to Physical and Neurological Disfunctions,,maveba2001.txt
+2,2001,session,Voice Parameters Measurement,,,,maveba2001.txt
+2,2001,paper,Understanding of vocal tract pathology using speech signals analysis,Ryszard Tadeusiewicz; Wieslaw Wszolek; Andrzej Izworski; Tadeusz Wszolek,Voice Parameters Measurement,,maveba2001.txt
+2,2001,paper,Quantitative assessment of the use of continuous wavelet transform in the analysis of the fundamental frequency disturb of the synthetic voice,Adriane Parraga; Milton A. Zaro; Adalberto Schuck Jr,Voice Parameters Measurement,,maveba2001.txt
+2,2001,paper,A method for measurement of the vocal tract mouth impedance,Malte Kob; Christiane Neuschaefer-Rube,Voice Parameters Measurement,,maveba2001.txt
+2,2001,session,"Speech Denoising, Reconstruction, and Rehabilitation",,,,maveba2001.txt
+2,2001,paper,Reconstruction of speech from whispers,Robert W. Morris; Mark A. Clements,"Speech Denoising, Reconstruction, and Rehabilitation",,maveba2001.txt
+2,2001,paper,Quality of voice signal after ENT surgery,Wieslaw Wszolek; Maciej Modrzejewski; Ryszard Tadeusiewicz; Tadeusz Wszolek,"Speech Denoising, Reconstruction, and Rehabilitation",,maveba2001.txt
+2,2001,paper,Noise reduction for vocal pathologies,Lorenzo Matassini; Claudia Manfredi,"Speech Denoising, Reconstruction, and Rehabilitation",,maveba2001.txt
+2,2001,paper,Speech production after glossectomy and reconstructive lingual surgery: a longitudinal study,Christophe Savariaux; Pascal Perrier; Daniel Pape; Jacques Lebeau,"Speech Denoising, Reconstruction, and Rehabilitation",,maveba2001.txt
+2,2001,session,Poster Session,,,,maveba2001.txt
+2,2001,paper,Medical images compression by neural networks,Z. Benahmed Daho; N. Benamrane; A. Freville,Poster Session,,maveba2001.txt
+2,2001,paper,Medical image interpretation by fuzzy neural networks and expert system,N. Benamrane; R. Abderahim; L. Nemmiche,Poster Session,,maveba2001.txt
+2,2001,paper,Degree of sub-harmonic components in infant cries and in Down Syndrome children and children with dysphonia,Natalija Bolfan-Stošiċ; Mladen Hedjever,Poster Session,,maveba2001.txt
+2,2001,paper,Study of EEG signals to build a man-computer interface,L. Faenza; G. Sciolla; Mariaisabella Colli; Alfredo Sacchi,Poster Session,,maveba2001.txt
+2,2001,paper,Clinical significance of the two-mass-model,Ulrich Hoppe; Michael Döllinger; Stefan Schuberth; Frank Rosanowski; Ulrich Eysholdt,Poster Session,,maveba2001.txt
+2,2001,paper,Analysis of attractors of complex dynamical systems based on matrix decomposition,Alexander M. Krot,Poster Session,,maveba2001.txt
+2,2001,paper,Estimation of minimal chaotic attractor embedding dimension on the basis of matrix decomposition for biomedical signal processing,Alexander M. Krot; Elena B. Minervina,Poster Session,,maveba2001.txt
+2,2001,paper,Filter bank realizations of Volterra kernels,Vadim O. Kudryavtsev,Poster Session,,maveba2001.txt
+2,2001,paper,Comparison between AR and SVD approaches for speech denoising,Claudia Manfredi; Massimo D'Aniello; Piero Bruscaglioni,Poster Session,,maveba2001.txt
+2,2001,paper,Independent component analysis of electromyographic signal,Ajay Somkuwar; Sujoy K. Guha; Sudhir Atreya,Poster Session,,maveba2001.txt
+2,2001,paper,Assessing the sound of cough towards vocality,Annemie van Hirtum; Daniel Berckmans,Poster Session,,maveba2001.txt
+2,2001,session,"Voice Analysis and Classification with AI, NN, Fuzzy Logic Techniques",,,,maveba2001.txt
+2,2001,paper,Pathological voice quality assesment using artificial neural networks,Tim Ritchings; M. A. McGillion; Christopher J. Moore,"Voice Analysis and Classification with AI, NN, Fuzzy Logic Techniques",,maveba2001.txt
+2,2001,paper,Automated recognition of spontaneous versus voluntary cough,Annemie van Hirtum; Daniel Berckmans,"Voice Analysis and Classification with AI, NN, Fuzzy Logic Techniques",,maveba2001.txt
+2,2001,paper,Screening of pathological voice from ARS using neural networks,Cheolwoo Jo; Kwangin Kim; Daehyun Kim; Soogeon Wang,"Voice Analysis and Classification with AI, NN, Fuzzy Logic Techniques",,maveba2001.txt
+2,2001,session,Nonlinear Models for Voice Analysis,,,,maveba2001.txt
+2,2001,paper,Fast algorithms for Wiener kernels computing in speech phoneme recognition,Alexander M. Krot; Polina P. Tkachova,Nonlinear Models for Voice Analysis,,maveba2001.txt
+2,2001,paper,Principal differential analysis of lip motion signals,Jorge C. Lucero,Nonlinear Models for Voice Analysis,,maveba2001.txt
+2,2001,paper,A time-varying complex ARMA speech modeling based on IV method,Keiichi Funaki,Nonlinear Models for Voice Analysis,,maveba2001.txt
+3,2003,session,Plenary Lecture,,,,maveba2003.txt
+3,2003,keynote,A generalized concept of prosody,Osamu Fujimura,Plenary Lecture,,maveba2003.txt
+3,2003,session,Voice Disorders,,,,maveba2003.txt
+3,2003,paper,Automatic analysis of vocal manifestations of apparent mood or affect,E. P. Rosenfeld; Dominic W. Massaro; J. Bernstein,Voice Disorders,,maveba2003.txt
+3,2003,paper,Automatic detection of stress in speech,Harriet Fell; Joel MacAuslan,Voice Disorders,,maveba2003.txt
+3,2003,paper,Investigation of glottal flow spectral slope as possible cue for depression and near-term suicidal risk,Asli Ozdas; Hasmila Omar; Richard G. Shiavi; Stephen E. Silverman; Marilyn K. Silverman; D. Mitchell Wilkes,Voice Disorders,,maveba2003.txt
+3,2003,session,Laryngectomy,,,,maveba2003.txt
+3,2003,paper,Modelling of the laryngectomee substitute voice,Jörg Lohscheller; Michael Döllinger; Raphael R. Schwarz; Ulrich Eysholdt; Ulrich Hoppe,Laryngectomy,,maveba2003.txt
+3,2003,paper,A study of a direct speech transform method on laryngectomee speech,Koji Murakami; Kenji Araki; Makoto Hiroshige; Koji Tochinai,Laryngectomy,,maveba2003.txt
+3,2003,paper,External excitation of the vocal tract after laryngectomy,Vojtěch Mišun,Laryngectomy,,maveba2003.txt
+3,2003,session,Infant Cry Analysis (Special Session),,,,maveba2003.txt
+3,2003,paper,Time variations of the fundamental frequency (melody) and resonance frequencies in infant's crying – key parameters for pre-speech development,Werner Mende; Kathleen Wermke,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,paper,Resonance development and formant tuning phenomena in infant's crying,Claudia Manfredi; Werner Mende; Piero Bruscaglioni; Kathleen Wermke,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,paper,Using early vocalization analysis for visual feedback,Harriet Fell; Joel MacAuslan; C. J. Cress; L. J. Ferrier,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,paper,Cry features as a measure of pain intensity in newborns,R. Sisto; C. V. Bellieni; D. M. Cordelli; G. Buonocore,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,paper,Vocal identity - differences and similarities between children from Croatia and Finland,Natalija Bolfan-Stošiċ; Anneli Yliherva; Graham F. Welch,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,paper,Physiology of vocal production in the newborn,R. Nicollas; Maurice Ouaknine; Antoine Giovanni; J. Berger; J. P. To; D. Dumoulin; Jean Michel Triglia,Infant Cry Analysis (Special Session),,maveba2003.txt
+3,2003,session,Noise Estimation/Denoising,,,,maveba2003.txt
+3,2003,paper,A two-channel speech denoising method combining wavepackets and frequency coherence,L. Helaoui; S. Ben Jebara; A. Benazza-Benyahia,Noise Estimation/Denoising,,maveba2003.txt
+3,2003,paper,Wavelet-based noise estimation techniques for speech enhancement,E. Jafer; A. E. Mahdi,Noise Estimation/Denoising,,maveba2003.txt
+3,2003,paper,HMM modelling of additive noise in the western languages context,C. S. Lima; J. F. Oliveira,Noise Estimation/Denoising,,maveba2003.txt
+3,2003,paper,Hoarse voice denoising for real-time DSP implementation: continuous speech assessment,Ernesto Iadanza; Fabrizio Dori; Claudia Manfredi; S. Dubini,Noise Estimation/Denoising,,maveba2003.txt
+3,2003,paper,An efficient method of speech signal reconstruction based on neural network and fast deconvolution algorithm,Alexander M. Krot; Elena B. Minervina; V. V. Sarapas,Noise Estimation/Denoising,,maveba2003.txt
+3,2003,session,Poster Session,,,,maveba2003.txt
+3,2003,paper,On packet loss concealment using time-varying speech analysis,Keiichi Funaki,Poster Session,,maveba2003.txt
+3,2003,paper,VLSI implementation of a LMS based adaptive noise canceller,F. Gittel; T. D. Smith; A. Th. Schwarzbacher; E. Hilt,Poster Session,,maveba2003.txt
+3,2003,paper,Speaker stress detection by analysis of glottal excitation,M. Bostik; M. Sigmund,Poster Session,,maveba2003.txt
+3,2003,paper,An investigation of the speech production,Jana Klečková,Poster Session,,maveba2003.txt
+3,2003,paper,Towards chaotic modeling of speech signals,A. Petry; D. A. C. Barone,Poster Session,,maveba2003.txt
+3,2003,paper,Blind source separation by independent component analysis applied to electroencephalographic signals,C. S. Lima; C. A. Silva; A. C. Tavare; J. F. Oliveira,Poster Session,,maveba2003.txt
+3,2003,paper,Spectral bi-normalisation for speech recognition in additive noise,C. S. Lima; J. F. Oliveira,Poster Session,,maveba2003.txt
+3,2003,paper,Algorithm of phoneme identification using fast measurement of Wiener kernels of speech signals,Alexander M. Krot; Polina P. Tkachova,Poster Session,,maveba2003.txt
+3,2003,paper,Distinguishing and recognition of pathological speech based on estimation of control parameter of chaotic attractor,Alexander M. Krot; Elena B. Minervina; Polina P. Tkachova,Poster Session,,maveba2003.txt
+3,2003,paper,Blind signal separation of vocal signals taken in noisy environment,Ajay Somkuwar; R. P. Singh,Poster Session,,maveba2003.txt
+3,2003,session,Mechanical Models,,,,maveba2003.txt
+3,2003,paper,Asymmetric and symmetric vocal fold oscillation in the excised squirrel monkey larynx,C. H. Brown; F. Alipour,Mechanical Models,,maveba2003.txt
+3,2003,paper,Numerical modelling of leakage-flow-induced vibrations of human vocal folds with Hertz impact forces,Jaromír Horáček; P. Šidlof; Jan G. Švec,Mechanical Models,,maveba2003.txt
+3,2003,paper,Physical and numerical flow-excited vocal fold models,Scott L. Thomson; L. Mongeau; S. H. Frankel,Mechanical Models,,maveba2003.txt
+3,2003,paper,Non-modal voice synthesis by low-dimensional physical models,Carlo Drioli; Federico Avanzini,Mechanical Models,,maveba2003.txt
+3,2003,session,Pathology Classification,,,,maveba2003.txt
+3,2003,paper,The effects of inter and intra speaker variability on pathological voice quality assessment,Juan Ignacio Godino-Llorente; Tim Ritchings; Carl Berry,Pathology Classification,,maveba2003.txt
+3,2003,paper,Do oral contraceptives really have an adverse effect on voice quality?,O. Amir; T. Biron-Shental,Pathology Classification,,maveba2003.txt
+3,2003,paper,A suggested metric for cepstral ARMA-based speech classification,F. Martínez; A. Guillamón; J. J. Martínez,Pathology Classification,,maveba2003.txt
+3,2003,paper,Perceptually-based objective measure for non-intrusive speech quality assessment,D. Picovici; A. E. Mahdi,Pathology Classification,,maveba2003.txt
+3,2003,session,Singing Voice (Special Session),,,,maveba2003.txt
+3,2003,paper,Sample-based singing voice synthesizer using spectral models and source-filter decomposition,J. Bonada; A. Loscos; O. Mayor; H. Kenmochi,Singing Voice (Special Session),,maveba2003.txt
+3,2003,paper,Towards a novel real-time visual display for singing training,David M. Howard; Graham F. Welch; Jude Brereton; Evangelos Himonides,Singing Voice (Special Session),,maveba2003.txt
+3,2003,paper,Auditory and kinesthetic feedback in singing – significance and effects of training on pitch control,D. Mürbe; G. Hofmann; F. Pabst; Johan Sundberg,Singing Voice (Special Session),,maveba2003.txt
+3,2003,paper,Acoustic analysis of overtone singing,Malte Kob; Christiane Neuschaefer-Rube,Singing Voice (Special Session),,maveba2003.txt
+3,2003,paper,"Lucretius, song and music: a historical approach",Chantal Gabrielli,Singing Voice (Special Session),,maveba2003.txt
+3,2003,session,Devices,,,,maveba2003.txt
+3,2003,paper,An assessment of fluency enhancement techniques for a telephone device for stutterers,Corine Bickley; M. Birnbaum; Joel MacAuslan,Devices,,maveba2003.txt
+3,2003,paper,Speaking valves: influence of the fatigue on the flow characteristics,Guido Belforte; Massimiliana Carello; A. Dileno; M. Morero,Devices,,maveba2003.txt
+3,2003,paper,VLSI implementation of a TSM/FSM algorithm,D. Breen; R. O'Neill; T. D. Smith; A. Th. Schwarzbacher,Devices,,maveba2003.txt
+3,2003,session,Voice/Hearing Impairment,,,,maveba2003.txt
+3,2003,paper,Some experiments in the Czech spontaneous speech recognition domain,Jana Klečková; Jana Krutišová,Voice/Hearing Impairment,,maveba2003.txt
+3,2003,paper,Time synchronization of speech,Barbara Resch; W. Bastiaan Kleijn,Voice/Hearing Impairment,,maveba2003.txt
+3,2003,paper,A classification methodology of hearing impaired pathologies based on DTW technique applied to vocal audiometry,M. Kammoun; K. Ouni; Aicha Bouzid; Noureddine Ellouze,Voice/Hearing Impairment,,maveba2003.txt
+3,2003,paper,Comparison of two frequency lowering algorithms for digital hearing aids,Alan M. Marotta; Francisco J. Fraga,Voice/Hearing Impairment,,maveba2003.txt
+3,2003,session,Numerical Models,,,,maveba2003.txt
+3,2003,paper,Velopharyngeal insufficiency studied using finite-element models of male vocal tract with experimental verification,Karel Dedouch; Jaromír Horáček; Tomáš Vampola; J. Vokřál,Numerical Models,,maveba2003.txt
+3,2003,paper,A formant-trajectory model and its usage in comparing coarticulatory effects in dysarthric and normal speech,Xiaochuan Niu; Jan P. H. van Santen,Numerical Models,,maveba2003.txt
+3,2003,paper,Preliminary glottal source modeling for pathologic voices,Eoin O'Leidhin; Peter J. Murphy,Numerical Models,,maveba2003.txt
+3,2003,paper,Modelling the creation of Czech vowels by means of the vocal folds model and the models of vocal tracts,K. Prikryl,Numerical Models,,maveba2003.txt
+3,2003,session,Pathology Detection,,,,maveba2003.txt
+3,2003,paper,The effect of normalization on parameters in discrimination of pathological voice using artificial neural network,Tao Li; Il-suh Bak; Cheolwoo Jo,Pathology Detection,,maveba2003.txt
+3,2003,paper,Automatic detection of chronic pig coughing from continuous registration in field situations,Annemie van Hirtum; Marcella Guarino; A. Costa; P. Jans; K. Ghesquiere; J.-M. Aerts; P. L. Navarotto; Daniel Berckmans,Pathology Detection,,maveba2003.txt
+3,2003,paper,Spectral entropy signature of speech perturbation in adult acquired growth hormone deficiency,Christopher J. Moore; Kathiresan Manickam; S. Shalet; T. Willard; Susan Jones,Pathology Detection,,maveba2003.txt
+3,2003,paper,Identification of voice pathology using automated speech analysis,C. Maguire; P. de Chazal; R. B. Reilly; P. D. Lacy,Pathology Detection,,maveba2003.txt
+3,2003,session,Voice Analysis,,,,maveba2003.txt
+3,2003,paper,Comparison of objective and subjective classification of unvoiced stop consonants in stop-vowel syllables,T. Hirvonen; Unto K. Laine,Voice Analysis,,maveba2003.txt
+3,2003,paper,Application of acoustic analysis of speech signal for evaluation of intubation-related damages of the speech organ,Joanna Szaleniec; Maciej Modrzejewski; Wieslaw Wszolek,Voice Analysis,,maveba2003.txt
+3,2003,paper,Analysis and evaluation of nasalized [g] consonant in continuous Japanese,Hisao Kuwabara,Voice Analysis,,maveba2003.txt
+3,2003,paper,"Topologically equivalent reconstruction of instationary, voiced speech",F. R. Drepper,Voice Analysis,,maveba2003.txt
+3,2003,paper,Poincaré sections for pitch mark determination in dysphonic speech,Martin Hagmüller; Gernot Kubin,Voice Analysis,,maveba2003.txt
+4,2005,session,Voice Pathology Classification (Special Session),,,,maveba2005.txt
+4,2005,paper,A comparative study of intelligent voice quality assessment using impedance and acoustic signals,Carl Berry; Tim Ritchings,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,paper,Voicing recovery in males following radiotherapy for larynx cancer,Christopher J. Moore; Kathiresan Manickam; N. Slevin,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,paper,A methodology to evaluate pathological voice detection systems,Nicolás Sáenz-Lechón; Juan Ignacio Godino-Llorente; Víctor Osma-Ruiz; Pedro Gómez-Vilda; Santiago Aguilera-Navarro,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,paper,Effects of MP3 encoding on voice pathology detection: results with MFCC parameters,Nicolás Sáenz-Lechón; Juan Ignacio Godino-Llorente; Víctor Osma-Ruiz; Pedro Gómez-Vilda; Santiago Aguilera-Navarro,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,paper,Towards a classification of phonatory features of disordered voices,Jean Schoentgen,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,paper,Intelligent voice quality assessment posttreatment using genetic programming,Walaa Sheta; Tim Ritchings; Carl Berry,Voice Pathology Classification (Special Session),,maveba2005.txt
+4,2005,session,Voice Recovering / Enhancement,,,,maveba2005.txt
+4,2005,paper,A method for changing speech quality and its application to pathological voices,Hisao Kuwabara,Voice Recovering / Enhancement,,maveba2005.txt
+4,2005,paper,Methods for formant extraction in speech of patients after total laryngectomy,R. Pietruch; M. Michalska; W. Konopka; A. Grzanka,Voice Recovering / Enhancement,,maveba2005.txt
+4,2005,paper,Optimised GSVD for dysphonic voice quality enhancement,Claudia Manfredi; Cloe Marino; Fabrizio Dori; Ernesto Iadanza,Voice Recovering / Enhancement,,maveba2005.txt
+4,2005,session,Physical and Mechanical Models and Devices (Special Session),,,,maveba2005.txt
+4,2005,paper,Modelling of influence of velopharyngeal insufficiency on phonation of vowel /a/,Tomáš Vampola; Jaromír Horáček; Jan Veselý; J. Vokřál,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,Two-mass models of the bird syrinx,Riccardo Zaccarelli; Coen Elemans; W. Tecumseh Fitch; Hanspeter Herzel,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,A physical model for articulatory speech synthesis. theoretical and numerical principles,N. Ruty; J. Cisonni; Xavier Pelorson; Pascal Perrier; P. Badin; Annemie van Hirtum,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,Physiological control of low-dimensional glottal models with applications to voice source parameter matching,Federico Avanzini; Simone Maratea; Carlo Drioli,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,Using biomechanical parameter estimates in voice pathology detection,Pedro Gómez-Vilda; C. Lázaro; Roberto Fernández-Baíllo; A. Nieto; Juan Ignacio Godino-Llorente; R. Martínez; F. Díaz; A. Álvarez; K. Murphy; V. Nieto; V. Rodellar-Biarge; F. J. Fernández-Camacho,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,The effect of the flow mask on phonation,R. Orr; B. Cranen,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,paper,"A non-invasive device to measure mechanical interaction between tongue, palate and teeth during speech production",Christophe Jeannin; Pascal Perrier; Yohan Payan; André Dittmar; Brigitte Grosgogeat,Physical and Mechanical Models and Devices (Special Session),,maveba2005.txt
+4,2005,session,Poster Session,,,,maveba2005.txt
+4,2005,paper,Assessment of glottal inverse filtering by using aeroelastic modelling of phonation and FE modelling of vocal tract,Paavo Alku; Jaromír Horáček; M. Airas; Anne-Maria Laukkanen,Poster Session,,maveba2005.txt
+4,2005,paper,Cough analysis and classification by labelling sound in swine respiratory disease,Marcella Guarino; A. Costa; S. Patelli; Mitchell Silva; Daniel Berckmans,Poster Session,,maveba2005.txt
+4,2005,paper,Wave-morphing in the framework of a glottal pulse model,Julien Hanquinet; Francis Grenez; Jean Schoentgen,Poster Session,,maveba2005.txt
+4,2005,paper,Changes of vocal tract shape and area function by F0 shift,T. Kitamura; P. Mokhtari; H. Takemoto,Poster Session,,maveba2005.txt
+4,2005,paper,Comparison of LPC analysis and impedance vocal tract measurements,Malte Kob; J. Stoffers; Christiane Neuschaefer-Rube,Poster Session,,maveba2005.txt
+4,2005,paper,Source voice characteristics of the artificial vocal folds,Vojtěch Mišun,Poster Session,,maveba2005.txt
+4,2005,paper,Automatic classification of voice disorders in course of neurodegenerative disease,T. Orzechowski; Andrzej Izworski; I. Gatkowska; M. Rudzińska,Poster Session,,maveba2005.txt
+4,2005,paper,Newborn's cry from risk and normal pregnancies,Mirjana Sovilj; Tatjana Adamovic; Misko Subotic; Nikoleta Stevovic,Poster Session,,maveba2005.txt
+4,2005,paper,Complexity analysis of normal and deaf infant cry acoustic waves,Kathiresan Manickam; Haizhou Li,Poster Session,,maveba2005.txt
+4,2005,session,Methods for Voice Measurements (Special Session),,,,maveba2005.txt
+4,2005,paper,Clinical voice measurement using EGG/lx signals,Adrian Fourcin,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,From vocal quality measurement to perception,Rahul Shrivastav,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,What can be seen in videokymographic images?,Jan G. Švec; F. Šram; M. Fric; Q. Qiu; H. K. Schutte,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,Objective vocal fold vibration assessment from videokymographic images,S. Bianchi; L. Bocchi; Claudia Manfredi; Giovanna Cantarella; N. Migali,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,Dynamic digital image correlation of a dynamic physical model of the vocal folds,S. Mantha; L. Mongeau; T. Siegmund,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,Fast FFT-based motion compensation for laryngeal high-speed videoendoscopy,Szymon Cieciwa; Dimitar D. Deliyski; Tomasz P. Zielinski,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,Vertical motion during modal and pressed phonation: magnitude and symmetry,Heather S. Shaw; Dimitar D. Deliyski,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,"Mucosal wave magnitude: presence, extent, and symmetry in normophonic speakers",Heather S. Shaw; Dimitar D. Deliyski,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,paper,Measurement of cricothyroid articulation using high-resolution MRI and 3d pattern matching,Sayoko Takano; Keisuke Kinoshita; Kiyoshi Honda,Methods for Voice Measurements (Special Session),,maveba2005.txt
+4,2005,session,Voice Modelling and Analysis,,,,maveba2005.txt
+4,2005,paper,Vocalization analysis tools,Harriet Fell; Joel MacAuslan,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Numerical modelling of effect of tonsillectomy on production of Czech vowels /a/ and /i/,P. Švancara; Jaromír Horáček,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Generalized variogram analysis of vocal dysperiodicities in connected speech,A. Kacha; Francis Grenez; Jean Schoentgen,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Modelling of non-stationary phonation for classification of vocal fold vibrations,T. Wurzbacher; Raphael R. Schwarz; H. Toy; Ulrich Eysholdt; Jörg Lohscheller,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Analysis of Spanish synthesized speech signals using spectral and basis pursuit representations,F. M. Martínez; J. C. Goddard; A. M. Martínez,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Voiced excitation as entrained primary response of a reconstructed glottal master oscillator,F. R. Drepper,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,paper,Speech analysis using Higuchi fractal dimension,Jari Turunen; Tarmo Lipping; Juha T. Tanttu,Voice Modelling and Analysis,,maveba2005.txt
+4,2005,session,Neurological Dysfunctions (Special Session),,,,maveba2005.txt
+4,2005,paper,Effect of Parkinson’s disease on vocal tremor,L. Cnockaert; Jean Schoentgen; P. Auzou; C. Ozsancak; Francis Grenez,Neurological Dysfunctions (Special Session),,maveba2005.txt
+4,2005,paper,Evaluation of speaker normalization for suicidality assessment,Khazaimatol S. Subari; D. Mitchell Wilkes; Stephen E. Silverman; Marilyn K. Silverman; Richard G. Shiavi,Neurological Dysfunctions (Special Session),,maveba2005.txt
+4,2005,session,Infant Cry – Singing Voice,,,,maveba2005.txt
+4,2005,paper,Interaction patterns between melodies and resonance frequencies in infants' pre-speech utterances,Kathleen Wermke; Werner Mende; Anne Kempf; Claudia Manfredi; Piero Bruscaglioni; Angelika Stellzig-Eisenhauer,Infant Cry – Singing Voice,,maveba2005.txt
+4,2005,paper,Aerodynamical model of human newborn larynx: an approach of the first cry,R. Nicollas; J. Giordano; L. Francius; J. Vicente; Y. Burtschell; M. Medale; B. Nazarian; M. Roth; Maurice Ouaknine; Antoine Giovanni,Infant Cry – Singing Voice,,maveba2005.txt
+4,2005,paper,High-pitched voice simulation using a two-dimensional vocal fold model,Seiji Adachi; Jason Yu,Infant Cry – Singing Voice,,maveba2005.txt
+4,2005,paper,Effect of vocal loudness variation on the voice source,Johan Sundberg,Infant Cry – Singing Voice,,maveba2005.txt
+4,2005,paper,Assessing vibrato quality of singing students,N. Amir; O. Amir; O. Michaeli,Infant Cry – Singing Voice,,maveba2005.txt
+4,2005,session,Non-Human Sounds,,,,maveba2005.txt
+4,2005,paper,Vocal production mechanisms in ruffed lemurs: a Prosimian model for the basis of primate phonation,M. Gamba; C. Giacoma,Non-Human Sounds,,maveba2005.txt
+4,2005,paper,Labeling of cough data from pigs for on-line disease monitoring by sound analysis,J.-M. Aerts; P. Jans; D. Halloy; P. Gustin; Daniel Berckmans,Non-Human Sounds,,maveba2005.txt
+5,2007,session,"Theoretical Models I, II",,,,maveba2007.txt
+5,2007,paper,Towards the simulation of pathological voice qualities,S. Ben Elhadj Fraj; Francis Grenez; Jean Schoentgen,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,A mathematical model for accurate measurement of jitter,Miltiadis Vasilakis; Yannis Stylianou,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,Towards a temporal high-resolution formant analysis,Wolfgang Wokurek,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,Improvement of source-tract decomposition of speech using analogy with LF model for glottal source and tube model for vocal tract,T. Dubuisson; Thierry Dutoit,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,Methodology of fundamental frequency extraction and analysis using microphone speech signal and vocal tract model,Zygmunt Ciota,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,A fluid-structure interaction model of vocal fold oscillation,A. Gömmel; C. Butenweg; Malte Kob,"Theoretical Models I, II",,maveba2007.txt
+5,2007,paper,Estimation of a physical model of the vocal folds via dynamic programming techniques,E. Marchetto; Federico Avanzini; Carlo Drioli,"Theoretical Models I, II",,maveba2007.txt
+5,2007,session,"Pathology Detection/Classification I, II",,,,maveba2007.txt
+5,2007,paper,Physical and perceptual correlates of voice using acoustic analysis,Peter J. Murphy,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,"The effect of visible speech on perceptual rating of pathological voices, and on correlation between perception and acoustics",Philippe H. Dejonckere; J. W. M. A. F. Martens; H. Versnel; M. B. J. Moerman,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Automatic detection of voice impairments from text-dependent running speech using a discriminative approach,Juan Ignacio Godino-Llorente; Rubén Fraile; Nicolás Sáenz-Lechón; Víctor Osma-Ruiz; Pedro Gómez-Vilda,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Early detection of voice diseases via a web-based system,F. Amato; Mario Cannataro; C. Cosentino; A. Garozzo; N. Lombardo; Claudia Manfredi; F. Montefusco; G. Tradigo; Pierangelo Veltri,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Visualization of normal and pathological speech data,J. C. Goddard; F. M. Martínez; G. Schlotthauer; M. E. Torres; H. L. Rufiner,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,A clinical comparison between MDVP and Praat softwares: is there a difference?,O. Amir; M. Wolf; N. Amir,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Detecting pathology in the glottal spectral signature of female voice,Pedro Gómez-Vilda; Roberto Fernández-Baíllo; R. Martínez; C. Muñoz; L. M. Mazaira; A. Álvarez; Juan Ignacio Godino-Llorente,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,"A physiological basis for two group, healthy male voicing identified using spectral approximate entropy",Christopher J. Moore; Kathiresan Manickam; N. Slevin,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Fuzzy wavelet packet based feature extraction method applied to pathological voice signals classification,B. S. Aghazadeh; H. Khadivi Heris; H. Ahmadi; M. Nikkhah-Bahrami,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,paper,Multiple feature sets and genetic search based discrimination of pathological voices,M. Bacauskiene; Adas Gelzinis; M. Kaseta; M. Kovalenko; R. Pribuisiene; V. Uloza; Antanas Verikas,"Pathology Detection/Classification I, II",,maveba2007.txt
+5,2007,session,"Mechanical Models I, II",,,,maveba2007.txt
+5,2007,paper,Three-dimensional finite element modelling of vocal folds vibration in the human larynx,Tomáš Vampola; Jaromír Horáček; Ivo Klepáček,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Relating vocal fold amplitude of vibration to skin acceleration level on the anterior neck,P. S. Popolo; Ingo R. Titze,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Improved fold closure in mass-spring low-dimensional glottal models,Carlo Drioli; Federico Avanzini,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Numerical simulation of airflow through the oscillating glottis,P. Punčochářová; Jaromír Horáček; K. Kozel; J. Fürst,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Recording speech during magnetic resonance imaging,T. Lukkari; J. Malinen; P. Palo,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Articulatory oral space measures using the modified a-space,Luis M. T. Jesus; André Araújo; Isabel M. Costa,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,Mucosal waves on the vocal folds: conceptualization based on videokymography,Jan G. Švec; M. Fric; F. Šram; H. K. Schutte,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,A biomechanical model of the face including muscles for the prediction of deformations during speech production,Julie Groleau; Matthieu Chabanas; Christophe Marécaux; Natacha Payrard; Brice Segaud; Michel Rochette; Pascal Perrier; Yohan Payan,"Mechanical Models I, II",,maveba2007.txt
+5,2007,paper,PIV measurements of velocity fields in glottis on a physical vocal fold model,P. Šidlof; Olivier Doaré; Olivier Cadot; Antoine Chaigne; Jaromír Horáček,"Mechanical Models I, II",,maveba2007.txt
+5,2007,session,Poster Session,,,,maveba2007.txt
+5,2007,paper,"Advanced voice assessment. a prospective case-control study of jitter%, shimmer% and Qx%, glottis closure cohesion factor (spead by laryngograph ltd.) and long time average spectra",Mette Pedersen; Kasper Munck,Poster Session,,maveba2007.txt
+5,2007,paper,Pre-post surgery evaluation based on the profile of glottal source,Roberto Fernández-Baíllo; Pedro Gómez-Vilda; C. Ramirez; B. Scola,Poster Session,,maveba2007.txt
+5,2007,paper,Data warehouse for prosody features,Jana Krutišová; Jana Klečková,Poster Session,,maveba2007.txt
+5,2007,paper,Detection of pathological diseases using a parametric model of vocal folds and neural networks,P. Chytil; Cheolwoo Jo; K. Drake; D. Graville; M. Wax; M. Pavel,Poster Session,,maveba2007.txt
+5,2007,paper,Characterisation of cough sounds to monitor respiratory infections in intensive pig farming,Sara Ferrari; Mitchell Silva; Marcella Guarino; Daniel Berckmans,Poster Session,,maveba2007.txt
+5,2007,paper,Use of a biomechanical tongue model to predict the impact of tongue surgery on speech production,Stéphanie Buchaillard; Muriel Brix; Pascal Perrier; Yohan Payan,Poster Session,,maveba2007.txt
+5,2007,paper,Using nonverbal communication in dialog system,Jana Klečková; Jana Krutišová,Poster Session,,maveba2007.txt
+5,2007,paper,Classification of pathological voice signals using self-similarity based wavelet packet feature extraction and Davies-bouldin criterion,H. Khadivi Heris; B. S. Aghazadeh; M. Nikkhah-Bahrami,Poster Session,,maveba2007.txt
+5,2007,paper,SMS-FESTIVAL: a new TTS framework,Giacomo Sommavilla; Piero Cosi; Carlo Drioli; Giulio Paci,Poster Session,,maveba2007.txt
+5,2007,paper,Properties of the cepstral peak prominence and its usefulness in vocal quality measurements,C. A. Ferrer; M. S. de Bodt; Y. Maryn; P. Van de Heyning; Maria E. Hernández-Díaz Huici,Poster Session,,maveba2007.txt
+5,2007,paper,Correlates of temporal high-resolution formant analysis and glottal excitation in laryngeal dystonia before and after botulinum toxin treatment: a case study,Manfred Pützer; Wolfgang Wokurek,Poster Session,,maveba2007.txt
+5,2007,paper,An experiment in vocal tract length estimation,A. Sitchi; Francis Grenez; Jean Schoentgen,Poster Session,,maveba2007.txt
+5,2007,paper,Estimation of output-cost–ratio using an aeroelastic model of voice production,Jaromír Horáček; Anne-Maria Laukkanen; P. Šidlof,Poster Session,,maveba2007.txt
+5,2007,paper,A system for parallel measurement of glottis opening and larynx position,Malte Kob; Tobias Frauenrath,Poster Session,,maveba2007.txt
+5,2007,paper,A multi-purpose user-friendly voice analysis tool: application to lipofilling treatment,Claudia Manfredi; Giovanna Cantarella,Poster Session,,maveba2007.txt
+5,2007,session,Continuous Speech/Prosody,,,,maveba2007.txt
+5,2007,paper,Laryngeal voice quality changes in expression of prominence in continuous speech,M. Airas; Paavo Alku; M. Vainio,Continuous Speech/Prosody,,maveba2007.txt
+5,2007,paper,Spectral transition features in dysarthric speech,Maria E. Hernández-Díaz Huici; Werner Verhelst,Continuous Speech/Prosody,,maveba2007.txt
+5,2007,paper,Real-life emotions detection on human-human medical call center interactions,L. Devillers; L. Vidrascu,Continuous Speech/Prosody,,maveba2007.txt
+5,2007,paper,Estimation of vocal noise and cycle duration jitter in connected speech,A. Alpan; Francis Grenez; Jean Schoentgen,Continuous Speech/Prosody,,maveba2007.txt
+5,2007,session,Neurological Dysfunctions,,,,maveba2007.txt
+5,2007,paper,Predicting severity of mental state using vocal output characteristics,M. Landau; T. Yingthawornsuk; D. Mitchell Wilkes; Richard G. Shiavi; R. M. Salomon,Neurological Dysfunctions,,maveba2007.txt
+5,2007,paper,Distinguishing high risk suicidal subjects among depressed subjects using mel-frequency cepstrum coefficients and cross validation technique,H. Kaymaz Keskinpala; T. Yingthawornsuk; D. Mitchell Wilkes; Richard G. Shiavi; R. M. Salomon,Neurological Dysfunctions,,maveba2007.txt
+5,2007,session,A-Laryngeal Speech,,,,maveba2007.txt
+5,2007,paper,Towards a basic protocol for functional assessment of substitution voices: preliminary results of an international trial,M. B. J. Moerman; J. P. Martens; D. Chevalier; G. Friedrich; M. Hess; G. Lawson; A. K. Licht; F. Ogut; E. Reckenzaun; M. Remacle; V. Woisard; Philippe H. Dejonckere,A-Laryngeal Speech,,maveba2007.txt
+5,2007,paper,Pitch contour from formants for alaryngeal speech,Martin Hagmüller,A-Laryngeal Speech,,maveba2007.txt
+5,2007,session,Newborn Infant Cry,,,,maveba2007.txt
+5,2007,paper,Analysis of noise in cry signal using frequency and time-frequency tools,F. M. Martínez; J. J. Azpiroz; A. E. Martínez,Newborn Infant Cry,,maveba2007.txt
+5,2007,paper,Blood oxygenation vs. cry in preterm newborn infants,L. Bocchi; L. Spaccaterra; S. Orlandi; F. Acciai; F. Favilli; E. Atrei; Claudia Manfredi; G. Donzelli,Newborn Infant Cry,,maveba2007.txt
+5,2007,paper,Towards a cry classification based on articulated signal processing,Sergio Daniel Cano Ortiz; Israel Suaste; Daniel Escobedo; Taco Ekkel; Carlos Alberto Reyes García,Newborn Infant Cry,,maveba2007.txt
+5,2007,session,Non-Human Sounds,,,,maveba2007.txt
+5,2007,paper,Vocal tract modeling as a tool to investigate species-specific cues in vocalization,M. Gamba; J. Medard; H. Andriamialison; G. Rakotoarisoa; C. Giacoma,Non-Human Sounds,,maveba2007.txt
+5,2007,session,Singing Voice,,,,maveba2007.txt
+5,2007,paper,Objective analysis of the singing voice as related to singer posture,T. Sangiorgi; L. Mazzei; F. Felici; S. Lapi; G. Testi; Claudia Manfredi; Piero Bruscaglioni,Singing Voice,,maveba2007.txt
+5,2007,paper,mozart's voice - a cultural appetizer,Philippe H. Dejonckere,Singing Voice,,maveba2007.txt
+6,2009,session,Newborn Infant Cry (Special Session),,,,maveba2009.txt
+6,2009,paper,Neurofunctional spectrographic analysis of the cry of brain injured asphyxiated infants: a physioacoustic and clinical study,D. Lenti Boero,Newborn Infant Cry (Special Session),,maveba2009.txt
+6,2009,paper,Melody analysis of the newborn infant cries,G. Várallyay Jr; András Illényi; Zoltán Benyó,Newborn Infant Cry (Special Session),,maveba2009.txt
+6,2009,paper,Automatic infant cry detection,G. Várallyay Jr; András Illényi; Zoltán Benyó,Newborn Infant Cry (Special Session),,maveba2009.txt
+6,2009,paper,Recovery of oxygen saturation level in newborns,S. Orlandi; L. Bocchi; M. Calisti; G. Donzelli; Claudia Manfredi,Newborn Infant Cry (Special Session),,maveba2009.txt
+6,2009,session,Emotional Voice,,,,maveba2009.txt
+6,2009,paper,Voice parameter dynamics in Portrayed emotions,I. Yanushevskaya; Christer Gobl; Ailbhe Ní Chasaide,Emotional Voice,,maveba2009.txt
+6,2009,paper,Detection of negative emotional state in speech with ANFIS and genetic algorithms,Humberto Pérez Espinosa; Carlos Alberto Reyes García,Emotional Voice,,maveba2009.txt
+6,2009,paper,Evaluation of a pitch estimation algorithm for speech emotion recognition,N. Vanello; N. Martini; M. Milanesi; H. Keiser; M. Calisti; L. Bocchi; Claudia Manfredi; L. Landini,Emotional Voice,,maveba2009.txt
+6,2009,paper,Prosody features analysis,Jana Krutišová; Jana Klečková,Emotional Voice,,maveba2009.txt
+6,2009,session,"Voice Quality Assessment I, II",,,,maveba2009.txt
+6,2009,paper,A clinical workstation software for voice quality assessment,J. Cai; A. Alpan; T. Dubuisson; I. Verduyckt; Francis Grenez; Jean Schoentgen,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Modulation spectral features for objective voice quality assessment: the breathiness case,Maria Markaki; Yannis Stylianou,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Voice pathology grading by Gaussian mixture models: study cases,Pedro Gómez-Vilda; Roberto Fernández-Baíllo; V. Rodellar-Biarge; Juan Ignacio Godino-Llorente,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Estimation of hospitalization progress for patients with stroke with using of voice analysis,Damian Krzesimowski; Zygmunt Ciota,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,On the mutual information of glottal source estimation techniques for the automatic detection of speech pathologies,T. Dubuisson; T. Drugman; Thierry Dutoit,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Acoustic analysis of vowel segments for clinical purposes: preliminary observations,O. Amir; S. Ziv; N. Amir,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Voice quality evaluation using cape-v and GRBAS in european Portuguese,Luis M. T. Jesus; Anna Barney; Pedro Sá Couto; Helena Vilarinho; Ana Correia,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Voice related quality of life in spasmodic dysphonia: a detailed VHI-analysis before and after botulinum treatment,K. J. Neumann; Philippe H. Dejonckere,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Long term follow-up of patients with spasmodic dysphonia,Philippe H. Dejonckere; J. P. Martens; M. B. J. Moerman,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Principal component analysis for HMM-based pathological voice detection,M. Sarria-Paja; G. Castellanos-Domínguez; N. Gaviria-Gómez,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Identification of functional voice disorders by biomechanical analysis,Roberto Fernández-Baíllo; Pedro Gómez-Vilda,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,paper,Electroglottography and microphone signals assessed by approximate entropy in normal and dysphonic subjects,G. Sparacino; W. De Colle; D. De Luca; E. Arslan,"Voice Quality Assessment I, II",,maveba2009.txt
+6,2009,session,"Voice Modelling I, II",,,,maveba2009.txt
+6,2009,paper,Speech morphing based on biologically relevant signal representations,Hideki Kawahara,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,"Tracking formants, extra-formants and anti-formants in non-modal speech by means of a spectral pole-zero model",Jean Schoentgen; Francis Grenez,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Automatic parameterisation of the glottal waveform combining time and frequency domain measures,John C. Kane; Christer Gobl,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Synthetic hoarse voices: a perceptual evaluation,S. Ben Elhadj Fraj; Francis Grenez; Jean Schoentgen,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Salience analysis for glottal cycle detection in disordered speech,C. Mertens; Francis Grenez; L. Crevier-Buchman; Jean Schoentgen,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Temporal measures of the initial phase of vocal fold opening across different phonation types,Peter J. Murphy,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,A novel method for the extraction of vocal tremor,Yannis Pantazis; Maria Koutsogiannaki; Yannis Stylianou,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Indirect estimation of formant frequencies through mean spectral variance with application to automatic gender recognition,Unto K. Laine; O. J. Räsänen,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,A bottom-up procedure to extract periodicity structure of voiced sounds and its application to represent and restoration of pathological voices,Hanae Itagaki; Masanori Morise; Ryuichi Nisimura; Toshio Irino; Hideki Kawahara,"Voice Modelling I, II",,maveba2009.txt
+6,2009,paper,Acoustic/aerodynamic assessment of normal and dysphonic voice,Giovanna Cantarella; G. N. Baracca; S. Forti; L. Pignataro,"Voice Modelling I, II",,maveba2009.txt
+6,2009,session,Voice Images,,,,maveba2009.txt
+6,2009,paper,Towards video laryngostroboscopy-based automated screening for laryngeal disorders,Adas Gelzinis; Antanas Verikas; M. Bacauskiene; E. Vaiciukynas; E. Kelertas; V. Uloza; A. Vegiene,Voice Images,,maveba2009.txt
+6,2009,paper,Advanced preprocessing of larynx images to improve the segmentation of glottal area,Víctor Osma-Ruiz; Juana M. Gutiérrez-Arriola; Juan Ignacio Godino-Llorente; Nicolás Sáenz-Lechón; Rubén Fraile; Julian D. Arias-Londoño,Voice Images,,maveba2009.txt
+6,2009,paper,Articulatory modelling of the vocal tract in feeding from X-ray images,A. Serrurier; Anna Barney,Voice Images,,maveba2009.txt
+6,2009,paper,Segmentation of laryngeal high-speed videoendoscopy in temporal domain using paired active contours,Habib J. Moukalled; Dimitar D. Deliyski; Raphael R. Schwarz; Song Wang,Voice Images,,maveba2009.txt
+6,2009,paper,Objective comparison of the electroglottogram to synchronous high-speed images of vocal-fold contact during vibration,Maria E. Golla; Dimitar D. Deliyski; Robert F. Orlikoff; Habib J. Moukalled,Voice Images,,maveba2009.txt
+6,2009,paper,Quantitative analysis of diplophonic vocal fold vibratary pattern from high-speed digital imaging of glottis,Y. Yan; K. Izdebski; E. Damrose; D. Bless,Voice Images,,maveba2009.txt
+6,2009,paper,Experimental system for neurological case studies,Jana Klečková; Petr Maule; Jiři Polivka; Vladimir Rohan,Voice Images,,maveba2009.txt
+6,2009,session,Devices,,,,maveba2009.txt
+6,2009,paper,Acceleration sensor measurements of subglottal sound pressure for modal and breathy phonation quality,Wolfgang Wokurek; Manfred Pützer,Devices,,maveba2009.txt
+6,2009,paper,Basic requirements on microphones for voice recordings,Jan G. Švec; H. Sramkova; S. Granqvist,Devices,,maveba2009.txt
+6,2009,paper,Comparison of excitation signals for an electronic larynx,Christian Jochum; Peter Reiner; Martin Hagmüller,Devices,,maveba2009.txt
+6,2009,paper,DIA: a tool for objective intelligibility assessment of pathological speech,C. Middag; J. P. Martens; G. Van Nuffelen; M. S. de Bodt,Devices,,maveba2009.txt
+6,2009,session,Singing Voice (Special Session),,,,maveba2009.txt
+6,2009,paper,Singing voice and pregnancy - preliminary results from a case study,Filipa M. Lã; Johan Sundberg,Singing Voice (Special Session),,maveba2009.txt
+6,2009,paper,Case study of voice quality differences in a soprano singing in different early music performance styles,David M. Howard; Jude Brereton; Helena Daffern,Singing Voice (Special Session),,maveba2009.txt
+6,2009,paper,Vocal effort in singers of a national lyric orchestra,R. Sisto; A. Pieroni; D. Annesi; P. Nataletti; F. Sanjust; Claudia Manfredi; M. Venzi,Singing Voice (Special Session),,maveba2009.txt
+6,2009,session,Obstructive Sleep Apnoea,,,,maveba2009.txt
+6,2009,paper,Automatic detection of obstructive sleep apnea syndrome based on snore signals,Barbara Calabrese; Franco Pucci; Miriam Sturniolo; Pierangelo Veltri; Antonio Gambardella; Mario Cannataro,Obstructive Sleep Apnoea,,maveba2009.txt
+6,2009,paper,Automatic detection of post-apnoeic snore events from home and clinical full night sleep recordings,M. Calisti; L. Bocchi; Claudia Manfredi; I. Romagnoli; F. Gigliotti; G. Donzelli,Obstructive Sleep Apnoea,,maveba2009.txt
+6,2009,session,Mechanical Models,,,,maveba2009.txt
+6,2009,paper,Analysis of deformation characteristics of excised human vocal folds by optical stereo-triangulation,B. Hüttner; Alexander Sutor; Georg Luegmair; C. Bohr; Ulrich Eysholdt; Michael Döllinger,Mechanical Models,,maveba2009.txt
+6,2009,paper,A LF-pulse from a simple glottal flow model,A. Aalto; Paavo Alku; J. Malinen,Mechanical Models,,maveba2009.txt
+6,2009,paper,Mathematical modelling of airflow in the glottal region and its comparison with experimental data,Jaromír Horáček; S. Gráf,Mechanical Models,,maveba2009.txt
+6,2009,paper,Finite element model of the human phonation process,S. Zörner; M. Kaltenbacher; Michael Döllinger,Mechanical Models,,maveba2009.txt
+6,2009,paper,Recording speech during MRI: part II,J. Malinen; P. Palo,Mechanical Models,,maveba2009.txt
+7,2011,session,Infant Cry,,,,maveba2011.txt
+7,2011,paper,"Cry-based newborn diagnosis of CNS diseases and speech developmental aspects: software and hardware tools, cry databases, methodologies",Sergio Daniel Cano Ortiz,Infant Cry,,maveba2011.txt
+7,2011,paper,Study of cry patterns in infants at high risk for autism,S. Orlandi; L. Bocchi; Claudia Manfredi; M. Puopolo; A. Guzzetta; S. Vicari; M. L. Scattoni,Infant Cry,,maveba2011.txt
+7,2011,session,Obstructive Sleep Apnoea,,,,maveba2011.txt
+7,2011,paper,Detection of obstructive sleep apnea using speech signal analysis,Oren Elisha; A. Tarasiuk; Yaniv Zigel,Obstructive Sleep Apnoea,,maveba2011.txt
+7,2011,paper,Automatic detection of snoring events using Gaussian mixture models,E. Dafna; A. Tarasiuk; Yaniv Zigel,Obstructive Sleep Apnoea,,maveba2011.txt
+7,2011,paper,An automatic and efficient method of snore events detection from sleep audio recordings,F. Gritti; L. Bocchi; I. Romagnoli; F. Gigliotti; Claudia Manfredi,Obstructive Sleep Apnoea,,maveba2011.txt
+7,2011,session,Imaging,,,,maveba2011.txt
+7,2011,paper,Electrical impedance tomography imaging of larynx,A. Seppänen; A. Nissinen; V. Kolehmainen; S. Siltanen; Anne-Maria Laukkanen,Imaging,,maveba2011.txt
+7,2011,paper,PVG-wavegrams: three-dimensional visualization of vocal fold dynamics,Jakob Unger; Tobias Meyer; C. T. Herbst; Michael Döllinger; Jörg Lohscheller,Imaging,,maveba2011.txt
+7,2011,paper,Fully-automatic glottis segmentation with active shape models,J. J. Cerrolaza; Víctor Osma-Ruiz; Nicolás Sáenz-Lechón; A. Villanueva; Juana M. Gutiérrez-Arriola; Juan Ignacio Godino-Llorente; R. Cabeza,Imaging,,maveba2011.txt
+7,2011,paper,Estimation of glottal functions using stereo-endoscopic high-speed digital imaging,Ken-Ichi Sakakibara; Hiroshi Imagawa; Isao T. Tokuda; Hisayuki Yokonishi; Miwako Kimura; Mamiko Otsuka; Niro Tayama,Imaging,,maveba2011.txt
+7,2011,session,Computational and Experimental Vocal Fold Modelling (Special Session),,,,maveba2011.txt
+7,2011,paper,Special session (introduction): computational and experimental vocal fold modeling,Scott L. Thomson; Christoph Brücker,Computational and Experimental Vocal Fold Modelling (Special Session),,maveba2011.txt
+7,2011,paper,Measurement of the elasticity modulus of artificial and real vocal folds using pipette aspiration,S. Weiss; Alexander Sutor; J. Ilg; R. Lerch,Computational and Experimental Vocal Fold Modelling (Special Session),,maveba2011.txt
+7,2011,paper,Parameter optimization for a time-dependent multi-mass model for the pharyngo-esophageal segment,B. Hüttner; Michael Döllinger; Georg Luegmair; Ulrich Eysholdt; A. Ziethe; E. Gürlek,Computational and Experimental Vocal Fold Modelling (Special Session),,maveba2011.txt
+7,2011,paper,Spectral analysis of the flow in a glottal model,Christoph Brücker; M. Triep; C. Kirmse; W. Mattheus; R. Schwarze,Computational and Experimental Vocal Fold Modelling (Special Session),,maveba2011.txt
+7,2011,paper,"Self-oscillating, multi-layer numerical and artificial vocal fold models with thin epithelial and loose cover layers",Scott L. Thomson; P. R. Murray,Computational and Experimental Vocal Fold Modelling (Special Session),,maveba2011.txt
+7,2011,session,"Signal Analysis 1, 2",,,,maveba2011.txt
+7,2011,paper,Automated tools for identifying syllabic landmark clusters that reflect changes in articulation,Suzanne Boyce; Harriet Fell; Lorin Wilde; Joel MacAuslan,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Spectral analysis of pathological voices: sustained vowels vs running speech,Rubén Fraile; Juan Ignacio Godino-Llorente; Nicolás Sáenz-Lechón; Juana M. Gutiérrez-Arriola; Víctor Osma-Ruiz,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Sentence modality recognition in dysarthric speech,D. Torres; T. Dekens; H. Martens; G. Van Nuffelen; M. S. de Bodt; Werner Verhelst; C. A. Ferrer,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Using acoustic measures to predict automatic speech recognition performance for dysarthric speakers,Kinfe T. Mengistu; Frank Rudzicz; Tiago H. Falk,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Voice quality analysis to detect neurological diseases,Pedro Gómez-Vilda; V. Rodellar-Biarge; V. Nieto; L. M. Mazaira; C. Muñoz; M. Fernández; E. Toribio,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Estimation of multiple source component using genetic algorithm,Cheolwoo Jo; Jaehee Kim,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Impact of rigid endoscopic laryngoscopy on electroglottographic and acoustic parameters,Tobias Meyer; Jakob Unger; F. Peter Schwerdtfeger; Michael Döllinger; Jörg Lohscheller,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Automatic GRBAS assessment using complexity measures and a multiclass GMM-based detector,Julian D. Arias-Londoño; Juan Ignacio Godino-Llorente; Nicolás Sáenz-Lechón; Víctor Osma-Ruiz; Juana M. Gutiérrez-Arriola,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Estimation of harmonic and noise components of the glottal excitation,R. Sousa; A. Ferreira; Paavo Alku,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,paper,Multiscale product correlation for the open quotient estimation from the noisy speech signal,Wafa Saidi; Aicha Bouzid; Noureddine Ellouze,"Signal Analysis 1, 2",,maveba2011.txt
+7,2011,session,Singing Voice,,,,maveba2011.txt
+7,2011,paper,The vocal score profile/voice range profile ratio (p/p ratio) in artistic voice evaluation: application tested on opera and musical singers,Franco Fussi; Nico Paolo Paolillo,Singing Voice,,maveba2011.txt
+7,2011,paper,Vocal dosimetry (APM) in opera and musical soloist singers during live performances in theatres: a pilot study,Nico Paolo Paolillo; Franco Fussi,Singing Voice,,maveba2011.txt
+7,2011,paper,Influence of hormone replacement therapy on the singing voice tessitura of menopausal women,Janaina Mendes-Laureano; Marcos Felipe Silva de Sá; Juan Ignacio Godino-Llorente; Nicolás Sáenz-Lechón; Víctor Osma-Ruiz; Juana M. Gutiérrez-Arriola,Singing Voice,,maveba2011.txt
+7,2011,paper,How can posturo-acoustic system help the singer in voice quality research?,Joseph Quoidbach,Singing Voice,,maveba2011.txt
+7,2011,session,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,,,maveba2011.txt
+7,2011,paper,Special session: innovative ways for acoustic analysis of non-quasiperiodic voices,Philippe H. Dejonckere,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Analysis of glottal cycle tremor and jitter by empirical mode decomposition,C. Mertens; Francis Grenez; V. Boucher; Jean Schoentgen,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Cepstral analysis of perceptually rated synthetic disordered speech stimuli,A. Alpan; Francis Grenez; Jean Schoentgen,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Synthesis of breathy and rough voices with a view to validating perceptual and automatic glottal cycle pattern recognition,S. Ben Elhadj Fraj; Francis Grenez; Jean Schoentgen,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Tremor in speakers with spasmodic dysphonia,Maria Koutsogiannaki; Yannis Pantazis; Yannis Stylianou; Philippe H. Dejonckere,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Assessment of vocal dysperiodicities in disordered speech based on empirical mode decomposition,A. Kacha; Francis Grenez; Jean Schoentgen,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,paper,Acoustic assessment of spasmodic dysphonia using a new multipurpose voice analysis tool,A. Giordano; Philippe H. Dejonckere; Claudia Manfredi,Innovative Ways for Acoustic Analysis of Non-Quasiperiodic Voices (Special Session),,maveba2011.txt
+7,2011,session,Professional Voice,,,,maveba2011.txt
+7,2011,paper,Acoustic analysis of vocal fatigue in professional voice users,K. V. Evgrafova; V. V. Evdokimova,Professional Voice,,maveba2011.txt
+7,2011,paper,Real-time embedded tracking of patient reported vocal discomfort in professional settings,I. Verduyckt; C. Rungassamy; M. Remacle; T. Dubuisson,Professional Voice,,maveba2011.txt
+7,2011,paper,Determinants of voice-related symptoms and complaints in different categories of teachers: the importance of the psycho-emotional component,Philippe H. Dejonckere,Professional Voice,,maveba2011.txt
+7,2011,session,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,,,maveba2011.txt
+7,2011,paper,"Special session: acoustic analysis of Parkinsonian speech: issues, methods, and applications",Shimon Sapir; Sabine Skodda; Athanasios Tsanas; Jan Rusz,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,maveba2011.txt
+7,2011,paper,Robust parsimonious selection of dysphonia measures for telemonitoring of Parkinson's disease symptom severity,Athanasios Tsanas; Max A. Little; Patrick E. McSharry; Lorraine O. Ramig,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,maveba2011.txt
+7,2011,paper,Acoustic metrics of vowel articulation in Parkinson's disease: vowel space area (VSA) vs. vowel articulation index (VAI),Shimon Sapir; Lorraine O. Ramig; J. Spielman; C. Fox,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,maveba2011.txt
+7,2011,paper,Acoustic analysis of speech as a promising instrument for monitoring and differential diagnosis of Parkinsons's disease,Sabine Skodda,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,maveba2011.txt
+7,2011,paper,Acoustic analysis of voice and speech characteristics in early untreated Parkinson's disease,Jan Rusz; R. Cmejla; H. Ruzickova; J. Klempir; V. Majerova; J. Picmausova; J. Roth; E. Ruzicka,"Acoustic Analysis of Parkinsonian Speech: Issues, Methods, and Applications (Special Session)",,maveba2011.txt
+7,2011,session,Devices,,,,maveba2011.txt
+7,2011,paper,Experiences of using a DSP based device for vocal signal analysis,A. Palumbo; Pierangelo Veltri; Barbara Calabrese; P. Vizza; Mario Cannataro; A. Garozzo; N. Lombardo; F. Amato,Devices,,maveba2011.txt
+7,2011,paper,Acceleration sensor measurements of vibrations of the larynx in patients with vocal fold adduction deficiencies,Wolfgang Wokurek; Manfred Pützer,Devices,,maveba2011.txt
+7,2011,paper,Voice monitoring: technical and clinical aspects,Claudia Manfredi; Philippe H. Dejonckere,Devices,,maveba2011.txt

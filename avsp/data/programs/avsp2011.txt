@@ -1,0 +1,41 @@
+# AVSP 2011, held with INTERSPEECH 2011
+# source: https://www.isca-archive.org/avsp_2011/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Papers |
+@keynote Acoustical and visual processing in the animal kingdom | Sverre Sjölander {Sverre Sjölander Dblpbecxggee}
+@keynote From actor to avatar: real world challenges in capturing the human face | Colm Massey {Colm Massey Dblpbfxedjh}
+@session Perception |
+Visual speech influences speeded auditory identification | Tim Paris {Tim Paris Dblpejxbagej}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Do infants detect a-v articulator congruency for non-native click consonants? | Catherine T. Best {Catherine T. Best Dblphaxjcde}; Christian Kroos {Christian Kroos Dblphexhjdj}; Julia Irwin {Julia Irwin Dblpbecxgghb}
+Perceiving visual prosody from point-light displays | Erin Cvejic {Erin Cvejic Dblpcixiabe}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Binding and unbinding the Mcgurk effect in audiovisual speech fusion: follow-up experiments on a new paradigm | Olha Nahorna {Olha Nahorna Dblpbeaxcgjj}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+Children’s expression of uncertainty in collaborative and competitive contexts | Mandy Visser {Mandy Visser Dblpbecxggeg}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Marc Swerts {Marc Swerts Dblpdixhjf}
+The effect of seeing the interlocutor on auditory and visual speech production in noise | Michael Fitzpatrick {Michael Fitzpatrick Dblpabxbageiyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Auditory-visual discrimination and identification of lexical tone within and across tone languages | Denis Burnham {Denis Burnham Dblpbexbgce}; Virginie Attina {Virginie Attina Dblpcixcbie}; Benjawan Kasisopa {Benjawan Kasisopa Dblpbeaxchjd}
+Audiovisual perception of counter-expectational questions | Joan Borràs-Comes {Joan Borràs-Comes Dblpihxbagei}; Cecilia Pugliesi {Cecilia Pugliesi Dblpgaxbagej}; Pilar Prieto {Pilar Prieto Dblpjbxhbfe}
+@session Synthesis |
+Introducing visual target cost within an acoustic-visual unit-selection speech synthesizer | Utpala Musti {Utpala Musti Dblpfdxjcdb}; Vincent Colotte {Vincent Colotte Dblpbfxjcda}; Asterios Toutios {Asterios Toutios Dblpjbxceie}; Slim Ouni {Slim Ouni Dblpagxffde}
+Auditory and photo-realistic audiovisual speech synthesis for Dutch | Wesley Mattheyses {Wesley Mattheyses Dblpdexgigh}; Lukas Latacz {Lukas Latacz Dblpdgxfbii}; Werner Verhelst {Werner Verhelst Dblpgjxcdff}
+Photo-realistic visual speech synthesis based on AAM features and an articulatory DBN model with constrained asynchrony | Peng Wu {Peng Wu Dblpbfxgbegyi}; Dongmei Jiang {Dongmei Jiang Dblpehxbjcg}; He Zhang {He Zhang Dblpcexcafi}; Hichem Sahli {Hichem Sahli Dblpddxeejd}
+@session Perception and Modeling |
+Audiovisual speech processing in visual speech noise | Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Audiovisual streaming in voicing perception: new evidence for a low-level interaction between audio and visual modalities | Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+An ordinal model of the Mcgurk illusion | Tobias S. Andersen {Tobias S. Andersen Dblpiexbcbi}
+Thin slices of head movements during problem solving reveal level of difficulty | Bart Joosten {Bart Joosten Dblpbcaxicab}; Marije van Amelsvoort {Marije van Amelsvoort Dblpggxdjca}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Eric O. Postma {Eric O. Postma Dblpdaxggeh}
+Dimensional mapping of multimodal integration on audiovisual emotion perception | Yoshiko Arimoto {Yoshiko Arimoto Dblphdxeggc}; Kazuo Okanoya {Kazuo Okanoya Dblpifxccej}
+Turn-taking control using gaze in multiparty human-computer dialogue: effects of 2d and 3d displays | Samer Al Moubayed {Samer Al Moubayed Dblpcexjbhb}; Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+@session Corpora and Applications |
+Bilingual corpus for AVASR using multiple sensors and depth information | Georgios Galatas {Georgios Galatas Dblpbexidca}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Dimitrios I. Kosmopoulos {Dimitrios I. Kosmopoulos Dblpiexcbag}; Christopher McMurrough {Christopher McMurrough Dblpdhxbaijd}; Fillia Makedon {Fillia Makedon Dblpmxfilliamakedon}
+Kinetic data for large-scale analysis and modeling of face-to-face conversation | Jonas Beskow {Jonas Beskow Dblphjxgbej}; Simon Alexandersson {Simon Alexandersson Dblpbcgxihci}; Samer Al Moubayed {Samer Al Moubayed Dblpcexjbhb}; Jens Edlund {Jens Edlund Dblpbaxdaia}; David House {David House Dblpagxcbii}
+“Mask-bot” - a life-size talking head animated robot for AV speech and human-robot communication research | Takaaki Kuratate {Takaaki Kuratate Dblphcxbee}; Brennand Pierce {Brennand Pierce Dblpafxbahcc}; Gordon Cheng {Gordon Cheng Dblpadxciaa}
+Development of communication support system using lip reading | Takeshi Saitoh {Takeshi Saitoh Dblphexjge}
+LUCIA-webGL: a web based Italian MPEG-4 talking head | Giuseppe Riccardo Leone {Giuseppe Riccardo Leone Dblpcdxbbejj}; Piero Cosi {Piero Cosi Dblpbgxbacj}
+@session Analysis and Recognition |
+Improved detection of ball hit events in a tennis game using multimodal information | Qiang Huang {Qiang Huang Dblpiaxchdcyg}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}; Fei Yan {Fei Yan Dblpfcxeifbyb}; Teofilo de Campos {Teofilo de Campos Dblpjexefaj}; David Windridge {David Windridge Dblpwxdavidwindridge}; Josef Kittler {Josef Kittler Dblpkxjosefkittler}; William J. Christmas {William J. Christmas Dblpbjxffbf}
+Speech-driven lip motion generation for tele-operated humanoid robots | Carlos Toshinori Ishi {Carlos Toshinori Ishi Dblpifxccc}; Chaoran Liu {Chaoran Liu Dblpijxgbji}; Hiroshi Ishiguro {Hiroshi Ishiguro Dblpjcxdgee}; Norihiro Hagita {Norihiro Hagita Dblpfbxddda}
+On the audiovisual asynchrony of speech | László Czap {László Czap Dblpbfxjdbc}
+@session Demo Session |
+@demo Talking heads for elderly and Alzheimer patients (THEA): project report and demonstration | Sascha Fagel {Sascha Fagel Dblpbfxbdhh}
+@demo Improving naturalness of visual speech synthesis | László Czap {László Czap Dblpbfxjdbc}; János Mátyás {János Mátyás Dblpbecxgggb}
+@demo A robotic head using projected animated faces | Samer Al Moubayed {Samer Al Moubayed Dblpcexjbhb}; Simon Alexandersson {Simon Alexandersson Dblpbcgxihci}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Björn Granström {Björn Granström Dblpbexbafh}

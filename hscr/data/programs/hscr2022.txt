@@ -1,0 +1,20 @@
+# HSCR 2022
+# source: https://www.isca-archive.org/hscr_2022/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2022/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote |
+@keynote Armando de Lacerda: Man of science | António Almeida {António Almeida Dblpgdxbacje}
+@session Regular papers |
+Armando de Lacerda and his contemporaries: Paul Menzerath | Angelika Braun {Angelika Braun Dblpfdxiahc}; Bernd Möbius {Bernd Möbius Dblphjxedch}
+On the early history of the International Congress of Phonetic Sciences: from 1932 to 1938 | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+Phonetics laboratory technology, 1930–1960 | Michael Ashby {Michael Ashby Dblpeixbbih}
+Experimental phonetics in Hungary in the first half of the twentieth century | Mária Gósy {Mária Gósy Dblpefxjdbj}
+Photography and cinematography at the Hamburg Phonetics Laboratory. Part 1: photography and cinematography of the larynx | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+The Laboratory of Experimental Phonetics in Prague between 1919 and 1939: research practices and student instruction | Pavel Šturm {Pavel Šturm Dblpccxbagei}
+Studies on speech production at the Phonetics Institute of Strasbourg: a historical perspective on the evolution of basic knowledge | Béatrice Vaxelaire {Béatrice Vaxelaire Dblpgjxjcjf}; Péla Simon {Péla Simon Dblpdibxjejc}; Gilbert Brock {Gilbert Brock Dblpdibxjejj}; Jean-Pierre Zerling {Jean-Pierre Zerling Dblpbcxjebi}; Fabrice Hirsch {Fabrice Hirsch Dblpabxjcdj}; Fabrice Marsac {Fabrice Marsac Dblpdibxjeec}; Delphine Charuau {Delphine Charuau Dblpdhhxiffa}; Rudolph Sock {Rudolph Sock Dblpcjxjcjf}
+The Junta de Educação Nacional, Armando de Lacerda and the emergence of experimental phonetics in Portugal | Qunintino Lopes {Qunintino Lopes Dblpdibxjcih}
+Armando de Lacerda and the first phonetics laboratory in Brazil | Jacyra Andrade Mota {Jacyra Andrade Mota Dblpcfixidhc}; Josane Moreira de Oliveira {Josane Moreira de Oliveira Dblpcfixidha}
+@session Lacerda Archive presentation and Exhibition |
+The Lacerda 120 Exhibition | Quintino Lopes {Quintino Lopes Dblpdibxjabd}; Paulo Lacerda {Paulo Lacerda Dblpcfhxffci}; Elisabete Pereira {Elisabete Pereira Dblpdibxjaab}
+@session Organizers |
+@talk Organizing committee | Quintino Lopes {Quintino Lopes Dblpdibxjabd} [organizer]; Angelika Braun {Angelika Braun Dblpfdxiahc} [organizer]; Michael Ashby {Michael Ashby Dblpeixbbih} [organizer]

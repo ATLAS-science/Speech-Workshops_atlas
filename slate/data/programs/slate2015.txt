@@ -1,0 +1,51 @@
+# SLaTE 2015, held with INTERSPEECH 2015
+# source: https://www.isca-archive.org/slate_2015/ (read 2027-01-01)
+# source: https://www.isca-archive.org/slate_2015/ (read 2027-01-01)
+@session Automatic Assessment |
+How many speakers, how many texts – the automatic assessment of non-native prosody | Florian Hönig {Florian Hönig Dblpgixhceh}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Automatically grading learners’ English using a Gaussian process | Rogier C. van Dalen {Rogier C. van Dalen Dblpjhxebch}; Kate M. Knill {Kate M. Knill Dblpagxjcgc}; Mark J. F. Gales {Mark Gales Dblphexeebj}
+Automatic scoring of non-native children’s spoken language proficiency | Khairun-nisa Hassanali {Khairun-nisa Hassanali Dblpidxbadbb}; Su-Youn Yoon {Su-Youn Yoon Dblpijxghcg}; Lei Chen {Lei Chen Dblpcxleichenaaae}
+Automatic prediction of intelligibility of English words spoken with Japanese accents – comparative study of features and models used for prediction | Teeraphon Pongkittiphan {Teeraphon Pongkittiphan Dblpbdjxfefj}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Takehiko Makino {Takehiko Makino Dblpbfexajia}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+Word-level F0 modeling in the automated assessment of non-native read speech | Xinhao Wang {Xinhao Wang Dblpdgxdfga}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; Su-Youn Yoon {Su-Youn Yoon Dblpijxghcg}
+@session From Pronunciation to Conversation |
+Towards a conversational expert system for rhetorical and vocal quality assessment in call center talks | Mathias Walther {Mathias Walther Dblpbhixahhj}; Baldur Neuber {Baldur Neuber Dblpbhixajhc}; Oliver Jokisch {Oliver Jokisch Dblpbfxccaj}; Taïeb Mellouli {Taïeb Mellouli Dblpadxchig}
+Corpus-based pronunciation variation rule analysis for singapore English | Wenda Chen {Wenda Chen Dblpchxbaagi}; Nancy F. Chen {Nancy F. Chen Dblpiexihgb}; Boon Pang Lim {Boon Pang Lim Dblpaixfcce}; Bin Ma {Bin Ma Dblphaxgbhgyb}
+Declarative and interrogative Mandarin intonation by native speakers and Cantonese L2 learners | Wentao Gu {Wentao Gu Dblpaexjbe}; Lei Liu {Lei Liu Dblpcbxchbf}
+Classtranscribe: a new tool with new educational opportunities for student crowdsourced college lecture transcription | Jia Chen Ren {Jia Chen Ren Dblpbhixajhb}; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}; Lawrence Angrave {Lawrence Angrave Dblpbhixaied}
+Detection of phone boundaries for non-native speech using French-German models | Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Odile Mella {Odile Mella Dblphexeebf}
+@session Demo Session |
+@demo An open platform that allows non-expert users to build and deploy speech-enabled online CALL courses | Manny Rayner {Manny Rayner Dblpaaxbghf}; Claudia Baur {Claudia Baur Dblpcexibfi}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}; Cathy Chua {Cathy Chua Dblpbedxiecj}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}
+@demo A CAPT tool for training and research on lexical stress errors in German | Anjana Sofia Vakil {Anjana Sofia Vakil Dblpbeixeeef}
+@demo Pinpointing the difference – visual comparison of non-native speaker groups | Florian Hönig {Florian Hönig Dblpgixhceh}; Sebastian Wankerl {Sebastian Wankerl Dblpbhdxggbe}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+@demo Development of a prosodic reading tutor of Japanese – effective use of TTS and F0 contour modeling techniques for CALL | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Hiroya Hashimoto {Hiroya Hashimoto Dblpcixbagei}; Hiroko Hirano {Hiroko Hirano Dblpccxjcfa}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}
+@demo Massive pronunciation training via mobile applications | Hui Lin {Hui Lin Dblpdhxdfef}
+@demo Lingunia world of learning | Karina Matthes {Karina Matthes Dblpbhixaiae}; Rico Petrick {Rico Petrick Dblpcbxddee}; Horst-Udo Hain {Horst-Udo Hain Dblpfjxibgd}
+@session Assessment and Practice |
+Automatic classification of lexical stress errors for German CAPT | Anjana Sofia Vakil {Anjana Sofia Vakil Dblpbeixeeef}; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+Self-imitation in prosody training: a study on Japanese learners of Italian | Elisa Pellegrino {Elisa Pellegrino Dblpbfixebhg}; Debora Vigliano {Debora Vigliano Dblpbhixajcb}
+Using Karaoke to enhance reading while listening: impact on word memorization and eye movements | Emilie Gerbier {Emilie Gerbier Dblpbhixaifc}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Marie-Line Bosse {Marie-Line Bosse Dblpbhixajga}
+ASR technology to empower partial and synchronized caption for L2 listening development | Maryam Sadat Mirzaei {Maryam Sadat Mirzaei Dblpbhixajeg}; Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}
+An improved DNN-based approach to mispronunciation detection and diagnosis of L2 learners’ speech | Wenping Hu {Wenping Hu Dblpbcfxcihg}; Yao Qian {Yao Qian Dblpghxccceyc}; Frank K. Soong {Frank K. Soong Dblpiexgeja}
+@session Grammar |
+Becoming literate while learning a second language – practicing reading aloud | Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Mario Ganzeboom {Mario Ganzeboom Dblpbhixajih}; Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Helmer Strik {Helmer Strik Dblpgixbajd}
+Supervised learning of response grammars in a spoken call system | Manny Rayner {Manny Rayner Dblpaaxbghf}; Claudia Baur {Claudia Baur Dblpcexibfi}; Cathy Chua {Cathy Chua Dblpbedxiecj}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}
+Automatic detection of grammatical structures from non-native speech | Suma Bhat {Suma Bhat Dblpggxjabd}; Su-Youn Yoon {Su-Youn Yoon Dblpijxghcg}; Diane Napolitano {Diane Napolitano Dblpbdgxjcce}
+@session Pronunciation Analysis |
+Modeling pronunciation variations for non-native speech recognition of Korean produced by Chinese learners | Seung Hee Yang {Seung Hee Yang Dblpbedxdjgg}; Minsoo Na {Minsoo Na Dblpdexcaf}; Minhwa Chung {Minhwa Chung Dblpfdxfdjd}
+Analysis of phone errors in computer recognition of children’s speech | Eva Fringi {Eva Fringi Dblpbfjxjbcc}; Jill Fain Lehman {Jill Fain Lehman Dblpadxcdib}; Martin Russell {Martin Russell Dblpcixgdj}
+Analysis of phone confusion matrices in a manually annotated French-German learner corpus | Denis Jouvet {Denis Jouvet Dblpjfxgfie}; Anne Bonneau {Anne Bonneau Dblpdgxeabc}; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}; Frank Zimmerer {Frank Zimmerer Dblpjexjgff}; Yves Laprie {Yves Laprie Dblpgcxchjc}; Bernd Möbius {Bernd Möbius Dblphjxedch}
+@session From Phones to Serious Games |
+Helping non-expert users develop online spoken CALL courses | Manny Rayner {Manny Rayner Dblpaaxbghf}; Claudia Baur {Claudia Baur Dblpcexibfi}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}; Cathy Chua {Cathy Chua Dblpbedxiecj}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}
+Integrating acoustic and state-transition models for free phone recognition in L2 English speech using multi-distribution deep neural networks | Kun Li {Kun Li Dblphfxbefiyd}; Xiaojun Qian {Xiaojun Qian Dblpiixjccj}; Shiying Kang {Shiying Kang Dblpjaxgjde}; Pengfei Liu {Pengfei Liu Dblpdexddibye}; Helen Meng {Helen Meng Dblpjcxdcha}
+Implementation and test of a serious game based on minimal pairs for pronunciation training | David Escudero Mancebo {David Escudero Dblpfgxeheb}; Enrique Cámara Arenas {Enrique Cámara Arenas Dblpbhixajij}; Cristian Tejedor García {Cristian Tejedor Garcia Dblpbhixaiff}; César González Ferreras {César González Ferreras Dblphaxcefg}; Valentín Cardeñoso Payo {Valentín Cardeñoso Payo Dblpchxdgbj}
+Rapid development of public health education systems in low-literacy multilingual environments: combating ebola through voice messaging | Nikolas Wolfe {Nikolas Wolfe Dblpbfjxbjcg}; Juneki Hong {Juneki Hong Dblpbhixajgj}; Agha Ali Raza {Agha Ali Raza Dblpeixjcia}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}; Roni Rosenfeld {Roni Rosenfeld Dblprxronaldrosenfeld}
+Web-based mini-games for language learning that support spoken interaction | Helmer Strik {Helmer Strik Dblpgixbajd}; Luigi Palumbo {Luigi Palumbo Dblpbhixaiaa}; Febe de Wet {Febe de Wet Dblpjdxdeec}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+Inter-annotator agreement for a speech corpus pronounced by French and German language learners | Odile Mella {Odile Mella Dblphexeebf}; Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Anne Bonneau {Anne Bonneau Dblpdgxeabc}
+Evaluating synthetic speech in an Irish CALL application: influences of predisposition and of the holistic environment | Neasa Ní Chiaráin {Neasa Ní Chiaráin Dblpbedxiefc}; Ailbhe Ní Chasaide {Ailbhe Ní Chasaide Dblpggxifc}
+Linking MOOC courseware to accommodate diverse learner backgrounds | Shang-Wen Li {Shang-Wen Li Dblpdfxjcdcyb}; Victor Zue {Victor Zue Dblpjaxgci}
+@session Text |
+Annotating meta-discourse in academic lectures from different disciplines | Ghada Alharbi; Raymond W. M. Ng {Raymond W. M. Ng Dblphexiefb}; Thomas Hain {Thomas Hain Dblpegxbhji}
+German phonics game using speech synthesis – a longitudinal study about the effect on orthography skills | Kay Berkling {Kay Berkling Dblpgexbhjd}; Nadine Pflaumer {Nadine Pflaumer Dblpbhdxgfic}; Rémi Lavalley {Rémi Lavalley Dblphgxhbdg}
+Text-to-speech enhanced ebooks for emerging literacy development | Febe de Wet {Febe de Wet Dblpjdxdeec}; Laurette Marais {Laurette Marais Dblpbhixajja}; Daleen Klop {Daleen Klop Dblpfexibfd}
+@session Organizers |
+@talk Organizing committee | Stefan Steidl {Stefan Steidl Dblpehxfjg} [organizer]; Anton Batliner {Anton Batliner Dblpiixgbaf} [organizer]; Oliver Jokisch {Oliver Jokisch Dblpbfxccaj} [organizer]

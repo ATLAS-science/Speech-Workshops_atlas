@@ -1,0 +1,21 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+ssw	SSW	ISCA Speech Synthesis Workshop	machines that speak: turning a written text into a voice
+avsp	AVSP	International Conference on Auditory-Visual Speech Processing	speech that is heard and seen at once: the voice together with the lips and the face
+blizzard	Blizzard Challenge	Blizzard Challenge Workshop	a yearly contest of talking machines: all teams learn from the same voice, and listeners judge the results
+diss	DiSS	Workshop on Disfluency in Spontaneous Speech	the "um", the pauses and the false starts of everyday speech
+slate	SLaTE	ISCA Workshop on Speech and Language Technology in Education	speech and language programs for schools and for learners of a foreign language
+wocci	WOCCI	Workshop on Child Computer Interaction	computers and robots that understand the speech of children
+chime	CHiME	International Workshop on Speech Processing in Everyday Environments	recognizing speech in a noisy kitchen, a street or a party, with a common contest
+mlslp	MLSLP	Workshop on Machine Learning in Speech and Language Processing	machine learning for speech and language
+hscr	HSCR	International Workshop on the History of Speech Communication Research	the history of speech science: old talking machines, old recordings and the people behind them
+spsc	SPSC	Symposium on Security and Privacy in Speech Communication	keeping a voice and what it says private
+slam	SLAM	Workshop on Speech, Language and Audio in Multimedia	speech and sound in films, broadcasts and videos
+sltu	SLTU	Workshop on Spoken Language Technologies for Under-Resourced Languages	speech programs for languages with few recordings and texts
+sigul	SIGUL	Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages	languages with few recordings and texts
+pqs	PQS	International Workshop on Perceptual Quality of Systems	how good a sound, a picture or a talking system seems to people
+maveba	MAVEBA	International Workshop on Models and Analysis of Vocal Emissions for Biomedical Applications	what a voice, a cough or the cry of a baby tells a doctor
+dspinv	DSP In-Vehicle	Biennial on DSP for In-Vehicle and Mobile Systems	sound and speech in a moving car
+asmmc	ASMMC	International Workshop on Affective Social Multimedia Computing	feelings in speech, faces and social media
+vihar	VIHAR	Workshop on Vocal Interactivity in-and-between Humans, Animals and Robots	voices of people, animals and robots, and what they have in common
+yrrsds	YRRSDS	Young Researchers’ Roundtable on Spoken Dialogue Systems	a round table of young researchers on machines that talk with people

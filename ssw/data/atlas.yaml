@@ -1,0 +1,28 @@
+# Settings of the SSW atlas. It has no repository of its own: it lives in
+# the folder ssw/ of the atlas of speech workshops, and its page is docs/ssw/
+# (build: ATLAS_SUB=ssw). Made by tools/import_workshops.py.
+id: ssw
+short: "SSW"
+name: "ISCA Speech Synthesis Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/Speech-Workshops_atlas
+site: https://atlas-science.github.io/Speech-Workshops_atlas/ssw/
+intro: >-
+  Every circle is a person who took part in SSW (ISCA Speech Synthesis Workshop).
+  It is about machines that speak: turning a written text into a voice.
+  It was held together with INTERSPEECH, the Annual Conference of the International Speech Communication Association (1998, 2007, 2010, 2013, 2016, 2019, 2021, 2023, 2025), and on its own or with other conferences in 1990, 1994, 2001, 2004, and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers come from the ISCA Archive, the open library of the International Speech Communication Association,
+  the organizers from the archive and the programmes of INTERSPEECH; dblp, the computer science bibliography,
+  gives the authors an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 1990, 1994, 1998, 2001, 2004, 2007, 2010, 2013 (the ISCA Archive does not name them).
+# Papers of a poster session are papers here: the book prints them like the others.
+kinds:
+  paper: ["Poster"]
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

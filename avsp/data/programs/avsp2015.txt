@@ -1,0 +1,57 @@
+# AVSP 2015, held with INTERSPEECH 2015
+# source: https://www.isca-archive.org/avsp_2015/ (read 2027-01-01)
+# source: https://www.isca-archive.org/avsp_2015/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynotes |
+@keynote An artistic and tool-driven approach for believable digital characters | Volker Helzle {Volker Helzle Dblpcaxbcij}
+@keynote How to create a look-a-like avatar pipeline using low-cost equipment | Verónica Costa Orvalho {Verónica Costa Orvalho Dblpagxiiha}
+@keynote Audiovisual binding in speech perception | Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+@keynote From text-to-speech (TTS) to talking head - a machine learning approach to A/V speech modeling and rendering | Frank K. Soong {Frank K. Soong Dblpiexgeja}; Lijuan Wang {Lijuan Wang Dblpbexebbj}
+@session Life Span |
+Children’s spontaneous emotional expressions while receiving (un)wanted prizes in the presence of peers | Mandy Visser {Mandy Visser Dblpbecxggeg}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Marc Swerts {Marc Swerts Dblpdixhjf}
+You can raise your eyebrows, I don’t mind: are monolingual and bilingual infants equally good at learning from the eyes region of a talking face? | Mathilde Fort {Mathilde Fort Dblpcaxiabd}; Anira Escrichs {Anira Escrichs Dblpbhixchdg}; Alba Ayneto-Gimeno {Alba Ayneto-Gimeno Dblpbhixchcb}; Núria Sebastián-Gallés {Núria Sebastián-Gallés Dblpeaxfbib}
+Comparison of visual speech perception of sampled-based talking heads: adults and children with and without developmental dyslexia | Paula Dornhofer Paro Costa {Paula Dornhofer Paro Costa Dblpeaxbaccd}; Daniella Batista {Daniella Batista Dblpbhixchae}; Mayara Toffoli {Mayara Toffoli Dblpbhixchaf}; Keila A. Baraldi Knobel {Keila A. Baraldi Knobel Dblpbhixchah}; Cíntia Alves Salgado {Cíntia Alves Salgado Dblpbhixchdj}; José Mario De Martino {José Mario De Martino Dblpbcxfjdg}
+Cross-modality matching of linguistic prosody in older and younger adults | Simone Simonetti {Simone Simonetti Dblpbhdxgdgh}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+“I don't see what you are saying”: reduced visual influence on audiovisual speech integration in children with Specific Language Impairment | Aurélie Huyse {Aurélie Huyse Dblpbhixchea}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jacqueline Leybaert {Jacqueline Leybaert Dblpbecxigaf}
+@session Emotion, Personality, and Dialogue |
+Message vs. messenger effects on cross-modal matching for spoken phrases | Catherine T. Best {Catherine T. Best Dblphaxjcde}; Christian Kroos {Christian Kroos Dblphexhjdj}; Karen E. Mulak {Karen E. Mulak Dblpbfixebgd}; Shaun Halovic {Shaun Halovic Dblpbhixchba}; Mathilde Fort {Mathilde Fort Dblpcaxiabd}; Christine Kitamura {Christine Kitamura Dblpbgxjcdg}
+Audiovisual generation of social attitudes from neutral stimuli | Adela Barbulescu {Adela Barbulescu Dblpbcgxbafd}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Rémi Ronfard {Rémi Ronfard Dblpcdxeaee}; Maël Pouget {Maël Pouget Dblpbhdxgebi}
+Classification of auditory-visual attitudes in German | Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Albert Rilliard {Albert Rilliard Dblphcxgfag}
+Delayed auditory feedback with static and dynamic visual feedback | Elizabeth Stelle {Elizabeth Stelle Dblpbhixchbc}; Caroline L. Smith {Caroline L. Smith Dblpiexbfb}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}
+Visual vs. auditory emotion information: how language and culture affect our bias towards the different modalities | Chee Seng Chong {Chee Seng Chong Dblpbbhxeecc}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+@session Culture and Language |
+Comparison of multisensory display rules in expressing complex emotions between cultures | Sachiko Takagi {Sachiko Takagi Dblpbhixchci}; Shiho Miyazawa {Shiho Miyazawa Dblpbecxhcgj}; Elisabeth Huis in 't Veld {Elisabeth Huis in 't Veld Dblpbhixchch}; Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+Towards the development of facial and vocal expression database in east Asian and Western cultures | Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}; Sachiko Takagi {Sachiko Takagi Dblpbhixchci}; Saori Hiramatsu {Saori Hiramatsu Dblpbecxhcbc}; Elisabeth Huis in 't Veld {Elisabeth Huis in 't Veld Dblpbhixchch}; Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}
+The effect of modality and speaking style on the discrimination of non-native phonological and phonetic contrasts in noise | Sarah Fenwick {Sarah Fenwick Dblpbcexjcfe}; Chris Davis {Chris Davis Dblpeexfgdeyb}; Catherine T. Best {Catherine T. Best Dblphaxjcde}; Michael D. Tyler {Michael D. Tyler Dblpcjxjcdf}
+Audio-visual perception of Mandarin lexical tones in AX same-different judgment task | Rui Wang {Rui Wang Dblpagxccjd}; Biao Zeng {Biao Zeng Dblpbgaxebfe}; Simon Thompson {Simon Thompson Dblpijxdcij}
+@session Visual Speech Synthesis |
+Lip animation synthesis: a unified framework for speaking and laughing virtual agent | Yu Ding {Yu Ding Dblphhxgihbyb}; Catherine Pelachaud {Catherine Pelachaud Dblpgcxccab}
+Comparison of dialect models and phone mappings in HSMM-based visual dialect speech synthesis | Dietmar Schabus {Dietmar Schabus Dblpejxhhca}; Michael Pucher {Michael Pucher Dblpgbxecda}
+HMM-based visual speech synthesis using dynamic visemes | Ausdang Thangthai {Ausdang Thangthai Dblpdgxjcdg}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}
+Investigating the impact of artificial enhancement of lip visibility on the intelligibility of spectrally-distorted speech | Najwa Alghamdi {Najwa Alghamdi Dblpbhixchda}; Steve Maddock {Steve Maddock Dblpdaxegii}; Guy J. Brown {Guy J. Brown Dblpbxguyjbrown}; Jon Barker {Jon Barker Dblpfaxccbc}
+The stability of mouth movements for multiple talkers over multiple sessions | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Vincent Aubanel {Vincent Aubanel Dblpeaxiabd}; Gregory Zelic {Gregory Zelic Dblpbfjxecic}; Yatin Mahajan {Yatin Mahajan Dblpbfixebii}
+@session Audio-Visual Speech Recognition |
+Voicing classification of visual speech using convolutional neural networks | Thomas Le Cornu {Thomas Le Cornu Dblpbhdxgfhi}; Ben Milner {Ben Milner Dblpfhxjchh}
+Comparison of single-model and multiple-model prediction-based audiovisual fusion | Stavros Petridis {Stavros Petridis Dblpfhxcehe}; Varun Rajgarhia {Varun Rajgarhia Dblpbhixchbg}; Maja Pantic {Maja Pantic Dblppxmajapantic}
+Finding phonemes: improving machine lip-reading | Helen L. Bear {Helen L. Bear Dblpbfexjbbe}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}; Yuxuan Lan {Yuxuan Lan Dblpdbxcfgi}
+Discovering patterns in visual speech | Stephen Cox {Stephen Cox Dblpbaxcchb}
+Improving lip-reading performance for robust audiovisual speech recognition using DNNs | Kwanchiva Thangthai {Kwanchiva Thangthai Dblpbeaxcibe}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}
+@session Visual Speech Perception |
+Integration of auditory, labial and manual signals in cued speech perception by deaf adults: an adaptation of the McGurk paradigm | Clémence Bayard {Clémence Bayard Dblpbfjxedab}; Cécile Colin {Cécile Colin Dblpggxjdba}; Jacqueline Leybaert {Jacqueline Leybaert Dblpbecxigaf}
+Explaining the visual and masked-visual advantage in speech perception in noise: the role of visual phonetic cues | Vincent Aubanel {Vincent Aubanel Dblpeaxiabd}; Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+Analysing the importance of different visual feature coefficients | Danny Websdale {Danny Websdale Dblpbhdxgdjj}; Ben Milner {Ben Milner Dblpfhxjchh}
+Auditory and audiovisual close-shadowing in normal and cochlear-implanted hearing impaired subjects | Lucie Scarbel {Lucie Scarbel Dblpbhixchcj}; Denis Beautemps {Denis Beautemps Dblpjbxdehb}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}; Marc Sato {Marc Sato Dblpgcxhccg}
+@session Poster Sessions |
+4D Cardiff Conversation Database (4D CCDb): a 4D database of natural, dyadic conversations | Jason Vandeventer {Jason Vandeventer Dblpdjxiiff}; Andrew J. Aubrey {Andrew J. Aubrey Dblpbhxjgag}; Paul L. Rosin {Paul L. Rosin Dblprxpaullrosin}; A. David Marshall {A. David Marshall Dblpmxadavidmarshall}
+Improved visual speech synthesis using dynamic viseme k-means clustering and decision trees | Christiaan Rademan {Christiaan Rademan Dblpbhixched}; Thomas Niesler {Thomas Niesler Dblpbjfxjcdj}
+Scattering vs. discrete cosine transform features in visual speech processing | Etienne Marcheret {Etienne Marcheret Dblpdfxbegg}; Gerasimos Potamianos {Gerasimos Potamianos Dblphixcfbg}; Josef Vopicka {Josef Vopicka Dblpgaxgcc}; Vaibhava Goel {Vaibhava Goel Dblpedxbieh}
+Speaker-independent machine lip-reading with speaker-dependent viseme classifiers | Helen L. Bear {Helen L. Bear Dblpbfexjbbe}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}
+Stream weight estimation using higher order statistics in multi-modal speech recognition | Kazuto Ukai {Kazuto Ukai Dblpbhixchad}; Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+Combining acoustic and visual features to detect laughter in adults’ speech | Hrishikesh Rao {Hrishikesh Rao Dblpehxbachayb}; Zhefan Ye {Zhefan Ye Dblpbcjxfajj}; Yin Li {Yin Li Dblpejxfjibyd}; Mark A. Clements {Mark A. Clements Dblphhxgaai}; Agata Rozga {Agata Rozga Dblpifxjicb}; James M. Rehg {James M. Rehg Dblprxjmrehg}
+Optimal timing of audio-visual text presentation: the role of attention | Maiko Takahashi {Maiko Takahashi Dblpchxbbcec}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}
+Anticipation of turn-Switching in auditory-visual dialogs | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+The multi-modal nature of trustworthiness perception | Elena Tsankova {Elena Tsankova Dblpbcaxifbb}; Eva Krumhuber {Eva Krumhuber Dblpibxidca}; Andrew J. Aubrey {Andrew J. Aubrey Dblpbhxjgag}; Arvid Kappas {Arvid Kappas Dblpedxihfa}; Guido Möllering {Guido Möllering Dblpbexjfde}; A. David Marshall {A. David Marshall Dblpmxadavidmarshall}; Paul L. Rosin {Paul L. Rosin Dblprxpaullrosin}
+Face-speech sensor fusion for non-invasive stress detection | Vasudev Bethamcherla {Vasudev Bethamcherla Dblpbedxihhd}; Will Paul {Will Paul Dblpbhdxggab}; Cecilia Ovesdotter Alm {Cecilia Ovesdotter Alm Dblpfjxbbhf}; Reynold J. Bailey {Reynold J. Bailey Dblpjexfcba}; Joe Geigel {Joe Geigel Dblpeexggji}; Linwei Wang {Linwei Wang Dblpacxgbgc}
+The development of patterns of gaze to a speaking face | Julia Irwin {Julia Irwin Dblpbecxgghb}; Lawrence Brancazio {Lawrence Brancazio Dblpbeexafej}
+@session Organizers |
+@talk Organizing committee | Michael Pucher {Michael Pucher Dblpgbxecda} [organizer]; Gernot Kubin {Gernot Kubin Dblpibxdjij} [organizer]; Darren Cosker {Darren Cosker Dblphjxgai} [organizer]; Chris Davis {Chris Davis Dblpeexfgdeyb} [organizer]; Slim Ouni {Slim Ouni Dblpagxffde} [organizer]; William Smith [organizer]; Eva Krumhuber {Eva Krumhuber Dblpibxidca} [organizer]

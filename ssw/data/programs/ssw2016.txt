@@ -1,0 +1,59 @@
+# SSW 2016, held with INTERSPEECH 2016
+# source: https://www.isca-archive.org/ssw_2016/ (read 2027-01-01)
+# source: https://www.isca-archive.org/ssw_2016/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote Session 1 |
+@keynote Large-scale finite element simulations of the physics of voice | Oriol Guasch {Oriol Guasch Dblpbcgxegec}
+@keynote Siri’s voice gets deep learning | Alex Acero {Alex Acero Dblpaxalexacero}
+@session Oral Session 1: Prosody |
+Automatic, model-based detection of pause-less phrase boundaries from fundamental frequency and duration features | Mahsa Sadat Elyasi Langarani {Mahsa Sadat Elyasi Langarani Dblpbbjxcegh}; Jan P. H. van Santen {Jan P. H. van Santen Dblpbfxgeid}
+Synthesising Filled Pauses: Representation and Datamixing | Rasmus Dall {Rasmus Dall Dblpbcexjcaf}; Marcus Tomalin {Marcus Tomalin Dblphaxhibj}; Mirjam Wester {Mirjam Wester Dblpdaxbihj}
+Emphasis recreation for TTS using intonation atoms | Pierre-Edouard Honnet {Pierre-Edouard Honnet Dblpbggxgfeg}; Philip N. Garner {Philip N. Garner Dblpecxhfdd}
+Prediction of Emotions from Text using Sentiment Analysis for Expressive Speech Synthesis | Eva Vanmassenhove {Eva Vanmassenhove Dblpcbcxgaia}; João P. Cabral {João P. Cabral Dblpfjxjcdf}; Fasih Haider {Fasih Haider Dblpbhaxegdb}
+@session Poster Session 1 |
+Non-filter waveform generation from cepstrum using spectral phase reconstruction | Yasuhiro Hamada {Yasuhiro Hamada Dblpfixbahbb}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Investigating Spectral Amplitude Modulation Phase Hierarchy Features in Speech Synthesis | Alexandros Lazaridis {Alexandros Lazaridis Dblpbdxefab}; Milos Cernak {Milos Cernak Dblpgaxcdhi}; Pierre-Edouard Honnet {Pierre-Edouard Honnet Dblpbggxgfeg}; Philip N. Garner {Philip N. Garner Dblpecxhfdd}
+Multidimensional scaling of systems in the Voice Conversion Challenge 2016 | Mirjam Wester {Mirjam Wester Dblpdaxbihj}; Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+An Automatic Voice Conversion Evaluation Strategy Based on Perceptual Background Noise Distortion and Speaker Similarity | Dong-Yan Huang {Dong-Yan Huang Dblpcaxfej}; Lei Xie {Lei Xie Dblphaxbhebyb}; Yvonne Siu Wa Lee {Yvonne Siu Wa Lee Dblpeixgfje}; Jie Wu {Jie Wu Dblpwxjiewubh}; Huaiping Ming {Huaiping Ming Dblpbgixehba}; Xiaohai Tian {Xiaohai Tian Dblpbfdxahci}; Shaofei Zhang {Shaofei Zhang Dblpbfdxaheh}; Chuang Ding {Chuang Ding Dblpbfixecaa}; Mei Li {Mei Li Dblpagxbcdd}; Nguyen Quy Hy {Nguyen Quy Hy Dblpbggxgefh}; Minghui Dong {Minghui Dong Dblpdcxgeac}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+Nonaudible murmur enhancement based on statistical voice conversion and noise suppression with external noise monitoring | Yusuke Tajiri {Yusuke Tajiri Dblpbhdxgfdc}; Tomoki Toda {Tomoki Toda Dblpifxheb}
+Prosodic and Spectral iVectors for Expressive Speech Synthesis | Igor Jauk {Igor Jauk Dblpiaxbaeig}; Antonio Bonafonte {Antonio Bonafonte Dblpddxdicb}
+Development of a statistical parametric synthesis system for operatic singing in German | Michael Pucher {Michael Pucher Dblpgbxecda}; Fernando Villavicencio {Fernando Villavicencio Dblpgexccig}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+DNN-based Speech Synthesis for Indian Languages from ASCII text | Srikanth Ronanki {Srikanth Ronanki Dblpbiaxcieb}; Siva Reddy Gangireddy {Siva Reddy Gangireddy Dblpbfixecgh}; Bajibabu Bollepalli {Bajibabu Bollepalli Dblpgcxbaehj}; Simon King {Simon King Dblpgixcaaf}
+Experiments with Cross-lingual Systems for Synthesis of Code-Mixed Text | Sunayana Sitaram {Sunayana Sitaram Dblpchxhgec}; Sai Krishna Rallabandi {Sai Krishna Rallabandi Dblpbghxedei}; Shruti Rijhwani {Shruti Rijhwani Dblpbiixjaia}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Jerk Minimization for Acoustic-To-Articulatory Inversion | Avni Rajpal {Avni Rajpal Dblpbjexbchg}; Hemant A. Patil {Hemant A. Patil Dblpbixida}
+How to select a good voice for TTS | Sunhee Kim {Sunhee Kim Dblpacxjcde}
+WikiSpeech – enabling open source text-to-speech for Wikipedia | John Andersson {John Andersson Dblpbiixeijg}; Sebastian Berlin {Sebastian Berlin Dblpbifxabfi}; André Costa {André Costa Dblpicxdgeg}; Harald Berthelsen {Harald Berthelsen Dblpjgxgjdj}; Hanna Lindgren {Hanna Lindgren Dblpbjxjdba}; Nikolaj Lindberg {Nikolaj Lindberg Dblpffxbide}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Jens Edlund {Jens Edlund Dblpbaxdaia}; Joakim Gustafson {Joakim Gustafson Dblpcixgdhg}
+@session Oral Session 2: Deep Learning in Speech Synthesis |
+Parallel and cascaded deep neural networks for text-to-speech synthesis | Manuel Sam Ribeiro {Manuel Sam Ribeiro Dblpbggxggjd}; Oliver Watts {Oliver Watts Dblphcxiiai}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+Temporal modeling in neural network based statistical parametric speech synthesis | Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Yoshihiko Nankaku {Yoshihiko Nankaku Dblpjaxdac}
+Multi-output RNN-LSTM for multiple speaker speech synthesis with α-interpolation model | Santiago Pascual {Santiago Pascual Dblpbijxeaad}; Antonio Bonafonte {Antonio Bonafonte Dblpddxdicb}
+A Comparative Study of the Performance of HMM, DNN, and RNN based Speech Synthesis Systems Trained on Very Large Speaker-Dependent Corpora | Xin Wang {Xin Wang Dblpbaxfgdaydh}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+@session Demo Session |
+@demo Prosodic Reading Tutor of Japanese, Suzuki-kun: The first and only educational tool to teach the formal Japanese | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Nobuyuki Nishizawa {Nobuyuki Nishizawa Dblpjfxhice}
+@demo Aliasing-free L-F model and its application to an interactive MATLAB tool and test signal generation for speech analysis procedures | Hideki Kawahara {Hideki Kawahara Dblpiexdcej}
+@demo A Demonstration of the Merlin Open Source Neural Network Speech Synthesis System | Srikanth Ronanki {Srikanth Ronanki Dblpbiaxcieb}; Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}; Oliver Watts {Oliver Watts Dblphcxiiai}; Simon King {Simon King Dblpgixcaaf}
+@demo WaveNet: A Generative Model for Raw Audio | Aäron van den Oord {Aäron van den Oord Dblpbbixdcaf}; Sander Dieleman {Sander Dieleman Dblpigxbafgj}; Heiga Zen {Heiga Zen Dblpecxhabe}; Karen Simonyan {Karen Simonyan Dblphixeha}; Oriol Vinyals {Oriol Vinyals Dblpafxhcg}; Alex Graves {Alex Graves Dblpfhxfbhh}; Nal Kalchbrenner {Nal Kalchbrenner Dblpbdbxghff}; Andrew W. Senior {Andrew W. Senior Dblpiixdahb}; Koray Kavukcuoglu {Koray Kavukcuoglu Dblpjcxfejh}
+@demo Demo of Idlak Tangle, An Open Source DNN-Based Parametric Speech Synthesiser | Blaise Potard {Blaise Potard Dblpidxiea}; Matthew P. Aylett {Matthew P. Aylett Dblpcixeadd}; David A. Baude {David A. Baude Dblpbihxheej}
+@session Poster Session 2 |
+Non-intrusive Quality Assessment of Synthesized Speech using Spectral Features and Support Vector Regression | Meet H. Soni {Meet H. Soni Dblpbjbxbafd}; Hemant A. Patil {Hemant A. Patil Dblpbixida}
+Novel Pre-processing using Outlier Removal in Voice Conversion | Sushant V. Rao {Sushant V. Rao Dblpcbcxgajc}; Nirmesh J. Shah {Nirmesh J. Shah Dblpbdgxdgfb}; Hemant A. Patil {Hemant A. Patil Dblpbixida}
+Emotional Voice Conversion Using Neural Networks with Different Temporal Scales of F0 based on Wavelet Transform | Zhaojie Luo {Zhaojie Luo Dblpiexbaeei}; Tetsuya Takiguchi {Tetsuya Takiguchi Dblphjxeeif}; Yasuo Ariki {Yasuo Ariki Dblpffxbfed}
+Investigating RNN-based speech enhancement methods for noise-robust Text-to-Speech | Cassia Valentini-Botinhao {Cassia Valentini-Botinhao Dblphdxjihi}; Xin Wang {Xin Wang Dblpbaxfgdaydh}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+Speaker Adaptation of Various Components in Deep Neural Network based Speech Synthesis | Shinji Takaki {Shinji Takaki Dblpefxjihe}; Sangjin Kim {Sangjin Kim Dblpffxggjc}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+Mandarin Prosodic Phrase Prediction based on Syntactic Trees | Zhengchen Zhang {Zhengchen Zhang Dblpjixigii}; Fuxiang Wu {Fuxiang Wu Dblpbhixhcge}; Chenyu Yang {Chenyu Yang Dblpbhhxdbfi}; Minghui Dong {Minghui Dong Dblpdcxgeac}; Fugen Zhou {Fugen Zhou Dblpcgxeife}
+Investigating Very Deep Highway Networks for Parametric Speech Synthesis | Xin Wang {Xin Wang Dblpbaxfgdaydh}; Shinji Takaki {Shinji Takaki Dblpefxjihe}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+Contextual Representation using Recurrent Neural Network Hidden State for Statistical Parametric Speech Synthesis | Sivanand Achanta {Sivanand Achanta Dblpbefxcadf}; Rambabu Banoth {Rambabu Banoth Dblpcbcxgagb}; Ayushi Pandey {Ayushi Pandey Dblpbhdxggfc}; Anandaswarup Vadapalli {Anandaswarup Vadapalli Dblpbdgxigfb}; Suryakanth V. Gangashetty {Suryakanth V. Gangashetty Dblpjcxeebj}
+Wide Passband Design for Cosine-Modulated Filter Banks in Sinusoidal Speech Synthesis | Nobuyuki Nishizawa {Nobuyuki Nishizawa Dblpjfxhice}; Tomonori Yazaki {Tomonori Yazaki Dblpbhxjg}
+Utterance Selection Techniques for TTS Systems Using Found Speech | Pallavi Baljekar {Pallavi Baljekar Dblpbgaxieif}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Open-Source Consumer-Grade Indic Text To Speech | Andrew Wilkinson {Andrew Wilkinson Dblphcxgjaa}; Alok Parlikar {Alok Parlikar Dblpabxjcdc}; Sunayana Sitaram {Sunayana Sitaram Dblpchxhgec}; Tim White {Tim White Dblpcbcxgbab}; Alan W. Black {Alan W. Black Dblpbxalanwblack}; Suresh Bazaj {Suresh Bazaj Dblpcbcxgbaa}
+On the impact of phoneme alignment in DNN-based speech synthesis | Mei Li {Mei Li Dblpagxbcdd}; Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}; Lei Xie {Lei Xie Dblphaxbhebyb}
+Merlin: An Open Source Neural Network Speech Synthesis System | Zhizheng Wu {Zhizheng Wu Dblpcjxiafeyb}; Oliver Watts {Oliver Watts Dblphcxiiai}; Simon King {Simon King Dblpgixcaaf}
+@session Keynote Session 3 |
+@keynote End-to-end Learning for Text and Speech | Quoc V. Le {Quoc V. Le Dblpcjxgbgg}
+@session Oral Session 3: Analysis and Modeling for Speech Synthesis |
+A hybrid harmonics-and-bursts modelling approach to speech synthesis | Jonas Beskow {Jonas Beskow Dblphjxgbej}; Harald Berthelsen {Harald Berthelsen Dblpjgxgjdj}
+A Pulse Model in Log-domain for a Uniform Synthesizer | Gilles Degottex {Gilles Degottex Dblphixihfj}; Pierre Lanchantin {Pierre Lanchantin Dblpagxedjj}; Mark J. F. Gales {Mark J. F. Gales Dblphexeebj}
+Using instantaneous frequency and aperiodicity detection to estimate F0 for high-quality speech synthesis | Hideki Kawahara {Hideki Kawahara Dblpiexdcej}; Yannis Agiomyrgiannakis {Yannis Agiomyrgiannakis Dblpaixiaff}; Heiga Zen {Heiga Zen Dblpecxhabe}
+Wideband Harmonic Model: Alignment and Noise Modeling for High Quality Speech Synthesis | Slava Shechtman {Slava Shechtman Dblpffxiafc}; Alexander Sorin {Alexander Sorin Dblpgcxcahg}
+@session Organizers |
+@talk Organizing committee | Alan W. Black {Alan W. Black Dblpbxalanwblack} [organizer]

@@ -1,0 +1,17 @@
+# All SLTU workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2008, dates: "May 5-7, 2008", place: "Hanoi, Vietnam", web: "https://www.isca-archive.org/sltu_2008/", program: "sltu2008.txt", checked: true}
+- {n: 2, year: 2010, dates: "May 3-5, 2010", place: "Universiti Sains, Penang, Malaysia", web: "https://www.isca-archive.org/sltu_2010/", program: "sltu2010.txt", checked: true}
+- {n: 3, year: 2012, dates: "May 7-9, 2012", place: "Cape Town, South Africa", web: "https://www.isca-archive.org/sltu_2012/", program: "sltu2012.txt", checked: true}
+- {n: 4, year: 2014, dates: "May 14-16, 2014", place: "St. Petersburg, Russia", web: "https://www.isca-archive.org/sltu_2014/", program: "sltu2014.txt", checked: true}
+- {n: 5, year: 2018, dates: "August 29-31, 2018", place: "Gurugram, India", web: "https://www.isca-archive.org/sltu_2018/", program: "sltu2018.txt", checked: true, host: interspeech}

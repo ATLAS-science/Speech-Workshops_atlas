@@ -1,0 +1,20 @@
+# Blizzard Challenge 2012, held with INTERSPEECH 2012
+# source: https://www.isca-archive.org/blizzard_2012/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2012 | Simon King {Simon King Dblpgixcaaf}; Vasilis Karaiskos {Vasilis Karaiskos Dblpcbxfbce}
+@session System Presentations 1 |
+MARYTTS HMM-based voices for the Blizzard Challenge 2012 | Marcela Charfuelan {Marcela Charfuelan Dblpajxeffd}
+The ILSP Text-to-Speech System for the Blizzard Challenge 2012 | Spyros Raptis {Spyros Raptis Dblpdgxdcbe}; Aimilios Chalamandaris {Aimilios Chalamandaris Dblpgexegcg}; Pirros Tsiakoulis {Pirros Tsiakoulis Dblpffxghc}; Sotiris Karabetsos {Sotiris Karabetsos Dblpdexffdd}
+The NTUT Blizzard Challenge 2012 Entry | Yuan-Fu Liao {Yuan-Fu Liao Dblpbhxchdg}; Chia-Chi Lin {Chia-Chi Lin Dblpjdxjffg}; Jiun-Yan Pan {Jiun-Yan Pan Dblpcefxgjig}
+@session System Presentations 2 |
+Overview of NIT HMM-based speech synthesis system for Blizzard Challenge 2012 | Shinji Takaki {Shinji Takaki Dblpefxjihe}; Kei Sawada {Kei Sawada Dblpbcaxhace}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+The Lessac Technologies Hybrid Concatenated System for Blizzard Challenge 2012 | Reiner Wilhelms-Tricarico {Reiner Wilhelms-Tricarico Dblpafxhbff}; Brian Mottershead {Brian Mottershead Dblpdifxgdaj}; John Reichenbach {John Reichenbach Dblpdbdxgjec}; Gary Marple {Gary Marple Dblpaaxbahbh}
+The Lessac Technologies Time Domain Diphone Parametric Synthesis System for Microcontrollers for Blizzard Challenge 2012 | Mike Baumgartner {Mike Baumgartner Dblpdifxhhhh}; Reiner Wilhelms-Tricarico {Reiner Wilhelms-Tricarico Dblpafxhbff}; John Reichenbach {John Reichenbach Dblpdbdxgjec}
+@session System Presentations 3 |
+The GlottHMM Entry for Blizzard Challenge 2012: Hybrid Approach | Antti Suni {Antti Suni Dblpbdxegfb}; Tuomo Raitio {Tuomo Raitio Dblpbjxiiaj}; Martti Vainio {Martti Vainio Dblpjexcfbe}; Paavo Alku {Paavo Alku Dblpjjxchcg}
+I2R Text-to-Speech System for Blizzard Challenge 2012 | Minghui Dong {Minghui Dong Dblpdcxgeac}; S W Lee {S W Lee Dblpeixgfje}; Paul Chan {Paul Chan Dblpfbxbaiaj}; Ling Cen {Ling Cen Dblpehxbeeg}
+The USTC System for Blizzard Challenge 2012 | Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Xian-Jun Xia {Xian-Jun Xia Dblpbcfxcihc}; Yang Song {Yang Song Dblpcexeeha}; Chen-Yu Yang {Chen-Yu Yang Dblpffxbacge}; Ling-Hui Chen {Ling-Hui Chen Dblpifxjihe}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}
+@session Evaluation |
+Towards Perceptual Quality Modeling of Synthesized Audiobooks – Blizzard Challenge 2012 | Christoph R. Norrenbrock {Christoph Norrenbrock Dblpahxbagej}; Florian Hinterleitner {Florian Hinterleitner Dblpihxjccj}; Ulrich Heute {Ulrich Heute Dblpiixdgdi}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}

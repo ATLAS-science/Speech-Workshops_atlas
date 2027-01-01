@@ -1,0 +1,28 @@
+# HSCR 2015, held with INTERSPEECH 2015
+# source: https://www.isca-archive.org/hscr_2015/ (read 2027-01-01)
+# source: https://www.isca-archive.org/hscr_2015/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Opening Session |
+A brief history of experimental phonetics in the 18th and 19th centuries | John J. Ohala {John J. Ohala Dblpgexhbgc}
+The power of communication. apps as human substitutes in science-fiction films | Walter Schmitz {Walter Schmitz Dblpibxieai}
+Recent development of the historic acoustic-phonetic collection of the TU Dresden | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}; Dieter Mehnert {Dieter Mehnert Dblpedxjdbf}
+@session Mechanical Speech Synthesis |
+The history of talking heads: the trick and the research | Massimo Pettorino {Massimo Pettorino Dblpjfxjebe}
+Kempelen vs. Kratzenstein – researchers on speech synthesis in times of change | Fabian Brackhane {Fabian Brackhane Dblpbeaxchai}
+„eine kempelensche sprechmaschine“. new insights in speaking machines in the late 18th and early 19th centuries | Silke Berdux {Silke Berdux Dblpbhixcadi}
+Kratzenstein’s vowel resonators – reflections on a revival | Christian Korpiun {Christian Korpiun Dblpbhixbjia}
+Voices for toys – first commercial spin-offs in speech synthesis | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+@session Collections |
+The contribution of the kymograph to the description of african languages | Didier Demolin {Didier Demolin Dblphhxjceb}
+A 75-year-old Hungarian spontaneous speech database | Mária Gósy {Mária Gósy Dblpefxjdbj}
+The early Swiss dialect recording collection “LA” (1924–1927): a description and a work plan for its comprehensive edition | Dieter Studer-Joho {Dieter Studer-Joho Dblpifxcbdf}
+The Prague historical collection of tuning forks: a surviving replica of the Koenig tonometre | Pavel Sturm {Pavel Šturm Dblpccxbagei}
+@session Pioneering Work in Phonetics |
+William Holder – a pioneer of phonetics | Angelika Braun {Angelika Braun Dblpfdxiahc}
+Experimental phonetics at University College London before World War I | Michael Ashby {Michael Ashby Dblpeixbbih}
+The "bonn connection" and its consequences: Paul Menzerath and Werner Meyer-Eppler's reunification of phonetics and phonology and the emergence of a new phonetic speech science based on Shannon’s mathematical theory of communication | Hans G. Tillmann {Hans G. Tillmann Dblpbaxjdej}; Jessica Siddins {Jessica Siddins Dblpbeaxciah}
+Hugo pipping – a pioneer phonetician at the University of Helsinki | Reijo Aulanko {Reijo Aulanko Dblpbhixbjjc}
+A brief history of articulatory-acoustic vowel representation | Coriandre Vilain {Coriandre Vilain Dblpbcixcfha}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Louis-Jean Boë {Louis-Jean Boë Dblpibxgadd}
+Notes on the development of speaking styles over decades – the case of live football commentaries | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}
+@session Organizers |
+@talk Organizing committee | Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae} [organizer]; Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai} [organizer]

@@ -1,0 +1,215 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,session,Annotation and Disfluency Types,,,,diss2001.txt
+1,2001,paper,Annotation and analysis of disfluencies in a spontaneous speech corpus in Spanish,Luis Javier Rodríguez; Inés Torres; Amparo Varona,Annotation and Disfluency Types,,diss2001.txt
+1,2001,paper,Prolongations: A dark horse in the disfluency stable,Robert Eklund,Annotation and Disfluency Types,,diss2001.txt
+1,2001,session,Production,,,,diss2001.txt
+1,2001,paper,Application of EXPLAN theory to spontaneous speech control,Peter Howell; James Au-Yeung,Production,,diss2001.txt
+1,2001,paper,Stuttering and speech monitoring,Nada Vasic; Frank Wijnen,Production,,diss2001.txt
+1,2001,paper,Repeated phoneme effect in Japanese speech errors,Michiko Yoshida,Production,,diss2001.txt
+1,2001,paper,Different sources of lexical bias and overt self-corrections,Sieb G. Nooteboom,Production,,diss2001.txt
+1,2001,paper,Are word repetitions really intended by the speaker?,Yasuharu Den,Production,,diss2001.txt
+1,2001,paper,Gesture as an indicator of early error detection inself-monitoring of speech,Mandana Seyfeddinipur; Sotaro Kita,Production,,diss2001.txt
+1,2001,paper,Pauses in speech by French speakers with Down Syndrome,Laura Abou-Haidar,Production,,diss2001.txt
+1,2001,session,Prosody and Phonetics,,,,diss2001.txt
+1,2001,paper,Prosodic marking of self-repairs,Tapio Hokkanen,Prosody and Phonetics,,diss2001.txt
+1,2001,paper,Acoustico-phonetic characteristics of filled pauses in spontaneous Frenchspeech: preliminary results,Danielle Duez,Prosody and Phonetics,,diss2001.txt
+1,2001,paper,Interruption glottalization in German spontaneous speech,Klaus J. Kohler; Benno Peters; Thomas Wesener,Prosody and Phonetics,,diss2001.txt
+1,2001,paper,Sound and function regularities in interjections,Nikolinka Nenova; Gina Joue; Ronan Reilly; Julie Carson-Berndsen,Prosody and Phonetics,,diss2001.txt
+1,2001,paper,Filled pauses and their status in the mental lexicon,Richard Shillcock; Simon Kirby; Scott McDonald; Chris Brew,Prosody and Phonetics,,diss2001.txt
+1,2001,session,Human Perception and Comprehension,,,,diss2001.txt
+1,2001,paper,The double function of disfluency phenomenain spontaneous speech,Mária Gósy,Human Perception and Comprehension,,diss2001.txt
+1,2001,paper,Do non-word disfluencies affect syntactic parsing?,Karl G. D. Bailey; Fernanda Ferreira,Human Perception and Comprehension,,diss2001.txt
+1,2001,paper,Listeners' ERP responses to false starts and repetitions inspontaneous speech,Jan McAllister; Susan Cato-Symonds; Blake Johnson,Human Perception and Comprehension,,diss2001.txt
+1,2001,paper,"Grammatically unacceptable utterances are communicatively accepted bynative speakers, why are they?",Jeanne-Marie Debaisieux; José Deulofeu,Human Perception and Comprehension,,diss2001.txt
+1,2001,session,Computational Linguistics and ASR,,,,diss2001.txt
+1,2001,paper,How to repair speech repairs in an end-to-end system,Jörg Spilker; Anton Batliner; Elmar Nöth,Computational Linguistics and ASR,,diss2001.txt
+1,2001,paper,"Um, one large pizza. A preliminary study of disfluency modelling for improving ASR",Ben Hutchinson; Cécile Pereira,Computational Linguistics and ASR,,diss2001.txt
+1,2001,session,Disfluency as a General Cognitive Phenomenon,,,,diss2001.txt
+1,2001,paper,Idiosyncratic fillers in the speech of bilinguals,Caroline L. Rieger,Disfluency as a General Cognitive Phenomenon,,diss2001.txt
+1,2001,paper,Disfluencies in writing - are they like in speaking?,Asa Wengelin,Disfluency as a General Cognitive Phenomenon,,diss2001.txt
+1,2001,paper,The usage of fillers at discourse segment boundaries injapanese lecture-style monologues,Michiko Watanabe,Disfluency as a General Cognitive Phenomenon,,diss2001.txt
+1,2001,paper,Dialogue moves and disfluency rates,Robin J. Lickley,Disfluency as a General Cognitive Phenomenon,,diss2001.txt
+1,2001,paper,Is disfluency just difficulty?,Ellen Gurman Bard; Robin J. Lickley; Matthew P. Aylett,Disfluency as a General Cognitive Phenomenon,,diss2001.txt
+2,2003,session,General Aspects,,,,diss2003.txt
+2,2003,paper,Fluency: Time for a Paradigm Shift,Kim Kirsner; John Dunn; Kathryn Hird,General Aspects,,diss2003.txt
+2,2003,paper,The intentionality of disfluency: Findings from feedback and timing,Hannele Nicholson; Ellen Gurman Bard; Robin J. Lickley; Anne H. Anderson; Jim Mullin; David Kenicer; Lucy Smallwood,General Aspects,,diss2003.txt
+2,2003,paper,Effects of the restriction of hand gestures on disfluency,Sheena Finlayson; Victoria Forrest; Robin J. Lickley; Janet MacKenzie Beck,General Aspects,,diss2003.txt
+2,2003,session,"Production, Perception, and Monitoring",,,,diss2003.txt
+2,2003,paper,Self-monitoring is the main cause of lexical bias in phonological speech errors,Sieb G. Nooteboom,"Production, Perception, and Monitoring",,diss2003.txt
+2,2003,paper,Is a perceptual monitor needed to explain how speech errors are repaired?,Peter Howell,"Production, Perception, and Monitoring",,diss2003.txt
+2,2003,paper,Perception of disfluency in people who stutter and people who do not stutter: Results from magnitude estimation,Robert J. Hartsuiker; Martin Corley; Robin J. Lickley; Melanie Russell,"Production, Perception, and Monitoring",,diss2003.txt
+2,2003,session,Disfluency in First and Second Language,,,,diss2003.txt
+2,2003,paper,Disfluencies and hesitation strategies in oral L2 tests,Caroline L. Rieger,Disfluency in First and Second Language,,diss2003.txt
+2,2003,paper,Age-dependent types and frequency of disfluencies,Krisztina Menyhárt,Disfluency in First and Second Language,,diss2003.txt
+2,2003,session,Computational Aspects,,,,diss2003.txt
+2,2003,paper,Disfluency and speech recognition profile factors,Matthew P. Aylett,Computational Aspects,,diss2003.txt
+2,2003,paper,Evaluation of a robust parser for spoken Japanese,Kotaro Funakoshi; Takenobu Tokunaga,Computational Aspects,,diss2003.txt
+2,2003,paper,In dialogue with a desktop calculator: A concurrent stream processing approach to building simple conversational agents,Torbjörn Lager,Computational Aspects,,diss2003.txt
+2,2003,paper,Memory-based disfluency chunking,Piroska Lendvai; Antal van den Bosch; Emiel Krahmer,Computational Aspects,,diss2003.txt
+2,2003,paper,A disfluency study for cleaning spontaneous speech automatic transcripts and improving speech language models,Martine Adda-Decker; Benoit Habert; Claude Barras; Gilles Adda; Philippe Boula de Mareüil; Patrick Paroubek,Computational Aspects,,diss2003.txt
+2,2003,session,Repeats and Repairs in Different Languages,,,,diss2003.txt
+2,2003,paper,Repairs and repetitions in spontaneous Mandarin,Shu-Chuan Tseng,Repeats and Repairs in Different Languages,,diss2003.txt
+2,2003,paper,Word fragments and repeats in spontaneous spoken French,Sandrine Henry; Berthille Pallaud,Repeats and Repairs in Different Languages,,diss2003.txt
+2,2003,paper,Phonetic correlates of self-repair involving word repetition in German spontaneous speech,Ramona Benkenstein; Adrian P. Simpson,Repeats and Repairs in Different Languages,,diss2003.txt
+2,2003,session,Phonology and Prosody,,,,diss2003.txt
+2,2003,paper,Some strategies in prolonging speech segments in spontaneous Japanese,Yasuharu Den,Phonology and Prosody,,diss2003.txt
+2,2003,paper,Prosodic features of four types of disfluencies,Guergana K. Savova; Joan Bachenko,Phonology and Prosody,,diss2003.txt
+2,2003,session,Corpus and Annotation,,,,diss2003.txt
+2,2003,paper,Acoustically verifying speech repair annotations,Fan Yang; Peter A. Heeman; Susan E. Strayer,Corpus and Annotation,,diss2003.txt
+3,2005,paper,Characteristics of final part-word repetitions,Jan McAllister; Mary Kingston,,,diss2005.txt
+3,2005,paper,A comparison of disfluency patterns in normal and stuttered speech,Timothy Arbisi-Kelm; Sun-Ah Jun,,,diss2005.txt
+3,2005,paper,Extracting the acoustic features of interruption points using non-lexical prosodic analysis,Matthew P. Aylett,,,diss2005.txt
+3,2005,paper,Prosodic cues of spontaneous speech in French,Katarina Bartkova,,,diss2005.txt
+3,2005,paper,A quantitative study of disfluencies in French broadcast interviews,Philippe Boula de Mareüil; Benoit Habert; Frédérique Bénard; Martine Adda-Decker; Claude Barras; Gilles Adda; Patrick Paroubek,,,diss2005.txt
+3,2005,paper,Disfluency phenomena in an apprenticeship corpus,Jean Léon Bouraoui; Nadine Vigouroux,,,diss2005.txt
+3,2005,paper,Improvement of verbal behavior after pharmacological treatment of developmental stuttering: a case study,Pierpaolo Busan; Giovanna Pelamatti; Alessandro Tavano; Michele Grassi; Franco Fabbro,,,diss2005.txt
+3,2005,paper,Pauses and hesitations in French spontaneous speech,Estelle Campione; Jean Véronis,,,diss2005.txt
+3,2005,paper,Inter- and intra-language acoustic analysis of autonomous fillers,Maria Candea; Ioana Vasilescu; Martine Adda-Decker,,,diss2005.txt
+3,2005,paper,Prosodic parallelism as a cue to repetition and error correction disfluency,Jennifer Cole; Mark Hasegawa-Johnson; Chilin Shih; Heejin Kim; Eun-Kyung Lee; Hsin-Yi Dora Lu; Yoonsook Mo; Taejin Yoon,,,diss2005.txt
+3,2005,paper,Promotion of disfluency in syntactic parallelism,Andrew A. Cooper; John T. Hale,,,diss2005.txt
+3,2005,paper,Modeling conversational styles in Italian by means of overlaps,Rodolfo Delmonte,,,diss2005.txt
+3,2005,paper,Hesitations and repair in German,Kristy Beers Fägersten,,,diss2005.txt
+3,2005,paper,The intra-word pause and disfluency in Dalabon,Janet Fletcher; Nicholas Evans; Belinda Ross,,,diss2005.txt
+3,2005,paper,Repair-initiating particles and um-s in Estonian spontaneous speech,Tiit Hennoste,,,diss2005.txt
+3,2005,paper,Repeats in spontaneous spoken French: the influence of the complexity of phrases,Sandrine Henry,,,diss2005.txt
+3,2005,paper,"Simulations of the types of disfluency produced in spontaneous utterances by fluent speakers, and the change in disfluency type seen as speakers who stutter get older",Peter Howell; Olatunji O. Akande,,,diss2005.txt
+3,2005,paper,Factors that determine the form and position of disfluencies in spontaneous utterances,Peter Howell; Jennifer Hayes; Ceri Savage; Jane Ladd; Nafisa Patel,,,diss2005.txt
+3,2005,paper,Optional that indicates production difficulty: evidence from disfluencies,T. Florian Jaeger,,,diss2005.txt
+3,2005,paper,Phrase-final rise-fall intonation and disfluency in Japanese - a preliminary study,Jumpei Kaneda,,,diss2005.txt
+3,2005,paper,Evaluation of vowel hiatus in prosodic boundaries of Japanese,Shigeyoshi Kitazawa,,,diss2005.txt
+3,2005,paper,Important and new features with analysis for disfluency interruption point (IP) detection in spontaneous Mandarin speech,Che-Kuang Lin; Shu-Chuan Tseng; Lin-Shan Lee,,,diss2005.txt
+3,2005,paper,Influence of manipulation of short silent pause duration on speech fluency,Tobias Lövgren; Jan van Doorn,,,diss2005.txt
+3,2005,paper,Disfluency markers and their facial and gestural correlates. preliminary observations on a dialogue in French,Elgar-Paul Magro,,,diss2005.txt
+3,2005,paper,Disfluency and behaviour in dialogue: evidence from eye-gaze,Hannele Nicholson; Ellen Gurman Bard; Robin J. Lickley; Anne H. Anderson; Catriona Havard; Yiya Chen,,,diss2005.txt
+3,2005,paper,Lexical bias re-re-visited. some further data on its possible cause,Sieb G. Nooteboom,,,diss2005.txt
+3,2005,paper,The re-adjustment of word-fragments in spontaneous spoken French,Berthille Pallaud,,,diss2005.txt
+3,2005,paper,Disfluencies as a window on cognitive processing. an analysis of silent pauses in simultaneous interpreting,Myriam Piccaluga; Jean-Luc Nespoulous; Bernard Harmegnies,,,diss2005.txt
+3,2005,paper,Disfluency in speech input to infants? the interaction of mother and child to create error-free speech input for language acquisition,Melanie Soderstrom; James L. Morgan,,,diss2005.txt
+3,2005,paper,A cross-linguistic look at VP-ellipsis and verbal speech errors,Ellen Thompson,,,diss2005.txt
+3,2005,paper,Acoustic-phonetic decoding of different types of spontaneous speech in Spanish,Doroteo T. Toledano; Antonio Moreno-Sandoval; José Colás Pasamontes; Javier Garrido Salas,,,diss2005.txt
+3,2005,paper,The effects of filled pauses on native and non-native listeners² speech processing,Michiko Watanabe; Yasuharu Den; Keikichi Hirose; Nobuaki Minematsu,,,diss2005.txt
+3,2005,paper,Gesture marking of disfluencies in spontaneous speech,Yelena Yasinnik; Stefanie Shattuck-Hufnagel; Nanette Veilleux,,,diss2005.txt
+3,2005,paper,A preliminary study of Mandarin filled pauses,Yuan Zhao; Dan Jurafsky,,,diss2005.txt
+4,2010,session,Invited Papers,,,,diss2010.txt
+4,2010,invited,Infant speech database for longitudinal analysis of spoken language development,Shigeaki Amano,Invited Papers,,diss2010.txt
+4,2010,invited,Disfluency as metacommunication,Dale J. Barr,Invited Papers,,diss2010.txt
+4,2010,session,Speech Style,,,,diss2010.txt
+4,2010,paper,LUCID: a corpus of spontaneous and read clear speech in British English,Rachel Baker; Valérie Hazan,Speech Style,,diss2010.txt
+4,2010,paper,Does reading clearly produce the same acoustic-phonetic modifications as spontaneous speech in a clear speaking style?,Valérie Hazan; Rachel Baker,Speech Style,,diss2010.txt
+4,2010,paper,Assessing sentence repetition and narrative speech data produced by hearing-impaired and normally hearing children,Shu-Chuan Tseng; Pei-Chen Tsou; Ko Kuei; Chien-Wen Lee,Speech Style,,diss2010.txt
+4,2010,paper,Fluency in non-native read and spontaneous speech,Catia Cucchiarini; Joost van Doremalen; Helmer Strik,Speech Style,,diss2010.txt
+4,2010,session,Filled Pauses and Other Types of Disfluency,,,,diss2010.txt
+4,2010,paper,Periodic cycles of hesitation phenomena in spontaneous speech,Sandra Merlo; Plínio Almeida Barbosa,Filled Pauses and Other Types of Disfluency,,diss2010.txt
+4,2010,paper,The effect of directed and open disambiguation prompts in authentic call center data on the frequency and distribution of filled pauses and possible implications for filled pause hypotheses and data collection methodology,Robert Eklund,Filled Pauses and Other Types of Disfluency,,diss2010.txt
+4,2010,paper,"On the characteristics of three types of Japanese fillers: e- , ma- , and demonstrative-type fillers",Takuya Kawada,Filled Pauses and Other Types of Disfluency,,diss2010.txt
+4,2010,paper,"Utterance-initial elements in Japanese: a comparison among fillers, conjunctions, and topic phrases",Michiko Watanabe; Yasuharu Den,Filled Pauses and Other Types of Disfluency,,diss2010.txt
+4,2010,session,Phonological and Phonetic Aspects,,,,diss2010.txt
+4,2010,paper,Investigating the COG ratio as feature for speaker verification on high-effort speech,Corinna Harwardt,Phonological and Phonetic Aspects,,diss2010.txt
+4,2010,paper,Contextual effects in recognizing reduced words in spontaneous speech,Shu-Chuan Tseng; Tzu-Lun Lee,Phonological and Phonetic Aspects,,diss2010.txt
+4,2010,paper,Phonological competition in casual speech,Anne Cutler; Holger Mitterer; Susanne Brouwer; Annelie Tuinman,Phonological and Phonetic Aspects,,diss2010.txt
+4,2010,paper,Final lowering and boundary pitch movements in spontaneous Japanese,Kikuo Maekawa,Phonological and Phonetic Aspects,,diss2010.txt
+4,2010,session,Dialog and Interaction,,,,diss2010.txt
+4,2010,paper,An annotation scheme for syntactic unit in Japanese dialog,Takehiko Maruyama; Katsuya Takanashi; Nao Yoshida,Dialog and Interaction,,diss2010.txt
+4,2010,paper,Towards a precise model of turn-taking for conversation: a quantitative analysis of overlapped utterances,Hanae Koiso; Yasuharu Den,Dialog and Interaction,,diss2010.txt
+4,2010,paper,Salientizing the breaks in talk: a study of Japanese segmentizing,Emi Morita,Dialog and Interaction,,diss2010.txt
+4,2010,paper,Prosodic cues to engagement in non-lexical response tokens in Swedish,Joakim Gustafson; Daniel Neiberg,Dialog and Interaction,,diss2010.txt
+4,2010,session,Various Aspects of Spontaneous Speech,,,,diss2010.txt
+4,2010,paper,A socio-phonetic analysis of Taiwan Mandarin interview speech,Shu-Chuan Tseng; Yun-Ru Huang,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Gesture correction in children,Kazuki Sekine,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Meaning and use: a pragmatic and prosodic analysis of interjections in conversational speech,Li-chiung Yang,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,euh as cue for speaker confidence and word searching in human spoken answers in French,Anne Garcia-Fernandez; Ioana Vasilescu; Sophie Rosset,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Modeling conversational interaction using coupled Markov chains,Daniel Neiberg; Joakim Gustafson,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Voice activity detection based on combination of weighted sub-band features using auto-correlation function,Kun-Ching Wang; Chiun-Li Chin; Yi-Hsing Tsai,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,“um...i don’t see any”: the function of filled pauses and repairs,Hannele Nicholson; Kathleen M. Eberhard; Matthias Scheutz,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Pitch patterns in the vocalization of a 3-month-old taiwanese infant,Pei-Yu Hsieh,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Analysis of prosodic features for end-of-utterance prediction in spontaneous Japanese,Yuichi Ishimoto; Mika Enomoto,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Hesitations in read vs. spontaneous French in a multi-genre corpus,Jean-Philippe Goldman; Mathieu Avanzi; Antoine Auchlin,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,paper,Hesitation and uncertainty as feedback,Kristiina Jokinen,Various Aspects of Spontaneous Speech,,diss2010.txt
+4,2010,session,Disfluency and Dialog,,,,diss2010.txt
+4,2010,paper,Autism and the use of fillers: differences between ‘um’ and ‘uh’,Rebecca Lunsford; Peter A. Heeman; Lois M. Black; Jan P. H. van Santen,Disfluency and Dialog,,diss2010.txt
+4,2010,paper,On the functions of the vocalic hesitation euh in interactive man-machine question answering dialogs in French,Ioana Vasilescu; Sophie Rosset; Martine Adda-Decker,Disfluency and Dialog,,diss2010.txt
+4,2010,paper,Disfluency patterns in dialogue processing,Etsuko Yoshida; Robin J. Lickley,Disfluency and Dialog,,diss2010.txt
+4,2010,paper,"The influence of articulation rate, and the disfluency of others, on one's own speech",Ian Finlayson; Robin J. Lickley; Martin Corley,Disfluency and Dialog,,diss2010.txt
+5,2013,session,Keynote Papers (Abstracts),,,,diss2013.txt
+5,2013,keynote,Conceptions of disfluencies,Herbert H. Clark,Keynote Papers (Abstracts),,diss2013.txt
+5,2013,keynote,Disfluency in speech: the listener’s perspective,Martin Corley,Keynote Papers (Abstracts),,diss2013.txt
+5,2013,session,Contributed Papers,,,,diss2013.txt
+5,2013,paper,Disfluency and discursive markers: when prosody and syntax plan discourse,Julie Beliao; Anne Lacheret,Contributed Papers,,diss2013.txt
+5,2013,paper,Pauses following fillers in L1 and L2 German map task dialogues,Malte Belz; Myriam Klapi,Contributed Papers,,diss2013.txt
+5,2013,paper,HESITA(tions) in Portuguese: a database,Sara Candeias; Dirce Celorico; Jorge Proença; Arlindo Veiga; Fernando Perdigão,Contributed Papers,,diss2013.txt
+5,2013,paper,Choosing a threshold for silent pauses to measure second language fluency,Nivja H. De Jong; Hans Rutger Bosker,Contributed Papers,,diss2013.txt
+5,2013,paper,Lengthenings aand filled pauses in Hungarian adults’ and children’s speech,Andrea Deme; Alexandra Markó,Contributed Papers,,diss2013.txt
+5,2013,paper,Anti-zero pronominalization: when Japanese speakers overtly express omissible topic phrases,Yasuharu Den; Natsuko Nakagawa,Contributed Papers,,diss2013.txt
+5,2013,paper,Self-repairs in German children’s peer interaction – initial explorations,Laura E. de Ruiter,Contributed Papers,,diss2013.txt
+5,2013,paper,Self-addressed questions in disfluencies,Jonathan Ginzburg; Raquel Fernández; David Schlangen,Contributed Papers,,diss2013.txt
+5,2013,paper,Acoustic and linguistics features related to speech planning appearing at weak clause boundaries in Japanese monologs,Hanae Koiso; Yasuharu Den,Contributed Papers,,diss2013.txt
+5,2013,paper,Prediction of F 0 height of filled pauses in spontaneous Japanese: a preliminary report,Kikuo Maekawa,Contributed Papers,,diss2013.txt
+5,2013,paper,Analysis of parenthetical clauses in spontaneous Japanese,Takehiko Maruyama,Contributed Papers,,diss2013.txt
+5,2013,paper,Automatic structural metadata identification based on multilayer prosodic information,Helena Moniz; Fernando Batista; Isabel Trancoso; Ana Isabel Mata,Contributed Papers,,diss2013.txt
+5,2013,paper,Which kind of hesitations can be found in Estonian spontaneous speech?,Rena Nemoto,Contributed Papers,,diss2013.txt
+5,2013,paper,Self-monitoring as reflected in identification of misspoken segments,Sieb G. Nooteboom; Hugo Quené,Contributed Papers,,diss2013.txt
+5,2013,paper,Catogorizing syntactic chunks for marking disfluent speech in French language,Klim Peshkov; Laurent Prévot; Stéphane Rauzy; Berthille Pallaud,Contributed Papers,,diss2013.txt
+5,2013,paper,Acoustical characterization of vocalic fillers in European Portuguese,Jorge Proença; Dirce Celorico; Arlindo Veiga; Sara Candeias; Fernando Perdigão,Contributed Papers,,diss2013.txt
+5,2013,paper,The linguistic role of hesitation disfluencies: evidence from Hebrew and Japanese,Vered Silber-Varod; Takehiko Maruyama,Contributed Papers,,diss2013.txt
+5,2013,paper,Phrasal complexity and the occurrence of filled pauses in presentation speeches in Japanese,Michiko Watanabe,Contributed Papers,,diss2013.txt
+5,2013,paper,Disfluencies and uncertainty perception – evidence from a human–machine scenario,Charlotte Wollermann; Eva Lasarcyk; Ulrich Schade; Bernhard Schröder,Contributed Papers,,diss2013.txt
+6,2023,session,Keynote: Ludivine Crible,,,,diss2023.txt
+6,2023,keynote,Discourse markers and filled pauses: how disfluent are they?,Ludivine Crible,Keynote: Ludivine Crible,,diss2023.txt
+6,2023,session,Keynote: Jürgen Trouvain,,,,diss2023.txt
+6,2023,keynote,More than UH and UM – A phonetician's view on fillers in speech,Jürgen Trouvain,Keynote: Jürgen Trouvain,,diss2023.txt
+6,2023,session,Crosslinguistic Studies,,,,diss2023.txt
+6,2023,paper,Cultural differences of gaps and overlapping speech in political interviews,Vered Silber-Varod; Oliver Niebuhr; Loredana Schettino; Plínio Almeida Barbosa,Crosslinguistic Studies,,diss2023.txt
+6,2023,paper,The interplay between speech fluency and gesture in L1 Finnish and L2 English task-based interactions,Pauliina Peltonen; Loulou Kosmala; Sandra Götz; Pekka Lintunen,Crosslinguistic Studies,,diss2023.txt
+6,2023,paper,Filled pauses and false starts do not reliably preface longer or more complex utterances across typologically diverse languages,Ludger Paschen,Crosslinguistic Studies,,diss2023.txt
+6,2023,session,Clinical Aspects,,,,diss2023.txt
+6,2023,paper,Inhibitory Control and the production of disfluencies in speakers with Alzheimer’s Disease,Simon Williams; Claire Lancaster; Clea Tanner,Clinical Aspects,,diss2023.txt
+6,2023,paper,Disfluency and speech management in Italian patients with early-stage Parkinson's Disease,Loredana Schettino; Marta Maffia; Rosa De Micco; Alessandro Tessitore,Clinical Aspects,,diss2023.txt
+6,2023,paper,Preliminary thoughts on the role of disfluencies in psychotherapy skill acquisition,Dan Sacks; Gideon E. Anholt,Clinical Aspects,,diss2023.txt
+6,2023,session,Laughter,,,,diss2023.txt
+6,2023,paper,The usefulness of phonetically-motivated features for automatic laughter detection,Bogdan Ludusan,Laughter,,diss2023.txt
+6,2023,paper,Laughing in interaction: How phonetic details can coordinate action sequences,Marina N. Cantarutti; Richard Ogden; Pavel Sturm; Jürgen Trouvain,Laughter,,diss2023.txt
+6,2023,paper,"How do you laugh in an fMRI scanner? Laughter distribution, mimicry and acoustic analysis",Chiara Mazzocconi; Benjamin O'Brien; Thierry Chaminade,Laughter,,diss2023.txt
+6,2023,session,Fillers,,,,diss2023.txt
+6,2023,paper,Register differences in ÄH–ÄHM filler particles?,Daniel Duran; Stefanie Jannedy,Fillers,,diss2023.txt
+6,2023,paper,How consistent are non-native speakers in their usage of filler particles when talking to native speakers?,Malte Belz; Miriam Müller; Christine Mooshammer,Fillers,,diss2023.txt
+6,2023,paper,Filled pauses in child-adult conversations: Data from 5- and 9-year old Hungarian children,Judit Bóna; Agnes Hámori,Fillers,,diss2023.txt
+6,2023,session,Disfluency in Various Languages,,,,diss2023.txt
+6,2023,paper,Silent pauses and disfluencies in consecutively interpreted Hungarian speech,Mária Bakti; Judit Bóna,Disfluency in Various Languages,,diss2023.txt
+6,2023,paper,Exploring (dis)fluency patterns of identical repetitions in Romanian spontaneous speech,Oana Niculescu; Maria Candea,Disfluency in Various Languages,,diss2023.txt
+6,2023,paper,Variability in hesitations in Punjabi semi-spontaneous narrative speech: An automatic clustering based analysis,Farhat Jabeen; Petra Wagner,Disfluency in Various Languages,,diss2023.txt
+6,2023,session,Lengthening,,,,diss2023.txt
+6,2023,paper,Disfluencies in continuous speech in French: Prosodic parameters of filled pauses and vowel lengthening,Yaru Wu; Ivana Didirková; Anne-Catherine Simon,Lengthening,,diss2023.txt
+6,2023,paper,Prolongation in Italian,Loredana Schettino; Robert Eklund,Lengthening,,diss2023.txt
+6,2023,session,Organizers,,,,diss2023.txt
+6,2023,talk,Organizing committee,Simon Betz (organizer); Bogdan Ludusan (organizer); Petra Wagner (organizer),Organizers,,diss2023.txt
+7,2025,session,Keynote: Petra Wagner and Simon Betz,,,,diss2025.txt
+7,2025,keynote,The dual nature of lengthening,Petra Wagner; Simon Betz,Keynote: Petra Wagner and Simon Betz,,diss2025.txt
+7,2025,session,Keynote: Gopala Anumanchipalli,,,,diss2025.txt
+7,2025,keynote,SSDM: Scalable Speech Disfluency Modeling,Gopala Anumanchipalli,Keynote: Gopala Anumanchipalli,,diss2025.txt
+7,2025,session,Phonetics,,,,diss2025.txt
+7,2025,paper,The role of speech tempo in turn taking in children's conversations,Judit Bóna; Agnes Hámori,Phonetics,,diss2025.txt
+7,2025,paper,"The relationships between speech rate, disfluencies and reduction phenomena",Emanuela Gallo; Giuseppe Magistro; Francesca Garofalo; Loredana Schettino,Phonetics,,diss2025.txt
+7,2025,paper,Prosodic Prototypes of Filler Particles across Three Languages,Marlene Böttcher; Constantijn Kaland,Phonetics,,diss2025.txt
+7,2025,paper,"The Impact of Speaking Task on Disfluency distribution in French: Reading Aloud, Picture Description, and Spontaneous Speech",Laudy Arida; Ivana Didirková,Phonetics,,diss2025.txt
+7,2025,paper,Exploratory Study of Filled Pauses in Ukrainian Broadcast News Speech,Anna Havras; Carlos Mendes; Helena Moniz; Gueorgui Hristovsky; João Miranda,Phonetics,,diss2025.txt
+7,2025,paper,Segment Lengthening across Inter-pausal Units: Insights from Romanian Monologue Speech,Oana Niculescu; Monica Vasileanu,Phonetics,,diss2025.txt
+7,2025,session,L2 + Psycholinguistics,,,,diss2025.txt
+7,2025,paper,Multimodal Self- and Other-Initiated Repairs in L2 Peer Interactions,Loulou Kosmala,L2 + Psycholinguistics,,diss2025.txt
+7,2025,paper,Measuring L2 Speech Fluency Based on Syntactic Distribution of Pauses,Sylvain Coulange; Nivja H. De Jong,L2 + Psycholinguistics,,diss2025.txt
+7,2025,paper,Disfluencies and Informational Structure in Spontaneous Speech: Classification and a Case Study of Filled Pauses,Átila Vital; Bruno Rocha; Tommaso Raso,L2 + Psycholinguistics,,diss2025.txt
+7,2025,paper,Distinguishing Intentional from Unintentional Disfluencies in Psychotherapy,Maayan Babkoff; Simon Betz; Eshkol Rafaeli; Gideon E. Anholt,L2 + Psycholinguistics,,diss2025.txt
+7,2025,paper,The Effect of Cognitive Demand on L1 and L2 Speech Fluency,Lucia Mareková; Štefan Beňuš,L2 + Psycholinguistics,,diss2025.txt
+7,2025,paper,On variability in the identification and labelling of disfluencies — preliminary results from 23 annotations of the same data,Jürgen Trouvain; Ludivine Crible; Malte Belz; Simon Betz; Štefan Beňuš; Lorraine Baqué; Marina N. Cantarutti; Jessica Di Napoli; Ivana Didirková; Maria Machuca; Lucia Mareková; Oana Niculescu; Pauliina Peltonen; Aurelie Pistono; Loredana Schettino; Vered Silber-Varod; Simon Williams,L2 + Psycholinguistics,,diss2025.txt
+7,2025,session,Health Applications,,,,diss2025.txt
+7,2025,paper,"Pauses, reformulations and inhibitory control in speakers with non-specific Alzheimer’s Disease",Simon Williams,Health Applications,,diss2025.txt
+7,2025,paper,Prolongations at the Intersection of Autism and Bilingualism: Evidence from Child Narratives,Marianna Beradze; Natalia Meir,Health Applications,,diss2025.txt
+7,2025,paper,The Effects of Spontaneous Speech on Disfluencies Assessment of Spanish Speakers with Down Syndrome,David Fernández-García; César González-Ferreras; Valentín Cardeñoso-Payo; David Escudero-Mancebo; Mario Corrales-Astorgano,Health Applications,,diss2025.txt
+7,2025,session,Speech and Language Technologies,,,,diss2025.txt
+7,2025,paper,Investigating Inclusivity of Whisper for Dysfluent Speech,Evelyn Starzew; Suhita Ghosh; Valerie Krug,Speech and Language Technologies,,diss2025.txt
+7,2025,paper,Adapting Foundation Speech Recognition Models to Impaired Speech: A Semantic Re-chaining Approach for Personalization of German Speech,Niclas Pokel; Pehuén Moure; Roman Boehringer; Yingqiang Gao,Speech and Language Technologies,,diss2025.txt
+7,2025,paper,Multimodal Disfluency Detection via Acoustic-Text Fusion: Comparing Intended and Verbatim ASR Transcripts,Marcelo Henrique Lopes Ferreira; Alef Iury Ferreira; Lucas Rafael Gris; Rodrigo Tanaka; Israel Jesus Santos Filho; Frederico Oliveira; Arlindo Galvão Filho,Speech and Language Technologies,,diss2025.txt
+7,2025,paper,Euh... where do interpreters hesitate? An information-theoretic perspective on sentence-initial filler particles in simultaneous interpreting,Christina Pollkläsener; Maria Kunilovskaya,Speech and Language Technologies,,diss2025.txt
+7,2025,paper,Evaluating Data-Efficient LLMs on a Benchmark of Disfluency Minimal Pairs,Sheng-Fu Wang; Laurent Prévot,Speech and Language Technologies,,diss2025.txt
+7,2025,paper,Smooth Operators: LLMs Translating Imperfect Hints into Disfluency-Rich Transcripts,Duygu Altinok,Speech and Language Technologies,,diss2025.txt
+7,2025,session,Organizers,,,,diss2025.txt
+7,2025,talk,Organizing committee,Helena Moniz (organizer); Fernando Batista (organizer),Organizers,,diss2025.txt

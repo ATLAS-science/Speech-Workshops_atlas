@@ -1,0 +1,59 @@
+# SLaTE 2009, held with INTERSPEECH 2009
+# source: https://www.isca-archive.org/slate_2009/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Virtual Tutors and Games |
+Culture-driven response strategies for virtual human behavior in training systems | Alicia Sagae {Alicia Sagae Dblpcdxhddi}; Baylor Wetzel {Baylor Wetzel Dblpchxhfhd}; Andre Valente {Andre Valente Dblphcxbajj}; W. Lewis Johnson {W. Lewis Johnson Dblpfhxeced}
+Rainbow rummy: a web-based game for vocabulary acquisition using computer-directed speech | Brandon Yoshimoto {Brandon Yoshimoto Dblpacxhhcb}; Ian McGraw {Ian McGraw Dblpgaxefae}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+Responses to Ville: a virtual language teacher for Swedish | Preben Wik {Preben Wik Dblpdgxhhca}; Rebecca Hincks {Rebecca Hincks Dblphjxjcgi}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+Utterance verification in language learning applications | Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Helmer Strik {Helmer Strik Dblpgixbajd}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+@session Language Proficiency Assessment |
+Evaluating diglossic aspects of an automated test of spoken modern standard Arabic | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Masanori Suzuki {Masanori Suzuki Dblpbdxgijj}; Jian Cheng {Jian Cheng Dblpbexgbef}; Ulrike Pado {Ulrike Pado Dblpedxcdbb}
+Automatic evaluation of quantity contrast in non-native Norwegian speech | Ingunn Amdal {Ingunn Amdal Dblpiexedie}; Magne H. Johnsen {Magne H. Johnsen Dblpigxjcdf}; Eivind Versvik {Eivind Versvik Dblpbedxjbih}
+What did they actually say? agreement and disagreement among transcribers of non-native spontaneous speech responses in an English proficiency test | Klaus Zechner {Klaus Zechner Dblpgjxfifc}
+Automatically assessing the oral proficiency of proficient L2 speakers | Pieter Müller; Febe de Wet {Febe de Wet Dblpjdxdeec}; Christa van der Walt {Christa van der Walt Dblpfgxhhca}; Thomas Niesler {Thomas Niesler Dblpbjfxjcdj}
+A rule-based language model for reading recognition | Jian Cheng {Jian Cheng Dblpbexgbef}; Brent Townshend {Brent Townshend Dblpbedxjcci}
+Analysis and comparison of automatic language proficiency assessment between shadowed sentences and read sentences | Dean Luo {Dean Luo Dblpabxjbac}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+@session Pronunciation Training and Assessment 1-3 |
+Islands of failure: employing word accent information for pronunciation quality assessment of English L2 learners | Florian Hönig {Florian Hönig Dblpgixhceh}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Karl Weilhammer {Karl Weilhammer Dblpajxdcii}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Implementation of an extended recognition network for mispronunciation detection and diagnosis in computer-assisted pronunciation training | Alissa M. Harrison {Alissa M. Harrison Dblpifxihgc}; Wai-Kit Lo {Wai-Kit Lo Dblpibxfjdi}; Xiao-Jun Qian; Helen Meng {Helen Meng Dblpjcxdcha}
+The goodness of pronunciation algorithm: a detailed performance study | Sandra Kanters {Sandra Kanters Dblpbedxjchg}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}; Helmer Strik {Helmer Strik Dblpgixbajd}
+Say ‘aaaaa² interactive vowel practice for second language learning | Preben Wik {Preben Wik Dblpdgxhhca}; David Lucas Escribano {David Lucas Escribano Dblpbedxjcbe}
+Developing a CALL system for practicing oral proficiency: how to design for speech technology, pedagogy and learners | Helmer Strik {Helmer Strik Dblpgixbajd}; Frederik Cornillieb; Jozef Colpaert {Jozef Colpaert Dblpbcgxiijc}; Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+Towards a computer-aided pronunciation training system for German learners of Mandarin | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Daniel Külls {Daniel Külls Dblpbedxjbhe}; Hussein Hussein {Hussein Hussein Dblpbgxjcdb}; Shu Gong {Shu Gong Dblpjjxbagaf}; Guoping Hu {Guoping Hu Dblpfjxfdae}; Si Wei {Si Wei Dblpagxhhca}
+Formant estimation in children²s speech and its application for a Spanish speech therapy tool | William Ricardo Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}
+The EURONOUNCE corpus of non-native Polish for ASR-based pronunciation tutoring system | Natalia Cylwik {Natalia Cylwik Dblpdgxibbe}; Agnieszka Wagner {Agnieszka Wagner Dblpfdxibbe}; Grazyna Demenko {Grazyna Demenko Dblpgbxibbe}
+Investigating the effectiveness of Prontest software to train English proficiency | Hiroyuki Obari {Hiroyuki Obari Dblpfaxdgjh}; Hiroaki Kojima {Hiroaki Kojima Dblpbexgeda}; Machi Okumura {Machi Okumura Dblpbedxjcdg}; Masahiro Yoshikawa {Masahiro Yoshikawa Dblpeaxeebc}; Shuichi Itahashi {Shuichi Itahashi Dblphdxfaje}
+An experience with a Spanish second language learning tool in a multilingual environment | Oscar Saz {Oscar Saz Dblpdjxbbii}; Victoria Rodríguez {Victoria Rodríguez Dblpbhcxbdic}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}; William Ricardo Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Carlos Vaquero {Carlos Vaquero Dblpbchxegih}
+Audio quality issue for automatic speech assessment | Lei Chen
+Measuring children²s phonemic awareness through blending tasks | Shizhen Wang {Shizhen Wang Dblpeixfejf}; Patti Price {Patti Price Dblpfdxcece}; Yi-Hui Lee {Yi-Hui Lee Dblphexihjh}; Abeer Alwan {Abeer Alwan Dblpeaxgfig}
+Detecting prosody improvement in oral rereading | Minh Duong {Minh Duong Dblpcfxhdea}; Jack Mostow {Jack Mostow Dblpmxjackmostow}
+A self-transcribing speech corpus: collecting continuous speech with an online educational game | Alexander Gruenstein {Alexander Gruenstein Dblphhxcaca}; Ian McGraw {Ian McGraw Dblpgaxefae}; Andrew Sutherland {Andrew Sutherland Dblpcbxhbgh}
+@session Creation and Assessment of Content For SLaTE |
+Automatic question generation and answer judging: a q&a game for language learning | Yushi Xu {Yushi Xu Dblpefxigde}; Anna Goldie {Anna Goldie Dblpbedxjbjd}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+Analysis of vocabulary difficulty using Wiktionary | Julie Medero {Julie Medero Dblpfexibfj}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+Semi-automatic generation of cloze question distractors effect of students² L1 | Juan Pino {Juan Pino Dblpcdixadcg}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Porting REAP to European Portuguese | Luís Marujo {Luis Marujo Dblpbaxbagej}; José Lopes {José Lopes Dblphgxfdfayb}; Nuno Mamede {Nuno Mamede Dblpmxnunojmamede}; Isabel Trancoso {Isabel Trancoso Dblphcxgicj}; Juan Pino {Juan Pino Dblpcdixadcg}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Jorge Baptista {Jorge Baptista Dblpjixgiie}; Céu Viana {Ceu Viana Dblpihxdcde}
+@session Topics in SLaTE 1, 2 |
+An audiovisual feedback system for acquiring L2 pronunciation and L2 prosody | Grazyna Demenko {Grazyna Demenko Dblpgbxibbe}; Agnieszka Wagner {Agnieszka Wagner Dblpfdxibbe}; Natalia Cylwik {Natalia Cylwik Dblpdgxibbe}; Oliver Jokisch {Oliver Jokisch Dblpbfxccaj}
+Using speech technology to promote increased pitch variation in oral presentations | Rebecca Hincks {Rebecca Hincks Dblphjxjcgi}; Jens Edlund {Jens Edlund Dblpbaxdaia}
+Training novel phonemic contrasts: a comparison of identification and oddity discrimination training | Zöe Handley {Zöe Handley Dblphfxhhca}; Mike Sharples {Mike Sharples Dblpcexgfag}; Dave Moore {Dave Moore Dblpbcdxdhfh}
+Talkmaths : a speech user interface for dictating mathematical expressions into electronic documents | Angela M. Wigmore; Gordon J. A. Hunter {Gordon J. A. Hunter Dblpcjhxghic}; Eckhard Pflügel {Eckhard Pflügel Dblpffxcefg}; James Denholm-Price {James Denholm-Price Dblphgxjceg}
+Automated generation of example contexts for helping children learn vocabulary | Liu Liu {Liu Liu Dblphexhadhyca}; Jack Mostow {Jack Mostow Dblpmxjackmostow}; Gregory Aist {Gregory Aist Dblpchxefha}
+Improving phone verification using state-level posterior features and support vector machine for automatic mispronunciation detection | Khe Chai Sim {Khe Chai Sim Dblphixgihd}
+Improved structure-based automatic estimation of pronunciation proficiency | Masayuki Suzuki {Masayuki Suzuki Dblpegxfcbe}; Dean Luo {Dean Luo Dblpabxjbac}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+Predictable and educational spoken dialogues: pilot results | Gregory Aist {Gregory Aist Dblpchxefha}; Jack Mostow {Jack Mostow Dblpmxjackmostow}
+Voice morphing and the manipulation of intra-speaker and cross-speaker phonetic variation to create foreign accent continua: a perceptual study | John Ingram {John Ingram Dblpjdxbdja}; Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Nahyun Kwon {Nahyun Kwon Dblpbbxgieb}
+@session Demonstrations 1, 2 |
+@demo Japanese CALL system based on dynamic question generation and error prediction for ASR | Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}; Hongcui Wang {Hongcui Wang Dblpwxhongcuiwang}; Yasushi Tsubota {Yasushi Tsubota Dblpbgxjcej}; Masatake Dantsuji {Masatake Dantsuji Dblpbhxjcei}
+@demo Development of a CALL system to enhance ESL/EFL learners² skills of shadowing and reading aloud | Dean Luo {Dean Luo Dblpabxjbac}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Yutaka Yamauchi {Yutaka Yamauchi Dblpejxcjei}
+@demo Computer aided pronunciation training (CAPT) system "AZAR" | Michael Beilig {Michael Beilig Dblpbedxjbij}
+@demo Spoken dialog systems for learning foreign language communication skills | Andre Valente {Andre Valente Dblphcxbajj}; W. Lewis Johnson {W. Lewis Johnson Dblpfhxeced}
+@demo Langofone - language learning in your pocket | Preben Wik {Preben Wik Dblpdgxhhca}
+@demo COMUNICA: multilevel tools for Spanish CALL | Oscar Saz {Oscar Saz Dblpdjxbbii}; William Ricardo Rodríguez {William Ricardo Rodríguez Dblpbhxhhca}; Eduardo Lleida {Eduardo Lleida Dblpbexejjh}; Carlos Vaquero {Carlos Vaquero Dblpbchxegih}
+@demo Structure-based pronunciation assessment | Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}; Masayuki Suzuki {Masayuki Suzuki Dblpegxfcbe}
+@demo Voice race and voice scatter: online educational games for collectingorthographically-labeled speech data | Alexander Gruenstein {Alexander Gruenstein Dblphhxcaca}; Ian McGraw {Ian McGraw Dblpgaxefae}; Andrew Sutherland {Andrew Sutherland Dblpcbxhbgh}
+@demo REAP.PT, a tutoring system for teaching Portuguese | Luis Marujo {Luis Marujo Dblpbaxbagej}; Jose Lopes {José Lopes Dblphgxfdfayb}; Nuno Mamede {Nuno Mamede Dblpmxnunojmamede}; Isabel Trancoso {Isabel Trancoso Dblphcxgicj}; Juan Pino {Juan Pino Dblpcdixadcg}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Jorge Baptista {Jorge Baptista Dblpjixgiie}; Ceu Viana {Ceu Viana Dblpihxdcde}
+@demo Virtual Chinese tutor (VCT) - a Chinese language pronunciation learning software | Yow-Bang Wang {Yow-Bang Wang Dblpcjxjcdc}; Hsin-Min Wang {Hsin-Min Wang Dblpcixfabj}; Lin-Shan Lee {Lin-Shan Lee Dblpeaxbhg}
+@demo Automatic assessment of non-native prosody | Florian Hönig {Florian Hönig Dblpgixhceh}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Karl Weilhammer {Karl Weilhammer Dblpajxdcii}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+@demo A spoken dialog system for learners of English | Karl Weilhammer {Karl Weilhammer Dblpajxdcii}; Catharine Oertel {Catharine Oertel Dblpcexbafhd}; Robin Siegemund {Robin Siegemund Dblpbedxjcef}; Ricardo Sá; Anton Batliner {Anton Batliner Dblpiixgbaf}; Florian Hönig {Florian Hönig Dblpgixhceh}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+@demo CLIMB LEVEL 4 - teaching English for aviation safety | Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Gary Pelton {Gary Pelton Dblpbedxjcgc}

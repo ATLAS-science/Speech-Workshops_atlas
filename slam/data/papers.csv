@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Keynote Paper,,,,slam2013.txt
+1,2013,keynote,Automatic speech recognition in the BBC,Sam Davies,Keynote Paper,,slam2013.txt
+1,2013,session,Audio & Video Event Detection and Segmentation,,,,slam2013.txt
+1,2013,paper,Processing and linking audio events in large multimedia archives: the EU inevent project,Hervé Bourlard; Marc Ferras; Nikolaos Pappas; Andrei Popescu-Belis; Steve Renals; Fergus McInnes; Peter Bell; Sandy Ingram; Maël Guillemot,Audio & Video Event Detection and Segmentation,,slam2013.txt
+1,2013,paper,Audio concept ranking for video event detection on user-generated content,Benjamin Elizalde; Mirco Ravanelli; Gerald Friedland,Audio & Video Event Detection and Segmentation,,slam2013.txt
+1,2013,paper,Segmental-GMM approach based on acoustic concept segmentation,Diego Castán; Murat Akbacak,Audio & Video Event Detection and Segmentation,,slam2013.txt
+1,2013,paper,Broadcast news segmentation with factor analysis system,Diego Castán; Alfonso Ortega Giménez; Antonio Miguel; Eduardo Lleida,Audio & Video Event Detection and Segmentation,,slam2013.txt
+1,2013,session,ASR in Multimedia Documents,,,,slam2013.txt
+1,2013,paper,Automatic transcription of multi-genre media archives,Pierre Lanchantin; Peter Bell; Mark J. F. Gales; Thomas Hain; Xunying Liu; Yanhua Long; Jennifer Quinnell; Steve Renals; Oscar Saz; Matthew Stephen Seigel; Pawel Swietojanski; Philip C. Woodland,ASR in Multimedia Documents,,slam2013.txt
+1,2013,paper,Slightly supervised adaptation of acoustic models on captioned BBC weather forecasts,Christian Mohr; Christian Saam; Kevin Kilgour; Jonas Gehring; Sebastian Stüker; Alex Waibel,ASR in Multimedia Documents,,slam2013.txt
+1,2013,paper,A framework for integrating heterogeneous sporadic knowledge sources into automatic speech recognition,Stefan Ziegler; Guillaume Gravier,ASR in Multimedia Documents,,slam2013.txt
+1,2013,session,Multimedia Person Recognition,,,,slam2013.txt
+1,2013,paper,The first official REPERE evaluation,Olivier Galibert; Juliette Kahn,Multimedia Person Recognition,,slam2013.txt
+1,2013,paper,QCompere @ REPERE 2013,Hervé Bredin; Johann Poignant; Guillaume Fortier; Makarand Tapaswi; Viet Bac Le; Anindya Roy; Claude Barras; Sophie Rosset; Achintya Kumar Sarkar; Qian Yang; Hua Gao; Alexis Mignon; Jakob Verbeek; Laurent Besacier; Georges Quénot; Hazim Kemal Ekenel; Rainer Stiefelhagen,Multimedia Person Recognition,,slam2013.txt
+1,2013,paper,PERCOLI: a person identification system for the 2013 REPERE challenge,Benoît Favre; Géraldine Damnati; Frédéric Béchet; Meriem Bendris; Delphine Charlet; Rémi Auguste; Stéphane Ayache; Benjamin Bigot; Alexandre Delteil; Richard Dufour; Corinne Fredouille; Georges Linarès; Jean Martinet; Grégory Senay; Pierre Tirilly,Multimedia Person Recognition,,slam2013.txt
+1,2013,paper,Named entity recognition in speech transcripts following an extended taxonomy,Mohamed Hatmi; Christine Jacquin; Emmanuel Morin; Sylvain Meignier,Multimedia Person Recognition,,slam2013.txt
+1,2013,session,Speaker & Speaker Roles Recognition,,,,slam2013.txt
+1,2013,paper,Speaker role recognition on TV broadcast documents,Benjamin Bigot; Corinne Fredouille; Delphine Charlet,Speaker & Speaker Roles Recognition,,slam2013.txt
+1,2013,paper,Speaker attribution of australian broadcast news data,Houman Ghaemmaghami; David Dean; Sridha Sridharan,Speaker & Speaker Roles Recognition,,slam2013.txt
+1,2013,paper,Semi-supervised and unsupervised data extraction targeting speakers: from speaker roles to fame?,Carole Lailler; Grégor Dupuy; Mickael Rouvier; Sylvain Meignier,Speaker & Speaker Roles Recognition,,slam2013.txt
+1,2013,paper,Towards a better integration of written names for unsupervised speakers identification in videos,Johann Poignant; Hervé Bredin; Laurent Besacier; Georges Quénot; Claude Barras,Speaker & Speaker Roles Recognition,,slam2013.txt
+1,2013,session,Multimedia Applications and Corpus,,,,slam2013.txt
+1,2013,paper,Narrative-driven multimedia tagging and retrieval: investigating design and practice for speech-based mobile applications,Abhigyan Singh; Martha Larson,Multimedia Applications and Corpus,,slam2013.txt
+1,2013,paper,Multi-modal conversational search and browse,Larry P. Heck; Dilek Hakkani-Tür; Madhu Chinthakunta; Gökhan Tür; Rukmini Iyer; Partha Parthasarathy; Lisa Stifelman; Elizabeth Shriberg; Ashley Fidler,Multimedia Applications and Corpus,,slam2013.txt
+1,2013,paper,LMELECTURES: a multimedia corpus of academic spoken English,Korbinian Riedhammer; Martin Gropp; Tobias Bocklet; Florian Hönig; Elmar Nöth; Stefan Steidl,Multimedia Applications and Corpus,,slam2013.txt
+2,2014,session,Keynote Papers,,,,slam2014.txt
+2,2014,keynote,Behavioral informatics from multimodal human interaction cues,Shrikanth S. Narayanan,Keynote Papers,,slam2014.txt
+2,2014,keynote,Opportunities for multimedia analysis in scholarly digital libraries,Min-Yen Kan,Keynote Papers,,slam2014.txt
+2,2014,session,"Multimodality, Event Detection",,,,slam2014.txt
+2,2014,paper,Audio-concept features and hidden Markov models for multimedia event detection,Benjamin Elizalde; Mirco Ravanelli; Karl Ni; Damian Borth; Gerald Friedland,"Multimodality, Event Detection",,slam2014.txt
+2,2014,paper,Talking head detection by likelihood-ratio test,Carl Quillen; Kara Greenfield; William M. Campbell,"Multimodality, Event Detection",,slam2014.txt
+2,2014,paper,Combining audio-visual features for viewers’ perception classification of Youtube car commercials,Fernando Fernández Martínez; Alejandro Hernández-García; Ascensión Gallardo-Antolín; Fernando Díaz-de-María,"Multimodality, Event Detection",,slam2014.txt
+2,2014,session,NLP in Speech and Video Processing,,,,slam2014.txt
+2,2014,paper,Investigating domain-independent nlp techniques for precise target selection in video hyperlinking,Anca-Roxana Simon; Camille Guinaudeau; Pascale Sébillot; Guillaume Gravier,NLP in Speech and Video Processing,,slam2014.txt
+2,2014,paper,Person name recognition and linking from overlay text in TV broadcast shows,Géraldine Damnati; Benoît Favre; Frédéric Béchet; Delphine Charlet,NLP in Speech and Video Processing,,slam2014.txt
+2,2014,paper,Proper name retrieval from diachronic documents for automatic speech transcription using lexical and temporal context,Irina Illina; Dominique Fohr; Georges Linarès,NLP in Speech and Video Processing,,slam2014.txt
+2,2014,session,Speaker-Related Processing in Multimedia,,,,slam2014.txt
+2,2014,paper,The second official REPERE evaluation,Guillaume Bernard; Olivier Galibert; Juliette Kahn,Speaker-Related Processing in Multimedia,,slam2014.txt
+2,2014,paper,Development of a genre-dependent TTS system with cross-speaker speaking-style transplantation,Jaime Lorenzo-Trueba; Julián D. Echeverry-Correa; Roberto Barra-Chicote; Rubén San-Segundo-Hernández; Javier Ferreiros; Ascensión Gallardo-Antolín; Junichi Yamagishi; Simon King; Juan Manuel Montero-Martínez,Speaker-Related Processing in Multimedia,,slam2014.txt
+2,2014,paper,Active selection with label propagation for minimizing human effort in speaker annotation of TV shows,Mateusz Budnik; Johann Poignant; Laurent Besacier; Georges Quénot,Speaker-Related Processing in Multimedia,,slam2014.txt
+2,2014,paper,Speaker recognition performance under ideal-knowledge noise suppression: an investigation,Nilesh Madhu; Sung-Kyo Jung,Speaker-Related Processing in Multimedia,,slam2014.txt
+2,2014,session,Multimedia-Related Issues,,,,slam2014.txt
+2,2014,paper,Preparation of MaDiTS corpus for Malay dialect translation and speech synthesis system,Yen-Min Jasmina Khaw; Tien-Ping Tan,Multimedia-Related Issues,,slam2014.txt
+2,2014,paper,A cross-corpus experiment in speech emotion recognition,Cevahir Parlak; Banu Diri; Fikret Gürgen,Multimedia-Related Issues,,slam2014.txt
+2,2014,paper,Unsupervised recognition and clustering of speech overlaps in spoken conversations,Shammur Absar Chowdhury; Giuseppe Riccardi; Firoj Alam,Multimedia-Related Issues,,slam2014.txt
+2,2014,paper,Noise robust feature for automatic speech recognition based on mel-spectrogram gradient histogram,Taejin Park; Seungkwon Beack; Taejin Lee,Multimedia-Related Issues,,slam2014.txt

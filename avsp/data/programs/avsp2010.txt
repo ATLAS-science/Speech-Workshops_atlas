@@ -1,0 +1,57 @@
+# AVSP 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/avsp_2010/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynotes |
+@keynote Robot as a multimodal human interface device | Tetsunori Kobayashi {Tetsunori Kobayashi Dblpddxfgj}
+@keynote What do human infants expect when adults communicate to them? | Gergely Csibra {Gergely Csibra Dblpaaxgjbj}
+@session Recognition |
+Cascading appearance-based features for visual voice activity detection | Rajitha Navarathna {Rajitha Navarathna Dblpgixbafci}; David Dean {David Dean Dblpbjxeaed}; Patrick Lucey {Patrick Lucey Dblpiixefje}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}; Clinton Fookes {Clinton Fookes Dblpadxffcj}
+Audio-visual speech recognition system for a robot | Takami Yoshida {Takami Yoshida Dblpacxjafe}; Kazuhiro Nakadai {Kazuhiro Nakadai Dblpdixfef}
+Audio-visual television broadcast programs processing, transcription, indexing and searching | Josef Chaloupka {Josef Chaloupka Dblpffxbgjd}; Jan Nouza {Jan Nouza Dblpdjxgi}
+Decision fusion by boosting method for multi-modal voice activity detection | Shin'ichi Takeuchi {Shin'ichi Takeuchi Dblpcdxjcdb}; Takashi Hashiba {Takashi Hashiba Dblpgaxjccj}; Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+A study of influence of word lip reading by change of frame rate | Takeshi Saitoh {Takeshi Saitoh Dblphexjge}; Ryosuke Konishi {Ryosuke Konishi Dblphixhac}
+Detection of specific mispronunciations using audiovisual features | Sébastien Picard {Sébastien Picard Dblpbchxhagc}; Gopal Ananthakrishnan {Gopal Ananthakrishnan Dblpfcxhdhi}; Preben Wik {Preben Wik Dblpdgxhhca}; Olov Engwall {Olov Engwall Dblpdixgcjf}; Sherif M. Abdou {Sherif M. Abdou Dblpeixejff}
+Improving visual features for lip-reading | Yuxuan Lan {Yuxuan Lan Dblpdbxcfgi}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}; Eng-Jon Ong {Eng-Jon Ong Dblpbgxbddf}; Richard Bowden {Richard Bowden Dblpbxrichardbowden}
+@session Perception - McGurk Effect |
+Disentangling unisensory from fusion effects in the attentional modulation of Mcgurk effects: a Bayesian modeling study suggests that fusion is attention-dependent | Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}; Kaisa Tiippana {Kaisa Tiippana Dblpifxdai}; Tobias S. Andersen {Tobias S. Andersen Dblpiexbcbi}
+Is there a mcgurk effect for tongue reading? | Olov Engwall {Olov Engwall Dblpdixgcjf}
+The Mcgurk illusion in the oddity task | Tobias S. Andersen {Tobias S. Andersen Dblpiexbcbi}
+@session Emotion, Prosody |
+Abstracting visual prosody across speakers and face areas | Erin Cvejic {Erin Cvejic Dblpcixiabe}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Emotion perception by eye and ear and halves and wholes | Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Cross-cultural differences in the multisensory perception of emotion | Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}; Ai Koizumi {Ai Koizumi Dblpbecxhcbj}; Hisato Imai {Hisato Imai Dblpbecxhcge}; Saori Hiramatsu {Saori Hiramatsu Dblpbecxhcbc}; Eriko Hiramoto {Eriko Hiramoto Dblpbecxhcbd}; Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}
+@session Perception |
+Long-term cochlear implant users have resistance to noise, but short-term users don’t | Yori Kanekama {Yori Kanekama Dblpbecxhchb}; Satoko Hisanaga {Satoko Hisanaga Dblpbecxhcgd}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}; Narihiro Kodama {Narihiro Kodama Dblpbecxhcef}; Yasuhiro Samejima {Yasuhiro Samejima Dblpbecxhcci}; Takao Yamada {Takao Yamada Dblpbecxhcgb}; Eiji Yumoto {Eiji Yumoto Dblpbecxhbij}
+Production of Mandarin lexical tones: auditory and visual components | Virginie Attina {Virginie Attina Dblpcixcbie}; Guillaume Gibert {Guillaume Gibert Dblpdfxhjdh}; Eric Vatikiotis-Bateson {Eric Vatikiotis-Bateson Dblpghxcaci}; Denis Burnham {Denis Burnham Dblpbexbgce}
+@session Recognition, Synthesis (Poster Session) |
+Limitations of visual speech recognition | Jacob L. Newman {Jacob L. Newman Dblpabxiaff}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}
+Investigating the role of the Lombard reflex in visual and audiovisual speech recognition | Panikos Heracleous {Panikos Heracleous Dblpedxgajg}; Miki Sato {Miki Sato Dblpjhxdcac}; Carlos Toshinori Ishi {Carlos Toshinori Ishi Dblpifxccc}; Norihiro Hagita {Norihiro Hagita Dblpfbxddda}
+Acoustic head gesture recognition and its applications | Akira Sasou {Akira Sasou Dblpjexciha}; Yasuharu Hashimoto {Yasuharu Hashimoto Dblpdixjcdb}; Katsuhiko Sakaue {Katsuhiko Sakaue Dblpafxdebd}
+Evaluation of real-time audio-visual speech recognition | Peng Shen {Peng Shen Dblphgxefff}; Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+Real-time audio-visual voice activity detection for speech recognition in noisy environments | Carlos Toshinori Ishi {Carlos Toshinori Ishi Dblpifxccc}; Miki Sato {Miki Sato Dblpjhxdcac}; Norihiro Hagita {Norihiro Hagita Dblpfbxddda}; Shihong Lao {Shihong Lao Dblpiixfchd}
+CENSREC-1-AV: an audio-visual corpus for noisy bimodal speech recognition | Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Chiyomi Miyajima {Chiyomi Miyajima Dblpfhxfhb}; Norihide Kitaoka {Norihide Kitaoka Dblpahxgjge}; Takeshi Yamada {Takeshi Yamada Dblpbjxfhag}; Satoru Tsuge {Satoru Tsuge Dblpfcxgifj}; Tetsuya Takiguchi {Tetsuya Takiguchi Dblphjxeeif}; Kazumasa Yamamoto {Kazumasa Yamamoto Dblpadxfdhj}; Takanobu Nishiura {Takanobu Nishiura Dblphexcihb}; Masato Nakayama {Masato Nakayama Dblpbbxibgb}; Yuki Denda {Yuki Denda Dblpbixbjdj}; Masakiyo Fujimoto {Masakiyo Fujimoto Dblpeixdhhb}; Shigeki Matsuda {Shigeki Matsuda Dblpebxda}; Tetsuji Ogawa {Tetsuji Ogawa Dblpbaxcfdd}; Shingo Kuroiwa {Shingo Kuroiwa Dblpjixdjgj}; Kazuya Takeda {Kazuya Takeda Dblpdixdeid}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}
+Exploring visual features through Gabor representations for facial expression detection | Sien W. Chew {Sien W. Chew Dblpfaxjgag}; Patrick Lucey {Patrick Lucey Dblpiixefje}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}; Clinton Fookes {Clinton Fookes Dblpadxffcj}
+Towards a true acoustic-visual speech synthesis | Asterios Toutios {Asterios Toutios Dblpjbxceie}; Utpala Musti {Utpala Musti Dblpfdxjcdb}; Slim Ouni {Slim Ouni Dblpagxffde}; Vincent Colotte {Vincent Colotte Dblpbfxjcda}; Brigitte Wrobel-Dautcourt {Brigitte Wrobel-Dautcourt Dblpjexgfff}; Marie-Odile Berger {Marie-Odile Berger Dblpigxchji}
+Building speaker-specific lip models for talking heads from 3d face data | Takaaki Kuratate {Takaaki Kuratate Dblphcxbee}; Marcia Riley {Marcia Riley Dblpjaxbji}
+@session Perception - Brain |
+Brain regions differentially involved with multisensory and visual only speech gesture information | Daniel E. Callan {Daniel E. Callan Dblpbcfxhdhg}
+Impact of language on audiovisual speech perception examined by fMRI | Jun Shinozaki {Jun Shinozaki Dblpbbhxbdjb}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}; Nobuo Hiroe {Nobuo Hiroe Dblpbecxhcea}; Taku Yoshioka {Taku Yoshioka Dblpgexeagb}; Masa-aki Sato {Masa-aki Sato Dblpibxbddg}
+An ERP examination of audiovisual speech perception in Japanese younger and older adults | Satoko Hisanaga {Satoko Hisanaga Dblpbecxhcgd}; Kaoru Sekiyama {Kaoru Sekiyama Dblpbgxjcda}; Tomohiko Igasaki {Tomohiko Igasaki Dblphcxbagbj}; Nobuki Murayama {Nobuki Murayama Dblpagxbbgf}
+@session Session 6: Perception - Infants |
+Infants match auditory and visual speech in schematic point-light displays | Christine Kitamura {Christine Kitamura Dblpbgxjcdg}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+I can see what you said: infant sensitivity to articulator congruency between audio-only and silent-video presentations of native and nonnative consonants | Catherine T. Best {Catherine T. Best Dblphaxjcde}; Christian Kroos {Christian Kroos Dblphexhjdj}; Julia Irwin {Julia Irwin Dblpbecxgghb}
+@session Synthesis |
+Optimized photorealistic audiovisual speech synthesis using active appearance modeling | Wesley Mattheyses {Wesley Mattheyses Dblpdexgigh}; Lukas Latacz {Lukas Latacz Dblpdgxfbii}; Werner Verhelst {Werner Verhelst Dblpgjxcdff}
+In pursuit of visemes | Sarah Hilder {Sarah Hilder Dblpbecxhcfh}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}; Richard W. Harvey {Richard W. Harvey Dblpijxebif}
+Acoustic-to-articulatory inversion in speech based on statistical models | Atef Ben Youssef {Atef Ben Youssef Dblpiexjccj}; Pierre Badin {Pierre Badin Dblphixeabj}; Gérard Bailly {Gérard Bailly Dblpeixbadg}
+@session Perception, Emotion, Interaction (Poster Session) |
+The Mcgurk effect at various auditory signal-to-noise ratios in american and Finnish listeners | Kaisa Tiippana {Kaisa Tiippana Dblpifxdai}; Erin Hayes {Erin Hayes Dblpbecxhbjb}; Riikka Möttönen {Riikka Möttönen Dblpcixhcch}; Nina Kraus {Nina Kraus Dblpbdxeicb}; Mikko Sams {Mikko Sams Dblpdhxdfbi}
+Binding and unbinding in audiovisual speech fusion: removing the Mcgurk effect by an incoherent preceding audiovisual context | Olha Nahorna {Olha Nahorna Dblpbeaxcgjj}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+Role of form and motion information in auditory-visual speech perception of Mcgurk combinations and fusions | Guillaume Gibert {Guillaume Gibert Dblpdfxhjdh}; Andrew Fordyce {Andrew Fordyce Dblpbecxhcbf}; Catherine J. Stevens {Catherine J. Stevens Dblpbdxhjdb}
+Speech-specificity of two audiovisual integration effects | Kasper Eskelund {Kasper Eskelund Dblpbecxhcgf}; Jyrki Tuomainen {Jyrki Tuomainen Dblpcdxjchj}; Tobias S. Andersen {Tobias S. Andersen Dblpiexbcbi}
+The multimodal analysis for understanding child behavior focused on attention-catching | Shogo Ishikawa {Shogo Ishikawa Dblphexcic}; Shinya Kiriyama {Shinya Kiriyama Dblpcdxehgj}; Yoichi Takebayashi {Yoichi Takebayashi Dblpffxbcdd}; Shigeyoshi Kitazawa {Shigeyoshi Kitazawa Dblpcexccig}
+A study of speech interface for living space adapting to user environment by considering scenery situation | Kenichi Shibata {Kenichi Shibata Dblpbecxhbjj}; Shinya Kiriyama {Shinya Kiriyama Dblpcdxehgj}; Tomohiro Haraikawa {Tomohiro Haraikawa Dblpdexgbia}; Yoichi Takebayashi {Yoichi Takebayashi Dblpffxbcdd}; Shigeyoshi Kitazawa {Shigeyoshi Kitazawa Dblpcexccig}
+Effects of speech-rate conversion on asynchrony perception of audio-visual speech | Shiho Miyazawa {Shiho Miyazawa Dblpbecxhcgj}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}; Shuichi Sakamoto {Shuichi Sakamoto Dblpfexdcdc}; Takehiko Nishimoto {Takehiko Nishimoto Dblpbecxhccd}
+The effects of anxiety on the perception of emotion in the face and voice | Ai Koizumi {Ai Koizumi Dblpbecxhcbj}; Akihiro Tanaka {Akihiro Tanaka Dblpcgxegjg}; Hisato Imai {Hisato Imai Dblpbecxhcge}; Saori Hiramatsu {Saori Hiramatsu Dblpbecxhcbc}; Eriko Hiramoto {Eriko Hiramoto Dblpbecxhcbd}; Takao Sato {Takao Sato Dblphjxegbc}; Béatrice de Gelder {Béatrice de Gelder Dblpjjxgjbd}
+d-o-e-s-not-c-o-m-p-u-t-e: vowel hyperarticulation in speech to an auditory-visual avatar | Denis Burnham {Denis Burnham Dblpbexbgce}; Sebastian Joeffry {Sebastian Joeffry Dblpbecxhcdd}; Lauren Rice {Lauren Rice Dblpbecxhcdh}

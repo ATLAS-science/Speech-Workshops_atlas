@@ -1,0 +1,40 @@
+# PQS 2010
+# source: https://www.isca-archive.org/pqs_2010/ (read 2027-01-01)
+# source: https://www.isca-archive.org/pqs_2010/ (read 2027-01-01)
+@session Keynote 1 |
+@keynote Identification of perceptual attributes constituting the user’s experience of mechanical switches | Søren Bech {Søren Bech Dblpbdgxfbig}; Ditte Hvas Mortensen {Ditte Hvas Mortensen Dblpccxhceh}
+@session Quality of Multimodal Perception I – Audiotactile Interaction |
+Touch the Sound: Audio-Driven Tactile Feedback for Audio Mixing Applications | Sebastian Merchel {Sebastian Merchel Dblpjhxhche}; M. Ercan Altinsoy; Maik Stamm {Maik Stamm Dblphbxjjgc}
+Identification Accuracy and Efficiency of Haptic Virtual Objects Using Force-feedback | Maik Stamm {Maik Stamm Dblphbxjjgc}; M. Ercan Altinsoy; Sebastian Merchel {Sebastian Merchel Dblpjhxhche}
+@session Sound Quality |
+A Layer Model of Sound Quality | Jens Blauert {Jens Blauert Dblpbdfxaaee}; Ute Jekosch {Ute Jekosch Dblpgbxhbfe}
+Emoacoustics: a study of the physical and psychological dimensions of emotional sound design | Erkin Asutay {Erkin Asutay Dblpeagxcgch}; Daniel Västfjäll {Daniel Västfjäll Dblpcgxdcii}; Ana Tajadura-Jimenez {Ana Tajadura-Jimenez Dblpcexchef}; Anders Genell; Penny Bergman; Mendel Kleiner {Mendel Kleiner Dblpbbxdbcb}
+Quality of Auditory-Tactile Virtual Environments | M. Ercan Altinsoy
+The Semantic Space of Vehicle Sounds - An Approach to Develop a Semantic Differential in View of Customer Perceptions | M. Ercan Altinsoy; Michael Ferling; Ute Jekosch {Ute Jekosch Dblpgbxhbfe}
+@session User Quality Judgements |
+Finding Patterns in User Quality Judgements | Maria K. Wolters {Maria K. Wolters Dblpbgxjfeg}; Florian Gödde {Florian Gödde Dblpabxhfbj}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Klaus-Peter Engelbrecht {Klaus-Peter Engelbrecht Dblpeaxdaia}
+Gain from Strain? Assessing the Impact of User Fatigue on the Quality of Subjective MOS Ratings | Raimund Schatz {Raimund Schatz Dblpgfxccah}; Sebastian Egger {Sebastian Egger Dblpddxbidg}; Kathrin Masuch {Kathrin Masuch Dblpbcxjebc}
+User Experiments with Search Services: Methodological Challenges for Measuring the Perceived Quality | Katrin Lamm {Katrin Lamm Dblpddxibff}; Thomas Mandl {Thomas Mandl Dblpmxthomasmandl}; Christa Womser-Hacker {Christa Womser-Hacker Dblpwxchristawomserhacker}; Werner Greve {Werner Greve Dblpeaxfeje}
+@session Speech Quality I |
+Extending the E-Model to Better Capture Terminal Effects | Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Frank Kettler {Frank Kettler Dblpbcaxicfd}; Hans-Wilhelm Gierlich {Hans-Wilhelm Gierlich Dblpgdxdgaa}; Nicolas Côté {Nicolas Côté Dblpcaxjcag}; Alexander Raake {Alexander Raake Dblpehxbceh}; Marcel Wältermann {Marcel Wältermann Dblpdaxdgbj}
+Diagnostic Instrumental Speech Quality Assessment in a Super-Wideband Context | Nicolas Côté {Nicolas Côté Dblpcaxjcag}; Vincent Koehl {Vincent Koehl Dblpfixjcda}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Alexander Raake {Alexander Raake Dblpehxbceh}; Marcel Wältermann {Marcel Wältermann Dblpdaxdgbj}; Valérie Gautier-Turbin {Valérie Gautier-Turbin Dblpchxjbhh}
+@session Speech Quality II |
+How to talk about speech and audio quality with speech and audio people? | Alexander Raake {Alexander Raake Dblpehxbceh}; Marcel Wältermann {Marcel Wältermann Dblpdaxdgbj}; Falk Schiffner; Ulf Wüstenhagen {Ulf Wüstenhagen Dblpbgixefad}; Bernhard Feiten {Bernhard Feiten Dblpbjxcae}
+Performance-Based Measurement of Speech Quality with an Audio Proof-Reading Task | Mark Huckvale {Mark Huckvale Dblpjfxgeag}; Gaston Hilkhuysen {Gaston Hilkhuysen Dblpbcexjaih}; Deizom Frasi
+Can latent speech quality dimensions be quantified directly? | Marcel Wältermann {Marcel Wältermann Dblpdaxdgbj}; Alexander Raake {Alexander Raake Dblpehxbceh}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+@session Speech Quality III |
+Transmitted Speech Quality versus Perceptual Annoyance and Service Acceptability Thresholds | Jan Holub; Peter Počta {Peter Pocta Dblpbbxjbhe}
+Individual preference for the amount of noise reduction | Rolph Houben {Rolph Houben Dblpbgjxacbc}; Tjeerd M.H. Dijkstra; Wouter A. Dreschler
+Identification of interactivity sequences in interactions with spoken dialog systems | Stefan Schmidt {Stefan Schmidt Dblpbgexjhhf}; Klaus-Peter Engelbrecht {Klaus-Peter Engelbrecht Dblpeaxdaia}; Matthias Schulz {Matthias Schulz Dblpgcxbhhyc}; Martin Meister; Julian Stubbe {Julian Stubbe Dblpbjgxbadf}; Mandy Töppel {Mandy Töppel Dblpbjfxeaie}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Neural correlates of speech degradation – Subjective ratings and brain activation in case of signal-correlated noise | Jan-Niklas Antons {Jan-Niklas Antons Dblpdjxbahgc}; Robert Schleicher {Robert Schleicher Dblpgbxebhi}; Ingo Wolf {Ingo Wolf Dblpfhxbhih}; Anne K. Porbadnigk {Anne K. Porbadnigk Dblpeaxcfab}; Benjamin Blankertz {Benjamin Blankertz Dblpbaxcacb}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}; Gabriel Curio {Gabriel Curio Dblpfgxfcbd}
+@session Quality of Multimodal Perception II – Audiovisual Interaction |
+Quality impact of video format and scaling in the context of IPTV | Marie-Neige Garcia {Marie-Neige Garcia Dblpcjxhica}; Alexander Raake {Alexander Raake Dblpehxbceh}
+Image Quality Impact and Comparison of Selected State-of-the-Art CFA Interpolation Technique | Petr Dostal {Petr Dostal Dblpbhxdcjd}; Milos Klima {Milos Klima Dblpbdfxaade}
+@session Perceptual Studies on Spatial Audio Reproduction |
+Perceived Sound Quality of Small Original and Optimized Loudspeaker Systems | Adrian Bahne {Adrian Bahne Dblpbcaxhadb}
+Perceptual evaluation of individual headphone compensation in binaural synthesis based on non-individual recordings | Alexander Lindau {Alexander Lindau Dblpbgfxceag}; Fabian Brinkmann {Fabian Brinkmann Dblpbgfxcebe}
+@session Hearing Aids and Performance Evaluation |
+A performance comparison of Home Usage Testing and Central Location Testing in small impairment listening tests | Søren V. Legarth; Jesper Ramsgaard; Guillaume Le Ray {Guillaume Le Ray Dblpcbixcghh}; Nick Zacharov {Nick Zacharov Dblpbeexfaea}
+Sensory evaluation of hearing aid performance based on normal-hearing listeners | Søren Vase Legarth; Christian Stender Simonsen; Lars Bramsløw {Lars Bramsløw Dblpcbaxgccd}; Guillaume Le Ray {Guillaume Le Ray Dblpcbixcghh}; Nick Zacharov {Nick Zacharov Dblpbeexfaea}
+@session Organizers |
+@talk Organizing committee | Ute Jekosch {Ute Jekosch Dblpgbxhbfe} [organizer]; Ercan Altinsoy [organizer]; Sebastian Möller {Sebastian Möller Dblpdhxfiej} [organizer]; Alexander Raake {Alexander Raake Dblpehxbceh} [organizer]

@@ -1,0 +1,20 @@
+# Blizzard Challenge 2017, held with INTERSPEECH 2017
+# source: https://www.isca-archive.org/blizzard_2017/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Summary of results |
+The Blizzard Challenge 2017 | Simon King {Simon King Dblpgixcaaf}; Lovisa Wihlborg {Lovisa Wihlborg Dblpcadxffbf}; Wei Guo {Wei Guo Dblphbxggab}
+@session System Presentations 1 |
+The Alibaba-iDST Entry to Blizzard Challenge 2017 | Heng Lu {Heng Lu Dblpbcexjbbf}; Ming Lei {Ming Lei Dblpffxcidg}; Zeyu Meng {Zeyu Meng Dblpbhexidcd}; Yuping Wang {Yu-Ping Wang Dblpcjxdibe}; Miaomiao Wang {Miaomiao Wang Dblpghxddbh}
+The CMU System for Blizzard Challenge 2017 | SaiKrishna Rallabandi {SaiKrishna Rallabandi Dblpbghxedei}; Pallavi Baljekar {Pallavi Baljekar Dblpbgaxieif}; Alan W Black {Alan W Black Dblpbxalanwblack}
+The CSTR entry to the Blizzard Challenge 2017 | Srikanth Ronanki {Srikanth Ronanki Dblpbiaxcieb}; Manuel Sam Ribeiro {Manuel Sam Ribeiro Dblpbggxggjd}; Felipe Espic {Felipe Espic Dblpbfhxcfag}; Oliver Watts {Oliver Watts Dblphcxiiai}
+Light Supervised Data Selection, Voice Quality Normalized Training and Log Domain Pulse Synthesis | Gilles Degottex {Gilles Degottex Dblphixihfj}; Pierre Lanchantin {Pierre Lanchantin Dblpagxedjj}; Mark Gales {Mark Gales Dblphexeebj}
+The I2R-NWPU Text-to-Speech System for Blizzard Challenge 2017 | Yanfeng Lu {Yanfeng Lu Dblpbhgxgabg}; Zhengchen Zhang {Zhengchen Zhang Dblpjixigii}; Chenyu Yang {Chenyu Yang Dblpbhhxdbfi}; Huaiping Ming {Huaiping Ming Dblpbgixehba}; Xiaolian Zhu {Xiaolian Zhu Dblpcecxhfbd}; Yuchao Zhang {Yuchao Zhang Dblpecxhghe}; Shan Yang {Shan Yang Dblphcxiehjyb}; Dongyan Huang {Dongyan Huang Dblpcaxfej}; Lei Xie {Lei Xie Dblphaxbhebyb}; Minghui Dong {Minghui Dong Dblpdcxgeac}
+The IFLYTEK System for Blizzard Challenge 2017 | Li-Juan Liu {Li-Juan Liu Dblpjdxgdee}; Chuang Ding {Chuang Ding Dblpbfixecaa}; Yuan Jiang {Yuan Jiang Dblpacxdjdyg}; Ming Zhou {Ming Zhou Dblpbgxbbgb}; Si Wei {Si Wei Dblpagxhhca}
+IIITH Submission for Blizzard Challenge 2017: A BLSTM based SPSS System using MatNN | Sivanand Achanta {Sivanand Achanta Dblpbefxcadf}; Anandaswarup Vadapalli {Anandaswarup Vadapalli Dblpbdgxigfb}; Suryakanth V Gangashetty {Suryakanth V Gangashetty Dblpjcxeebj}
+The IRISA Text-To-Speech System for the Blizzard Challenge 2017 | Pierre Alain {Pierre Alain Dblpifxdjae}; Nelly Barbot {Nelly Barbot Dblpaexebfh}; Jonathan Chevelu {Jonathan Chevelu Dblpjbxdcbf}; Gwénolé Lecorvé {Gwénolé Lecorvé Dblpchxhicf}; Damien Lolive {Damien Lolive Dblphhxcdjf}; Claude Simon {Claude Simon Dblpihxiafd}; Marie Tahon {Marie Tahon Dblphbxbagej}
+The 'Uprooted' MaryTTS Entry for the Blizzard Challenge 2017 | Sébastien Le Maguer {Sébastien Le Maguer Dblpehxbagej}; Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}
+The NITech text-to-speech system for the Blizzard Challenge 2017 | Kei Sawada {Kei Sawada Dblpbcaxhace}; Kei Hashimoto {Kei Hashimoto Dblphjxiafc}; Keiichiro Oura {Keiichiro Oura Dblpccxhahh}; Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}
+The NLPR Speech Synthesis entry for Blizzard Challenge 2017 | Jianhua Tao {Jianhua Tao Dblpegxcjbgyb}; Ruibo Fu {Ruibo Fu Dblpccgxbjee}; Yibin Zheng {Yibin Zheng Dblphcxeajf}; Zhengqi Wen {Zhengqi Wen Dblpdjxbagfa}; Ya Li {Ya Li Dblpfbxeafgyb}; Biu Liu {Biu Liu Dblpdifxhhca}
+The USTC System for Blizzard Challenge 2017 | Ya-Jun Hu {Ya-Jun Hu Dblpbhgxeahf}; Chuang Ding {Chuang Ding Dblpbfixecaa}; Li-Juan Liu {Li-Juan Liu Dblpjdxgdee}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Li-Rong Dai {Li-Rong Dai Dblpeixgegcyb}
+The UTokyo speech synthesis system for Blizzard Challenge 2017 | Shinnosuke Takamichi {Shinnosuke Takamichi Dblpbcexjccb}; Daisuke Saito {Daisuke Saito Dblpbhxhicf}; Hiroshi Saruwatari {Hiroshi Saruwatari Dblpihxgcj}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}

@@ -1,0 +1,683 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,The perception of mouthshape: photographic images of natural speech sounds can be perceived categorically,Ruth Campbell; Philip J. Benson; Simon B. Wallace,,,avsp1997.txt
+1,1997,paper,Italian consonantal visemes: relationships between spatial/ temporal articulatory characteristics and coproduced acoustic signal,Emanuela Magno Caldognetto; Claudio Zmarich; Piero Cosi; Franco Ferrero,,,avsp1997.txt
+1,1997,paper,Negative effect of homophones on speechreading in Japanese,Shizuo Hiki; Yumiko Fukuda,,,avsp1997.txt
+1,1997,paper,Visual rhyming effects in deaf children,Jacqueline Leybaert; Daniela Marchetti,,,avsp1997.txt
+1,1997,paper,Context sensitive faces,Isabella Poggi; Catherine Pelachaud,,,avsp1997.txt
+1,1997,paper,Effects of phonetic variation and the structure of the lexicon on the uniqueness of words,Edward T. Auer Jr.; Lynne E. Bernstein; R. S. Waldstein; P. E. Tucker,,,avsp1997.txt
+1,1997,paper,A methodology to quantify the contribution of visual and prosodic information to the process of speech comprehension,Loredana Cerrato; Federico Albano Leoni; Andrea Paoloni,,,avsp1997.txt
+1,1997,paper,The effects of speaking rate on visual speech intelligibility,Jean-Pierre Gagné; Lina Boutin,,,avsp1997.txt
+1,1997,paper,Micro- and macro-bimodality,Emanuela Magno Caldognetto; Isabella Poggi,,,avsp1997.txt
+1,1997,paper,"Can the visual input make the audio signal ""pop out"" in noise ? a first study of the enhancement of noisy VCV acoustic sequences by audio-visual fusion",Laurent Girin; Jean-Luc Schwartz; Gang Feng,,,avsp1997.txt
+1,1997,paper,Quantitative association of orofacial and vocal-tract shapes,Hani C. Yehia; Philip Rubin; Eric Vatikiotis-Bateson,,,avsp1997.txt
+1,1997,paper,Phonological representaion and speech understanding with cochlear implants in deafened adults,Björn Lyxell; Ulf Andersson; Stig Arlinger; Henrik Harder; Jerker Rönnberg,,,avsp1997.txt
+1,1997,paper,Audio visual speech recognition and segmental master slave HMM,Régine André-Obrecht; Bruno Jacob; Nathalie Parlangeau,,,avsp1997.txt
+1,1997,paper,Combining noise compensation with visual information in speech recognition,Stephen J. Cox; Iain A. Matthews; J. Andrew Bangham,,,avsp1997.txt
+1,1997,paper,Neural architectures for sensor fusion in speech recognition,Gabi Krone; B. Talk; Andreas Wichert; Günther Palm,,,avsp1997.txt
+1,1997,paper,Adaptive determination of audio and visual weights for automatic speech recognition,Alexandrina Rogozan; Paul Deléglise; Mamoun Alissali,,,avsp1997.txt
+1,1997,paper,Speaker independent audio-visual database for bimodal ASR,Gerasimos Potamianos; Eric Cosatto; Hans Peter Graf; David B. Roe,,,avsp1997.txt
+1,1997,paper,Word-dependent acoustic-labial weights in HMM-based speech recognition,Pierre Jourlin,,,avsp1997.txt
+1,1997,paper,Audio-visual speech perception without traditional speech cues: a second report,Robert E. Remez; Jennifer M. Fellowes; David B. Pisoni; Winston D. Goh; Philip Rubin,,,avsp1997.txt
+1,1997,paper,Impairment of visual speech integration in prosopagnosia,Béatrice de Gelder; Nancy Etcoff; Jean Vroomen,,,avsp1997.txt
+1,1997,paper,Audiovisual intelligibility of an androgynous speaker,C. Schwippert; Christian Benoît,,,avsp1997.txt
+1,1997,paper,Audiovisual speech perception in dyslexics: impaired unimodal perception but no audiovisual integration deficit,Ruth Campbell; A. Whittingham; U. Frith; Dominic W. Massaro; Michael M. Cohen,,,avsp1997.txt
+1,1997,paper,Elucidating the complex relationships between phonetic perception and word recognition in audiovisual speech perception,Lynne E. Bernstein; Paul Iverson; Edward T. Auer Jr.,,,avsp1997.txt
+1,1997,paper,The Japanese Mcgurk effect: the role of linguistic and cultural factors an auditory-visual speech perception,Denis Burnham; Sheila Keane,,,avsp1997.txt
+1,1997,paper,Auditory-visual interaction in voice localization and in bimodal speech recognition: the effects of desynchronization,Paul Bertelson; Jean Vroomen; Béatrice de Gelder,,,avsp1997.txt
+1,1997,paper,Audiovisual fusion in finnish syllables and words,Mikko Sams; Veikko Surakka; Pia Helin; Riitta Kättö,,,avsp1997.txt
+1,1997,paper,Analytical method for linguistic information of facial gestures in natural dialogue languages,Akira Ichikawa; Yoichiro Okada; Atsushi Imiya; K. Horiuchi,,,avsp1997.txt
+1,1997,paper,An approach to face localization based on signature analysis,Bogdan Raducanu; Manuel Graña,,,avsp1997.txt
+1,1997,paper,Preprocessing of visual speech under real world conditions,Uwe Meier; Rainer Stiefelhagen; Me Yang,,,avsp1997.txt
+1,1997,paper,An hybrid approach to orientation-free liptracking,Lionel Revéret; Frederique Garcia; Christian Benoît; Eric Vatikiotis-Bateson,,,avsp1997.txt
+1,1997,paper,Recovering 3d lip structure from 2d observations using a model trained from video,Sumit Basu; Alex Pentland,,,avsp1997.txt
+1,1997,paper,Interpreted multi-state lip models for audio-visual speech recognition,Michael Vogt,,,avsp1997.txt
+1,1997,paper,Intelligibility of speech mediated by low frame-rate video,Anne H. Anderson; Art Blokland,,,avsp1997.txt
+1,1997,paper,Lip synchronization of speech,David F. McAllister; Robert D. Rodman; Donald L. Bitzer; Andrew S. Freeman,,,avsp1997.txt
+1,1997,paper,Speech to lip movement synthesis by HMM,Eli Yamamoto; Satoshi Nakamura; Kiyohiro Shikano,,,avsp1997.txt
+1,1997,paper,Videorealistic talking faces: a morphing approach,Tony Ezzat; Tomaso A. Poggio,,,avsp1997.txt
+1,1997,paper,A French-speaking synthetic head,Bertrand Le Goff; Christian Benoît,,,avsp1997.txt
+1,1997,paper,Animation of talking agents,Jonas Beskow,,,avsp1997.txt
+1,1997,paper,Video rewrite: visual speech synthesis from video,Christoph Bregler; Michele Covell; Malcolm Slaney,,,avsp1997.txt
+2,1998,session,McGurk's McGurk,,,,avsp1998.txt
+2,1998,paper,Harry McGurk and the McGurk Effect,Denis Burnham,McGurk's McGurk,,avsp1998.txt
+2,1998,paper,Developmental Psychology and the Vision of Speech (McGurk's Inaugural Lecture in 1988),Harry McGurk,McGurk's McGurk,,avsp1998.txt
+2,1998,session,McGurk Effect,,,,avsp1998.txt
+2,1998,paper,Illusions and Issues In Bimodal Speech Perception,Dominic W. Massaro,McGurk Effect,,avsp1998.txt
+2,1998,paper,The Influence of Quality of Information on the McGurk Effect,Eric Fixmer; Sarah Hawkins,McGurk Effect,,avsp1998.txt
+2,1998,paper,Face Or Voice? Determinant of Compellingness To The McGurk Effect,Kaoru Sekiyama,McGurk Effect,,avsp1998.txt
+2,1998,paper,The Effect of Tonal Information on Auditory Reliance in the McGurk Effect,Denis Burnham; Susanna Lau,McGurk Effect,,avsp1998.txt
+2,1998,paper,The McGurk Effect Is Influenced By The Stimulus Set Size,Jun Amano; Kaoru Sekiyama,McGurk Effect,,avsp1998.txt
+2,1998,paper,Integration of Audiovisually Compatible and Incompatible Consonants In Identification Experiments,Louis D. Braida; Kaoru Sekiyama; Ann K. Dix,McGurk Effect,,avsp1998.txt
+2,1998,paper,Intermodal Interactions In Speech: A French Study,Cécile Colin; Monique Radeau; Paul Deltenre,McGurk Effect,,avsp1998.txt
+2,1998,paper,Native-Foreign Langage Effect In The McGurk Effect : A Test With Chinese and Japanese,Yasuko Hayashi; Kaoru Sekiyama,McGurk Effect,,avsp1998.txt
+2,1998,session,Automatic Analysis and Recognition,,,,avsp1998.txt
+2,1998,paper,Audiovisual Speech Coder : Using Vector Quantization To Exploit The Audio/Video Correlation,Elodie Foucher; Laurent Girin; Gang Feng,Automatic Analysis and Recognition,,avsp1998.txt
+2,1998,paper,"Lipreading Using Shape, Shading and Scale",Iain A. Matthews; Timothy F. Cootes; Stephen J. Cox; Richard W. Harvey; J. Andrew Bangham,Automatic Analysis and Recognition,,avsp1998.txt
+2,1998,paper,Real-Time Face and Facial Feature Tracking and Applications,Jie Yang; Rainer Stiefelhagen; Uwe Meier; Alex Waibel,Automatic Analysis and Recognition,,avsp1998.txt
+2,1998,paper,Lip Movements In Non-Focal and Focal Position for Visual Speech Synthesis,Asa Hallgren; Bertil Lyberg,Automatic Analysis and Recognition,,avsp1998.txt
+2,1998,session,Perception,,,,avsp1998.txt
+2,1998,paper,Integration of Dichotically and Visually Presented Speech Stimuli,Mikko Sams; Sari Rusanen,Perception,,avsp1998.txt
+2,1998,paper,Cross-modal Bias of Voice Tone on Facial Expression: Upper versus Lower Halves of a Face,Béatrice de Gelder; Jean Vroomen; Paul Bertelson,Perception,,avsp1998.txt
+2,1998,paper,Auditory-Visual Interactions In Spatial Scene Analysis: Development and Neural Bases,Monique Radeau,Perception,,avsp1998.txt
+2,1998,paper,Is Primitive AV Coherence An Aid To Segment The Scene?,Jon P. Barker; Frédéric Berthommier; Jean-Luc Schwartz,Perception,,avsp1998.txt
+2,1998,paper,Does Training Enhance Visual Speech Perception,Lynne E. Bernstein; Edward T. Auer Jr.; Paul Tucker,Perception,,avsp1998.txt
+2,1998,paper,Visual Perception of Glides Versus Vowels: The Effect of Dynamic Expectancy,Marie-Agnès Cathiard; Christian Abry; Jean-Luc Schwartz,Perception,,avsp1998.txt
+2,1998,paper,Repeating and Remembering Foreign Language Words: Does Seeing Help?,Chris Davis; Jeesun Kim,Perception,,avsp1998.txt
+2,1998,paper,Working Memory and Visual Speech Communication,Björn Lyxell; Jerker Rönnberg; Ulf Andersson; Jan Andersson; Stefan Samuelsson,Perception,,avsp1998.txt
+2,1998,paper,A Visual Influence in the Discrimination of Auditory Location,Jean Vroomen; Paul Bertelson; Béatrice de Gelder,Perception,,avsp1998.txt
+2,1998,session,Visual Linguistics,,,,avsp1998.txt
+2,1998,paper,Statistical Definition of Visual Information for Italian Vowels and Consonants,Emanuela Magno Caldognetto; Claudio Zmarich; Piero Cosi,Visual Linguistics,,avsp1998.txt
+2,1998,paper,Is it Possible to Evaluate the Contribution of Visual Information to the Process of Speech Comprehension?,Loredana Cerrato; Federico Albano Leoni; Mauro Falcone,Visual Linguistics,,avsp1998.txt
+2,1998,paper,A Symbolic Descriptive System for Facial Expression Conveying Linguistic Information In Signing,Kazuya Imaizumi; Shizuo Hiki; Yumiko Fukuda,Visual Linguistics,,avsp1998.txt
+2,1998,session,"Speechreading, Cued Speech, and Hearing Impairment",,,,avsp1998.txt
+2,1998,paper,Why Captions Have To Be on Time,Denis Burnham; Jordi Robert-Ribes; Ruth Ellison,"Speechreading, Cued Speech, and Hearing Impairment",,avsp1998.txt
+2,1998,paper,Impaired Speechreading Related To Arrested Development of Face Processing,Béatrice de Gelder; Jean Vroomen; Bruno Laeng,"Speechreading, Cued Speech, and Hearing Impairment",,avsp1998.txt
+2,1998,paper,Automatic Generation of Cued Speech for The Deaf: Status and Outlook,Paul Duchnowski; Louis D. Braida; David Lum; Matthew Sexton; Jean C. Krause; Smriti Banthia,"Speechreading, Cued Speech, and Hearing Impairment",,avsp1998.txt
+2,1998,paper,Evaluation of A Visual-FM System To Enhance Speechreading,Jean-Pierre Gagné; Kim Le Monday; Christine Desbiens; Marie Lapalme; Luc Ducas,"Speechreading, Cued Speech, and Hearing Impairment",,avsp1998.txt
+2,1998,paper,Phonological Capabilities and Speech Understanding,Björn Lyxell; Ulf Andersson,"Speechreading, Cued Speech, and Hearing Impairment",,avsp1998.txt
+2,1998,session,Synthesis,,,,avsp1998.txt
+2,1998,paper,3-D Face Point Trajectory Synthesis Using An Automatically Derived Visual Phoneme Similarity Matrix,Levent M. Arslan; David Talkin,Synthesis,,avsp1998.txt
+2,1998,paper,Visual Speech Synthesis With Concatenative Speech,Asa Hallgren; Bertil Lyberg,Synthesis,,avsp1998.txt
+2,1998,paper,Kinematics-Based Synthesis of Realistic Talking Faces,Takaaki Kuratate; Hani C. Yehia; Eric Vatikiotis-Bateson,Synthesis,,avsp1998.txt
+2,1998,paper,Generation of Lip-Synched Synthetic Faces From Phonetically Clustered Face Movement Data,Francisco M. Gimenez de los Galanes; Jack Unverferth; Levent M. Arslan; David Talkin,Synthesis,,avsp1998.txt
+2,1998,paper,Real-time Talking Head Driven by Voice and its Application to Communication and Entertainment,Shigeo Morishima,Synthesis,,avsp1998.txt
+2,1998,paper,Recent Developments In Facial Animation: An Inside View,Michael M. Cohen; Jonas Beskow; Dominic W. Massaro,Synthesis,,avsp1998.txt
+2,1998,paper,A New 3D Lip Model for Analysis and Synthesis of Lip Motion In Speech Production,Lionel Revéret; Christian Benoît,Synthesis,,avsp1998.txt
+2,1998,paper,Two- and Three-Dimensional Audio-Visual Speech Synthesis,N. Michael Brooke; Simon D. Scott,Synthesis,,avsp1998.txt
+2,1998,paper,Visual Speech Synthesis Based on Parameter Generation From HMM: Speech-Driven and Text-And-Speech-Driven Approaches,Masatsune Tamura; Takashi Masuko; Takao Kobayashi; Keiichi Tokuda,Synthesis,,avsp1998.txt
+2,1998,paper,Subjective Evaluation for HMM-Based Speech-To-Lip Movement Synthesis,Eli Yamamoto; Satoshi Nakamura; Kiyohiro Shikano,Synthesis,,avsp1998.txt
+2,1998,paper,Talking Heads,Philip Rubin; Eric Vatikiotis-Bateson,Synthesis,,avsp1998.txt
+3,1999,session,Plenary Papers,,,,avsp1999.txt
+3,1999,keynote,Maximized Modality or constrained consistency?,Clifford Nass; Li Gong,Plenary Papers,,avsp1999.txt
+3,1999,keynote,"Infants' perception of the audible, visible and bimodal attributes of talking and singing faces",David J. Lewkowicz,Plenary Papers,,avsp1999.txt
+3,1999,keynote,Cross-Modal Integration: Bringing Coherence to the Sensory World,Barry E. Stein; Mark T. Wallace; Wan Jiang; Huai Jian; J. William Vaughn,Plenary Papers,,avsp1999.txt
+3,1999,session,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,,,avsp1999.txt
+3,1999,paper,Visual context effects on the perception of /r/ and /l/: Varying F1 and F2 acoustic characteristics,Linda W. Norrix; Kerry P. Green,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,avsp1999.txt
+3,1999,paper,The contribution of visual information to on-line sentence processing: Evidence from phoneme monitoring,Ethan Cox; Linda W. Norrix; Kerry P. Green,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,avsp1999.txt
+3,1999,paper,Lateralized event-related cortical potentials in discriminating images of facial speech,M. de Haan; Ruth Campbell,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,avsp1999.txt
+3,1999,paper,Activation in auditory cortex by speechreading in hearing people: FMRI studies,Ruth Campbell; Gemma A. Calvert; Michael J. Brammer; Mairéad MacSweeney; Simon A. Surguladze; Philip K. McGuire; Bencie Woll; Steve Williams; Edson Amaro Jr.; Anthony S. David,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,avsp1999.txt
+3,1999,paper,Effect of facial brightness reversal on visual and audiovisual speech perception,Rika Kanzaki; Ruth Campbell,Auditory/Visual Speech Perception I (Dedicated to Kerry P. Green),,avsp1999.txt
+3,1999,session,Auditory/Visual Speech Perception II,,,,avsp1999.txt
+3,1999,paper,An analysis of the effects of clear speech on the visual-speech intelligibility of consonants,Jean-Pierre Gagné; Monique Charest; Anne-Josée Rochette,Auditory/Visual Speech Perception II,,avsp1999.txt
+3,1999,paper,"Modality, perceptual encoding speed, and time-course of phonetic information",Philip Franz Seitz; Ken W. Grant,Auditory/Visual Speech Perception II,,avsp1999.txt
+3,1999,paper,Lexical influences on the McGurk effect,Lawrence Brancazio,Auditory/Visual Speech Perception II,,avsp1999.txt
+3,1999,paper,Perception of clearly presented foreign language sounds: The effects of visible speech,Chris Davis; Jeesun Kim,Auditory/Visual Speech Perception II,,avsp1999.txt
+3,1999,paper,The integration of auditory and visual speech information with foreign speakers: The role of expectancy,Denis Burnham; Susanna Lau,Auditory/Visual Speech Perception II,,avsp1999.txt
+3,1999,session,Speech Analysis and Recognition by Machine,,,,avsp1999.txt
+3,1999,paper,Automatic computer lip-reading using fuzzy set theory,James F. Baldwin; Trevor P. Martin; Mehreen Saeed,Speech Analysis and Recognition by Machine,,avsp1999.txt
+3,1999,paper,A diffusion network approach to visual speech recognition,Javier R. Movellan; Paul Mineiro,Speech Analysis and Recognition by Machine,,avsp1999.txt
+3,1999,paper,Feature based representation for audio-visual speech recognition,Partha Niyogi; Eric Petajan; Jialin Zhong,Speech Analysis and Recognition by Machine,,avsp1999.txt
+3,1999,paper,Audio-visual sensor fusion with neural architectures,Barbara Helga Talle; Andreas Wichert,Speech Analysis and Recognition by Machine,,avsp1999.txt
+3,1999,paper,On the use of visual information for improving audio-based speaker recognition,Andrew W. Senior; Chalapathy Neti; Benoît Maison,Speech Analysis and Recognition by Machine,,avsp1999.txt
+3,1999,session,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,,,avsp1999.txt
+3,1999,paper,Estimation of speech acoustics from visual speech features: A comparison of linear and non-linear models,Jon P. Barker; Frédéric Berthommier,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,avsp1999.txt
+3,1999,paper,Facial deformation parameters for audiovisual synthesis,Eric Vatikiotis-Bateson; Takaaki Kuratate; Miyuki Kamachi; Hani C. Yehia,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,avsp1999.txt
+3,1999,paper,Synthetic visual speech driven from auditory speech,Eva Agelfors; Jonas Beskow; Björn Granström; Magnus Lundeberg; Giampiero Salvi; Karl-Erik Spens; Tobias Öhman,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,avsp1999.txt
+3,1999,paper,A text-speech synchronization technique with applications to talking heads,Fabio Vignoli; Carlo Braccini,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,avsp1999.txt
+3,1999,paper,Picture my voice: Audio to visual speech synthesis using artificial neural networks,Dominic W. Massaro; Jonas Beskow; Michael M. Cohen; Christopher L. Fry; Tony Rodriguez,Correspondences between Auditory and Visual Speech and Auditory Speech to Visual Speech (AStVS) Synthesis,,avsp1999.txt
+3,1999,session,Communicating Characters,,,,avsp1999.txt
+3,1999,paper,A symbolic system for multi-purpose description of the mouth shapes,Kazuya Imaizumi; Shizuo Hiki; Yumiko Fukuda,Communicating Characters,,avsp1999.txt
+3,1999,paper,A tool for designing MPEG-4 compliant expressions and animations on VRML cartoon-faces,Georg Fries; Aldo Paradiso; Frank Nack; Karlheinz Schuhmacher,Communicating Characters,,avsp1999.txt
+3,1999,paper,Developing a 3D-agent for the august dialogue system,Magnus Lundeberg; Jonas Beskow,Communicating Characters,,avsp1999.txt
+3,1999,paper,Audio-visual speech synthesis for finnish,Jean-Luc Olives; Riikka Möttönen; Janne Kulju; Mikko Sams,Communicating Characters,,avsp1999.txt
+3,1999,paper,Face translation: A multimodal translation agent,Max Ritter; Uwe Meier; Jie Yang; Alex Waibel,Communicating Characters,,avsp1999.txt
+4,2001,session,Visible Speech for Animation and Speechreading by Humans,,,,avsp2001.txt
+4,2001,paper,"Speechreading essentials: signal, paralinguistic cues, and skill",Björn Lidestam; Björn Lyxell,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,paper,The INFLUENCE OF THE LEXICON ON VISUAL SPOKEN WORD RECognition,Edward T. Auer Jr.; Lynne E. Bernstein; Sven L. Mattys,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,paper,TAS: A new test of adult speechreading - deaf people really can be better speechreaders,Tara Ellis; Mairéad MacSweeney; Barbara Dodd; Ruth Campbell,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,paper,Is it easier to lipread one's own speech gestures than those of somebody else? it seems not!,Jean-Luc Schwartz; Christophe Savariaux,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,paper,Towards the facecoder: dynamic face synthesis based on image motion estimation in speech,Christian Kroos; Saeko Masuda; Takaaki Kuratate; Eric Vatikiotis-Bateson,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,paper,Viseme space for realistic speech animation,Sumedha Kshirsagar; Nadia Magnenat-Thalmann,Visible Speech for Animation and Speechreading by Humans,,avsp2001.txt
+4,2001,session,Brain Activation in Auditory Visual Processing,,,,avsp2001.txt
+4,2001,paper,Audiovisual speech perception in Williams Syndrome,M. Bohning; Ruth Campbell; Annette Karmiloff-Smith,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,paper,Comparing cortical activity during the perception of two forms of biological motion for language communication,Edward T. Auer Jr.; Lynne E. Bernstein; Manbir Singh,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,paper,Neural areas underlying the processing of visual speech information under conditions of degraded auditory information,Daniel E. Callan; Akiko E. Callan; Eric Vatikiotis-Bateson,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,paper,Similarity structure in visual phonetic perception and optical phonetics,Lynne E. Bernstein; Jintao Jiang; Abeer Alwan; Edward T. Auer Jr.,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,paper,The mismatch negativity (MMN) and the McGurk effect,Cécile Colin; Monique Radeau; Paul Deltenre,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,paper,A case of multimodal aprosodia: impaired auditory and visual speech prosody perception in a patient with right hemisphere damage,Karen Nicholson; Shari R. Baum; Lola Cuddy; Kevin G. Munhall,Brain Activation in Auditory Visual Processing,,avsp2001.txt
+4,2001,session,Facial Animation and Visual Speech Synthesis,,,,avsp2001.txt
+4,2001,paper,Extraction of 3D facial motion parameters from mirror-reflected multi-view video for audio-visual synthesis,I-Chen Lin; Jeng-Sheng Yeh; Ming Ouhyoung,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,paper,Modelling an Italian talking head,Catherine Pelachaud; Emanuela Magno Caldognetto; Claudio Zmarich; Piero Cosi,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,paper,Visual speech synthesis using statistical models of shape and appearance,Barry-John Theobald; J. Andrew Bangham; Iain A. Matthews; Gavin C. Cawley,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,paper,Hidden Markov models for visual speech synthesis with limited data,Allan Arb; Steven Gustafson; Timothy R. Anderson; Raymond E. Slyh,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,paper,Creating and controlling video-realistic talking heads,Frédéric Elisei; Matthias Odisio; Gérard Bailly; Pierre Badin,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,paper,Multimodal translation,Shigeo Morishima; Shin Ogata; Satoshi Nakamura,Facial Animation and Visual Speech Synthesis,,avsp2001.txt
+4,2001,session,Correlates of Auditory and Visual Speech,,,,avsp2001.txt
+4,2001,paper,Electrophysiology of unimodal and audiovisual speech perception,Lynne E. Bernstein; Curtis W. Ponton; Edward T. Auer Jr.,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,paper,Development of a lip-sync algorithm based on an audio-visual corpus,Jin Young Kim; Seung Ho Choi; Joohun Lee,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,paper,Analysis of audio-video correlation in vowels in Australian English,Roland Goecke; J. Bruce Millar; Alexander Zelinsky; Jordi Robert-Ribes,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,paper,Non-verbal correlates to focal accents in Swedish,Christel Ekvall; Bertil Lyberg; Michael Randén,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,paper,Visible speech cues and auditory detection of spoken sentences: an effect of degree of correlation between acoustic and visual properties,Jeesun Kim; Chris Davis,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,paper,Speech intelligibility derived from asynchronous processing of auditory-visual information,Ken W. Grant; Steven Greenberg,Correlates of Auditory and Visual Speech,,avsp2001.txt
+4,2001,session,Auditory Visual Speech Perception by Humans,,,,avsp2001.txt
+4,2001,paper,Asking a naive question about the McGurk effect: Why does audio [b] give more [d] percepts with visual [g] than with visual [d]?,Marie-Agnès Cathiard; Jean-Luc Schwartz; Christian Abry,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,paper,Investigating the role of luminance boundaries in visual and audiovisual speech recognition using line drawn faces,M. V. McCotter; T. R. Jordan,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,paper,Auditory-visual L2 speech perception: Effects of visual cues and acoustic-phonetic context for Spanish learners of English,Marta Ortega-Llebaria; Andrew Faulkner; Valérie Hazan,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,paper,"Visual discrimination of cantonese tone by tonal but non-Cantonese speakers, and by non-tonal language speakers",Denis Burnham; Susanna Lau; Helen Tam; Colin Schoknecht,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,paper,"Bimodal word identification: effects of modality, speech style, sentence and phonetic/visual context",Debra M. Hardison,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,paper,Visual attention influences audiovisual speech perception,Kaisa Tiippana; Mikko Sams; Tobias S. Andersen,Auditory Visual Speech Perception by Humans,,avsp2001.txt
+4,2001,session,Auditory Visual Speech Recognition by Humans and by Machine,,,,avsp2001.txt
+4,2001,paper,Modeling of audiovisual speech perception in noise,Tobias S. Andersen; Kaisa Tiippana; Jouko Lampinen; Mikko Sams,Auditory Visual Speech Recognition by Humans and by Machine,,avsp2001.txt
+4,2001,paper,Automatic speechreading of impaired speech,Gerasimos Potamianos; Chalapathy Neti,Auditory Visual Speech Recognition by Humans and by Machine,,avsp2001.txt
+4,2001,paper,Audio-visual recognition of spectrally reduced speech,Frédéric Berthommier,Auditory Visual Speech Recognition by Humans and by Machine,,avsp2001.txt
+4,2001,paper,A hybrid ANN/HMM audio-visual speech recognition system,Martin Heckmann; Frédéric Berthommier; Kristian Kroschel,Auditory Visual Speech Recognition by Humans and by Machine,,avsp2001.txt
+4,2001,paper,Noise-based audio-visual fusion for robust speech recognition,Eric K. Patterson; Sabri Gurbuz; Zekeriya Tufekci; John N. Gowdy,Auditory Visual Speech Recognition by Humans and by Machine,,avsp2001.txt
+4,2001,session,Poster Presentations (no full papers available),,,,avsp2001.txt
+4,2001,paper,LIPPS - A visual telephone for hearing-impaired,Hans-Heinrich Bothe,Poster Presentations (no full papers available),,avsp2001.txt
+4,2001,paper,Cortical substrates of seeing speech: still and moving faces,Gemma A. Calvert; Michael J. Brammer; Ruth Campbell,Poster Presentations (no full papers available),,avsp2001.txt
+4,2001,paper,Development of a completely computerized McGurk design under variation of the signal to noise ratio,Björn Kabisch; Carol Nisch; Eckart R. Straube; Ruth Campbell,Poster Presentations (no full papers available),,avsp2001.txt
+4,2001,paper,Estimating focus of attention based on gaze and sound,Rainer Stiefelhagen; Jie Yang; Alex Waibel,Poster Presentations (no full papers available),,avsp2001.txt
+4,2001,paper,Obtaining person-independent feature space for lip reading,Jacek C. Wojdel; Léon J. M. Rothkrantz,Poster Presentations (no full papers available),,avsp2001.txt
+4,2001,paper,Animated speech: research progress and applications,Michael M. Cohen; Rashid Clark; Dominic W. Massaro,Poster Presentations (no full papers available),,avsp2001.txt
+5,2003,session,Psycho - Neurophysiology,,,,avsp2003.txt
+5,2003,paper,Evolution of language from action understanding,Leonardo Fogassi,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Early processing of visual speech information modulates the subsequent processing of auditory speech input at a pre-attentive level: Evidence from event-related brain potential data,Riadh Lebib; David Papo; Abdel Douiri; Stella de Bode; Pierre-Marie Baudonniere,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Testing the cuing hypothesis for the AV speech detection advantage,Jeesun Kim; Chris Davis,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Enhanced auditory detection with av speech: perceptual evidence for speech and non-speech mechanisms,Lynne E. Bernstein; Sumiko Takayanagi; Edward T. Auer Jr.,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Auditory syllabic identification enhanced by non-informative visible speech,Jean-Luc Schwartz; Frédéric Berthommier; Christophe Savariaux,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Audiovisual asynchrony detection for speech and nonspeech signals,Brianna L. Conrey; David B. Pisoni,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Discrimination of auditory-visual synchrony,Ken W. Grant; Virginie van Wassenhove; David Poeppel,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Electrophysiology of auditory-visual speech integration,Virginie van Wassenhove; Ken W. Grant; David Poeppel,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Auditory-visual speech perception development in Japanese and English speakers,Kaoru Sekiyama; Denis Burnham; Helen Tam; V. Dogu Erdener,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,"Developing the TAS: Individual differences in silent speechreading, reading and phonological awareness in deaf and hearing speechreaders",Tara Mohammed; Mairéad MacSweeney; Ruth Campbell,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Perception of point light displays of speech by normal-hearing adults and deaf adults with cochlear implants,Tonya R. Bergeson; David B. Pisoni; Jeffrey T. Reynolds,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Visual and auditory perception of epenthetic glides,Marie-Agnès Cathiard; Christian Abry; Séverine Gedzelman; Hélène Loevenbruck,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Selective adaptation and recalibration of auditory speech by lipread information: Dissipation,Jean Vroomen; Mirjam Keetels; Sabine van Linden; Béatrice de Gelder; Paul Bertelson,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Effect of audiovisual primes on identification of auditory target syllables,Ville Ojanen; Jyrki Tuomainen; Mikko Sams,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Why the FLMP should not be applied to McGurk data ...or how to better compare models in the Bayesian framework,Jean-Luc Schwartz,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,Model Selection in AVSP: Some old and not so old news,Dominic W. Massaro,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,paper,A phonetically neutral model of the low-level audiovisual interaction,Frédéric Berthommier,Psycho - Neurophysiology,,avsp2003.txt
+5,2003,session,Analysis and Recognition,,,,avsp2003.txt
+5,2003,paper,Joint audio-visual speech processing for recognition and enhancement,Gerasimos Potamianos; Chalapathy Neti; Sabine Deligne,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Shape and appearance models of talking faces for model-based tracking,Matthias Odisio; Gérard Bailly,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Low resource lip finding and tracking algorithm for embedded devices,Jesus F. Guitarte Perez; Klaus Lukas; Alejandro F. Frangi,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Audio-visual speech recognition using lip movement extracted from side-face images,Tomoaki Yoshinaga; Satoshi Tamura; Koji Iwano; Sadaoki Furui,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,A System for Automatic Lip Reading,Islam Shdaifat; Rolf-Rainer Grigat; Detlev Langmann,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Visual feature analysis for automatic speechreading,Patricia Scanlon; Richard B. Reilly; Philip de Chazal,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Statistical analysis of the relationship between audio and video speech parameters for Australian English,Roland Goecke; J. Bruce Millar,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Pure audio McGurk effect,Laurent Girin,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Further experiments on audio-visual speech source separation,David Sodoyer; Laurent Girin; Christian Jutten; Jean-Luc Schwartz,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Using speech and gesture to explore user states in multimodal dialogue systems,Rui Ping Shi; Johann Adelhardt; Viktor Zeißler; Anton Batliner; Carmen Frank; Elmar Nöth; Heinrich Niemann,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Improvement of three simultaneous speech recognition by using AV integration and scattering theory for humanoid,Kazuhiro Nakadai; Daisuke Matsuura; Hiroshi G. Okuno; Hiroshi Tsujino,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Effects of image distortions on audio-visual speech recognition,Martin Heckmann; Frédéric Berthommier; Christophe Savariaux; Kristian Kroschel,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Czech audio-visual speech corpus of a car driver for in-vehicle audio-visual speech recognition,Milos Zelezný; Petr Císar,Analysis and Recognition,,avsp2003.txt
+5,2003,paper,Improving audio-visual speech recognition with an infrared headset,Jing Huang; Gerasimos Potamianos; Chalapathy Neti,Analysis and Recognition,,avsp2003.txt
+5,2003,session,"Talking Faces, Gestures, and Expressions",,,,avsp2003.txt
+5,2003,paper,The role of Cued Speech in language processing by deaf children : An overview,Jacqueline Leybaert,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Evaluation of a talking head based on appearance models,Barry-John Theobald; J. Andrew Bangham; Iain A. Matthews; Gavin C. Cawley,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,"Linking the structure and perception of 3D faces: Gender, ethnicity, and expressive posture",Guillaume Vignali; Harold Hill; Eric Vatikiotis-Bateson,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Toolkit for animation of Finnish talking head,Michael Frydrych; Jari Kätsyri; Martin Dobsík; Mikko Sams,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Lipreadability of a synthetic talking face in normal hearing and hearing-impaired listeners,Catherine Siciliano; Andrew Faulkner; Geoff Williams,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Coproduction of speech and emotions: visual and acoustic modifications of some phonetic labial targets#,Emanuela Magno Caldognetto; Piero Cosi; Carlo Drioli; Graziano Tisato; Federica Cavicchio,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Two articulation models for audiovisual speech synthesis - description and determination,Sascha Fagel; Caroline Clemens,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Triphone-based coarticulation model,Elisabetta Bevacqua; Catherine Pelachaud,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Toward an audiovisual synthesizer for Cued Speech: Rules for CV French syllables,Virginie Attina; Denis Beautemps; Marie-Agnès Cathiard; Matthias Odisio,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Measurements of articulatory variation and communicative signals in expressive speech,Magnus Nordstrand; Gunilla Svanfeldt; Björn Granström; David House,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Identification of synthetic and natural emotional facial expressions,Jari Kätsyri; Vasily Klucharev; Michael Frydrych; Mikko Sams,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,Audiovisual perception of contrastive focus in French,Marion Dohen; Hélène Loevenbruck; Marie-Agnès Cathiard; Jean-Luc Schwartz,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,paper,A method for the analysis and measurement of communicative head movements in human dialogues,Loredana Cerrato; Mustapha Skhiri,"Talking Faces, Gestures, and Expressions",,avsp2003.txt
+5,2003,session,Complementary Material,,,,avsp2003.txt
+5,2003,paper,Exploring the spatial frequency requirements of audio-visual speech using superimposed facial motion,Douglas M. Shiller; Christian Kroos; Eric Vatikiotis-Bateson; Kevin G. Munhall,Complementary Material,,avsp2003.txt
+6,2005,session,Invited Lectures,,,,avsp2005.txt
+6,2005,invited,Appreciating face-to-face dialogue,Janet Beavin Bavelas,Invited Lectures,,avsp2005.txt
+6,2005,invited,How to model face and tongue biomechanics for the study of speech production?,Yohan Payan,Invited Lectures,,avsp2005.txt
+6,2005,invited,Structure and function in the human jaw,Alan G. Hannam,Invited Lectures,,avsp2005.txt
+6,2005,session,Human Perception and Processing of Auditory-Visual Speech,,,,avsp2005.txt
+6,2005,paper,Auditory-visual perception of syllabic tones in Thai,Hansjörg Mixdorff; Patavee Charnvivit; Denis Burnham,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Read my lips: an animated face helps communicate musical lyrics,Dominic W. Massaro; Miguel Hidalgo-Barnes,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,McGurk fusion effects in Arabic words,Azra Nahid Ali; Ashraf Hassan-Haj; Michael Ingleby; Ali Idrissi,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,A visual concomitant of the Lombard reflex,Jeesun Kim; Chris Davis; Guillaume Vignali; Harold Hill,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Facilitating speech detection in style!: the effect of visual speaking style on the detection of speech in noise,Nicole Lees; Denis Burnham,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Cognitive processing of audiovisual cues to prominence,Marc Swerts; Emiel Krahmer,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Reading speech and emotion from still faces: fMRI findings,Cheryl M. Capek; Ruth Campbell; Mairéad MacSweeney; Marc L. Seal; Dafydd Waters; Bencie Woll; Tony David; Philip K. McGuire; Michael J. Brammer,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Towards a lexical fuzzy logical model of perception: the time-course of audiovisual speech processing in word identification,Alexandra Jesse; Dominic W. Massaro,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,The integration of coarticulated segments in visual speech,Jacques C. Koreman; Georg Meyer,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Perception of congruent and incongruent audiovisual speech stimuli,Jintao Jiang; Lynne E. Bernstein; Edward T. Auer Jr.,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Visual contribution to speech perception: measuring the intelligibility of talking heads,Slim Ouni; Michael M. Cohen; Hope Ishak; Dominic W. Massaro,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,An agent-based framework for auditory-visual speech investigation,Michael Walsh; Stephen Wilson,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Internal models differentially implicated in audiovisual perception of non-native vowel contrasts,Daniel E. Callan,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Audiovisual processing of Lombard speech,Victor Chung; Nicole Mirante; Jolien Otten; Eric Vatikiotis-Bateson,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Development of auditory-visual speech perception in English-speaking children: the role of language-specific factors,V. Dogu Erdener; Denis Burnham,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,"Using graphics to study the perception of speech-in-noise, and vice versa",Harold Hill; Eric Vatikiotis-Bateson,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Inter speaker variability of labial coarticulation with the view of developing a formal coarticulation model for French,Vincent Robert; Brigitte Wrobel-Dautcourt; Yves Laprie; Anne Bonneau,Human Perception and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,session,Machine-based Recognition and Processing of Auditory-Visual Speech,,,,avsp2005.txt
+6,2005,paper,Problems associated with current area-based visual speech feature extraction techniques,Patrick Lucey; David Dean; Sridha Sridharan,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Exploiting lower face symmetry in appearance-based automatic speechreading,Gerasimos Potamianos; Patricia Scanlon,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Improved speech reading through a free-parts representation,Simon Lucey; Patrick Lucey,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,A coding method for visual telephony sequences,Edson Bárcenas; Mauricio Díaz; Rafael Carrillo; Ricardo Solano; Carolina Soto; Luis Valderrama; Javier Villegas; Pedro R. Vizcaya,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Design and recording of Czech speech corpus for audio-visual continuous speech recognition,Petr Císar; Milos Zelezný; Zdenek Krnoul; Jakub Kanis; Jan Zelinka; Ludek Müller,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Audio-visual speaker identification using the CUAVE database,David Dean; Patrick Lucey; Sridha Sridharan,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Consonant confusion structure based on machine classification of visual features in continuous speech,Jianxia Xue; Jintao Jiang; Abeer Alwan; Lynne E. Bernstein,Machine-based Recognition and Processing of Auditory-Visual Speech,,avsp2005.txt
+6,2005,session,The Production of Auditory-Visual Speech,,,,avsp2005.txt
+6,2005,paper,3d lip tracking and co-inertia analysis for improved robustness of audio-video automatic speech recognition,Roland Goecke,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,A multi-measurement approach to the identification of the audiovisual facial correlates of contrastive focus in French,Marion Dohen; Hélène Loevenbruck; Harold Hill,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,The history of articulatory synthesis at Haskins laboratories,Philip Rubin; Gordon Ramsay; Mark Tiede,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,"Artisynth: an extensible, cross-platform 3d articulatory speech synthesizer",Sidney S. Fels; Florian Vogt; Kees van den Doel; John E. Lloyd; Oliver Guenther,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Capturing data and realistic 3d models for cued speech analysis and audiovisual synthesis,Frédéric Elisei; Gérard Bailly; Guillaume Gibert; Rémi Brun,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Statistical analysis and synthesis of 3d faces for auditory-visual speech animation,Takaaki Kuratate,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Computational model of some communication head movements in a speech act,Sonia Sangari; Mustapha Skhiri; Bertil Lyberg,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,Finite element modeling of the tongue,Florian Vogt,The Production of Auditory-Visual Speech,,avsp2005.txt
+6,2005,paper,A low-cost stereovision based system for acquisition of visible articulatory data,Brigitte Wrobel-Dautcourt; Marie-Odile Berger; Blaise Potard; Yves Laprie; Slim Ouni,The Production of Auditory-Visual Speech,,avsp2005.txt
+7,2007,session,Oral Sessions,,,,avsp2007.txt
+7,2007,paper,Neural correlates of multisensory integration of ecologically valid audiovisual events,Jeroen J. Stekelenburg; Jean Vroomen,Oral Sessions,,avsp2007.txt
+7,2007,paper,Speechreading in context: an ERP study,Marco Calabresi; Sharon M. Thomas; Tim J. Folkard; Deborah Ann Hall,Oral Sessions,,avsp2007.txt
+7,2007,paper,The communicative import of gestures: evidence from a comparative analysis of human-human and human-machine interactions,Lisette Mol; Emiel Krahmer; Alfons Maes; Marc Swerts,Oral Sessions,,avsp2007.txt
+7,2007,paper,Intelligibility of natural and 3d-cloned German speech,Sascha Fagel; Gérard Bailly; Frédéric Elisei,Oral Sessions,,avsp2007.txt
+7,2007,paper,An extended pose-invariant lipreading system,Patrick Lucey; Gerasimos Potamianos; Sridha Sridharan,Oral Sessions,,avsp2007.txt
+7,2007,paper,Towards eye gaze aware analysis and synthesis of audiovisual speech,Frédéric Elisei; Gérard Bailly; Alix Casari; Stephan Raidt,Oral Sessions,,avsp2007.txt
+7,2007,paper,Further modeling of the effects of lexical uniqueness in speechreading: examining individual differences in segmental perception and testing predictions for sentence level performance,Edward T. Auer Jr.,Oral Sessions,,avsp2007.txt
+7,2007,paper,Visual lexical stress information in audiovisual spoken-word recognition,Alexandra Jesse; James M. McQueen,Oral Sessions,,avsp2007.txt
+7,2007,paper,The effects of perceptual load and set on audio-visual speech integration,Vicky Knowland; Jyrki Tuomainen; Stuart Rosen,Oral Sessions,,avsp2007.txt
+7,2007,paper,The auditory and the visual percept evoked by the same audiovisual vowels,Hartmut Traunmüller; Niklas Öhrström,Oral Sessions,,avsp2007.txt
+7,2007,paper,Acoustic effects of visual beats,Marc Swerts; Emiel Krahmer,Oral Sessions,,avsp2007.txt
+7,2007,paper,MATLAB toolbox for audiovisual speech processing,Adriano Vilela Barbosa; Hani C. Yehia; Eric Vatikiotis-Bateson,Oral Sessions,,avsp2007.txt
+7,2007,paper,Audio-visual speech fragment decoding,Jon P. Barker; Xu Shao,Oral Sessions,,avsp2007.txt
+7,2007,paper,Audio-visual person identification on the XM2VTS database,Roland Hu; Robert I. Damper,Oral Sessions,,avsp2007.txt
+7,2007,paper,The impact of visual training on the perception and production of a non-native phonetic contrast,Valérie Hazan; Anke Sennema,Oral Sessions,,avsp2007.txt
+7,2007,paper,Two-month-olds are sensitive to lip rounding in dynamic and static speech events,Rebecca Baier; William J. Idsardi; Jeffrey Lidz,Oral Sessions,,avsp2007.txt
+7,2007,paper,Restoration effects in auditory and visual speech,Jeesun Kim; Chris Davis,Oral Sessions,,avsp2007.txt
+7,2007,session,Poster Sessions,,,,avsp2007.txt
+7,2007,paper,An audio-visual speech recognition framework based on articulatory features,Tian Gan; Wolfgang Menzel; Shiqiang Yang,Poster Sessions,,avsp2007.txt
+7,2007,paper,The Mcgurk effect in dyslexic and normal-reading children: an experimental study,Christian Cavé; Aurélie Stroumza; Mireille Bastien-Toniazzo,Poster Sessions,,avsp2007.txt
+7,2007,paper,Exploring semantic cueing effects using Mcgurk fusion,Azra Nahid Ali,Poster Sessions,,avsp2007.txt
+7,2007,paper,Modeling the auditory capture effect in a bimodal synchronous tapping,Yoshimori Sugano,Poster Sessions,,avsp2007.txt
+7,2007,paper,Lipread aftereffects in auditory speech perception: measuring aftereffects after a twenty-four hours delay,Jean Vroomen; Sabine van Linden; Martijn Baart,Poster Sessions,,avsp2007.txt
+7,2007,paper,Realistic face animation from sparse stereo meshes,Marie-Odile Berger,Poster Sessions,,avsp2007.txt
+7,2007,paper,Audiovisual speech source separation: a regularization method based on visual voice activity detection,Bertrand Rivet; Laurent Girin; Christine Servière; Dinh-Tuan Pham; Christian Jutten,Poster Sessions,,avsp2007.txt
+7,2007,paper,Making a thinking-talking head,Chris Davis; Jeesun Kim; Takaaki Kuratate; Johnson Chen; Stelarc; Denis Burnham,Poster Sessions,,avsp2007.txt
+7,2007,paper,Backchannels revisited from a multimodal perspective,Roxane Bertrand; Gaëlle Ferré; Philippe Blache; Robert Espesser; Stéphane Rauzy,Poster Sessions,,avsp2007.txt
+7,2007,paper,Temporal factors in the electrophysiological markers of audiovisual speech integration,Michael Pilling; Sharon M. Thomas,Poster Sessions,,avsp2007.txt
+7,2007,paper,Regional accent familiarity and speechreading performance,Amy Irwin; Sharon M. Thomas; Michael Pilling,Poster Sessions,,avsp2007.txt
+7,2007,paper,Benefits of facial and textual information in understanding of vocoded speech,Sharon M. Thomas; Michael Pilling,Poster Sessions,,avsp2007.txt
+7,2007,paper,Objective viseme extraction and audiovisual uncertainty: estimation limits between auditory and visual modes,Javier Melenchón; Jordi Simó; Germán Cobo; Elisa Martínez,Poster Sessions,,avsp2007.txt
+7,2007,paper,Development and comparison of two approaches for visual speech analysis with application to voice activity detection,Bertrand Rivet; Andrew J. Aubrey; Laurent Girin; Yulia Hicks; Christian Jutten; Jonathon A. Chambers,Poster Sessions,,avsp2007.txt
+7,2007,paper,Taking into account the user²s focus of attention with the help of audio-visual information: towards less artificial human-machine-communication,Anton Batliner; Christian Hacker; Moritz Kaiser; Hannes Mögele; Elmar Nöth,Poster Sessions,,avsp2007.txt
+7,2007,paper,Noisy audio speech enhancement using Wiener filters derived from visual speech,Ben Milner; Ibrahim Almajai,Poster Sessions,,avsp2007.txt
+7,2007,paper,Maximising audio-visual speech correlation,Ibrahim Almajai; Ben Milner,Poster Sessions,,avsp2007.txt
+7,2007,paper,Effect of speed difference between time-expanded speech and talker²s moving image on word or sentence intelligibility,Shuichi Sakamoto; Akihiro Tanaka; Komi Tsumura; Yôiti Suzuki,Poster Sessions,,avsp2007.txt
+7,2007,paper,"Audiovisual verbal transformations, as a way to study audiovisual interactions in speech perception",Anahita Basirat; Marc Sato; Jean-Luc Schwartz,Poster Sessions,,avsp2007.txt
+7,2007,paper,Auditory-visual perception of acoustically degraded prosodic contrastive focus in French,Marion Dohen; Hélène Loevenbruck,Poster Sessions,,avsp2007.txt
+7,2007,paper,A real-time speech-driven talking head using active appearance models,Barry-John Theobald; Nicholas Wilkinson,Poster Sessions,,avsp2007.txt
+7,2007,paper,Analyzing and modeling gaze during face-to-face interaction,Stephan Raidt; Gérard Bailly; Frédéric Elisei,Poster Sessions,,avsp2007.txt
+7,2007,paper,Arabic pharyngeals in visual speech,Slim Ouni; Kaïs Ouni,Poster Sessions,,avsp2007.txt
+7,2007,paper,Fast lip tracking for speech/nonspeech detection,Stefan Schacht; Oleg Fallman; Dietrich Klakow,Poster Sessions,,avsp2007.txt
+7,2007,paper,The effects of temporal acceleration and deceleration on AV speech perception,Douglas Brungart; Virginie van Wassenhove; Eugene Brandewie; Griffin D. Romigh,Poster Sessions,,avsp2007.txt
+7,2007,paper,Weighting and normalisation of synchronous HMMs for audio-visual speech recognition,David Dean; Patrick Lucey; Sridha Sridharan; Tim Wark,Poster Sessions,,avsp2007.txt
+7,2007,paper,Modelling of emotional facial expressions during speech in synthetic talking heads using a hybrid approach,Nadia Mana; Fabio Pianesi,Poster Sessions,,avsp2007.txt
+7,2007,paper,Innovations in Czech audio-visual speech synthesis for precise articulation,Zdenek Krnoul; Milos Zelezný,Poster Sessions,,avsp2007.txt
+7,2007,paper,Development and testing of new combined visual speech parameterization,Petr Císar; Milos Zelezný; Jan Zelinka; Jana Trojanová,Poster Sessions,,avsp2007.txt
+7,2007,paper,Visualization of internal articulator dynamics for use in speech therapy for children with Sigmatismus Interdentalis,Katja Grauwinkel; Sascha Fagel,Poster Sessions,,avsp2007.txt
+7,2007,paper,A measure of auditory-visual integration efficiency based on fechnerian scaling,Hans Colonius; Adele Diederich,Poster Sessions,,avsp2007.txt
+7,2007,paper,Changes in audio-visual speech perception during adulthood,Dawn M. Behne; Yue Wang; Magnus Alm; Ingrid Arntsen; Ragnhild Eg; Ane Valsø,Poster Sessions,,avsp2007.txt
+7,2007,paper,Effect of native language experience on audio-visual perception of English fricatives by Korean and Mandarin natives,Yue Wang; Dawn M. Behne; Haisheng Jiang; Angela Feehan,Poster Sessions,,avsp2007.txt
+7,2007,paper,Consequences on bimodal perception of the timing of the consonant and vowel audiovisual flows,Emilie Troille; Marie-Agnès Cathiard; Christian Abry,Poster Sessions,,avsp2007.txt
+7,2007,paper,Audiovisual speaker identity verification based on cross modal fusion,Girija Chetty; Michael Wagner,Poster Sessions,,avsp2007.txt
+7,2007,paper,Effects of intermodal timing difference and speed difference on intelligibility of auditory-visual speech in younger and older adults,Akihiro Tanaka; Shuichi Sakamoto; Komi Tsumura; Yôiti Suzuki,Poster Sessions,,avsp2007.txt
+7,2007,paper,A 3d audio-visual animated agent for expressive conversational question answering,Jean-Claude Martin; Christian Jacquemin; Laurent Pointal; Brian F. G. Katz; Christophe d'Alessandro; Aurélien Max; Matthieu Courgeon,Poster Sessions,,avsp2007.txt
+7,2007,paper,Audiovisual Lombard speech: reconciling production and perception,Eric Vatikiotis-Bateson; Adriano Vilela Barbosa; Cheuk Yi Chow; Martin Oberg; Johanna Tan; Hani C. Yehia,Poster Sessions,,avsp2007.txt
+7,2007,paper,Developmental factor in auditory-visual speech perception - the Mcgurk effect in Mandarin-Chinese and English speakers,Yuchun Chen; Valérie Hazan,Poster Sessions,,avsp2007.txt
+8,2008,session,Invited Papers,,,,avsp2008.txt
+8,2008,invited,"Concurrency, synchrony, and temporal organization",Eric Vatikiotis-Bateson,Invited Papers,,avsp2008.txt
+8,2008,invited,"Facial dynamics reveals person identity and communicative intent, regulates person perception and social interaction",Jeffrey F. Cohn,Invited Papers,,avsp2008.txt
+8,2008,invited,Active appearance models for facial analysis,Iain A. Matthews,Invited Papers,,avsp2008.txt
+8,2008,session,Contributed Papers,,,,avsp2008.txt
+8,2008,paper,On evaluating synthesised visual speech,Barry-John Theobald; Nicholas Wilkinson; Iain A. Matthews,Contributed Papers,,avsp2008.txt
+8,2008,paper,Building a portable gesture-to-audio/visual speech system,Sidney S. Fels; Robert Pritchard; Eric Vatikiotis-Bateson,Contributed Papers,,avsp2008.txt
+8,2008,paper,The effects of temporal asynchrony on the intelligibility of accelerated speech,Douglas Brungart; Nandini Iyer; Brian D. Simpson; Virginie van Wassenhove,Contributed Papers,,avsp2008.txt
+8,2008,paper,Audio-visual voice command recognition in noisy conditions,Josef Chaloupka; Jan Nouza; Jindrich Zdánský,Contributed Papers,,avsp2008.txt
+8,2008,paper,Perception of speech-and-gesture² integration,Gianluca Giorgolo; Frans A. J. Verstraten,Contributed Papers,,avsp2008.txt
+8,2008,paper,Analysis of inter- and intra-speaker variability of head motions during spoken dialogue,Carlos Toshinori Ishi; Hiroshi Ishiguro; Norihiro Hagita,Contributed Papers,,avsp2008.txt
+8,2008,paper,German text-to-audiovisual-speech by 3-d speaker cloning,Sascha Fagel; Gérard Bailly,Contributed Papers,,avsp2008.txt
+8,2008,paper,Visual field advantage in the perception of audiovisual speech segments,Dawn M. Behne; Yue Wang; Stein-Ove Belsby; Solveig Kaasa; Lisa Simonsen; Kirsti Back,Contributed Papers,,avsp2008.txt
+8,2008,paper,CENSREC-AV: evaluation frameworks for audio-visual speech recognition,Satoshi Tamura; Chiyomi Miyajima; Norihide Kitaoka; Satoru Hayamizu; Kazuya Takeda,Contributed Papers,,avsp2008.txt
+8,2008,paper,Mcgurk effect persists with a partially removed visual signal,Christian Kroos; Ashlie Dreves,Contributed Papers,,avsp2008.txt
+8,2008,paper,Guided non-linear model estimation (gnoME),Sascha Fagel; Katja Madany,Contributed Papers,,avsp2008.txt
+8,2008,paper,"Multimodal perception of anticipatory behavior - Comparing blind, hearing and cued speech subjects",Emilie Troille; Marie-Agnès Cathiard; Christian Abry; Lucie Ménard; Denis Beautemps,Contributed Papers,,avsp2008.txt
+8,2008,paper,Patch-based analysis of visual speech from multiple views,Patrick Lucey; Gerasimos Potamianos; Sridha Sridharan,Contributed Papers,,avsp2008.txt
+8,2008,paper,A comparison of German talking heads in a smart home environment,Sascha Fagel; Christine Kühnel; Benjamin Weiss; Ina Wechsung; Sebastian Möller,Contributed Papers,,avsp2008.txt
+8,2008,paper,Effect of audio-visual asynchrony between time-expanded speech and a moving image of a talker²s face on detection and tolerance thresholds,Shuichi Sakamoto; Akihiro Tanaka; Shun Numahata; Atsushi Imai; Tohru Takagi; Yôiti Suzuki,Contributed Papers,,avsp2008.txt
+8,2008,paper,A neurofunctional model of speech production including aspects of auditory and audio-visual speech perception,Bernd J. Kröger; Jim Kannampuzha,Contributed Papers,,avsp2008.txt
+8,2008,paper,Auditory-visual perception of prosodic information: inter-linguistic analysis - contrastive focus in French and Japanese,Marion Dohen; Chun-Huei Wu; Harold Hill,Contributed Papers,,avsp2008.txt
+8,2008,paper,May speech modifications in noise contribute to enhance audio-visible cues to segment perception?,Maeva Garnier,Contributed Papers,,avsp2008.txt
+8,2008,paper,Audiovisual alignment in child-directed speech facilitates word learning,Alexandra Jesse; Elizabeth K. Johnson,Contributed Papers,,avsp2008.txt
+8,2008,paper,Hearing a talking face: an auditory influence on a visual detection task,Jeesun Kim; Christian Kroos; Chris Davis,Contributed Papers,,avsp2008.txt
+8,2008,paper,Speaking with smile or disgust: data and models,Gérard Bailly; Antoine Bégault; Frédéric Elisei; Pierre Badin,Contributed Papers,,avsp2008.txt
+8,2008,paper,A multilevel fusion approach for audiovisual emotion recognition,Girija Chetty; Michael Wagner,Contributed Papers,,avsp2008.txt
+8,2008,paper,Statistical correlation analysis between lip contour parameters and formant parameters for Mandarin monophthongs,Junru Wu; Xiaosheng Pan; Jiangping Kong; Alan Wee-Chung Liew,Contributed Papers,,avsp2008.txt
+8,2008,paper,From talking to thinking heads: report 2008,Denis Burnham; Arman Abrahamyan; Lawrence Cavedon; Chris Davis; Andrew Hodgins; Jeesun Kim; Christian Kroos; Takaaki Kuratate; Trent W. Lewis; Martin H. Luerssen; Garth Paine; David M. W. Powers; Marcia Riley; Stelarc; Catherine J. Stevens,Contributed Papers,,avsp2008.txt
+8,2008,paper,Algorithm for computing spatiotemporal coordination,Adriano Vilela Barbosa; Hani C. Yehia; Eric Vatikiotis-Bateson,Contributed Papers,,avsp2008.txt
+8,2008,paper,Fused HMM adaptation of synchronous HMMs for audio-visual speaker verification,David Dean; Sridha Sridharan,Contributed Papers,,avsp2008.txt
+8,2008,paper,"Describing ""INTERFACE"" a Matlab© tool for building talking heads",Piero Cosi; Graziano Tisato,Contributed Papers,,avsp2008.txt
+8,2008,paper,Analysis of technologies and resources for multimodal information kiosk for deaf users,Milos Zelezný,Contributed Papers,,avsp2008.txt
+8,2008,paper,Retargeting cued speech hand gestures for different talking heads and speakers,Gérard Bailly; Yu Fang; Frédéric Elisei; Denis Beautemps,Contributed Papers,,avsp2008.txt
+8,2008,paper,"A, V, and AV discrimination of vowel duration",Björn Lidestam,Contributed Papers,,avsp2008.txt
+8,2008,paper,Towards real-time speech-based facial animation applications built on HUGE architecture,Goranka Zoric; Igor S. Pandzic,Contributed Papers,,avsp2008.txt
+8,2008,paper,Improving pain recognition through better utilisation of temporal information,Patrick Lucey; Jessica Howlett; Jeffrey F. Cohn; Simon Lucey; Sridha Sridharan; Zara Ambadar,Contributed Papers,,avsp2008.txt
+8,2008,paper,Linguistically valid movement behavior measured non-invasively,Adriano Vilela Barbosa; Hani C. Yehia; Eric Vatikiotis-Bateson,Contributed Papers,,avsp2008.txt
+8,2008,paper,The challenge of multispeaker lip-reading,Stephen J. Cox; Richard W. Harvey; Yuxuan Lan; Jacob L. Newman; Barry-John Theobald,Contributed Papers,,avsp2008.txt
+8,2008,paper,Audio-visual feature selection and reduction for emotion classification,Sanaul Haq; Philip J. B. Jackson; James D. Edge,Contributed Papers,,avsp2008.txt
+8,2008,paper,Text-to-AV synthesis system for Thinking Head Project,Takaaki Kuratate,Contributed Papers,,avsp2008.txt
+8,2008,paper,Objective and perceptual evaluation of parameterizations of 3d motion captured speech data,Katja Madany; Sascha Fagel,Contributed Papers,,avsp2008.txt
+8,2008,paper,Listening while speaking: new behavioral evidence for articulatory-to-auditory feedback projections,Marc Sato; Emilie Troille; Lucie Ménard; Marie-Agnès Cathiard; Vincent L. Gracco,Contributed Papers,,avsp2008.txt
+8,2008,paper,Age-related experience in audio-visual speech perception,Magnus Alm; Dawn M. Behne,Contributed Papers,,avsp2008.txt
+8,2008,paper,A model for the dynamics of articulatory lip movements,Þórir Harðarson; Hans-Heinrich Bothe,Contributed Papers,,avsp2008.txt
+8,2008,paper,Evaluation of synthesized sign and visual speech by deaf,Zdenek Krnoul; Patrik Rostík; Milos Zelezný,Contributed Papers,,avsp2008.txt
+8,2008,paper,Lip segmentation using adaptive color space training,Erol Ozgur; Mustafa Berkay Yilmaz; Harun Karabalkan; Hakan Erdogan; Mustafa Unel,Contributed Papers,,avsp2008.txt
+8,2008,paper,Static and dynamic lip feature analysis for speaker verification,Shi-Lin Wang; Alan Wee-Chung Liew,Contributed Papers,,avsp2008.txt
+8,2008,paper,Parameterisation of 3d speech lip movements,James D. Edge; Adrian Hilton; Philip J. B. Jackson,Contributed Papers,,avsp2008.txt
+8,2008,paper,A comparative study of 2d and 3d lip tracking methods for AV ASR,Roland Goecke; Akshay Asthana,Contributed Papers,,avsp2008.txt
+9,2009,paper,Alignment in iconic gestures: does it make sense?,Lisette Mol; Emiel Krahmer; Marc Swerts,,,avsp2009.txt
+9,2009,paper,Aging effect on audio-visual speech asynchrony perception: comparison of time-expanded speech and a moving image of a talker's face,Shuichi Sakamoto; Akihiro Tanaka; Shun Numahata; Atsushi Imai; Tohru Takagi; Yôiti Suzuki,,,avsp2009.txt
+9,2009,paper,LW2a: an easy tool to transform voice WAV files into talking animations,Piero Cosi; Graziano Tisato,,,avsp2009.txt
+9,2009,paper,"Effects of smiled speech on lips, larynx and acoustics",Sascha Fagel,,,avsp2009.txt
+9,2009,paper,Visual speech information aids elderly adults in stream segregation,Alexandra Jesse; Esther Janse,,,avsp2009.txt
+9,2009,paper,The development of speechreading in deaf and hearing children: introducing a new test of child speechreading (toCS),Fiona Kyle; Mairéad MacSweeney; Tara Mohammed; Ruth Campbell,,,avsp2009.txt
+9,2009,paper,Audio-visual mutual dependency models for biometric liveness checks,Girija Chetty; Roland Goecke; Michael Wagner,,,avsp2009.txt
+9,2009,paper,Audiovisual speech perception in Japanese and English: inter-language differences examined by event-related potentials,Satoko Hisanaga; Kaoru Sekiyama; Tomohiko Igasaki; Nobuki Murayama,,,avsp2009.txt
+9,2009,paper,Effects of visual prominence cues on speech intelligibility,Samer Al Moubayed; Jonas Beskow,,,avsp2009.txt
+9,2009,paper,Multimodal coherency issues in designing and optimizing audiovisual speech synthesis techniques,Wesley Mattheyses; Lukas Latacz; Werner Verhelst,,,avsp2009.txt
+9,2009,paper,Speaker-dependent audio-visual emotion recognition,Sanaul Haq; Philip J. B. Jackson,,,avsp2009.txt
+9,2009,paper,Audio-visual speech perception in mild cognitive impairment and healthy elderly controls,Natalie A. Phillips; Shari R. Baum; Vanessa Taler,,,avsp2009.txt
+9,2009,paper,"Are virtual humans uncanny?: varying speech, appearance and motion to better understand the acceptability of synthetic humans",Takaaki Kuratate; Kathryn Ayers; Jeesun Kim; Marcia Riley; Denis Burnham,,,avsp2009.txt
+9,2009,paper,Visual influence on auditory perception: is speech special?,Christian Kroos; Katherine Hogan,,,avsp2009.txt
+9,2009,paper,Auditory-visual perception of talking faces at birth: a new paradigm,Marion Coulon; Bahia Guellaï; Arlette Streri,,,avsp2009.txt
+9,2009,paper,Area of mouth opening estimation from speech acoustics using blind deconvolution technique,Cong-Thanh Do; Abdeldjalil Aïssa-El-Bey; Dominique Pastor; André Goalic,,,avsp2009.txt
+9,2009,paper,Comparison of human and machine-based lip-reading,Sarah Hilder; Richard W. Harvey; Barry-John Theobald,,,avsp2009.txt
+9,2009,paper,Untying the knot between gestures and speech,Marieke Hoetjes; Emiel Krahmer; Marc Swerts,,,avsp2009.txt
+9,2009,paper,Can you tell if tongue movements are real or synthesized?,Olov Engwall; Preben Wik,,,avsp2009.txt
+9,2009,paper,Comparing visual features for lipreading,Yuxuan Lan; Richard W. Harvey; Barry-John Theobald; Eng-Jon Ong; Richard Bowden,,,avsp2009.txt
+9,2009,paper,Auditory-visual infant directed speech in Japanese and English,Takaaki Shochi; Kaoru Sekiyama; Nicole Lees; Mark Boyce; Roland Goecke; Denis Burnham,,,avsp2009.txt
+9,2009,paper,Recalibration of audiovisual simultaneity in speech,Akihiro Tanaka; Kaori Asakawa; Hisato Imai,,,avsp2009.txt
+9,2009,paper,Audiovisual speech recognition with missing or unreliable data,Dorothea Kolossa; Steffen Zeiler; Alexander Vorwerk; Reinhold Orglmeister,,,avsp2009.txt
+9,2009,paper,Older and younger adults use fewer neural resources during audiovisual than during auditory speech perception,Axel H. Winneke; Natalie A. Phillips,,,avsp2009.txt
+9,2009,paper,Startegies and results for the evaluation of the naturalness of the LIPPS facial animation system,Jana Eger; Hans-Heinrich Bothe,,,avsp2009.txt
+9,2009,paper,Recognizing spoken vowels in multi-talker babble: spectral and visual speech cues,Chris Davis; Jeesun Kim,,,avsp2009.txt
+9,2009,paper,Effective visually-derived Wiener filtering for audio-visual speech processing,Ibrahim Almajai; Ben Milner,,,avsp2009.txt
+9,2009,paper,Pairing audio speech and various visual displays: binding or not binding?,Aymeric Devergie; Frédéric Berthommier; Nicolas Grimault,,,avsp2009.txt
+9,2009,paper,Effects of exhaustivity and uncertainty on audiovisual focus production,Charlotte Wollermann; Bernhard Schröder,,,avsp2009.txt
+9,2009,paper,Voice activity detection based on fusion of audio and visual information,Shin'ichi Takeuchi; Takashi Hashiba; Satoshi Tamura; Satoru Hayamizu,,,avsp2009.txt
+9,2009,paper,Space-time audio-visual speech recognition with multiple multi-class probabilistic support vector machines,Samuel Pachoud; Shaogang Gong; Andrea Cavallaro,,,avsp2009.txt
+9,2009,paper,Refinement of lip shape in sign speech synthesis,Zdenek Krnoul,,,avsp2009.txt
+9,2009,paper,An image-based talking head system,Kang Liu; Jörn Ostermann,,,avsp2009.txt
+9,2009,paper,The UWB 3d talking head text-driven system controlled by the SAT method used for the LIPS 2009 challenge,Zdenek Krnoul; Milos Zelezný,,,avsp2009.txt
+9,2009,paper,Synface - verbal and non-verbal face animation from audio,Jonas Beskow; Giampiero Salvi; Samer Al Moubayed,,,avsp2009.txt
+9,2009,paper,HMM-based motion trajectory generation for speech animation synthesis,Lijuan Wang; Wei Han; Xiaojun Qian; Frank K. Soong,,,avsp2009.txt
+10,2010,session,Keynotes,,,,avsp2010.txt
+10,2010,keynote,Robot as a multimodal human interface device,Tetsunori Kobayashi,Keynotes,,avsp2010.txt
+10,2010,keynote,What do human infants expect when adults communicate to them?,Gergely Csibra,Keynotes,,avsp2010.txt
+10,2010,session,Recognition,,,,avsp2010.txt
+10,2010,paper,Cascading appearance-based features for visual voice activity detection,Rajitha Navarathna; David Dean; Patrick Lucey; Sridha Sridharan; Clinton Fookes,Recognition,,avsp2010.txt
+10,2010,paper,Audio-visual speech recognition system for a robot,Takami Yoshida; Kazuhiro Nakadai,Recognition,,avsp2010.txt
+10,2010,paper,"Audio-visual television broadcast programs processing, transcription, indexing and searching",Josef Chaloupka; Jan Nouza,Recognition,,avsp2010.txt
+10,2010,paper,Decision fusion by boosting method for multi-modal voice activity detection,Shin'ichi Takeuchi; Takashi Hashiba; Satoshi Tamura; Satoru Hayamizu,Recognition,,avsp2010.txt
+10,2010,paper,A study of influence of word lip reading by change of frame rate,Takeshi Saitoh; Ryosuke Konishi,Recognition,,avsp2010.txt
+10,2010,paper,Detection of specific mispronunciations using audiovisual features,Sébastien Picard; Gopal Ananthakrishnan; Preben Wik; Olov Engwall; Sherif M. Abdou,Recognition,,avsp2010.txt
+10,2010,paper,Improving visual features for lip-reading,Yuxuan Lan; Barry-John Theobald; Richard W. Harvey; Eng-Jon Ong; Richard Bowden,Recognition,,avsp2010.txt
+10,2010,session,Perception - McGurk Effect,,,,avsp2010.txt
+10,2010,paper,Disentangling unisensory from fusion effects in the attentional modulation of Mcgurk effects: a Bayesian modeling study suggests that fusion is attention-dependent,Jean-Luc Schwartz; Kaisa Tiippana; Tobias S. Andersen,Perception - McGurk Effect,,avsp2010.txt
+10,2010,paper,Is there a mcgurk effect for tongue reading?,Olov Engwall,Perception - McGurk Effect,,avsp2010.txt
+10,2010,paper,The Mcgurk illusion in the oddity task,Tobias S. Andersen,Perception - McGurk Effect,,avsp2010.txt
+10,2010,session,"Emotion, Prosody",,,,avsp2010.txt
+10,2010,paper,Abstracting visual prosody across speakers and face areas,Erin Cvejic; Jeesun Kim; Chris Davis,"Emotion, Prosody",,avsp2010.txt
+10,2010,paper,Emotion perception by eye and ear and halves and wholes,Jeesun Kim; Chris Davis,"Emotion, Prosody",,avsp2010.txt
+10,2010,paper,Cross-cultural differences in the multisensory perception of emotion,Akihiro Tanaka; Ai Koizumi; Hisato Imai; Saori Hiramatsu; Eriko Hiramoto; Béatrice de Gelder,"Emotion, Prosody",,avsp2010.txt
+10,2010,session,Perception,,,,avsp2010.txt
+10,2010,paper,"Long-term cochlear implant users have resistance to noise, but short-term users don’t",Yori Kanekama; Satoko Hisanaga; Kaoru Sekiyama; Narihiro Kodama; Yasuhiro Samejima; Takao Yamada; Eiji Yumoto,Perception,,avsp2010.txt
+10,2010,paper,Production of Mandarin lexical tones: auditory and visual components,Virginie Attina; Guillaume Gibert; Eric Vatikiotis-Bateson; Denis Burnham,Perception,,avsp2010.txt
+10,2010,session,"Recognition, Synthesis (Poster Session)",,,,avsp2010.txt
+10,2010,paper,Limitations of visual speech recognition,Jacob L. Newman; Barry-John Theobald; Stephen J. Cox,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Investigating the role of the Lombard reflex in visual and audiovisual speech recognition,Panikos Heracleous; Miki Sato; Carlos Toshinori Ishi; Norihiro Hagita,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Acoustic head gesture recognition and its applications,Akira Sasou; Yasuharu Hashimoto; Katsuhiko Sakaue,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Evaluation of real-time audio-visual speech recognition,Peng Shen; Satoshi Tamura; Satoru Hayamizu,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Real-time audio-visual voice activity detection for speech recognition in noisy environments,Carlos Toshinori Ishi; Miki Sato; Norihiro Hagita; Shihong Lao,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,CENSREC-1-AV: an audio-visual corpus for noisy bimodal speech recognition,Satoshi Tamura; Chiyomi Miyajima; Norihide Kitaoka; Takeshi Yamada; Satoru Tsuge; Tetsuya Takiguchi; Kazumasa Yamamoto; Takanobu Nishiura; Masato Nakayama; Yuki Denda; Masakiyo Fujimoto; Shigeki Matsuda; Tetsuji Ogawa; Shingo Kuroiwa; Kazuya Takeda; Satoshi Nakamura,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Exploring visual features through Gabor representations for facial expression detection,Sien W. Chew; Patrick Lucey; Sridha Sridharan; Clinton Fookes,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Towards a true acoustic-visual speech synthesis,Asterios Toutios; Utpala Musti; Slim Ouni; Vincent Colotte; Brigitte Wrobel-Dautcourt; Marie-Odile Berger,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,paper,Building speaker-specific lip models for talking heads from 3d face data,Takaaki Kuratate; Marcia Riley,"Recognition, Synthesis (Poster Session)",,avsp2010.txt
+10,2010,session,Perception - Brain,,,,avsp2010.txt
+10,2010,paper,Brain regions differentially involved with multisensory and visual only speech gesture information,Daniel E. Callan,Perception - Brain,,avsp2010.txt
+10,2010,paper,Impact of language on audiovisual speech perception examined by fMRI,Jun Shinozaki; Kaoru Sekiyama; Nobuo Hiroe; Taku Yoshioka; Masa-aki Sato,Perception - Brain,,avsp2010.txt
+10,2010,paper,An ERP examination of audiovisual speech perception in Japanese younger and older adults,Satoko Hisanaga; Kaoru Sekiyama; Tomohiko Igasaki; Nobuki Murayama,Perception - Brain,,avsp2010.txt
+10,2010,session,Session 6: Perception - Infants,,,,avsp2010.txt
+10,2010,paper,Infants match auditory and visual speech in schematic point-light displays,Christine Kitamura; Jeesun Kim,Session 6: Perception - Infants,,avsp2010.txt
+10,2010,paper,I can see what you said: infant sensitivity to articulator congruency between audio-only and silent-video presentations of native and nonnative consonants,Catherine T. Best; Christian Kroos; Julia Irwin,Session 6: Perception - Infants,,avsp2010.txt
+10,2010,session,Synthesis,,,,avsp2010.txt
+10,2010,paper,Optimized photorealistic audiovisual speech synthesis using active appearance modeling,Wesley Mattheyses; Lukas Latacz; Werner Verhelst,Synthesis,,avsp2010.txt
+10,2010,paper,In pursuit of visemes,Sarah Hilder; Barry-John Theobald; Richard W. Harvey,Synthesis,,avsp2010.txt
+10,2010,paper,Acoustic-to-articulatory inversion in speech based on statistical models,Atef Ben Youssef; Pierre Badin; Gérard Bailly,Synthesis,,avsp2010.txt
+10,2010,session,"Perception, Emotion, Interaction (Poster Session)",,,,avsp2010.txt
+10,2010,paper,The Mcgurk effect at various auditory signal-to-noise ratios in american and Finnish listeners,Kaisa Tiippana; Erin Hayes; Riikka Möttönen; Nina Kraus; Mikko Sams,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,Binding and unbinding in audiovisual speech fusion: removing the Mcgurk effect by an incoherent preceding audiovisual context,Olha Nahorna; Frédéric Berthommier; Jean-Luc Schwartz,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,Role of form and motion information in auditory-visual speech perception of Mcgurk combinations and fusions,Guillaume Gibert; Andrew Fordyce; Catherine J. Stevens,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,Speech-specificity of two audiovisual integration effects,Kasper Eskelund; Jyrki Tuomainen; Tobias S. Andersen,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,The multimodal analysis for understanding child behavior focused on attention-catching,Shogo Ishikawa; Shinya Kiriyama; Yoichi Takebayashi; Shigeyoshi Kitazawa,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,A study of speech interface for living space adapting to user environment by considering scenery situation,Kenichi Shibata; Shinya Kiriyama; Tomohiro Haraikawa; Yoichi Takebayashi; Shigeyoshi Kitazawa,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,Effects of speech-rate conversion on asynchrony perception of audio-visual speech,Shiho Miyazawa; Akihiro Tanaka; Shuichi Sakamoto; Takehiko Nishimoto,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,The effects of anxiety on the perception of emotion in the face and voice,Ai Koizumi; Akihiro Tanaka; Hisato Imai; Saori Hiramatsu; Eriko Hiramoto; Takao Sato; Béatrice de Gelder,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+10,2010,paper,d-o-e-s-not-c-o-m-p-u-t-e: vowel hyperarticulation in speech to an auditory-visual avatar,Denis Burnham; Sebastian Joeffry; Lauren Rice,"Perception, Emotion, Interaction (Poster Session)",,avsp2010.txt
+11,2011,session,Keynote Papers,,,,avsp2011.txt
+11,2011,keynote,Acoustical and visual processing in the animal kingdom,Sverre Sjölander,Keynote Papers,,avsp2011.txt
+11,2011,keynote,From actor to avatar: real world challenges in capturing the human face,Colm Massey,Keynote Papers,,avsp2011.txt
+11,2011,session,Perception,,,,avsp2011.txt
+11,2011,paper,Visual speech influences speeded auditory identification,Tim Paris; Jeesun Kim; Chris Davis,Perception,,avsp2011.txt
+11,2011,paper,Do infants detect a-v articulator congruency for non-native click consonants?,Catherine T. Best; Christian Kroos; Julia Irwin,Perception,,avsp2011.txt
+11,2011,paper,Perceiving visual prosody from point-light displays,Erin Cvejic; Jeesun Kim; Chris Davis,Perception,,avsp2011.txt
+11,2011,paper,Binding and unbinding the Mcgurk effect in audiovisual speech fusion: follow-up experiments on a new paradigm,Olha Nahorna; Frédéric Berthommier; Jean-Luc Schwartz,Perception,,avsp2011.txt
+11,2011,paper,Children’s expression of uncertainty in collaborative and competitive contexts,Mandy Visser; Emiel Krahmer; Marc Swerts,Perception,,avsp2011.txt
+11,2011,paper,The effect of seeing the interlocutor on auditory and visual speech production in noise,Michael Fitzpatrick; Jeesun Kim; Chris Davis,Perception,,avsp2011.txt
+11,2011,paper,Auditory-visual discrimination and identification of lexical tone within and across tone languages,Denis Burnham; Virginie Attina; Benjawan Kasisopa,Perception,,avsp2011.txt
+11,2011,paper,Audiovisual perception of counter-expectational questions,Joan Borràs-Comes; Cecilia Pugliesi; Pilar Prieto,Perception,,avsp2011.txt
+11,2011,session,Synthesis,,,,avsp2011.txt
+11,2011,paper,Introducing visual target cost within an acoustic-visual unit-selection speech synthesizer,Utpala Musti; Vincent Colotte; Asterios Toutios; Slim Ouni,Synthesis,,avsp2011.txt
+11,2011,paper,Auditory and photo-realistic audiovisual speech synthesis for Dutch,Wesley Mattheyses; Lukas Latacz; Werner Verhelst,Synthesis,,avsp2011.txt
+11,2011,paper,Photo-realistic visual speech synthesis based on AAM features and an articulatory DBN model with constrained asynchrony,Peng Wu; Dongmei Jiang; He Zhang; Hichem Sahli,Synthesis,,avsp2011.txt
+11,2011,session,Perception and Modeling,,,,avsp2011.txt
+11,2011,paper,Audiovisual speech processing in visual speech noise,Jeesun Kim; Chris Davis,Perception and Modeling,,avsp2011.txt
+11,2011,paper,Audiovisual streaming in voicing perception: new evidence for a low-level interaction between audio and visual modalities,Frédéric Berthommier; Jean-Luc Schwartz,Perception and Modeling,,avsp2011.txt
+11,2011,paper,An ordinal model of the Mcgurk illusion,Tobias S. Andersen,Perception and Modeling,,avsp2011.txt
+11,2011,paper,Thin slices of head movements during problem solving reveal level of difficulty,Bart Joosten; Marije van Amelsvoort; Emiel Krahmer; Eric O. Postma,Perception and Modeling,,avsp2011.txt
+11,2011,paper,Dimensional mapping of multimodal integration on audiovisual emotion perception,Yoshiko Arimoto; Kazuo Okanoya,Perception and Modeling,,avsp2011.txt
+11,2011,paper,Turn-taking control using gaze in multiparty human-computer dialogue: effects of 2d and 3d displays,Samer Al Moubayed; Gabriel Skantze,Perception and Modeling,,avsp2011.txt
+11,2011,session,Corpora and Applications,,,,avsp2011.txt
+11,2011,paper,Bilingual corpus for AVASR using multiple sensors and depth information,Georgios Galatas; Gerasimos Potamianos; Dimitrios I. Kosmopoulos; Christopher McMurrough; Fillia Makedon,Corpora and Applications,,avsp2011.txt
+11,2011,paper,Kinetic data for large-scale analysis and modeling of face-to-face conversation,Jonas Beskow; Simon Alexandersson; Samer Al Moubayed; Jens Edlund; David House,Corpora and Applications,,avsp2011.txt
+11,2011,paper,“Mask-bot” - a life-size talking head animated robot for AV speech and human-robot communication research,Takaaki Kuratate; Brennand Pierce; Gordon Cheng,Corpora and Applications,,avsp2011.txt
+11,2011,paper,Development of communication support system using lip reading,Takeshi Saitoh,Corpora and Applications,,avsp2011.txt
+11,2011,paper,LUCIA-webGL: a web based Italian MPEG-4 talking head,Giuseppe Riccardo Leone; Piero Cosi,Corpora and Applications,,avsp2011.txt
+11,2011,session,Analysis and Recognition,,,,avsp2011.txt
+11,2011,paper,Improved detection of ball hit events in a tennis game using multimodal information,Qiang Huang; Stephen J. Cox; Fei Yan; Teofilo de Campos; David Windridge; Josef Kittler; William J. Christmas,Analysis and Recognition,,avsp2011.txt
+11,2011,paper,Speech-driven lip motion generation for tele-operated humanoid robots,Carlos Toshinori Ishi; Chaoran Liu; Hiroshi Ishiguro; Norihiro Hagita,Analysis and Recognition,,avsp2011.txt
+11,2011,paper,On the audiovisual asynchrony of speech,László Czap,Analysis and Recognition,,avsp2011.txt
+11,2011,session,Demo Session,,,,avsp2011.txt
+11,2011,demo,Talking heads for elderly and Alzheimer patients (THEA): project report and demonstration,Sascha Fagel,Demo Session,,avsp2011.txt
+11,2011,demo,Improving naturalness of visual speech synthesis,László Czap; János Mátyás,Demo Session,,avsp2011.txt
+11,2011,demo,A robotic head using projected animated faces,Samer Al Moubayed; Simon Alexandersson; Jonas Beskow; Björn Granström,Demo Session,,avsp2011.txt
+12,2013,session,Invited Papers,,,,avsp2013.txt
+12,2013,invited,Embodied language learning with the humanoid robot icub,Angelo Cangelosi,Invited Papers,,avsp2013.txt
+12,2013,invited,Audiovisual speech integration: modulatory factors and the link to sound symbolism,Charles Spence,Invited Papers,,avsp2013.txt
+12,2013,session,Audiovisual Prosody,,,,avsp2013.txt
+12,2013,paper,Who presents worst? a study on expressions of negative feedback in different intergroup contexts,Mandy Visser; Emiel Krahmer; Marc Swerts,Audiovisual Prosody,,avsp2013.txt
+12,2013,paper,Audio-visual speaker conversion using prosody features,Adela Barbulescu; Thomas Hueber; Gérard Bailly; Rémi Ronfard,Audiovisual Prosody,,avsp2013.txt
+12,2013,paper,Spontaneous synchronisation between repetitive speech and rhythmic gesture,Gregory Zelic; Jeesun Kim; Chris Davis,Audiovisual Prosody,,avsp2013.txt
+12,2013,paper,Culture and nonverbal cues: how does power distance influence facial expressions in game contexts?,Phoebe Mui; Martijn Goudbeek; Marc Swerts; Per van der Wijst,Audiovisual Prosody,,avsp2013.txt
+12,2013,paper,Predicting head motion from prosodic and linguistic features,Angelika Hönemann; Diego A. Evin; Alejandro J. Hadad; Hansjörg Mixdorff; Sascha Fagel,Audiovisual Prosody,,avsp2013.txt
+12,2013,session,Audiovisual Speech by Machines,,,,avsp2013.txt
+12,2013,paper,Visual control of hidden-semi-Markov-model based acoustic speech synthesis,Jakob J. Hollenstein; Michael Pucher; Dietmar Schabus,Audiovisual Speech by Machines,,avsp2013.txt
+12,2013,paper,Objective and subjective feature evaluation for speaker-adaptive visual speech synthesis,Dietmar Schabus; Michael Pucher; Gregor Hofer,Audiovisual Speech by Machines,,avsp2013.txt
+12,2013,paper,Audio-visual interaction in sparse representation features for noise robust audio-visual speech recognition,Peng Shen; Satoshi Tamura; Satoru Hayamizu,Audiovisual Speech by Machines,,avsp2013.txt
+12,2013,paper,Assessing the visual speech perception of sampled-based talking heads,Paula Dornhofer Paro Costa; José Mario De Martino,Audiovisual Speech by Machines,,avsp2013.txt
+12,2013,paper,Speech animation using electromagnetic articulography as motion capture data,Ingmar Steiner; Korin Richmond; Slim Ouni,Audiovisual Speech by Machines,,avsp2013.txt
+12,2013,session,Development of Audiovisual Speech Perception,,,,avsp2013.txt
+12,2013,paper,Phonetic information in audiovisual speech is more important for adults than for infants; preliminary findings,Martijn Baart; Jean Vroomen; Kathleen E. Shaw; Heather Bortfeld,Development of Audiovisual Speech Perception,,avsp2013.txt
+12,2013,paper,Audiovisual speech perception in children with autism spectrum disorders and typical controls,Julia Irwin; Lawrence Brancazio,Development of Audiovisual Speech Perception,,avsp2013.txt
+12,2013,paper,Looking for the bouba-kiki effect in prelexical infants,Mathilde Fort; Alexa Weiß; Alexander Martin; Sharon Peperkamp,Development of Audiovisual Speech Perception,,avsp2013.txt
+12,2013,paper,Audiovisual speech perception in children and adolescents with developmental dyslexia: no deficit with McGurk stimuli,Margriet A. Groen; Alexandra Jesse,Development of Audiovisual Speech Perception,,avsp2013.txt
+12,2013,session,Audiovisual Speech Perception in Adverse Listening,,,,avsp2013.txt
+12,2013,paper,Effects of forensically-realistic facial concealment on auditory-visual consonant recognition in quiet and noise conditions,Natalie Fecher; Dominic Watt,Audiovisual Speech Perception in Adverse Listening,,avsp2013.txt
+12,2013,paper,Impact of cued speech on audio-visual speech integration in deaf and hearing adults,Clémence Bayard; Cécile Colin; Jacqueline Leybaert,Audiovisual Speech Perception in Adverse Listening,,avsp2013.txt
+12,2013,paper,Acoustic and visual adaptations in speech produced to counter adverse listening conditions,Valérie Hazan; Jeesun Kim,Audiovisual Speech Perception in Adverse Listening,,avsp2013.txt
+12,2013,paper,Role of audiovisual plasticity in speech recovery after adult cochlear implantation,Pascal Barone; Kuzma Strelnikov; Olivier Déguine,Audiovisual Speech Perception in Adverse Listening,,avsp2013.txt
+12,2013,paper,Auditory and auditory-visual Lombard speech perception by younger and older adults,Michael Fitzpatrick; Jeesun Kim; Chris Davis,Audiovisual Speech Perception in Adverse Listening,,avsp2013.txt
+12,2013,session,Binding of Audiovisual Speech Information,,,,avsp2013.txt
+12,2013,paper,Integration of acoustic and visual cues in prominence perception,Hansjörg Mixdorff; Angelika Hönemann; Sascha Fagel,Binding of Audiovisual Speech Information,,avsp2013.txt
+12,2013,paper,Detecting auditory-visual speech synchrony: how precise?,Chris Davis; Jeesun Kim,Binding of Audiovisual Speech Information,,avsp2013.txt
+12,2013,paper,How far out? the effect of peripheral visual speech on speech perception,Jeesun Kim; Chris Davis,Binding of Audiovisual Speech Information,,avsp2013.txt
+12,2013,paper,Temporal integration for live conversational speech,Ragnhild Eg; Dawn M. Behne,Binding of Audiovisual Speech Information,,avsp2013.txt
+12,2013,paper,Mixing faces and voices: a study of the influence of faces and voices on audiovisual intelligibility,Jérémy Miranda; Slim Ouni,Binding of Audiovisual Speech Information,,avsp2013.txt
+12,2013,session,Neuropsychology and Multimodality,,,,avsp2013.txt
+12,2013,paper,The touch of your lips: haptic information speeds up auditory speech processing,Avril Treille; Camille Cordeboeuf; Coriandre Vilain; Marc Sato,Neuropsychology and Multimodality,,avsp2013.txt
+12,2013,paper,Data and simulations about audiovisual asynchrony and predictability in speech perception,Jean-Luc Schwartz; Christophe Savariaux,Neuropsychology and Multimodality,,avsp2013.txt
+12,2013,paper,The effect of musical aptitude on the integration of audiovisual speech and non-speech signals in children,Kaisa Tiippana; Kaupo Viitanen; Riia Kivimäki,Neuropsychology and Multimodality,,avsp2013.txt
+12,2013,paper,The sight of your tongue: neural correlates of audio-lingual speech perception,Avril Treille; Coriandre Vilain; Thomas Hueber; Jean-Luc Schwartz; Laurent Lamalle; Marc Sato,Neuropsychology and Multimodality,,avsp2013.txt
+12,2013,session,Poster Sessions,,,,avsp2013.txt
+12,2013,paper,Visual front-endwars: Viola-Jones face detector vs Fourier Lucas-Kanade,Shahram Kalantari; Rajitha Navarathna; David Dean; Sridha Sridharan,Poster Sessions,,avsp2013.txt
+12,2013,paper,Aspects of co-occurring syllables and head nods in spontaneous dialogue,Simon Alexandersson; David House; Jonas Beskow,Poster Sessions,,avsp2013.txt
+12,2013,paper,Avatar user interfaces in an OSGi-based system for health care services,Sascha Fagel; Andreas Hilbert; Christopher C. Mayer; Martin Morandell; Matthias Gira; Martin Petzold,Poster Sessions,,avsp2013.txt
+12,2013,paper,Automatic feature selection for acoustic-visual concatenative speech synthesis: towards a perceptual objective measure,Utpala Musti; Vincent Colotte; Slim Ouni; Caroline Lavecchia; Brigitte Wrobel-Dautcourt; Marie-Odile Berger,Poster Sessions,,avsp2013.txt
+12,2013,paper,Modulating fusion in the McGurk effect by binding processes and contextual noise,Olha Nahorna; Ganesh Attigodu Chandrashekara; Frédéric Berthommier; Jean-Luc Schwartz,Poster Sessions,,avsp2013.txt
+12,2013,paper,Visual voice activity detection at different speeds,Bart Joosten; Eric O. Postma; Emiel Krahmer,Poster Sessions,,avsp2013.txt
+12,2013,paper,GMM mapping of visual features of cued speech from speech spectral features,Zuheng Ming; Denis Beautemps; Gang Feng,Poster Sessions,,avsp2013.txt
+12,2013,paper,Confusion modelling for automated lip-reading using weighted finite-state transducers,Dominic Howell; Barry-John Theobald; Stephen J. Cox,Poster Sessions,,avsp2013.txt
+12,2013,paper,Transforming neutral visual speech into expressive visual speech,Felix Shaw; Barry-John Theobald,Poster Sessions,,avsp2013.txt
+12,2013,paper,Differences in the audio-visual detection of word prominence from Japanese and English speakers,Martin Heckmann; Keisuke Nakamura; Kazuhiro Nakadai,Poster Sessions,,avsp2013.txt
+12,2013,paper,Speaker separation using visually-derived binary masks,Faheem Khan; Ben Milner,Poster Sessions,,avsp2013.txt
+12,2013,paper,Improvement of lipreading performance using discriminative feature and speaker adaptation,Seko Takumi; Naoya Ukai; Satoshi Tamura; Satoru Hayamizu,Poster Sessions,,avsp2013.txt
+12,2013,paper,Efficient face model for lip reading,Takeshi Saitoh,Poster Sessions,,avsp2013.txt
+13,2015,session,Keynotes,,,,avsp2015.txt
+13,2015,keynote,An artistic and tool-driven approach for believable digital characters,Volker Helzle,Keynotes,,avsp2015.txt
+13,2015,keynote,How to create a look-a-like avatar pipeline using low-cost equipment,Verónica Costa Orvalho,Keynotes,,avsp2015.txt
+13,2015,keynote,Audiovisual binding in speech perception,Jean-Luc Schwartz,Keynotes,,avsp2015.txt
+13,2015,keynote,From text-to-speech (TTS) to talking head - a machine learning approach to A/V speech modeling and rendering,Frank K. Soong; Lijuan Wang,Keynotes,,avsp2015.txt
+13,2015,session,Life Span,,,,avsp2015.txt
+13,2015,paper,Children’s spontaneous emotional expressions while receiving (un)wanted prizes in the presence of peers,Mandy Visser; Emiel Krahmer; Marc Swerts,Life Span,,avsp2015.txt
+13,2015,paper,"You can raise your eyebrows, I don’t mind: are monolingual and bilingual infants equally good at learning from the eyes region of a talking face?",Mathilde Fort; Anira Escrichs; Alba Ayneto-Gimeno; Núria Sebastián-Gallés,Life Span,,avsp2015.txt
+13,2015,paper,Comparison of visual speech perception of sampled-based talking heads: adults and children with and without developmental dyslexia,Paula Dornhofer Paro Costa; Daniella Batista; Mayara Toffoli; Keila A. Baraldi Knobel; Cíntia Alves Salgado; José Mario De Martino,Life Span,,avsp2015.txt
+13,2015,paper,Cross-modality matching of linguistic prosody in older and younger adults,Simone Simonetti; Jeesun Kim; Chris Davis,Life Span,,avsp2015.txt
+13,2015,paper,“I don't see what you are saying”: reduced visual influence on audiovisual speech integration in children with Specific Language Impairment,Aurélie Huyse; Frédéric Berthommier; Jacqueline Leybaert,Life Span,,avsp2015.txt
+13,2015,session,"Emotion, Personality, and Dialogue",,,,avsp2015.txt
+13,2015,paper,Message vs. messenger effects on cross-modal matching for spoken phrases,Catherine T. Best; Christian Kroos; Karen E. Mulak; Shaun Halovic; Mathilde Fort; Christine Kitamura,"Emotion, Personality, and Dialogue",,avsp2015.txt
+13,2015,paper,Audiovisual generation of social attitudes from neutral stimuli,Adela Barbulescu; Gérard Bailly; Rémi Ronfard; Maël Pouget,"Emotion, Personality, and Dialogue",,avsp2015.txt
+13,2015,paper,Classification of auditory-visual attitudes in German,Angelika Hönemann; Hansjörg Mixdorff; Albert Rilliard,"Emotion, Personality, and Dialogue",,avsp2015.txt
+13,2015,paper,Delayed auditory feedback with static and dynamic visual feedback,Elizabeth Stelle; Caroline L. Smith; Eric Vatikiotis-Bateson,"Emotion, Personality, and Dialogue",,avsp2015.txt
+13,2015,paper,Visual vs. auditory emotion information: how language and culture affect our bias towards the different modalities,Chee Seng Chong; Jeesun Kim; Chris Davis,"Emotion, Personality, and Dialogue",,avsp2015.txt
+13,2015,session,Culture and Language,,,,avsp2015.txt
+13,2015,paper,Comparison of multisensory display rules in expressing complex emotions between cultures,Sachiko Takagi; Shiho Miyazawa; Elisabeth Huis in 't Veld; Béatrice de Gelder; Akihiro Tanaka,Culture and Language,,avsp2015.txt
+13,2015,paper,Towards the development of facial and vocal expression database in east Asian and Western cultures,Akihiro Tanaka; Sachiko Takagi; Saori Hiramatsu; Elisabeth Huis in 't Veld; Béatrice de Gelder,Culture and Language,,avsp2015.txt
+13,2015,paper,The effect of modality and speaking style on the discrimination of non-native phonological and phonetic contrasts in noise,Sarah Fenwick; Chris Davis; Catherine T. Best; Michael D. Tyler,Culture and Language,,avsp2015.txt
+13,2015,paper,Audio-visual perception of Mandarin lexical tones in AX same-different judgment task,Rui Wang; Biao Zeng; Simon Thompson,Culture and Language,,avsp2015.txt
+13,2015,session,Visual Speech Synthesis,,,,avsp2015.txt
+13,2015,paper,Lip animation synthesis: a unified framework for speaking and laughing virtual agent,Yu Ding; Catherine Pelachaud,Visual Speech Synthesis,,avsp2015.txt
+13,2015,paper,Comparison of dialect models and phone mappings in HSMM-based visual dialect speech synthesis,Dietmar Schabus; Michael Pucher,Visual Speech Synthesis,,avsp2015.txt
+13,2015,paper,HMM-based visual speech synthesis using dynamic visemes,Ausdang Thangthai; Barry-John Theobald,Visual Speech Synthesis,,avsp2015.txt
+13,2015,paper,Investigating the impact of artificial enhancement of lip visibility on the intelligibility of spectrally-distorted speech,Najwa Alghamdi; Steve Maddock; Guy J. Brown; Jon P. Barker,Visual Speech Synthesis,,avsp2015.txt
+13,2015,paper,The stability of mouth movements for multiple talkers over multiple sessions,Chris Davis; Jeesun Kim; Vincent Aubanel; Gregory Zelic; Yatin Mahajan,Visual Speech Synthesis,,avsp2015.txt
+13,2015,session,Audio-Visual Speech Recognition,,,,avsp2015.txt
+13,2015,paper,Voicing classification of visual speech using convolutional neural networks,Thomas Le Cornu; Ben Milner,Audio-Visual Speech Recognition,,avsp2015.txt
+13,2015,paper,Comparison of single-model and multiple-model prediction-based audiovisual fusion,Stavros Petridis; Varun Rajgarhia; Maja Pantic,Audio-Visual Speech Recognition,,avsp2015.txt
+13,2015,paper,Finding phonemes: improving machine lip-reading,Helen L. Bear; Richard W. Harvey; Yuxuan Lan,Audio-Visual Speech Recognition,,avsp2015.txt
+13,2015,paper,Discovering patterns in visual speech,Stephen Cox,Audio-Visual Speech Recognition,,avsp2015.txt
+13,2015,paper,Improving lip-reading performance for robust audiovisual speech recognition using DNNs,Kwanchiva Thangthai; Richard W. Harvey; Stephen J. Cox; Barry-John Theobald,Audio-Visual Speech Recognition,,avsp2015.txt
+13,2015,session,Visual Speech Perception,,,,avsp2015.txt
+13,2015,paper,"Integration of auditory, labial and manual signals in cued speech perception by deaf adults: an adaptation of the McGurk paradigm",Clémence Bayard; Cécile Colin; Jacqueline Leybaert,Visual Speech Perception,,avsp2015.txt
+13,2015,paper,Explaining the visual and masked-visual advantage in speech perception in noise: the role of visual phonetic cues,Vincent Aubanel; Chris Davis; Jeesun Kim,Visual Speech Perception,,avsp2015.txt
+13,2015,paper,Analysing the importance of different visual feature coefficients,Danny Websdale; Ben Milner,Visual Speech Perception,,avsp2015.txt
+13,2015,paper,Auditory and audiovisual close-shadowing in normal and cochlear-implanted hearing impaired subjects,Lucie Scarbel; Denis Beautemps; Jean-Luc Schwartz; Marc Sato,Visual Speech Perception,,avsp2015.txt
+13,2015,session,Poster Sessions,,,,avsp2015.txt
+13,2015,paper,"4D Cardiff Conversation Database (4D CCDb): a 4D database of natural, dyadic conversations",Jason Vandeventer; Andrew J. Aubrey; Paul L. Rosin; A. David Marshall,Poster Sessions,,avsp2015.txt
+13,2015,paper,Improved visual speech synthesis using dynamic viseme k-means clustering and decision trees,Christiaan Rademan; Thomas Niesler,Poster Sessions,,avsp2015.txt
+13,2015,paper,Scattering vs. discrete cosine transform features in visual speech processing,Etienne Marcheret; Gerasimos Potamianos; Josef Vopicka; Vaibhava Goel,Poster Sessions,,avsp2015.txt
+13,2015,paper,Speaker-independent machine lip-reading with speaker-dependent viseme classifiers,Helen L. Bear; Stephen J. Cox; Richard W. Harvey,Poster Sessions,,avsp2015.txt
+13,2015,paper,Stream weight estimation using higher order statistics in multi-modal speech recognition,Kazuto Ukai; Satoshi Tamura; Satoru Hayamizu,Poster Sessions,,avsp2015.txt
+13,2015,paper,Combining acoustic and visual features to detect laughter in adults’ speech,Hrishikesh Rao; Zhefan Ye; Yin Li; Mark A. Clements; Agata Rozga; James M. Rehg,Poster Sessions,,avsp2015.txt
+13,2015,paper,Optimal timing of audio-visual text presentation: the role of attention,Maiko Takahashi; Akihiro Tanaka,Poster Sessions,,avsp2015.txt
+13,2015,paper,Anticipation of turn-Switching in auditory-visual dialogs,Hansjörg Mixdorff; Angelika Hönemann; Jeesun Kim; Chris Davis,Poster Sessions,,avsp2015.txt
+13,2015,paper,The multi-modal nature of trustworthiness perception,Elena Tsankova; Eva Krumhuber; Andrew J. Aubrey; Arvid Kappas; Guido Möllering; A. David Marshall; Paul L. Rosin,Poster Sessions,,avsp2015.txt
+13,2015,paper,Face-speech sensor fusion for non-invasive stress detection,Vasudev Bethamcherla; Will Paul; Cecilia Ovesdotter Alm; Reynold J. Bailey; Joe Geigel; Linwei Wang,Poster Sessions,,avsp2015.txt
+13,2015,paper,The development of patterns of gaze to a speaking face,Julia Irwin; Lawrence Brancazio,Poster Sessions,,avsp2015.txt
+13,2015,session,Organizers,,,,avsp2015.txt
+13,2015,talk,Organizing committee,Michael Pucher (organizer); Gernot Kubin (organizer); Darren Cosker (organizer); Chris Davis (organizer); Slim Ouni (organizer); William Smith (organizer); Eva Krumhuber (organizer),Organizers,,avsp2015.txt
+14,2017,session,Special Session,,,,avsp2017.txt
+14,2017,paper,Eric Vatikiotis-Bateson and the Birth of AVSP,Denis Burnham,Special Session,,avsp2017.txt
+14,2017,session,Gaze and Handedness,,,,avsp2017.txt
+14,2017,paper,Acoustic cue variability affects eye movement behaviour during non-native speech perception: a GAMM model,Jessie S. Nixon; Catherine T. Best,Gaze and Handedness,,avsp2017.txt
+14,2017,paper,The effect of age and hearing loss on partner-directed gaze in a communicative task,Chris Davis; Jeesun Kim; Outi Tuomainen; Valérie Hazan,Gaze and Handedness,,avsp2017.txt
+14,2017,paper,Referential Gaze Makes a Difference in Spoken Language Comprehension: Human Speaker vs. Virtual Agent Listener Gaze,Eva Maria Nunnemann; Kirsten Bergmann; Helene Kreysa; Pia Knoeferle,Gaze and Handedness,,avsp2017.txt
+14,2017,paper,The influence of handedness and pointing direction on deictic gestures and speech interaction: Evidence from motion capture data on Polish counting-out rhymes,Katarzyna Stoltmann; Susanne Fuchs,Gaze and Handedness,,avsp2017.txt
+14,2017,paper,The Influence of Familial Sinistrality on Audiovisual Speech Perception,Sandhya Vinay; Dawn M. Behne,Gaze and Handedness,,avsp2017.txt
+14,2017,session,AV by machines,,,,avsp2017.txt
+14,2017,paper,Using deep neural networks to estimate tongue movements from speech face motion,Christian Kroos; Rikke L. Bundgaard-Nielsen; Catherine T. Best; Mark D. Plumbley,AV by machines,,avsp2017.txt
+14,2017,paper,End-to-End Audiovisual Fusion with LSTMs,Stavros Petridis; Yujiang Wang; Zuwei Li; Maja Pantic,AV by machines,,avsp2017.txt
+14,2017,paper,Using visual speech information and perceptually motivated loss functions for binary mask estimation,Danny Websdale; Ben Milner,AV by machines,,avsp2017.txt
+14,2017,paper,Combining Multiple Views for Visual Speech Recognition,Marina Zimmermann; Mostafa Mehdipour-Ghazi; Hazim Kemal Ekenel; Jean-Philippe Thiran,AV by machines,,avsp2017.txt
+14,2017,paper,On the quality of an expressive audiovisual corpus: a case study of acted speech,Slim Ouni; Sara Dahmani; Vincent Colotte,AV by machines,,avsp2017.txt
+14,2017,paper,Thin slicing to predict viewer impressions of TED Talks,Ailbhe Cullen; Naomi Harte,AV by machines,,avsp2017.txt
+14,2017,session,Lip reading by machines,,,,avsp2017.txt
+14,2017,paper,Exploring ROI size in deep learning based lipreading,Alexandros Koumparoulis; Gerasimos Potamianos; Youssef Mroueh; Steven J. Rennie,Lip reading by machines,,avsp2017.txt
+14,2017,paper,Towards Lipreading Sentences with Active Appearance Models,George Sterpu; Naomi Harte,Lip reading by machines,,avsp2017.txt
+14,2017,paper,Lipreading using deep bottleneck features for optical and depth images,Satoshi Tamura; Koichi Miyazaki; Satoru Hayamizu,Lip reading by machines,,avsp2017.txt
+14,2017,paper,Inner Lips Parameter Estimation based on Adaptive Ellipse Model,Li Liu; Gang Feng; Denis Beautemps,Lip reading by machines,,avsp2017.txt
+14,2017,session,Prosody and Timing,,,,avsp2017.txt
+14,2017,paper,Processing of visuo-auditory prosodic information in cochlear-implanted patients deaf patients,Pascal Barone; Mathieu Marx; Anne Lasfargues-Delannoy,Prosody and Timing,,avsp2017.txt
+14,2017,paper,Acoustic features of multimodal prominences: Do visual beat gestures affect verbal pitch accent realization?,Gilbert Ambrazaitis; David House,Prosody and Timing,,avsp2017.txt
+14,2017,paper,Contribution of visual rhythmic information to speech perception in noise,Vincent Aubanel; Cassandra Masters; Jeesun Kim; Chris Davis,Prosody and Timing,,avsp2017.txt
+14,2017,paper,Perceived Audiovisual Simultaneity in Speech by Musicians and Nonmusicians: Preliminary Behavioral and Event-Related Potential (ERP) Findings,Dawn M. Behne; Marzieh Sorati; Magnus Alm,Prosody and Timing,,avsp2017.txt
+14,2017,session,Emotion & Attitudes,,,,avsp2017.txt
+14,2017,paper,The developmental path of multisensory perception of emotion and phoneme in Japanese speakers,Hisako W. Yamamoto; Misako Kawahara; Akihiro Tanaka,Emotion & Attitudes,,avsp2017.txt
+14,2017,paper,Impact of Culture on the Development of Multisensory Emotion Perception,Misako Kawahara; Disa Sauter; Akihiro Tanaka,Emotion & Attitudes,,avsp2017.txt
+14,2017,paper,Multisensory Perception of Emotion for Human and Chimpanzee Expressions by Humans,Marina Kawase; Ikuma Adachi; Akihiro Tanaka,Emotion & Attitudes,,avsp2017.txt
+14,2017,paper,Cross-Language Perception of Audio-visual Attitudinal Expressions,Hansjörg Mixdorff; Angelika Hönemann; Albert Rilliard; Tan Lee; Matthew K. H. Ma,Emotion & Attitudes,,avsp2017.txt
+14,2017,paper,Facial activity of attitudinal speech in German,Angelika Hönemann; Petra Wagner,Emotion & Attitudes,,avsp2017.txt
+14,2017,session,AV Perception,,,,avsp2017.txt
+14,2017,paper,The McGurk Effect: Auditory Visual Speech Perception’s Piltdown Man,Dominic W. Massaro,AV Perception,,avsp2017.txt
+14,2017,paper,Impact of early bilingualism on infants’ ability to process talking and non-talking faces: new data from 9-month-old infants,Mathilde Fort; Núria Sebastián-Gallés,AV Perception,,avsp2017.txt
+14,2017,paper,Atypical phonemic discrimination but not audiovisual speech integration in children with autism and the broader autism phenotype,Julia Irwin; Trey Avery; Jacqueline Turcios; Lawrence Brancazio; Barbara Cook; Nicole Landi,AV Perception,,avsp2017.txt
+14,2017,paper,Learning to recognize unfamiliar talkers from the word-level dynamics of visual speech,Alexandra Jesse; Paul Saba,AV Perception,,avsp2017.txt
+14,2017,paper,Applying the summation model in audiovisual speech perception,Kaisa Tiippana; Ilmari Kurki; Tarja Peromaa,AV Perception,,avsp2017.txt
+14,2017,session,Organizers,,,,avsp2017.txt
+14,2017,talk,Organizing committee,Chris Davis (organizer); Jonas Beskow (organizer); Slim Ouni (organizer); Alexandra Jesse (organizer),Organizers,,avsp2017.txt
+15,2019,session,"Modality, stress and atypical processing",,,,avsp2019.txt
+15,2019,paper,Do visual cues to interrogativity vary between language modalities? Evidence from spoken Portuguese and Portuguese Sign Language,Marisa Cruz; Marc Swerts; Sónia Frota,"Modality, stress and atypical processing",,avsp2019.txt
+15,2019,paper,Do gestures during training facilitate L2 lexical stress acquisition by Dutch learners of Spanish?,Lieke van Maastricht; Marieke Hoetjes; Ellen van Drie,"Modality, stress and atypical processing",,avsp2019.txt
+15,2019,paper,Auditory-visual speech perception in bipolar disorder: behavioural data and physiological predictions,V. Dogu Erdener; Sefik Evren Erdener; Arzu Yordaml,"Modality, stress and atypical processing",,avsp2019.txt
+15,2019,session,Emotion 1,,,,avsp2019.txt
+15,2019,paper,Multi-Modal Speech Emotion Recognition Using Speech Embeddings and Audio Features,Krishna D. N; Sai Sumith Reddy,Emotion 1,,avsp2019.txt
+15,2019,paper,Learning Salient Features for Multimodal Emotion Recognition with Recurrent Neural Networks and Attention Based Fusion,Darshana Priyasad; Tharindu Fernando; Simon Denman; Sridha Sridharan; Clinton Fookes,Emotion 1,,avsp2019.txt
+15,2019,paper,The Development of Eye Gaze Patterns during Audiovisual Perception of Affective and Phonetic Information,Hisako W. Yamamoto; Misako Kawahara; Akihiro Tanaka,Emotion 1,,avsp2019.txt
+15,2019,session,Emotion 2,,,,avsp2019.txt
+15,2019,paper,Auditory and Visual Emotion Recognition: Investigating why some portrayals are better recognized than others,Chris Davis; Jeesun Kim,Emotion 2,,avsp2019.txt
+15,2019,paper,Unbalanced visuo-auditory interactions for gender and emotions processing,Jimmy Debladis; Kuzma Strelnikov; Shally Marc; Maïthé Tauber; Pascal Barone,Emotion 2,,avsp2019.txt
+15,2019,session,Children/infants,,,,avsp2019.txt
+15,2019,paper,Auditory-Visual Speech Segmentation in Infants,Sok Hui Jessica Tan; Denis Burnham,Children/infants,,avsp2019.txt
+15,2019,paper,Audiovisual benefits for speech processing speed among children with hearing loss,Rebecca Holt; Laurence Bruggeman; Katherine Demuth,Children/infants,,avsp2019.txt
+15,2019,paper,Four-Year-Olds’ Cortical Tracking to Continuous Auditory-Visual Speech,Sok Hui Jessica Tan; Michael J. Crosse; Giovanni M. Di Liberto; Denis Burnham,Children/infants,,avsp2019.txt
+15,2019,session,Visual speech processing,,,,avsp2019.txt
+15,2019,paper,Neural processing of degraded speech using speaker’s mouth movement,Tomomi Mizuochi-Endo; Michiru Makuuchi,Visual speech processing,,avsp2019.txt
+15,2019,paper,Auditory-Visual Integration During the Attentional Blink,April Shi Min Ching; Jeesun Kim; Chris Davis,Visual speech processing,,avsp2019.txt
+15,2019,paper,"Visual Correlates of Thai Lexical Tone Production:Motion of the Head, Eyebrows and Larynx?",Denis Burnham; Weicong Li; Christopher Carignan; Virginie Attina; Benjawan Kasisopa; Eric Vatikiotis-Bateson,Visual speech processing,,avsp2019.txt
+15,2019,session,Artificial agents/smart devices,,,,avsp2019.txt
+15,2019,paper,Embodied Conversational Agents and Interactive Virtual Humans for Training Simulators,Girija Chetty; Matthew White,Artificial agents/smart devices,,avsp2019.txt
+15,2019,paper,Audio-visual synthesized attitudes presented by the German speaking robot SMiRAE,Angelika Hönemann; Casey Bennett; Petra Wagner; Selma Sabanovic,Artificial agents/smart devices,,avsp2019.txt
+15,2019,paper,LiP25w: Word-level Lip Reading Web Application for Smart Device,Takeshi Saitoh; Michiko Kubokawa,Artificial agents/smart devices,,avsp2019.txt
+15,2019,session,Organizers,,,,avsp2019.txt
+15,2019,talk,Organizing committee,Chris Davis (organizer),Organizers,,avsp2019.txt
+16,2026,session,Health Data,,,,avsp2026.txt
+16,2026,paper,"Investigating Conversational Speech Latency as a Marker of Cognitive and Temporal Processing During Picture Description Tasks in Schizophrenia, Depression and Mild Cognitive Impairment",Cathy Zhang; Hardik Kothare; Michael Neumann; Beverly Insel; Anzalee Khan; Jean-Pierre Lindenmayer; Vikram Ramanarayanan,Health Data,,avsp2026.txt
+16,2026,paper,Speech2Lesion: Multi-Head Inference of Brain Lesion Characteristics from Overt Speech,Giulia Sanguedolce; Niahm V. Parkinson; Patrick A. Naylor; Fatemeh Geranmayeh,Health Data,,avsp2026.txt
+16,2026,session,Development,,,,avsp2026.txt
+16,2026,paper,Tracking acoustic and visible articulatory vowel modification in infant-directed speech across the first year,Eylem Altuntas; Denis Burnham; Marina Kalashnikova; Antonia Götz; Catherine T. Best,Development,,avsp2026.txt
+16,2026,paper,Do children show the ‘pip and pop’ effect? A pilot study of Audiovisual Attentional Facilitation in children,Smriti Khadka; Jeesun Kim,Development,,avsp2026.txt
+16,2026,paper,Is Auditory-visual speech perception in pre-reading children at-risk for dyslexia enhanced or impaired?,Denis Burnham; Marina Kalashnikova; Usha Goswami,Development,,avsp2026.txt
+16,2026,session,Data and Processing,,,,avsp2026.txt
+16,2026,paper,Speech Synthesis with Color-based Emotion Representation,Ryotaro Nagase; Ryoichi Takashima; Yoichi Yamashita,Data and Processing,,avsp2026.txt
+16,2026,paper,A Shared Data Processing Workflow for Benchmarking Audio-Visual Speech Recognition Beyond LRS Datasets,Rishabh Jain; Naomi Harte,Data and Processing,,avsp2026.txt
+16,2026,paper,From AV Recordings to Acoustic Measurements: An Open-Source Pipeline for Automatic Analysis in Spontaneous Conversation,Sara R. Martin; Han Zhang; Yue Wang; Dawn M. Behne,Data and Processing,,avsp2026.txt
+16,2026,paper,Conversation in Noise: Measuring auditory and visual signals,Chris Davis; Kelly Miles; Jorg Buchholz; Ronny Ibrahim; Brooke Luthy; Jeesun Kim,Data and Processing,,avsp2026.txt
+16,2026,session,McGurk and MacDonald: 50 Years of McGurk,,,,avsp2026.txt
+16,2026,paper,50 Years of McGurk,Chris Davis; Julia Strand; Kaisa Tiippana; Denis Burnham; Salvador Soto-Faraco; Virginie van Wassenhove; Jonathan Peelle; Mikko Sams; Iiro P. Jääskeläinen; Pierre Mégevand; Hans Rutger Bosker; Doğu Erdener; Uta Noppeney; William Matchin; Chenjie Dong; Hans Colonius; Arpan Banerjee; David Jenson; Jacqueline Leybaert; Mark VanDam; Elena Kkese; Argiro Vatakis; Jeesun Kim,McGurk and MacDonald: 50 Years of McGurk,,avsp2026.txt
+16,2026,session,Gesture,,,,avsp2026.txt
+16,2026,paper,"Natural Asynchrony in Audio-Visual Speech Recognition: A Feature, Not a Flaw",Zhaofeng Lin; Naomi Harte,Gesture,,avsp2026.txt
+16,2026,paper,Do Cantonese non-manual gestures track prosodic focus location? Evidence from a picture-correction task,Tong Shu; Peggy Mok,Gesture,,avsp2026.txt
+16,2026,paper,"Distinctive Face and Head Movements in the Production of Lexical Tones in Cantonese, Mandarin, and Thai",João V. P. de Menezes; Denis Burnham; Hani C. Yehia; Adriano Vilela Barbosa; Eric Vatikiotis-Bateson,Gesture,,avsp2026.txt
+16,2026,paper,The rhythm of your hands can change how listeners segment the speech stream,Hans Rutger Bosker,Gesture,,avsp2026.txt
+16,2026,session,Organizers,,,,avsp2026.txt
+16,2026,talk,Organizing committee,Chris Davis (organizer); Denis Burnham (organizer),Organizers,,avsp2026.txt

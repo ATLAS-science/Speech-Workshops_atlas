@@ -1,0 +1,18 @@
+# SPSC 2023, held with INTERSPEECH 2023
+# source: https://www.isca-archive.org/spsc_2023/ (read 2027-01-01)
+# source: https://www.isca-archive.org/spsc_2023/ (read 2027-01-01)
+@session Security and Privacy in Speech Communication Part 1 |
+How Risky is Multimodal Fake News Detection? A Review of Cross-Modal Learning Approaches under EU AI Act Constrains | Razieh Khamsehashari {Razieh Khamsehashari Dblpcfdxhgad}; Vera Schmitt {Vera Schmitt Dblpcjfxgfdd}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Salar Mohtaj {Salar Mohtaj Dblpbghxeidg}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Unlocking Foundation Models for Privacy-Enhancing Speech Understanding: An Early Study on Low Resource Speech Training Leveraging Label-guided Synthetic Speech Content | Tiantian Feng {Tiantian Feng Dblpbcbxbbii}; Digbalay Bose {Digbalay Bose Dblpbcgxccjh}; Xuan Shi {Xuan Shi Dblpecxdcgb}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}
+Vocoder drift compensation by x-vector alignment in speaker anonymisation | Michele Panariello {Michele Panariello Dblpcijxhdid}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}; Nicholas Evans {Nicholas Evans Dblpgbxed}
+An Integrated Algorithm for Robust and Imperceptible Audio Adversarial Examples | Armin Ettenhofer {Armin Ettenhofer Dblpdfixfjdb}; Jan-Philipp Schulze {Jan-Philipp Schulze Dblpcefxfjib}; Karla Pizzi {Karla Pizzi Dblpddaxcijj}
+Federated Representation Learning for Automatic Speech Recognition | Guruprasad V Ramesh {Guruprasad V Ramesh Dblpdfexgdeg}; Gopinath Chennupati {Gopinath Chennupati Dblpbeixaigg}; Milind Rao {Milind Rao Dblpbefxddjc}; Anit Kumar Sahu {Anit Kumar Sahu Dblpehxbajgg}; Ariya Rastrow {Ariya Rastrow Dblpgixhicd}; Jasha Droppo {Jasha Droppo Dblpibxjdch}
+Detecting Poisoning Attacks against Speech Datasets using Variational Autoencoders | Nick Mehlman; Xuan Shi {Xuan Shi Dblpecxdcgb}; Aditya Kommineni {Aditya Kommineni Dblpddgxcafj}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}
+@session Security and Privacy in Speech Communication Part 2 |
+Anonymization of Stuttered Speech -- Removing Speaker Information while Preserving the Utterance | Jan Hintz {Jan Hintz Dblpchjxhjfb}; Sebastian Bayerl {Sebastian Bayerl Dblpcejxcihi}; Yamini Sinha {Yamini Sinha Dblpchfxjbcj}; Suhita Ghosh {Suhita Ghosh Dblpcggxjhec}; Martha Schubert {Martha Schubert Dblpeafxbjie}; Sebastian Stober {Sebastian Stober Dblphdxgfa}; Korbinian Riedhammer {Korbinian Riedhammer Dblpbjxdeia}; Ingo Siegert {Ingo Siegert Dblpghxibfe}
+Investigating Biases in COVID-19 Diagnostic Systems Processed with Automated Speech Anonymization Algorithms | Yi Zhu {Yi Zhu Dblpghxejhc}; Mohamed Imoussaïne-Aïkous {Mohamed Imoussaïne-Aïkous Dblpdeexddcd}; Carolyn Côté-Lussier {Carolyn Côté-Lussier Dblpdeexdbai}; Tiago H. Falk {Tiago H. Falk Dblpchxbgbb}
+Privacy and Quality Improvements in Open Offices Using Multi-Device Speech Enhancement | Silas Rech {Silas Rech Dblpcgdxegdb}; Mohammad Hassan Vali {Mohammad Hassan Vali Dblpccfxejbd}; Tom Bäckström {Tom Bäckström Dblpedxdich}
+Evaluation of the Speech Resynthesis Capabilities of the VoicePrivacy Baseline B1 | Ünal Ege Gaznepoglu {Unal Ege Gaznepoglu Dblpddcxbdfj}; Nils Peters {Nils Peters Dblpefxjaaf}
+A Comprehensive Evaluation Framework for Speaker Anonymization Systems | Carlos Franzreb {Carlos Franzreb Dblpdcgxhbdg}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+@session Organizers |
+@talk Organizing committee | Ingo Siegert {Ingo Siegert Dblpghxibfe} [organizer]; Jennifer Williams {Jennifer Williams Dblpjjxibhyb} [organizer]; Sneha Das {Sneha Das Dblpbjjxjffi} [organizer]

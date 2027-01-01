@@ -1,0 +1,30 @@
+# All Blizzard Challenge workshops known here; `host` marks the years it was held together with a conference.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the workshop
+# place    the place of the workshop
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2006, dates: "September 16, 2006", place: "Pittsburgh, USA", web: "https://www.isca-archive.org/blizzard_2006/", program: "blizzard2006.txt", checked: true, host: interspeech}
+- {n: 2, year: 2007, dates: "August 25, 2007", place: "Bonn, Germany", web: "https://www.isca-archive.org/blizzard_2007/", program: "blizzard2007.txt", checked: true, host: interspeech}
+- {n: 3, year: 2008, dates: "September 21, 2008", place: "Queensland, Australia", web: "https://www.isca-archive.org/blizzard_2008/", program: "blizzard2008.txt", checked: true, host: interspeech}
+- {n: 4, year: 2009, dates: "September 4, 2009", place: "Edinburgh, Scotland", web: "https://www.isca-archive.org/blizzard_2009/", program: "blizzard2009.txt", checked: true, host: interspeech}
+- {n: 5, year: 2010, dates: "September 25, 2010", place: "Kansai Science City, Japan", web: "https://www.isca-archive.org/blizzard_2010/", program: "blizzard2010.txt", checked: true, host: interspeech}
+- {n: 6, year: 2011, dates: "September 2, 2011", place: "Turin, Italy", web: "https://www.isca-archive.org/blizzard_2011/", program: "blizzard2011.txt", checked: true, host: interspeech}
+- {n: 7, year: 2012, dates: "September 14, 2012", place: "Portland, US", web: "https://www.isca-archive.org/blizzard_2012/", program: "blizzard2012.txt", checked: true, host: interspeech}
+- {n: 8, year: 2013, dates: "September 3, 2013", place: "Barcelona, Spain", web: "https://www.isca-archive.org/blizzard_2013/", program: "blizzard2013.txt", checked: true, host: interspeech}
+- {n: 9, year: 2014, dates: "September 19, 2014", place: "Singapore, Singapore", web: "https://www.isca-archive.org/blizzard_2014/", program: "blizzard2014.txt", checked: true, host: interspeech}
+- {n: 10, year: 2015, dates: "September 11, 2015", place: "Berlin, Germany", web: "https://www.isca-archive.org/blizzard_2015/", program: "blizzard2015.txt", checked: true, host: interspeech}
+- {n: 11, year: 2016, dates: "September 16, 2016", place: "Cuppertino, US", web: "https://www.isca-archive.org/blizzard_2016/", program: "blizzard2016.txt", checked: true, host: interspeech}
+- {n: 12, year: 2017, dates: "August 25, 2017", place: "Stockholm, Sweden", web: "https://www.isca-archive.org/blizzard_2017/", program: "blizzard2017.txt", checked: true, host: interspeech}
+- {n: 13, year: 2018, dates: "September 8, 2018", place: "Hyderabad, India", web: "https://www.isca-archive.org/blizzard_2018/", program: "blizzard2018.txt", checked: true, host: interspeech}
+- {n: 14, year: 2019, dates: "September 23, 2019", place: "Vienna, Austria", web: "https://www.isca-archive.org/blizzard_2019/", program: "blizzard2019.txt", checked: true, host: interspeech}
+- {n: 15, year: 2020, dates: "October 30, 2020", place: "Shanghai, China", web: "https://www.isca-archive.org/vccbc_2020/", program: "blizzard2020.txt", checked: true, host: interspeech}
+- {n: 16, year: 2021, dates: "October 23, 2021", place: "Online event", web: "https://www.isca-archive.org/blizzard_2021/", program: "blizzard2021.txt", checked: true}
+- {n: 17, year: 2023, dates: "August 29, 2023", place: "Grenoble, France", web: "https://www.isca-archive.org/blizzard_2023/", program: "blizzard2023.txt", checked: true, host: interspeech}
+- {n: 18, year: 2025, dates: "August 27, 2025", place: "Gröningen, The Netherlands", web: "https://www.isca-archive.org/blizzard_2025/", program: "blizzard2025.txt", checked: true, host: interspeech}

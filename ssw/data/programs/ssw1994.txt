@@ -1,0 +1,68 @@
+# SSW 1994
+# source: https://www.isca-archive.org/ssw_1994/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+Source allophony and speech synthesis | Janet B. Pierrehumbert {Janet B. Pierrehumbert Dblpgaxfibe}; Stefan Frisch {Stefan Frisch Dblpfbxefi}
+Time-domain analysis/synthesis of the aperiodic component of speech signals | Gaël Richard {Gaël Richard Dblpdexbdba}; Christophe d'Alessandro {Christophe d'Alessandro Dblpdaxfffc}
+Building prototypes for articulatory speech synthesis | Gérard Bailly {Gérard Bailly Dblpeixbadg}; Eric Castelli {Eric Castelli Dblpigxeiaf}; Bernard Gabioud {Bernard Gabioud Dblpbecxhijg}
+A framework for synthesis of segments based on articulatory parameters | Corine A. Bickley {Corine A. Bickley Dblpcaxjdfd}; Kenneth N. Stevens {Kenneth N. Stevens Dblpcbxhbgg}; David R. Williams {David R. Williams Dblpfgxhdfa}
+Biomechanical and physiologically based speech modeling | Reiner Wilhelms-Tricarico {Reiner Wilhelms-Tricarico Dblpafxhbff}; Joseph S. Perkell {Joseph S. Perkell Dblpiixhbfg}
+On the use of a sinusoidal model for speech synthesis units | Miguel Ángel Rodríguez Crespo {Miguel Ángel Rodríguez Crespo Dblpbecxibja}; P. Sanz Velasco {P. Sanz Velasco Dblpaaxhdfh}; L. Monzón-Serrano {L. Monzón-Serrano Dblpbecxhjce}; José Gregorio Escalada Sardina {José Gregorio Escalada Sardina Dblpjcxifed}
+Using feed-forward neural networks to produce vowel formant tracks in CVC triphones | Stephen M. Conway {Stephen M. Conway Dblpbecxibhg}
+Duration study for the AT&t Mandarin text-to-speech system | Chilin Shih {Chilin Shih Dblpjfxebji}; Benjamin Ao {Benjamin Ao Dblpfgxjdfb}
+Patterns of f 0 peak placement in Mexican Spanish | Pilar Prieto {Pilar Prieto Dblpjbxhbfe}; Jan P. H. van Santen {Jan P. H. van Santen Dblpbfxgeid}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+A GUI-based interactive speech editor for synthetic speech creation | Hiroshi Hamada {Hiroshi Hamada Dblpeixdijd}; Jin'ichi Chiba {Jin'ichi Chiba Dblpbecxhiig}
+A strategy for changing speaking styles in text-to-speech systems | Masanobu Abe {Masanobu Abe Dblpchxcd}; Hideyuki Mizuno {Hideyuki Mizuno Dblpdbxhbgh}
+From database to speech: a multi-dialect relational database integrated with the Eloquence synthesis technology | Susan R. Hertz {Susan R. Hertz Dblpgcxjcgc}; Elizabeth C. Zsiga {Elizabeth C. Zsiga Dblpbecxhicf}; Kenneth J. de Jong {Kenneth J. de Jong Dblpbecxhjhh}; Paul Gries {Paul Gries Dblpbebxjdgj}; Katherine E. Lockwood {Katherine E. Lockwood Dblpbecxhjfc}
+A 3-d model of the lips for visual speech synthesis | Thierry Guiard-Marigny {Thierry Guiard-Marigny Dblpagxfhbg}; Ali Adjoudani {Ali Adjoudani Dblphaxdjfg}; Christian Benoît {Christian Benoît Dblphaxdeac}
+Real-time analysis-synthesis and intelligibility of talking faces | Bertrand Le Goff {Bertrand Le Goff Dblpjjxhbfc}; Thierry Guiard-Marigny {Thierry Guiard-Marigny Dblpagxfhbg}; Michael M. Cohen {Michael M. Cohen Dblpabxjcb}; Christian Benoît {Christian Benoît Dblphaxdeac}
+Automatic extraction of FO control parameters using statistical analysis | Toshio Hirai {Toshio Hirai Dblpabxcaff}; Naoto Iwahashi {Naoto Iwahashi Dblpccxcbfg}; Norio Higuchi {Norio Higuchi Dblpbgxgebd}; Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}
+Prosody and the selection of units for concatenation synthesis | Nick Campbell {Nick Campbell Dblpecxih}
+Does the resulting speech quality improvement make a sophisticated concatenation of time-domain synthesis units worthwhile? | Volker Kraft {Volker Kraft Dblpajxhbfd}
+Combining concatenation and formant synthesis for improved intelligibility and naturalness in text-to-speech systems | Steve Pearson {Steve Pearson Dblpidxjdaj}; Heather Moran {Heather Moran Dblpfaxjdfe}; Kazue Hata {Kazue Hata Dblpedxjdda}; Frode Holm {Frode Holm Dblpeixjaag}
+Saying and seeing it with feeling: techniques for synthesizing visible, emotional speech | Caroline Henton {Caroline Henton Dblpbdxedec}; Peter Litwinowicz {Peter Litwinowicz Dblpeixccjb}
+Coding fundamental frequency patterns for multi-lingual synthesis with INTSINT in the MULTEXT project | Daniel Hirst {Daniel Hirst Dblpdfxhacd}; Nancy Ide {Nancy Ide Dblpixnancyide}; Jean Véronis {Jean Véronis Dblpvxjeanveronis}
+Text-to-speech synthesis with dynamic control of source parameters | Luís C. Oliveira {Luís C. Oliveira Dblpbdxgbag}
+Feature driven formant synthesis | Jon P. Iles {Jon P. Iles Dblphfxjddh}; William H. Edmondson {William H. Edmondson Dblpgfxbahd}
+The aligner: text to speech alignment using Markov models and a pronunciation dictionary | David Talkin {David Talkin Dblpjbxhbfg}; Colin W. Wightman {Colin W. Wightman Dblpcixjdbc}
+Automatic speech segmentation for concatenative inventory selection | Andrej Ljolje {Andrej Ljolje Dblpahxdfjd}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}; Jan P. H. van Santen {Jan P. H. van Santen Dblpbfxgeid}
+Generating articulatory movement patterns by a segmental and a gestural production model | Bernd J. Kröger {Bernd J. Kröger Dblpaexgdej}
+Generation of pauses within the z-score model | Plínio Barbosa {Plínio Barbosa Dblpajxhbgg}; Gérard Bailly {Gérard Bailly Dblpeixbadg}
+Prosody transplantation in text-to-speech: applications and tools | Bert Van Coile {Bert Van Coile Dblpcixhbff}; A. de Zitter {A. de Zitter Dblphaxjebi}; Luc Van Tichelen {Luc Van Tichelen Dblpbdixfhga}; Annemie Vorstermans {Annemie Vorstermans Dblpafxiiai}
+Articulatory text to speech | Cecil H. Coker {Cecil H. Coker Dblpadxjddi}
+Speech models and speech synthesis | Mary E. Beckman {Mary E. Beckman Dblpaixhbff}
+Improving the robustness of text-to-speech synthesizers for large prosodic variations | Olivier Boëffard {Olivier Boëffard Dblphfxbabb}; Fábio Violaro {Fábio Violaro Dblpchxghig}
+A mixed inventory structure for German concatenative synthesis | Thomas Portele {Thomas Portele Dblpbbxbcjd}; Florian Höfer {Florian Höfer Dblpfjxjdde}; Wolfgang Hess {Wolfgang Hess Dblpcixhhh}
+Optimal coupling of diphones | Alistair Conkie {Alistair Conkie Dblpdjxefia}; Stephen Isard {Stephen Isard Dblpgdxdcdc}
+Rule-based female speech synthesis - segmental level improvements | Inger Karlsson {Inger Karlsson Dblphaxdjhe}; Lennart Neovius {Lennart Neovius Dblpcgxjdej}
+Pitch control in diphone synthesis | H. Timothy Bunnell {H. Timothy Bunnell Dblpjjxehdd}; Debra Yarrington {Debra Yarrington Dblpajxdac}; Kenneth E. Barner {Kenneth E. Barner Dblpbxkennethebarner}
+A dynamical system model for generating F0 for synthesis | Kenneth N. Ross {Kenneth N. Ross Dblphbxjddd}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+Effect of speaking style on parameters of fundamental frequency contour | Norio Higuchi {Norio Higuchi Dblpbgxgebd}; Toshio Hirai {Toshio Hirai Dblpabxcaff}; Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}
+A quantitative model of German intonation and its application to speech synthesis | Bernd Möbius {Bernd Möbius Dblphjxedch}
+Prosodic parsing based on parsing of minimal syntactic structures | Sigismund Frenkenberger {Sigismund Frenkenberger Dblpjaxfaae}; Betina Schnabel {Betina Schnabel Dblpebxjeab}; M. Alissali {M. Alissali Dblpbecxibjg}; Markus Kommenda {Markus Kommenda Dblpejxbjhd}
+How can prosody segment the flow of (synthetic) speech? | Angelien Sanderman {Angelien Sanderman Dblpeaxjdbf}
+Parametric control of prosodic variables by symbolic input in TTS synthesis | Klaus J. Kohler {Klaus J. Kohler Dblpigxbbbj}
+Automatic stylization of intonation: application to speech synthesis | Christophe d'Alessandro {Christophe d'Alessandro Dblpdaxfffc}; Piet Mertens {Piet Mertens Dblpbbxdeej}; Frédéric Beaugendre {Frédéric Beaugendre Dblpaexhbfc}
+Training intonational phrasing rules automatically for English and Spanish text-to-speech | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}; Pilar Prieto {Pilar Prieto Dblpjbxhbfe}
+High-quality message-to-speech generation in a practical application | Jan-Roelof de Pijper {Jan-Roelof de Pijper Dblpaixcbdg}
+Analysis and synthesis of fundamental frequency contours for the spoken dialogue in Japanese | Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Mayumi Sakata {Mayumi Sakata Dblpacxjddi}; Masafumi Osame {Masafumi Osame Dblphixjdfc}; Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}
+Intonation accent placement in a concept-to-dialogue system | Alex I. C. Monaghan {Alex I. C. Monaghan Dblpeaxhbgb}
+Synthesizing conversational intonation from a linguistically rich input | Paul A. Taylor {Paul A. Taylor Dblpdaxdhcj}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Text-to-speech for French | Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}
+An integrated morpho-syntactic analysis with phonetic transcription for an Italian text-to-speech system | Giuliano Ferri {Giuliano Ferri Dblpbecxhjhb}; Piero Pierucci {Piero Pierucci Dblpggxfddd}; Donatella Sanzone {Donatella Sanzone Dblpbecxibjh}
+A modular architecture for multi-lingual text-to-speech | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Joseph P. Olive {Joseph P. Olive Dblpfixcfg}
+SYNPHONICS - a cognitive motivated approach to a concept-to-speech system | Carsten Günther {Carsten Günther Dblpbixgfeh}; Claudia Maienborn {Claudia Maienborn Dblpdgxcgei}; Andrea Schopp {Andrea Schopp Dblpadxciea}
+The BT Laureate text-to-speech system | Andrew P. Breen {Andrew P. Breen Dblpbcxjcjc}
+A language-independent, data-oriented architecture for grapheme-to-phoneme conversion | Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+A structured way of looking at the performance of text-to-speech systems | Louis C. W. Pols {Louis C. W. Pols Dblpdbxhbfc}; Ute Jekosch {Ute Jekosch Dblpgbxhbfe}
+Evaluation of a Spanish text-to-speech system | Lourdes Aguilar {Lourdes Aguilar Dblpbdxhbfd}; Josep M. Fernández {Josep M. Fernández Dblpbecxhice}; Juan María Garrido {Juan María Garrido Dblpbbgxaebd}; Joaquim Llisterri {Joaquim Llisterri Dblpihxhbgb}; Alejandro Macarrón {Alejandro Macarrón Dblpebxhbge}; Luis Monzón {Luis Monzón Dblpbecxibcd}; Miguel Ángel Rodríguez Crespo {Miguel Ángel Rodríguez Crespo Dblpbecxibja}
+Evaluation of a TTS-system intended for the synthesis of names | Karim Belhoula {Karim Belhoula Dblpcdxgdhb}; Marianne Kugler {Marianne Kugler Dblpghxgfje}; Regina Krüger {Regina Krüger Dblpjjxbgei}; Hans-Wilhelm Rühl {Hans-Wilhelm Rühl Dblpbgxhbfg}
+Perceptual evaluation of synthetic speech: what have we learned over the last 15 years and where are we going in the future? | David B. Pisoni {David B. Pisoni Dblpddxhig}
+Sight and sound: generating facial expressions and spoken intonation from context | Catherine Pelachaud {Catherine Pelachaud Dblpgcxccab}; Scott Prevost {Scott Prevost Dblpggxgcba}
+Computational extraction of lexico-grammatical information for generation of Swedish intonation | Merle Horne {Merle Horne Dblpiixjced}; Marcus Filipsson {Marcus Filipsson Dblpaaxjddf}
+Prosodic and intonational domains in speech synthesis | Erwin Marsi {Erwin Marsi Dblpehxeehc}; Peter-Arno Coppen {Peter-Arno Coppen Dblpagxeeca}; Carlos Gussenhoven {Carlos Gussenhoven Dblpcgxjceb}; Toni C. M. Rietveld {Toni C. M. Rietveld Dblpijxiagd}
+Discourse structural constraints on accent in narrative | Christine H. Nakatani {Christine H. Nakatani Dblpehxeheg}
+All-prosodic synthesis architecture | Arthur Dirksen {Arthur Dirksen Dblpjbxchdb}; John Coleman {John Coleman Dblpccxg}
+A model of timiny for non-segmental phonological structure | John Local {John Local Dblpgdxhbfh}; Richard Ogden {Richard Ogden Dblpbhxhbfj}
+Using statistics in text-to-speech system construction | Jan P. H. van Santen {Jan P. H. van Santen Dblpbfxgeid}
+Homograph disambiguation in speech synthesis | David Yarowsky {David Yarowsky Dblpcfxdiaf}

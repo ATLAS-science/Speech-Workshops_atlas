@@ -1,0 +1,40 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Keynote,,,,sigul2023.txt
+1,2023,keynote,Reclaiming Our Voices: Imagining Community-led AI/ML Practices,Subhashish Panigrahi,Keynote,,sigul2023.txt
+1,2023,session,Session 1: NLP,,,,sigul2023.txt
+1,2023,paper,Short-Cutting Manual Acquisition in Deep-Learning Deciphering of Old Documents,Dan Cristea; Petru Rebeja,Session 1: NLP,,sigul2023.txt
+1,2023,paper,A Finite-State Morphological Analyzer for Saraiki,Meesum Alam; Alexandra O’Neil; Daniel Swanson; Francis Tyers,Session 1: NLP,,sigul2023.txt
+1,2023,session,"Session 2: Resources, Pronunciation & Dialect",,,,sigul2023.txt
+1,2023,paper,Collecting Speech Data for Endangered and Under-resourced Indian Languages,Ritesh Kumar; Meiraba Takhellambam; Bornini Lahiri; Amalesh Gope; Shyam Ratan; Neerav Mathur; Siddharth Singh,"Session 2: Resources, Pronunciation & Dialect",,sigul2023.txt
+1,2023,paper,"A Visit to the Cliffs of Jokin: A Role for Phonetizers in Second Language Pronunciation and Word Learning, with an Example from the Languages of New Caledonia",Pauline Welby; Brigitte Bigi; Antoine Corral; Fabrice Wacalie; Guillaume Wattelez,"Session 2: Resources, Pronunciation & Dialect",,sigul2023.txt
+1,2023,paper,An Intra- and Inter-Dialectal Study of Korebaju Vowels,Jenifer Vega Rodriguez; Nathalie Vallée; Thiago Chacon; Christophe Savariaux; Silvain Gerber,"Session 2: Resources, Pronunciation & Dialect",,sigul2023.txt
+1,2023,paper,From ‘Snippet-lects’ to Doculects and Dialects: Leveraging Neural Representations of Speech for Placing Audio Signals in a Language Landscape,Séverine Guillaume; Guillaume Wisniewski; Alexis Michaud,"Session 2: Resources, Pronunciation & Dialect",,sigul2023.txt
+1,2023,session,Poster Session,,,,sigul2023.txt
+1,2023,paper,Konkani Integer Phonetic Transcription System,Swapnil Fadte; Edna Vaz Fernandes; Hanumant Redkar; Teja Kundaikar; Ramdas Karmali; Jyoti D. Pawar,Poster Session,,sigul2023.txt
+1,2023,paper,The Applicability of Wav2Vec2 and Whisper for Low-Resource Maltese ASR,Aiden Williams; Andrea Demarco; Claudia Borg,Poster Session,,sigul2023.txt
+1,2023,paper,Speech Recognition System Improvements for North Sa ́mi Speaker-dependent and Speaker Independent Tasks,Aku Rouhe; Mikko Kurimo,Poster Session,,sigul2023.txt
+1,2023,paper,Developing TTS and ASR for Lule and North Sámi languages,Katri Hiovain-Asikainen; Javier De la Rosa,Poster Session,,sigul2023.txt
+1,2023,paper,VGSAlign: Bilingual Speech Alignment of Unpaired and Untranscribed Languages using Self-Supervised Visually Grounded Speech Models,Luan Thanh Nguyen; Sakriani Sakti,Poster Session,,sigul2023.txt
+1,2023,session,Session 3: Language Technologies 1,,,,sigul2023.txt
+1,2023,paper,"What Kind of Multi- or Cross-lingual Pre-training is the most Effective for a Spontaneous, Less-resourced ASR Task?",Péter Mihajlik; Máté Soma Kádár; Gergely Dobsinszki; Yan Meng; Meng Kedalai; Julian Linke; Tibor Fegyó; Katalin Mády,Session 3: Language Technologies 1,,sigul2023.txt
+1,2023,paper,Towards Spoken Dialect Identification of Irish,Liam Lonergan; Mengjie Qian; Neasa Ní Chiaráin; Christer Gobl; Ailbhe Ní Chasaide,Session 3: Language Technologies 1,,sigul2023.txt
+1,2023,paper,Neural Speech Synthesis for Austrian Dialects with Standard German Grapheme-to-Phoneme Conversion and Dialect Embeddings,Lorenz Gutscher; Michael Pucher; Víctor Garcia,Session 3: Language Technologies 1,,sigul2023.txt
+1,2023,paper,Nepali Text-to-Speech Synthesis using Tacotron2 for Melspectrogram Generation,Supriya Khadka; Ranju G.C.; Prabin Paudel; Rahul Shah; Basanta Joshi,Session 3: Language Technologies 1,,sigul2023.txt
+1,2023,paper,Low-Resource Japanese-English Speech-to-Text Translation Leveraging Speech-Text Unified-model Representation Learning,Tu Dinh Tran; Sakriani Sakti,Session 3: Language Technologies 1,,sigul2023.txt
+1,2023,session,Session 4: Language Technologies 2,,,,sigul2023.txt
+1,2023,paper,Multilingual Models with Language Embeddings for Low-resource Speech Recognition,Léa-Marie Lam-Yee-Mui; Waad Ben Kheder; Viet-Bac Le; Claude Barras; Jean-Luc Gauvain,Session 4: Language Technologies 2,,sigul2023.txt
+1,2023,paper,Low-resource ASR-free Keyword Spotting Using Listen-and-confirm,Ewald van der Westhuizen; Marco Ribeiro; Joshua Jansen van Vüren; Paula Hidalgo-Sanchis; Thomas Niesler,Session 4: Language Technologies 2,,sigul2023.txt
+1,2023,paper,Automatic Transcription and (De)Standardisation,Nina Markl; Electra Wallington; Ondrej Klejch; Thomas Reitmaier; Gavin Bailey; Jennifer Pearson; Matt Jones; Simon Robinson; Peter Bell,Session 4: Language Technologies 2,,sigul2023.txt
+1,2023,session,"Special Session on Celtic Languages, Keynote",,,,sigul2023.txt
+1,2023,keynote,"New Challenges, Old Problems: AI and Under-resourced Languages",Delyth Prys,"Special Session on Celtic Languages, Keynote",,sigul2023.txt
+1,2023,session,Special Session on Celtic Languages,,,,sigul2023.txt
+1,2023,paper,Community Internally-driven Corpus Buildings. Three Examples from the Breton Ecosystem,Mélanie Jouitteau,Special Session on Celtic Languages,,sigul2023.txt
+1,2023,paper,A Transformer-Based Orthographic Standardiser for Scottish Gaelic,Junfan Huang; Beatrice Alex; Michael Bauer; David Salvador-Jasin; Yuchao Liang; Robert Thomas; William Lamb,Special Session on Celtic Languages,,sigul2023.txt
+1,2023,paper,Developing Live Welsh Speech Recognition Models for a Commercial Product - a case study,Preben Vangberg; Leena Sarah Farhat; Dewi Bryn Jones; Sean Kinahan,Special Session on Celtic Languages,,sigul2023.txt
+1,2023,paper,The Language Communities as Active Partners in Technology Provisions: the Irish ABAIR Experience,Ailbhe Ní Chasaide; Neasa Ní Chiaráin; Harald Berthelsen; Andrew Murphy; Liam Lonergan; John Sloan; Christoph Wendler; Connor McCabe; Emily Barnes; Christer Gobl,Special Session on Celtic Languages,,sigul2023.txt
+1,2023,paper,ABAIR & ÉIST: a Demonstration of Speech Technologies for Irish,Andy Murphy; Liam Lonergan; Mengjie Qian; Harald Berthelsen; Christoph Wendler; Neasa Ní Chiaráin; Ailbhe Ní Chasaide; Christer Gobl,Special Session on Celtic Languages,,sigul2023.txt
+1,2023,session,Joint SIGUL-SLaTE Session,,,,sigul2023.txt
+1,2023,paper,Towards Automatic Marking of Pepeha: a Formulaic Māori Language Speech,Catherine I. Watson; Piata Allen; Peter J. Keegan; Keoni Mahelona; Peter-Lucas Jones,Joint SIGUL-SLaTE Session,,sigul2023.txt
+1,2023,paper,"Geabaire, the First Irish AAC System: Voice as a Vehicle for Change",Emily Barnes; Julia Cummins; Rian Errity; Oisín Morrin; Harald Berthelsen; Christoph Wendler; Andy Murphy; Helen Husca; Neasa Ní Chiaráin; Ailbhe Ní Chasaide,Joint SIGUL-SLaTE Session,,sigul2023.txt
+1,2023,session,Organizers,,,,sigul2023.txt
+1,2023,talk,Organizing committee,Sakriani Sakti (organizer); Claudia Soria (organizer); Maite Melero (organizer),Organizers,,sigul2023.txt

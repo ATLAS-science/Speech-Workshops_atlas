@@ -1,0 +1,5 @@
+# YRRSDS 2017, held with INTERSPEECH 2017
+# source: http://www.yrrsds.org (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Adriana Camacho [organizer]; Iona Gessinger {Iona Gessinger Dblpcbcxgeeb} [organizer]; Iván Gris {Iván Gris Dblpbdhxiacc} [organizer]; José Lopes [organizer]; Ramesh Manuvinakurike {Ramesh Manuvinakurike Dblpcjjxgcda} [organizer]; Maike Paetzel {Maike Paetzel Dblpbegxedcg} [organizer]; Eran Raveh {Eran Raveh Dblpbhhxjfgb} [organizer]; Zahra Razavi {Zahra Razavi Dblpcbixjhjc} [organizer]; Maria Schmidt {Maria Schmidt Dblpbbhxafai} [organizer]; Tiancheng Zhao {Tiancheng Zhao Dblpbhhxihhe} [organizer]

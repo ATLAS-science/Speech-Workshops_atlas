@@ -1,0 +1,55 @@
+# AVSP 2013, held with INTERSPEECH 2013
+# source: https://www.isca-archive.org/avsp_2013/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Papers |
+@invited Embodied language learning with the humanoid robot icub | Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+@invited Audiovisual speech integration: modulatory factors and the link to sound symbolism | Charles Spence {Charles Spence Dblpigxejhf}
+@session Audiovisual Prosody |
+Who presents worst? a study on expressions of negative feedback in different intergroup contexts | Mandy Visser {Mandy Visser Dblpbecxggeg}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Marc Swerts {Marc Swerts Dblpdixhjf}
+Audio-visual speaker conversion using prosody features | Adela Barbulescu {Adela Barbulescu Dblpbcgxbafd}; Thomas Hueber {Thomas Hueber Dblpaixiabe}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Rémi Ronfard {Rémi Ronfard Dblpcdxeaee}
+Spontaneous synchronisation between repetitive speech and rhythmic gesture | Gregory Zelic {Gregory Zelic Dblpbfjxecic}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Culture and nonverbal cues: how does power distance influence facial expressions in game contexts? | Phoebe Mui {Phoebe Mui Dblpbfjxedbe}; Martijn Goudbeek {Martijn Goudbeek Dblpbbxcdbg}; Marc Swerts {Marc Swerts Dblpdixhjf}; Per van der Wijst {Per van der Wijst Dblpbdexiedb}
+Predicting head motion from prosodic and linguistic features | Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Diego A. Evin {Diego A. Evin Dblpbfjxecji}; Alejandro J. Hadad {Alejandro J. Hadad Dblpbfjxedai}; Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Sascha Fagel {Sascha Fagel Dblpbfxbdhh}
+@session Audiovisual Speech by Machines |
+Visual control of hidden-semi-Markov-model based acoustic speech synthesis | Jakob J. Hollenstein {Jakob J. Hollenstein Dblpchhxfdff}; Michael Pucher {Michael Pucher Dblpgbxecda}; Dietmar Schabus {Dietmar Schabus Dblpejxhhca}
+Objective and subjective feature evaluation for speaker-adaptive visual speech synthesis | Dietmar Schabus {Dietmar Schabus Dblpejxhhca}; Michael Pucher {Michael Pucher Dblpgbxecda}; Gregor Hofer {Gregor Hofer Dblpbcxibff}
+Audio-visual interaction in sparse representation features for noise robust audio-visual speech recognition | Peng Shen {Peng Shen Dblphgxefff}; Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+Assessing the visual speech perception of sampled-based talking heads | Paula Dornhofer Paro Costa {Paula Dornhofer Paro Costa Dblpeaxbaccd}; José Mario De Martino {José Mario De Martino Dblpbcxfjdg}
+Speech animation using electromagnetic articulography as motion capture data | Ingmar Steiner {Ingmar Steiner Dblpgexjcdb}; Korin Richmond {Korin Richmond Dblphjxbagc}; Slim Ouni {Slim Ouni Dblpagxffde}
+@session Development of Audiovisual Speech Perception |
+Phonetic information in audiovisual speech is more important for adults than for infants; preliminary findings | Martijn Baart {Martijn Baart Dblpbdjxfgai}; Jean Vroomen {Jean Vroomen Dblpjhxfbd}; Kathleen E. Shaw {Kathleen E. Shaw Dblpbfjxedee}; Heather Bortfeld {Heather Bortfeld Dblpghxegjc}
+Audiovisual speech perception in children with autism spectrum disorders and typical controls | Julia Irwin {Julia Irwin Dblpbecxgghb}; Lawrence Brancazio {Lawrence Brancazio Dblpbeexafej}
+Looking for the bouba-kiki effect in prelexical infants | Mathilde Fort {Mathilde Fort Dblpcaxiabd}; Alexa Weiß {Alexa Weiß Dblpbfjxeddd}; Alexander Martin {Alexander Martin Dblphcxcbheyd}; Sharon Peperkamp {Sharon Peperkamp Dblpccxjbjj}
+Audiovisual speech perception in children and adolescents with developmental dyslexia: no deficit with McGurk stimuli | Margriet A. Groen {Margriet A. Groen Dblpbfixebfa}; Alexandra Jesse {Alexandra Jesse Dblpdcxhafe}
+@session Audiovisual Speech Perception in Adverse Listening |
+Effects of forensically-realistic facial concealment on auditory-visual consonant recognition in quiet and noise conditions | Natalie Fecher {Natalie Fecher Dblpbcexjbhd}; Dominic Watt {Dominic Watt Dblpbffxhcce}
+Impact of cued speech on audio-visual speech integration in deaf and hearing adults | Clémence Bayard {Clémence Bayard Dblpbfjxedab}; Cécile Colin {Cécile Colin Dblpggxjdba}; Jacqueline Leybaert {Jacqueline Leybaert Dblpbecxigaf}
+Acoustic and visual adaptations in speech produced to counter adverse listening conditions | Valérie Hazan {Valérie Hazan Dblpijxhhd}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+Role of audiovisual plasticity in speech recovery after adult cochlear implantation | Pascal Barone {Pascal Barone Dblpedxifdb}; Kuzma Strelnikov {Kuzma Strelnikov Dblpbejxgifc}; Olivier Déguine {Olivier Déguine Dblpbfjxechi}
+Auditory and auditory-visual Lombard speech perception by younger and older adults | Michael Fitzpatrick {Michael Fitzpatrick Dblpabxbageiyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+@session Binding of Audiovisual Speech Information |
+Integration of acoustic and visual cues in prominence perception | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}; Angelika Hönemann {Angelika Hönemann Dblpbfjxedba}; Sascha Fagel {Sascha Fagel Dblpbfxbdhh}
+Detecting auditory-visual speech synchrony: how precise? | Chris Davis {Chris Davis Dblpeexfgdeyb}; Jeesun Kim {Jeesun Kim Dblpiaxcedh}
+How far out? the effect of peripheral visual speech on speech perception | Jeesun Kim {Jeesun Kim Dblpiaxcedh}; Chris Davis {Chris Davis Dblpeexfgdeyb}
+Temporal integration for live conversational speech | Ragnhild Eg {Ragnhild Eg Dblpgcxibgf}; Dawn M. Behne {Dawn M. Behne Dblpbdxjcec}
+Mixing faces and voices: a study of the influence of faces and voices on audiovisual intelligibility | Jérémy Miranda {Jérémy Miranda Dblpbfjxeddg}; Slim Ouni {Slim Ouni Dblpagxffde}
+@session Neuropsychology and Multimodality |
+The touch of your lips: haptic information speeds up auditory speech processing | Avril Treille {Avril Treille Dblpbfjxecgj}; Camille Cordeboeuf {Camille Cordeboeuf Dblpbfjxedad}; Coriandre Vilain {Coriandre Vilain Dblpbcixcfha}; Marc Sato {Marc Sato Dblpgcxhccg}
+Data and simulations about audiovisual asynchrony and predictability in speech perception | Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}; Christophe Savariaux {Christophe Savariaux Dblpcgxiabd}
+The effect of musical aptitude on the integration of audiovisual speech and non-speech signals in children | Kaisa Tiippana {Kaisa Tiippana Dblpifxdai}; Kaupo Viitanen {Kaupo Viitanen Dblpbfjxedaf}; Riia Kivimäki {Riia Kivimäki Dblpbfjxedce}
+The sight of your tongue: neural correlates of audio-lingual speech perception | Avril Treille {Avril Treille Dblpbfjxecgj}; Coriandre Vilain {Coriandre Vilain Dblpbcixcfha}; Thomas Hueber {Thomas Hueber Dblpaixiabe}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}; Laurent Lamalle {Laurent Lamalle Dblpbcexjabe}; Marc Sato {Marc Sato Dblpgcxhccg}
+@session Poster Sessions |
+Visual front-endwars: Viola-Jones face detector vs Fourier Lucas-Kanade | Shahram Kalantari {Shahram Kalantari Dblpbfexbdeg}; Rajitha Navarathna {Rajitha Navarathna Dblpgixbafci}; David Dean {David Dean Dblpbjxeaed}; Sridha Sridharan {Sridha Sridharan Dblpiaxbgg}
+Aspects of co-occurring syllables and head nods in spontaneous dialogue | Simon Alexanderson {Simon Alexandersson Dblpbcgxihci}; David House {David House Dblpagxcbii}; Jonas Beskow {Jonas Beskow Dblphjxgbej}
+Avatar user interfaces in an OSGi-based system for health care services | Sascha Fagel {Sascha Fagel Dblpbfxbdhh}; Andreas Hilbert {Andreas Hilbert Dblpjdxbcgb}; Christopher C. Mayer {Christopher C. Mayer Dblpbehxabfg}; Martin Morandell {Martin Morandell Dblpaixfdej}; Matthias Gira {Matthias Gira Dblpbbgxhdcd}; Martin Petzold {Martin Petzold Dblpbbgxhdgb}
+Automatic feature selection for acoustic-visual concatenative speech synthesis: towards a perceptual objective measure | Utpala Musti {Utpala Musti Dblpfdxjcdb}; Vincent Colotte {Vincent Colotte Dblpbfxjcda}; Slim Ouni {Slim Ouni Dblpagxffde}; Caroline Lavecchia {Caroline Lavecchia Dblpbcxfji}; Brigitte Wrobel-Dautcourt {Brigitte Wrobel-Dautcourt Dblpjexgfff}; Marie-Odile Berger {Marie-Odile Berger Dblpigxchji}
+Modulating fusion in the McGurk effect by binding processes and contextual noise | Olha Nahorna {Olha Nahorna Dblpbeaxcgjj}; Ganesh Attigodu Chandrashekara {Ganesh Attigodu Chandrashekara Dblpbeaxchag}; Frédéric Berthommier {Frédéric Berthommier Dblpigxgbde}; Jean-Luc Schwartz {Jean-Luc Schwartz Dblpejxbaef}
+Visual voice activity detection at different speeds | Bart Joosten {Bart Joosten Dblpbcaxicab}; Eric O. Postma {Eric O. Postma Dblpdaxggeh}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+GMM mapping of visual features of cued speech from speech spectral features | Zuheng Ming {Zuheng Ming Dblpegxjcda}; Denis Beautemps {Denis Beautemps Dblpjbxdehb}; Gang Feng {Gang Feng Dblpjexdgjeyc}
+Confusion modelling for automated lip-reading using weighted finite-state transducers | Dominic Howell {Dominic Howell Dblpbfjxecgf}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}; Stephen J. Cox {Stephen J. Cox Dblpgjxiafd}
+Transforming neutral visual speech into expressive visual speech | Felix Shaw {Felix Shaw Dblpbfjxedcg}; Barry-John Theobald {Barry-John Theobald Dblpigxggce}
+Differences in the audio-visual detection of word prominence from Japanese and English speakers | Martin Heckmann {Martin Heckmann Dblpcgxeibi}; Keisuke Nakamura {Keisuke Nakamura Dblpifxcbdb}; Kazuhiro Nakadai {Kazuhiro Nakadai Dblpdixfef}
+Speaker separation using visually-derived binary masks | Faheem Khan {Faheem Khan Dblpecxbaebe}; Ben Milner {Ben Milner Dblpfhxjchh}
+Improvement of lipreading performance using discriminative feature and speaker adaptation | Seko Takumi {Seko Takumi Dblpbeexbebf}; Naoya Ukai {Naoya Ukai Dblpbixcaj}; Satoshi Tamura {Satoshi Tamura Dblpdcxeaed}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}
+Efficient face model for lip reading | Takeshi Saitoh {Takeshi Saitoh Dblphexjge}
